@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "fetchedAt": "2026-11-25T17:00:00.576Z",
-  "postId": "t3_1y533t5",
-  "title": "Thanksgiving Grindhouse Weekend Schedule - Fri 11/27 - Sun 11/29",
-  "publishedAt": "2026-11-25T09:26:59+00:00",
+  "fetchedAt": "2026-12-02T17:00:00.600Z",
+  "postId": "t3_1yay0l3",
+  "title": "Weekend Grindhouse Schedule - Fri 12/4 - Sun 12/6",
+  "publishedAt": "2026-12-02T13:02:40+00:00",
   "weekend": {
-    "fri": "2026-11-27",
-    "sat": "2026-11-28",
-    "sun": "2026-11-29"
+    "fri": "2026-12-04",
+    "sat": "2026-12-05",
+    "sun": "2026-12-06"
   },
   "days": [
     {
@@ -18,193 +18,40 @@
           "slug": "funky-cheese-friday",
           "items": [
             {
-              "title": "Grandma Werewolf",
-              "year": "2017",
-              "display": "Grandma Werewolf (2017)",
+              "title": "Dudes",
+              "year": "1987",
+              "display": "Dudes (1987)",
               "akas": [],
-              "imdbId": "tt6689414",
-              "imdbRating": 5.4,
-              "imdbVotes": 105,
+              "imdbId": "tt0092933",
+              "imdbRating": 5.6,
+              "imdbVotes": 1994,
               "info": {
-                "imdbId": "tt6689414",
-                "cleanTitle": "Grandma Werewolf",
-                "cleanYear": 2017,
-                "rating": 4.3,
+                "imdbId": "tt0092933",
+                "cleanTitle": "Dudes",
+                "cleanYear": 1987,
+                "rating": 5.7,
                 "runtime": 90,
                 "genres": [
-                  "Horror",
-                  "Fantasy",
-                  "Comedy"
+                  "Comedy",
+                  "Western",
+                  "Adventure"
                 ],
-                "poster": "https://image.tmdb.org/t/p/w342/zUDw2oFz3i8H4K8PrpozbKByXVx.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/ut9PijZDK0cQsqBIne61eeVpXQp.jpg",
-                "overview": "When a dysfunctional family goes to their recently widowed grandmother's cabin for Thanksgiving, they find out that their grandmother is actually a werewolf.",
-                "certificate": null,
-                "parentalGuide": null,
-                "cast": [
-                  {
-                    "name": "James Wosochlo",
-                    "nconst": "nm9056511",
-                    "character": "Hank Malroy",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BZmU5MGU3MjktZjI2Yy00NzY1LWIyNDctNTAyOGMyMzgzZjU0XkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Creed II",
-                      "year": 2018,
-                      "tconst": "tt6343314"
-                    }
-                  },
-                  {
-                    "name": "Trevor Brooks",
-                    "nconst": "nm7118425",
-                    "character": "Ben Malroy",
-                    "photo": null,
-                    "knownFor": {
-                      "title": "Sore Eyes",
-                      "year": 2015,
-                      "tconst": "tt4442330"
-                    }
-                  },
-                  {
-                    "name": "America Ramos",
-                    "nconst": "nm9056512",
-                    "character": "Kate Malroy",
-                    "photo": null,
-                    "knownFor": {
-                      "title": "Maracujá",
-                      "year": 2020,
-                      "tconst": "tt9046738"
-                    }
-                  }
-                ],
-                "killCount": null,
-                "links": {
-                  "imdb": "https://www.imdb.com/title/tt6689414/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt6689414",
-                  "wiki": "https://en.wikipedia.org/wiki/Skinwalkers_(2006_film)"
-                }
-              }
-            },
-            {
-              "title": "Home Sweet Home",
-              "year": "1981",
-              "display": "Home Sweet Home (1981)",
-              "akas": [],
-              "imdbId": "tt0082522",
-              "imdbRating": 3.5,
-              "imdbVotes": 1069,
-              "info": {
-                "imdbId": "tt0082522",
-                "cleanTitle": "Home Sweet Home",
-                "cleanYear": 1981,
-                "rating": 4.2,
-                "runtime": 85,
-                "genres": [
-                  "Horror"
-                ],
-                "poster": "https://image.tmdb.org/t/p/w342/z8S0x0AN6lLBUAlP38dsqy3IoRj.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/9YBWU6TVnS9P190s8WiUvS7nhSw.jpg",
-                "overview": "An escaped mental patient steals a station wagon and makes his way to the Bradleys' Thanksgiving celebration, where he plans to make them a little less thankful...",
-                "certificate": "TV-PG",
-                "parentalGuide": [
-                  {
-                    "category": "Sex & Nudity",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Violence & Gore",
-                    "severity": "Moderate"
-                  },
-                  {
-                    "category": "Profanity",
-                    "severity": "None"
-                  },
-                  {
-                    "category": "Alcohol, Drugs & Smoking",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Frightening & Intense Scenes",
-                    "severity": "Mild"
-                  }
-                ],
-                "cast": [
-                  {
-                    "name": "Jake Steinfeld",
-                    "nconst": "nm0826039",
-                    "character": "Jay Jones",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMTU5ODA4OTc1NF5BMl5BanBnXkFtZTcwODQ4NzkxOA@@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Ratatouille",
-                      "year": 2007,
-                      "tconst": "tt0382932"
-                    }
-                  },
-                  {
-                    "name": "Vinessa Shaw",
-                    "nconst": "nm0005416",
-                    "character": "Angel Bradley",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BZDZkN2JiNjUtYTY5NC00YzI4LWFmYmQtODYxOGE2YjhiNjE3XkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Eyes Wide Shut",
-                      "year": 1999,
-                      "tconst": "tt0120663"
-                    }
-                  },
-                  {
-                    "name": "Peter De Paula",
-                    "nconst": "nm1130901",
-                    "character": "Mistake Bradley",
-                    "photo": null,
-                    "knownFor": {
-                      "title": "Wonder Woman",
-                      "year": 1975,
-                      "tconst": "tt0074074"
-                    }
-                  }
-                ],
-                "killCount": 9,
-                "links": {
-                  "imdb": "https://www.imdb.com/title/tt0082522/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0082522",
-                  "wiki": "https://en.wikipedia.org/wiki/Home_Sweet_Home_(1981_film)"
-                }
-              }
-            },
-            {
-              "title": "Turkey Shoot",
-              "year": "1982",
-              "display": "Turkey Shoot (1982)",
-              "akas": [],
-              "imdbId": "tt0082338",
-              "imdbRating": 5.9,
-              "imdbVotes": 4938,
-              "info": {
-                "imdbId": "tt0082338",
-                "cleanTitle": "Turkey Shoot",
-                "cleanYear": 1982,
-                "rating": 5.4,
-                "runtime": 93,
-                "genres": [
-                  "Science Fiction",
-                  "Action",
-                  "Horror"
-                ],
-                "poster": "https://image.tmdb.org/t/p/w342/837jSfdQYvhqToMPfAGdci6zszG.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/f7zZNswz2YEGd8HgKCFGPAO3Imx.jpg",
-                "overview": "In the near future, after an unspecified holocaust, survivors are herded into prison camps. There, they are hunted for sport by the leaders of the camp. Paul, one of the newest prisoners, is determined not to go down as quietly as the others.",
+                "poster": "https://image.tmdb.org/t/p/w342/2NThzQWYfuVbhq6qq2TxWnbVOZy.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/6uWtSE0NxODIgHNqAYUdtQjLV5G.jpg",
+                "overview": "Two punks from the big city, traveling across the country in a Volkswagen bug, embrace the western ethos when they must take revenge against a group of rednecks for killing their friend in this lighthearted road movie. Along the way, they enlist the help of a young woman who runs a wrecking service.",
                 "certificate": "R",
                 "parentalGuide": [
                   {
                     "category": "Sex & Nudity",
-                    "severity": "Moderate"
+                    "severity": "None"
                   },
                   {
                     "category": "Violence & Gore",
-                    "severity": "Severe"
+                    "severity": "Moderate"
                   },
                   {
                     "category": "Profanity",
-                    "severity": "Moderate"
+                    "severity": "Severe"
                   },
                   {
                     "category": "Alcohol, Drugs & Smoking",
@@ -217,44 +64,217 @@
                 ],
                 "cast": [
                   {
-                    "name": "Steve Railsback",
-                    "nconst": "nm0706883",
-                    "character": "Paul Anders",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMjI0MjIzNDE5OF5BMl5BanBnXkFtZTcwMzM3NDMxNw@@._V1_UX120_.jpg",
+                    "name": "Jon Cryer",
+                    "nconst": "nm0001083",
+                    "character": "Grant",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMjE3NTkzNDY1OF5BMl5BanBnXkFtZTYwMTQ3ODU0._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "Lifeforce",
-                      "year": 1985,
-                      "tconst": "tt0089489"
+                      "title": "Two and a Half Men",
+                      "year": 2003,
+                      "tconst": "tt0369179"
                     }
                   },
                   {
-                    "name": "Olivia Hussey",
-                    "nconst": "nm0001377",
-                    "character": "Chris Walters",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BZTk5NTc1Y2QtNzc1NS00ODJhLTk0MGYtZmU2Mzk3NjIwYTMwXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "name": "Daniel Roebuck",
+                    "nconst": "nm0736263",
+                    "character": "Biscuit",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BOWFlYzA2Y2QtZmUxOC00ZjA4LWJkYzUtNzAzMDVmNDQyOWU4XkEyXkFqcGc@._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "It",
-                      "year": 1990,
-                      "tconst": "tt0099864"
+                      "title": "The Fugitive",
+                      "year": 1993,
+                      "tconst": "tt0106977"
                     }
                   },
                   {
-                    "name": "Michael Craig",
-                    "nconst": "nm0185954",
-                    "character": "Charles Thatcher",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BZTE1NTliZDgtOGE3Zi00ZTc3LWE3NjktOTBlMDI2NmM3Yzc0XkEyXkFqcGc@._V1_UX120_.jpg",
+                    "name": "Flea",
+                    "nconst": "nm0281359",
+                    "character": "Milo",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMjEzMDU5NjAzM15BMl5BanBnXkFtZTcwOTk2ODMwMg@@._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "The Angry Silence",
-                      "year": 1960,
-                      "tconst": "tt0053602"
+                      "title": "The Big Lebowski",
+                      "year": 1998,
+                      "tconst": "tt0118715"
                     }
                   }
                 ],
                 "killCount": null,
                 "links": {
-                  "imdb": "https://www.imdb.com/title/tt0082338/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0082338",
-                  "wiki": "https://en.wikipedia.org/wiki/Turkey_Shoot_(1982_film)"
+                  "imdb": "https://www.imdb.com/title/tt0092933/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0092933",
+                  "wiki": "https://en.wikipedia.org/wiki/Dudes_(film)"
+                }
+              }
+            },
+            {
+              "title": "Battle for the Lost Planet",
+              "year": "1985",
+              "display": "Battle for the Lost Planet (1985) aka Galaxy Destroyer",
+              "akas": [
+                "Galaxy Destroyer"
+              ],
+              "imdbId": "tt0404977",
+              "imdbRating": 4.1,
+              "imdbVotes": 827,
+              "info": {
+                "imdbId": "tt0404977",
+                "cleanTitle": "Battle for the Lost Planet",
+                "cleanYear": 1986,
+                "rating": 4.7,
+                "runtime": 100,
+                "genres": [
+                  "Action",
+                  "Adventure",
+                  "Science Fiction"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/x6wNDKNfJKArLjl7QBMFI6uMMiL.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/xZyWklcT1QrwOoD4FWh6s3Z9tEn.jpg",
+                "overview": "To escape his captors an industrial spy hijacks a space shuttle only to find the controls malfunctioning. Catapulting through outerspace, he sights alien battleships approaching earth.  Many years later when the arc of his flight path returns him to earth, he discovers the planet is completely under alien domination, totally devastated by thermo-nuclear battles.  Desperate and alone, he searches for any human existence. Finding a group of survivors, together they fight the aliens to save mankind.",
+                "certificate": "Not Rated",
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Violence & Gore",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Mild"
+                  }
+                ],
+                "cast": [
+                  {
+                    "name": "Matt Mitler",
+                    "nconst": "nm0593919",
+                    "character": "Harry Trent",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BYWYzYjcyZWYtZTBjMC00NWI5LTg5YWUtYTRjZmZhYzkwOTRmXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "The Mutilator",
+                      "year": 1984,
+                      "tconst": "tt0124014"
+                    }
+                  },
+                  {
+                    "name": "Denise Coward",
+                    "nconst": "nm0184657",
+                    "character": "Dana",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BZmZkY2Y1ZDQtNDhhZS00M2U3LTg5YmYtNmRiY2YyMTU0OWEwXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "The Edge of Night",
+                      "year": 1956,
+                      "tconst": "tt0048860"
+                    }
+                  },
+                  {
+                    "name": "Joe Gentissi",
+                    "nconst": "nm1585153",
+                    "character": "Mad Dog Kelly",
+                    "photo": null,
+                    "knownFor": null
+                  }
+                ],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt0404977/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0404977",
+                  "wiki": "https://en.wikipedia.org/wiki/Battle_of_the_Planets"
+                }
+              }
+            },
+            {
+              "title": "Prayer of the Rollerboys",
+              "year": "1990",
+              "display": "Prayer of the Rollerboys (1990)",
+              "akas": [],
+              "imdbId": "tt0102703",
+              "imdbRating": 5.6,
+              "imdbVotes": 3084,
+              "info": {
+                "imdbId": "tt0102703",
+                "cleanTitle": "Prayer of the Rollerboys",
+                "cleanYear": 1991,
+                "rating": 5.7,
+                "runtime": 95,
+                "genres": [
+                  "Science Fiction",
+                  "Action"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/7YjtI2teTkhNZouCiFLvfmsOHQw.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/68eSXBnSpPhPNuNntk2GaYUxtq7.jpg",
+                "overview": "Griffin, a rollerblader in the not so distant future of an economically wrecked Los Angeles, races against time to save both his younger brother and the city from the fate dealt out by the fascist rollerblading street gang, the Rollerboys.",
+                "certificate": "R",
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Violence & Gore",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "Severe"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
+                    "severity": "Severe"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Moderate"
+                  }
+                ],
+                "cast": [
+                  {
+                    "name": "Corey Haim",
+                    "nconst": "nm0000433",
+                    "character": "Griffin",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BNGNjYTk2NDAtYmE0OS00ZGE2LTgxYTctYWU3MzljNTdkODZmXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "The Lost Boys",
+                      "year": 1987,
+                      "tconst": "tt0093437"
+                    }
+                  },
+                  {
+                    "name": "Patricia Arquette",
+                    "nconst": "nm0000099",
+                    "character": "Casey",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTQ5Njg0NjkxMV5BMl5BanBnXkFtZTcwMzc0NTI5NA@@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Boyhood",
+                      "year": 2014,
+                      "tconst": "tt1065073"
+                    }
+                  },
+                  {
+                    "name": "Christopher Collet",
+                    "nconst": "nm0171754",
+                    "character": "Gary Lee",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BZDE5MmU0MjctZGE3Yy00NjU4LWI3YzMtNmE0ODc5ZDc3NGQxXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Sleepaway Camp",
+                      "year": 1983,
+                      "tconst": "tt0086320"
+                    }
+                  }
+                ],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt0102703/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0102703",
+                  "wiki": "https://en.wikipedia.org/wiki/Prayer_of_the_Rollerboys"
                 }
               }
             }
@@ -265,641 +285,28 @@
           "slug": "friday-grindhouse-a-go-go",
           "items": [
             {
-              "title": "ThanksKilling",
-              "year": "2008",
-              "display": "ThanksKilling (2008)",
+              "title": "Frankenhooker",
+              "year": "1990",
+              "display": "Frankenhooker (1990)",
               "akas": [],
-              "imdbId": "tt1129441",
-              "imdbRating": 4.2,
-              "imdbVotes": 6314,
-              "info": {
-                "imdbId": "tt1129441",
-                "cleanTitle": "ThanksKilling",
-                "cleanYear": 2008,
-                "rating": 3.9,
-                "runtime": 67,
-                "genres": [
-                  "Comedy",
-                  "Horror"
-                ],
-                "poster": "https://image.tmdb.org/t/p/w342/o3KVG2jQtLLFIJByVVbk3nQbkfz.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/zsVAEu7oOwgAJavdCC7LT7dbkLc.jpg",
-                "overview": "An evil, fowl-mouthed turkey carves up college students on Thanksgiving break.",
-                "certificate": "Not Rated",
-                "parentalGuide": [
-                  {
-                    "category": "Sex & Nudity",
-                    "severity": "Moderate"
-                  },
-                  {
-                    "category": "Violence & Gore",
-                    "severity": "Severe"
-                  },
-                  {
-                    "category": "Profanity",
-                    "severity": "Severe"
-                  },
-                  {
-                    "category": "Alcohol, Drugs & Smoking",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Frightening & Intense Scenes",
-                    "severity": "Mild"
-                  }
-                ],
-                "cast": [
-                  {
-                    "name": "Wanda Lust",
-                    "nconst": "nm2013159",
-                    "character": "Naked Pilgrim",
-                    "photo": null,
-                    "knownFor": {
-                      "title": "ThanksKilling 3",
-                      "year": 2012,
-                      "tconst": "tt2106675"
-                    }
-                  },
-                  {
-                    "name": "Natasha Cordova",
-                    "nconst": "nm2812107",
-                    "character": "Ali",
-                    "photo": null,
-                    "knownFor": {
-                      "title": "Kung Fu Femmes",
-                      "year": 2008,
-                      "tconst": "tt2395291"
-                    }
-                  },
-                  {
-                    "name": "Lindsey Anderson",
-                    "nconst": "nm1446913",
-                    "character": "Kristen",
-                    "photo": null,
-                    "knownFor": {
-                      "title": "Terror Firmer",
-                      "year": 1998,
-                      "tconst": "tt0169299"
-                    }
-                  }
-                ],
-                "killCount": 10,
-                "links": {
-                  "imdb": "https://www.imdb.com/title/tt1129441/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt1129441",
-                  "wiki": "https://en.wikipedia.org/wiki/ThanksKilling"
-                }
-              }
-            },
-            {
-              "title": "Poultrygeist: Night of the Chicken Dead",
-              "year": "2006",
-              "display": "Poultrygeist: Night of the Chicken Dead (2006)",
-              "akas": [],
-              "imdbId": "tt0462485",
-              "imdbRating": 6,
-              "imdbVotes": 10028,
-              "info": {
-                "imdbId": "tt0462485",
-                "cleanTitle": "Poultrygeist: Night of the Chicken Dead",
-                "cleanYear": 2006,
-                "rating": 5.9,
-                "runtime": 103,
-                "genres": [
-                  "Comedy",
-                  "Horror",
-                  "Music"
-                ],
-                "poster": "https://image.tmdb.org/t/p/w342/vSeehH4s274kdZXEMKnPE2tlqco.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/jtnFTuRejS925CJkXf3MNCqtT8n.jpg",
-                "overview": "When the American Chicken Bunker, a military-themed fast-food restaurant, builds its latest chain restaurant on the site of an ancient Native American burial ground, the displaced spirits take revenge on unsuspecting diners and transform them into chicken zombies! Now, it’s up to a dimwitted counter boy, his collegiate lesbian ex-girlfriend, and a burqa-wearing fry cook to put an end to the foul-feathered menace once and for all.",
-                "certificate": "Not Rated",
-                "parentalGuide": [
-                  {
-                    "category": "Sex & Nudity",
-                    "severity": "Severe"
-                  },
-                  {
-                    "category": "Violence & Gore",
-                    "severity": "Severe"
-                  },
-                  {
-                    "category": "Profanity",
-                    "severity": "Severe"
-                  },
-                  {
-                    "category": "Alcohol, Drugs & Smoking",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Frightening & Intense Scenes",
-                    "severity": "Moderate"
-                  }
-                ],
-                "cast": [
-                  {
-                    "name": "Jason Yachanin",
-                    "nconst": "nm1966818",
-                    "character": "Arbie",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMmE2MmQxNWMtNGUyYy00MGQ4LWEwZTgtZGNkMWQyOTBhYTZiXkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "V/H/S",
-                      "year": 2012,
-                      "tconst": "tt2105044"
-                    }
-                  },
-                  {
-                    "name": "Kate Graham",
-                    "nconst": "nm1985800",
-                    "character": "Wendy",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMmFlOTUzNDUtYjlmNS00ZWNiLWFiMzUtZTM4ZTkyMWI5MDQyXkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Identity Thief",
-                      "year": 2013,
-                      "tconst": "tt2024432"
-                    }
-                  },
-                  {
-                    "name": "Allyson Sereboff",
-                    "nconst": "nm1968388",
-                    "character": "Micki",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BN2NjNDNmODYtMjQ4Yi00NDhiLTk2OTctZDY1MmVhMGRhN2JlXkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "A Place Among the Dead",
-                      "year": 2020,
-                      "tconst": "tt13060796"
-                    }
-                  }
-                ],
-                "killCount": null,
-                "links": {
-                  "imdb": "https://www.imdb.com/title/tt0462485/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0462485",
-                  "wiki": "https://en.wikipedia.org/wiki/Poultrygeist%3A_Night_of_the_Chicken_Dead"
-                }
-              }
-            },
-            {
-              "title": "Blood Rage",
-              "year": "1987",
-              "display": "Blood Rage (1987)",
-              "akas": [],
-              "imdbId": "tt0085253",
-              "imdbRating": 5.8,
-              "imdbVotes": 6698,
-              "info": {
-                "imdbId": "tt0085253",
-                "cleanTitle": "Nightmare at Shadow Woods",
-                "cleanYear": 1987,
-                "rating": 5.8,
-                "runtime": 79,
-                "genres": [
-                  "Horror",
-                  "Thriller"
-                ],
-                "poster": "https://image.tmdb.org/t/p/w342/h18CdUhYxNt6RquvEleGRU2V2T4.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/wmwhmih3Jdp8IIjjLrbHB98XzbO.jpg",
-                "overview": "Twins Todd and Terry seem like sweet boys -- that is, until one of them takes an axe to the face of a fellow patron at the local drive-in.",
-                "certificate": "R",
-                "parentalGuide": [
-                  {
-                    "category": "Sex & Nudity",
-                    "severity": "Moderate"
-                  },
-                  {
-                    "category": "Violence & Gore",
-                    "severity": "Severe"
-                  },
-                  {
-                    "category": "Profanity",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Alcohol, Drugs & Smoking",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Frightening & Intense Scenes",
-                    "severity": "Moderate"
-                  }
-                ],
-                "cast": [
-                  {
-                    "name": "Louise Lasser",
-                    "nconst": "nm0489837",
-                    "character": "Maddy",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BZmNlNTUwMjMtOTQ1Zi00MDBhLTg2ZjYtZDIzYTZhMDBkODkyXkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Happiness",
-                      "year": 1998,
-                      "tconst": "tt0147612"
-                    }
-                  },
-                  {
-                    "name": "Mark Soper",
-                    "nconst": "nm0814637",
-                    "character": "Todd",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BZDI4Mjg4MTUtMTVmZS00NWI2LWE5ZGQtZTcxODZlMGQ2ZDQ0XkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Swordfish",
-                      "year": 2001,
-                      "tconst": "tt0244244"
-                    }
-                  },
-                  {
-                    "name": "Julie Gordon",
-                    "nconst": "nm0330353",
-                    "character": "Karen",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMDQ2MTVlOTYtZjA2NS00NzJiLTk4YmYtMDZlNmE3YzY1ZWEyXkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Super Fuzz",
-                      "year": 1980,
-                      "tconst": "tt0082924"
-                    }
-                  }
-                ],
-                "killCount": 11,
-                "links": {
-                  "imdb": "https://www.imdb.com/title/tt0085253/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0085253",
-                  "wiki": "https://en.wikipedia.org/wiki/Blood_Rage"
-                }
-              }
-            }
-          ]
-        },
-        {
-          "name": "Friday Night Freak Show",
-          "slug": "friday-night-freak-show",
-          "items": [
-            {
-              "title": "Blood Freak",
-              "year": "1972",
-              "display": "Blood Freak (1972)",
-              "akas": [],
-              "imdbId": "tt0132888",
-              "imdbRating": 3.6,
-              "imdbVotes": 2013,
-              "info": {
-                "imdbId": "tt0132888",
-                "cleanTitle": "Blood Freak",
-                "cleanYear": 1972,
-                "rating": 3.5,
-                "runtime": 86,
-                "genres": [
-                  "Science Fiction",
-                  "Horror"
-                ],
-                "poster": "https://image.tmdb.org/t/p/w342/yxEtPupFdVMLPPgt8NMpRE7mwmQ.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/jztr3qsmmHzGM1FsdwP6ppJoAeI.jpg",
-                "overview": "A biker comes upon a girl with a flat tire and offers her a ride home. He winds up at a drug party with the girl's sister, then follows her to a turkey farm owned by her father, a mad scientist. The father turns the biker into a giant turkey monster who goes after drug dealers.",
-                "certificate": "R",
-                "parentalGuide": [
-                  {
-                    "category": "Sex & Nudity",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Violence & Gore",
-                    "severity": "Moderate"
-                  },
-                  {
-                    "category": "Profanity",
-                    "severity": "None"
-                  },
-                  {
-                    "category": "Alcohol, Drugs & Smoking",
-                    "severity": "Moderate"
-                  },
-                  {
-                    "category": "Frightening & Intense Scenes",
-                    "severity": "Moderate"
-                  }
-                ],
-                "cast": [
-                  {
-                    "name": "Steve Hawkes",
-                    "nconst": "nm0370047",
-                    "character": "Herschell",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BYzM0ZmEwYzktODQwZS00YjgyLWFlNGYtZjJkMzQ0Y2MxNzM4XkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Tarzan in the Golden Grotto",
-                      "year": 1969,
-                      "tconst": "tt0065071"
-                    }
-                  },
-                  {
-                    "name": "Dana Cullivan",
-                    "nconst": "nm0191614",
-                    "character": "Ann",
-                    "photo": null,
-                    "knownFor": null
-                  },
-                  {
-                    "name": "Randy Grinter",
-                    "nconst": "nm0342492",
-                    "character": null,
-                    "photo": null,
-                    "knownFor": {
-                      "title": "Chains of Gold",
-                      "year": 1990,
-                      "tconst": "tt0101560"
-                    }
-                  }
-                ],
-                "killCount": null,
-                "links": {
-                  "imdb": "https://www.imdb.com/title/tt0132888/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0132888",
-                  "wiki": "https://en.wikipedia.org/wiki/Blood_Freak"
-                }
-              }
-            },
-            {
-              "title": "Alien Abduction: Incident in Lake County",
-              "year": "1998",
-              "display": "Alien Abduction: Incident in Lake County (1998)",
-              "akas": [],
-              "imdbId": "tt0142074",
+              "imdbId": "tt0099611",
               "imdbRating": 6.2,
-              "imdbVotes": 4214,
+              "imdbVotes": 17773,
               "info": {
-                "imdbId": "tt0142074",
-                "cleanTitle": "Alien Abduction: Incident in Lake County",
-                "cleanYear": 1998,
-                "rating": 7.5,
-                "runtime": 93,
-                "genres": [
-                  "Horror",
-                  "Science Fiction",
-                  "TV Movie"
-                ],
-                "poster": "https://image.tmdb.org/t/p/w342/ix6kUUS6UkbzzTb3gVzHk9QcNxY.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/gHsz9q4OXw4dBfh3aDvnCkKzsRb.jpg",
-                "overview": "After a mysterious blackout, a son goes out to investigate and captures footage of actual aliens. When the aliens follow he and his brothers back to their home all hell breaks lose.",
-                "certificate": "TV-MA",
-                "parentalGuide": [
-                  {
-                    "category": "Sex & Nudity",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Violence & Gore",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Profanity",
-                    "severity": "Moderate"
-                  },
-                  {
-                    "category": "Alcohol, Drugs & Smoking",
-                    "severity": "Moderate"
-                  },
-                  {
-                    "category": "Frightening & Intense Scenes",
-                    "severity": "Severe"
-                  }
-                ],
-                "cast": [
-                  {
-                    "name": "Benz Antoine",
-                    "nconst": "nm0031162",
-                    "character": "Matthew",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BZmVmZTViNTItYzYwYy00ZmUzLWJiYjgtYjJlNTY4MDgwODI5XkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Death Race",
-                      "year": 2008,
-                      "tconst": "tt0452608"
-                    }
-                  },
-                  {
-                    "name": "Kristian Ayre",
-                    "nconst": "nm0043966",
-                    "character": "Tommy",
-                    "photo": null,
-                    "knownFor": {
-                      "title": "Elf",
-                      "year": 2003,
-                      "tconst": "tt0319343"
-                    }
-                  },
-                  {
-                    "name": "Gillian Barber",
-                    "nconst": "nm0053390",
-                    "character": "Mom",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BZDIzOTU3ODQtMGM5NC00OTVhLTk0ZjItYjhiN2Q3ZTdlYmQ1XkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Jumanji",
-                      "year": 1995,
-                      "tconst": "tt0113497"
-                    }
-                  }
-                ],
-                "killCount": null,
-                "links": {
-                  "imdb": "https://www.imdb.com/title/tt0142074/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0142074",
-                  "wiki": "https://en.wikipedia.org/wiki/Alien_Abduction%3A_Incident_in_Lake_County"
-                }
-              }
-            },
-            {
-              "title": "The Last Thanksgiving",
-              "year": "2020",
-              "display": "The Last Thanksgiving (2020)",
-              "akas": [],
-              "imdbId": "tt10809006",
-              "imdbRating": 4,
-              "imdbVotes": 410,
-              "info": {
-                "imdbId": "tt10809006",
-                "cleanTitle": "The Last Thanksgiving",
-                "cleanYear": 2020,
-                "rating": 3.9,
-                "runtime": 73,
-                "genres": [
-                  "Horror"
-                ],
-                "poster": "https://image.tmdb.org/t/p/w342/bC1wDC5c2FoDUvqQjJUfPas0WOn.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/qLOnIxAdR9x1WnszOv5kDWf3HRu.jpg",
-                "overview": "A family of cannibalistic pilgrims attacks a restaurant that stays open for Thanksgiving.",
-                "certificate": null,
-                "parentalGuide": [
-                  {
-                    "category": "Sex & Nudity",
-                    "severity": "None"
-                  },
-                  {
-                    "category": "Violence & Gore",
-                    "severity": "Severe"
-                  },
-                  {
-                    "category": "Profanity",
-                    "severity": "Moderate"
-                  },
-                  {
-                    "category": "Alcohol, Drugs & Smoking",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Frightening & Intense Scenes",
-                    "severity": "Moderate"
-                  }
-                ],
-                "cast": [
-                  {
-                    "name": "Amanda Arrants",
-                    "nconst": "nm10914746",
-                    "character": "Woods Girl",
-                    "photo": null,
-                    "knownFor": null
-                  },
-                  {
-                    "name": "Jake Balser",
-                    "nconst": "nm10914748",
-                    "character": "Hot Tub Boy",
-                    "photo": null,
-                    "knownFor": null
-                  },
-                  {
-                    "name": "Annie Collins",
-                    "nconst": "nm10914740",
-                    "character": "70s Axe Girl",
-                    "photo": null,
-                    "knownFor": null
-                  }
-                ],
-                "killCount": null,
-                "links": {
-                  "imdb": "https://www.imdb.com/title/tt10809006/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt10809006",
-                  "wiki": "https://en.wikipedia.org/wiki/The_Last_Thanksgiving"
-                }
-              }
-            }
-          ]
-        }
-      ],
-      "date": "2026-11-27"
-    },
-    {
-      "day": "Saturday",
-      "sections": [
-        {
-          "name": "Psychedelic Saturday",
-          "slug": "psychedelic-saturday",
-          "items": [
-            {
-              "title": "The Beastmaster",
-              "year": "1982",
-              "display": "The Beastmaster (1982)",
-              "akas": [],
-              "imdbId": "tt0083630",
-              "imdbRating": 6.2,
-              "imdbVotes": 27820,
-              "info": {
-                "imdbId": "tt0083630",
-                "cleanTitle": "The Beastmaster",
-                "cleanYear": 1982,
+                "imdbId": "tt0099611",
+                "cleanTitle": "Frankenhooker",
+                "cleanYear": 1990,
                 "rating": 6.3,
-                "runtime": 118,
-                "genres": [
-                  "Fantasy",
-                  "Adventure",
-                  "Action"
-                ],
-                "poster": "https://image.tmdb.org/t/p/w342/ytaKNYpHdQnClTbWL2m19Xv6PXZ.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/zHTnieWaWlObW2wLQO3ePkwHlom.jpg",
-                "overview": "Dar, the son of a king, is hunted by a priest after his birth and grows up in another family. When he becomes a grown man, his new father is murdered by savages and he discovers that he has the ability to communicate with animals, which leads him on a quest for revenge against his father's killers.",
-                "certificate": "PG",
-                "parentalGuide": [
-                  {
-                    "category": "Sex & Nudity",
-                    "severity": "Moderate"
-                  },
-                  {
-                    "category": "Violence & Gore",
-                    "severity": "Moderate"
-                  },
-                  {
-                    "category": "Profanity",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Alcohol, Drugs & Smoking",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Frightening & Intense Scenes",
-                    "severity": "Moderate"
-                  }
-                ],
-                "cast": [
-                  {
-                    "name": "Marc Singer",
-                    "nconst": "nm0001743",
-                    "character": "Dar",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMTcxNjUyNTg2NF5BMl5BanBnXkFtZTYwNjc2MDM0._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "V",
-                      "year": 1983,
-                      "tconst": "tt0085106"
-                    }
-                  },
-                  {
-                    "name": "Tanya Roberts",
-                    "nconst": "nm0000617",
-                    "character": "Kiri",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMTQ3MTE4Mjg0NF5BMl5BanBnXkFtZTYwMDc1OTQ1._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "That '70s Show",
-                      "year": 1998,
-                      "tconst": "tt0165598"
-                    }
-                  },
-                  {
-                    "name": "Rip Torn",
-                    "nconst": "nm0001800",
-                    "character": "Maax",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMjAwMTI5MTA5MV5BMl5BanBnXkFtZTYwMDE2Mjk2._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Men in Black",
-                      "year": 1997,
-                      "tconst": "tt0119654"
-                    }
-                  }
-                ],
-                "killCount": null,
-                "links": {
-                  "imdb": "https://www.imdb.com/title/tt0083630/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0083630",
-                  "wiki": "https://en.wikipedia.org/wiki/The_Beastmaster"
-                }
-              }
-            },
-            {
-              "title": "Return of the Killer Tomatoes!",
-              "year": "1988",
-              "display": "Return of the Killer Tomatoes! (1988)",
-              "akas": [],
-              "imdbId": "tt0095989",
-              "imdbRating": 5.3,
-              "imdbVotes": 8421,
-              "info": {
-                "imdbId": "tt0095989",
-                "cleanTitle": "Return of the Killer Tomatoes!",
-                "cleanYear": 1988,
-                "rating": 5.6,
-                "runtime": 98,
+                "runtime": 85,
                 "genres": [
                   "Comedy",
                   "Horror",
                   "Science Fiction"
                 ],
-                "poster": "https://image.tmdb.org/t/p/w342/gO6mxCEMcyP6teOQb32Yvq9ERCA.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/p6Q58KUkE4qd2TdMffNsaPDH8dF.jpg",
-                "overview": "Crazy old Professor Gangreen has developed a way to make tomatoes look human for a second invasion.",
-                "certificate": "PG",
+                "poster": "https://image.tmdb.org/t/p/w342/s8Oubzkc2pPdOdj4D23ljZSKRbg.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/pI56isyuRNOr4fFr0jRlIPnr3wv.jpg",
+                "overview": "A medical school dropout loses his fiancée in a tragic lawnmower incident and decides to bring her back to life. Unfortunately, he was only able to save her head, so he goes to the red light district in the city and lures prostitutes into a hotel room so he can collect body parts to reassemble her.",
+                "certificate": "R",
                 "parentalGuide": [
                   {
                     "category": "Sex & Nudity",
@@ -907,7 +314,7 @@
                   },
                   {
                     "category": "Violence & Gore",
-                    "severity": "Mild"
+                    "severity": "Moderate"
                   },
                   {
                     "category": "Profanity",
@@ -915,1029 +322,75 @@
                   },
                   {
                     "category": "Alcohol, Drugs & Smoking",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Frightening & Intense Scenes",
-                    "severity": "Mild"
-                  }
-                ],
-                "cast": [
-                  {
-                    "name": "Anthony Starke",
-                    "nconst": "nm0823289",
-                    "character": "Chad Finletter",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMTU5MzI1MTA0M15BMl5BanBnXkFtZTcwMDMzMjQ3NA@@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Licence to Kill",
-                      "year": 1989,
-                      "tconst": "tt0097742"
-                    }
-                  },
-                  {
-                    "name": "George Clooney",
-                    "nconst": "nm0000123",
-                    "character": "Matt Stevens",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMjEyMTEyOTQ0MV5BMl5BanBnXkFtZTcwNzU3NTMzNw@@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Up in the Air",
-                      "year": 2009,
-                      "tconst": "tt1193138"
-                    }
-                  },
-                  {
-                    "name": "Karen M. Waldron",
-                    "nconst": "nm0592960",
-                    "character": "Tara Boumdeay",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMzA5NTFlNDYtYzgxMC00NWRjLWI2YmMtNjk4NTBlNGZlN2ViXkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Space Cowboys",
-                      "year": 2000,
-                      "tconst": "tt0186566"
-                    }
-                  }
-                ],
-                "killCount": null,
-                "links": {
-                  "imdb": "https://www.imdb.com/title/tt0095989/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0095989",
-                  "wiki": "https://en.wikipedia.org/wiki/Return_of_the_Killer_Tomatoes"
-                }
-              }
-            },
-            {
-              "title": "Demons 3: The Ogre",
-              "year": "1988",
-              "display": "Demons 3: The Ogre (1988)",
-              "akas": [],
-              "imdbId": "tt0095775",
-              "imdbRating": 4.7,
-              "imdbVotes": 1007,
-              "info": {
-                "imdbId": "tt0095775",
-                "cleanTitle": "The Ogre",
-                "cleanYear": 1988,
-                "rating": 5.3,
-                "runtime": 94,
-                "genres": [
-                  "Horror",
-                  "TV Movie"
-                ],
-                "poster": "https://image.tmdb.org/t/p/w342/eJFckdlSnx6wAPHw9c1DisgvuS0.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/b5ivLQn83xoEKe01d4qLbUp1wV5.jpg",
-                "overview": "An American horror writer, haunted by childhood nightmares, moves to an old mansion in Italy with her husband and young son only to discover the nightmares were real.",
-                "certificate": "R",
-                "parentalGuide": [
-                  {
-                    "category": "Sex & Nudity",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Violence & Gore",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Profanity",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Alcohol, Drugs & Smoking",
-                    "severity": "None"
-                  },
-                  {
-                    "category": "Frightening & Intense Scenes",
-                    "severity": "Mild"
-                  }
-                ],
-                "cast": [
-                  {
-                    "name": "Paolo Malco",
-                    "nconst": "nm0539081",
-                    "character": "Tom",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BZDMzNTQ5YTktMTdkNy00YjEyLWJhMjktNTlkNWE2Njk3NGRkXkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "The New York Ripper",
-                      "year": 1982,
-                      "tconst": "tt0084719"
-                    }
-                  },
-                  {
-                    "name": "Virginia Bryant",
-                    "nconst": "nm4116807",
-                    "character": "Cheryl",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BNGQ4MThiODYtNzI3MS00MDNiLTkwZTItYmJmZjQ3OTI5YTgwXkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Demons 2",
-                      "year": 1986,
-                      "tconst": "tt0090930"
-                    }
-                  },
-                  {
-                    "name": "Sabrina Ferilli",
-                    "nconst": "nm0272677",
-                    "character": "Anna",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMTFjN2RmYWMtZDUxYy00NzljLWI2NmItODU2MmVkOGRkNmIyXkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "The Great Beauty",
-                      "year": 2013,
-                      "tconst": "tt2358891"
-                    }
-                  }
-                ],
-                "killCount": null,
-                "links": {
-                  "imdb": "https://www.imdb.com/title/tt0095775/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0095775",
-                  "wiki": "https://en.wikipedia.org/wiki/The_Ogre_(1989_film)"
-                }
-              }
-            }
-          ]
-        },
-        {
-          "name": "Saturday Prime Time Drive-In",
-          "slug": "saturday-prime-time-drive-in",
-          "items": [
-            {
-              "title": "The Annihilators",
-              "year": "1985",
-              "display": "The Annihilators (1985)",
-              "akas": [],
-              "imdbId": "tt0088729",
-              "imdbRating": 5.2,
-              "imdbVotes": 821,
-              "info": {
-                "imdbId": "tt0088729",
-                "cleanTitle": "The Annihilators",
-                "cleanYear": 1985,
-                "rating": 5.4,
-                "runtime": 84,
-                "genres": [
-                  "Action",
-                  "Crime",
-                  "Drama"
-                ],
-                "poster": "https://image.tmdb.org/t/p/w342/jGWXT7z5m2oA6SOLZ7GPkgo4YYa.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/wGhmpSHOqWzJsKjhK6lxvX6GdMn.jpg",
-                "overview": "Upon his return from Vietnam, an ex-soldier finds his neighborhood has deteriorated badly, and is being terrorized by a vicious street gang. He calls some of his GI buddies, and together they hatch a plan to get rid of the gang.",
-                "certificate": "R",
-                "parentalGuide": [
-                  {
-                    "category": "Sex & Nudity",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Violence & Gore",
                     "severity": "Severe"
                   },
                   {
-                    "category": "Profanity",
-                    "severity": "Moderate"
-                  },
-                  {
-                    "category": "Alcohol, Drugs & Smoking",
-                    "severity": "Mild"
-                  },
-                  {
                     "category": "Frightening & Intense Scenes",
-                    "severity": "Moderate"
+                    "severity": "Mild"
                   }
                 ],
                 "cast": [
                   {
-                    "name": "Jim Antonio",
-                    "nconst": "nm0031386",
-                    "character": "Lt. Hawkins",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BOWU1MjVkNTItZTFkMS00NjI4LTlmNmUtNzgyZTJlNWNjMDgzXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "name": "James Lorinz",
+                    "nconst": "nm0521033",
+                    "character": "Jeffrey Franken",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMGIzZjFkNDItMDdiOS00ZTMwLTljYWQtNzY3ZmE4NTQxNmFkXkEyXkFqcGc@._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "Catch Me If You Can",
-                      "year": 2002,
-                      "tconst": "tt0264464"
-                    }
-                  },
-                  {
-                    "name": "Sid Conrad",
-                    "nconst": "nm0175725",
-                    "character": "Louie Nace",
-                    "photo": null,
-                    "knownFor": {
-                      "title": "ER",
-                      "year": 1994,
-                      "tconst": "tt0108757"
-                    }
-                  },
-                  {
-                    "name": "Gerrit Graham",
-                    "nconst": "nm0334057",
-                    "character": "Ray Track",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMTM5MTg0Mzg3Nl5BMl5BanBnXkFtZTcwNzc1MDAxOA@@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Child's Play 2",
+                      "title": "King of New York",
                       "year": 1990,
-                      "tconst": "tt0099253"
-                    }
-                  }
-                ],
-                "killCount": null,
-                "links": {
-                  "imdb": "https://www.imdb.com/title/tt0088729/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0088729",
-                  "wiki": "https://en.wikipedia.org/wiki/The_Annihilators_(film)"
-                }
-              }
-            }
-          ]
-        },
-        {
-          "name": "Thanksgiving Weekend Raffle Results",
-          "slug": "thanksgiving-weekend-raffle-results",
-          "items": [
-            {
-              "title": "Intruder",
-              "year": "1989",
-              "display": "Intruder (1989)",
-              "akas": [],
-              "imdbId": "tt0095379",
-              "imdbRating": 6.1,
-              "imdbVotes": 13941,
-              "info": {
-                "imdbId": "tt0095379",
-                "cleanTitle": "Intruder",
-                "cleanYear": 1989,
-                "rating": 6.2,
-                "runtime": 88,
-                "genres": [
-                  "Horror",
-                  "Mystery"
-                ],
-                "poster": "https://image.tmdb.org/t/p/w342/pib25gFtNCShcyRpFvp1jrcJ1Xk.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/tlyuwQj2siPdX0BQxR1T2FK9fpk.jpg",
-                "overview": "The overnight stock crew of a local supermarket find themselves being stalked and slashed by a mysterious maniac.",
-                "certificate": "R",
-                "parentalGuide": [
-                  {
-                    "category": "Sex & Nudity",
-                    "severity": "None"
-                  },
-                  {
-                    "category": "Violence & Gore",
-                    "severity": "Severe"
-                  },
-                  {
-                    "category": "Profanity",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Alcohol, Drugs & Smoking",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Frightening & Intense Scenes",
-                    "severity": "Severe"
-                  }
-                ],
-                "cast": [
-                  {
-                    "name": "Liz Kern",
-                    "nconst": "nm0185013",
-                    "character": "Jennifer Ross",
-                    "photo": null,
-                    "knownFor": {
-                      "title": "Night of the Creeps",
-                      "year": 1986,
-                      "tconst": "tt0091630"
+                      "tconst": "tt0099939"
                     }
                   },
                   {
-                    "name": "Renée Estevez",
-                    "nconst": "nm0261729",
-                    "character": "Linda",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMTc3NTkxNDk4OV5BMl5BanBnXkFtZTcwNzkxMTg2OA@@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Heathers",
-                      "year": 1989,
-                      "tconst": "tt0097493"
-                    }
-                  },
-                  {
-                    "name": "Dan Hicks",
-                    "nconst": "nm0382830",
-                    "character": "Bill Roberts",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BNDE3NDQ1NDMxM15BMl5BanBnXkFtZTcwMzg3OTczMQ@@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Evil Dead II",
-                      "year": 1987,
-                      "tconst": "tt0092991"
-                    }
-                  }
-                ],
-                "killCount": 8,
-                "links": {
-                  "imdb": "https://www.imdb.com/title/tt0095379/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0095379",
-                  "wiki": "https://en.wikipedia.org/wiki/Intruder_(1989_film)"
-                }
-              }
-            },
-            {
-              "title": "Fear City",
-              "year": "1985",
-              "display": "Fear City (1985) aka Ripper",
-              "akas": [
-                "Ripper"
-              ],
-              "imdbId": "tt0087247",
-              "imdbRating": 5.8,
-              "imdbVotes": 5376,
-              "info": {
-                "imdbId": "tt0087247",
-                "cleanTitle": "Fear City",
-                "cleanYear": 1984,
-                "rating": 5.4,
-                "runtime": 95,
-                "genres": [
-                  "Crime",
-                  "Thriller"
-                ],
-                "poster": "https://image.tmdb.org/t/p/w342/qVcumIAhNCZ9xGYEk0ByLV9Hwbd.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/iei7d1QcCgRpmIaCrKAVGPTaBHq.jpg",
-                "overview": "Strippers in Manhattan are being stalked and murdered by a psycho. A hard-nosed police detective and a conflicted ex-boxer-turned-dancing agency manager, set out to find him before he strikes again.",
-                "certificate": "R",
-                "parentalGuide": [
-                  {
-                    "category": "Sex & Nudity",
-                    "severity": "Moderate"
-                  },
-                  {
-                    "category": "Violence & Gore",
-                    "severity": "Moderate"
-                  },
-                  {
-                    "category": "Profanity",
-                    "severity": "Moderate"
-                  },
-                  {
-                    "category": "Alcohol, Drugs & Smoking",
-                    "severity": "Moderate"
-                  },
-                  {
-                    "category": "Frightening & Intense Scenes",
-                    "severity": "Moderate"
-                  }
-                ],
-                "cast": [
-                  {
-                    "name": "Tom Berenger",
-                    "nconst": "nm0000297",
-                    "character": "Matt Rossi",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMTk1OTQ5MzUzM15BMl5BanBnXkFtZTgwMDUxMTY1NDE@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Inception",
-                      "year": 2010,
-                      "tconst": "tt1375666"
-                    }
-                  },
-                  {
-                    "name": "Billy Dee Williams",
-                    "nconst": "nm0001850",
-                    "character": "Al Wheeler",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BNDI4MDQ2NTUzNV5BMl5BanBnXkFtZTYwNjA4NzUz._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Star Wars: Episode V - The Empire Strikes Back",
-                      "year": 1980,
-                      "tconst": "tt0080684"
-                    }
-                  },
-                  {
-                    "name": "Jack Scalia",
-                    "nconst": "nm0768815",
-                    "character": "Nicky Parzeno",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMTgzMTU5Mzk5MV5BMl5BanBnXkFtZTYwMDkwODI1._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Dallas",
-                      "year": 1978,
-                      "tconst": "tt0077000"
-                    }
-                  }
-                ],
-                "killCount": null,
-                "links": {
-                  "imdb": "https://www.imdb.com/title/tt0087247/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0087247",
-                  "wiki": "https://en.wikipedia.org/wiki/Fear_City"
-                }
-              }
-            }
-          ]
-        },
-        {
-          "name": "Red Light Saturday Night",
-          "slug": "red-light-saturday-night",
-          "items": [
-            {
-              "title": "The Strange Vice of Mrs. Wardh",
-              "year": "1971",
-              "display": "The Strange Vice of Mrs. Wardh (1971)",
-              "akas": [],
-              "imdbId": "tt0066412",
-              "imdbRating": 6.9,
-              "imdbVotes": 6505,
-              "info": {
-                "imdbId": "tt0066412",
-                "cleanTitle": "The Strange Vice of Mrs. Wardh",
-                "cleanYear": 1971,
-                "rating": 6.8,
-                "runtime": 96,
-                "genres": [
-                  "Horror",
-                  "Mystery",
-                  "Crime"
-                ],
-                "poster": "https://image.tmdb.org/t/p/w342/6UvVeGdC1DFc97e8U2Jis121bjq.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/ovjuyiShsoriFOMJeDlUmZdGQVB.jpg",
-                "overview": "When socialite and heiress Julie Wardh begins receiving blackmail letters attributed to a mysterious serial killer, she suspects her cruel and sadistic former lover Jean is behind them. With her husband Neil frequently out of town, she falls into the arms of her friend's cousin George, and as the unknown assassin begins to make his move, she fears that one of the three men in her life may be the killer.",
-                "certificate": "R",
-                "parentalGuide": [
-                  {
-                    "category": "Sex & Nudity",
-                    "severity": "Moderate"
-                  },
-                  {
-                    "category": "Violence & Gore",
-                    "severity": "Moderate"
-                  },
-                  {
-                    "category": "Profanity",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Alcohol, Drugs & Smoking",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Frightening & Intense Scenes",
-                    "severity": "Moderate"
-                  }
-                ],
-                "cast": [
-                  {
-                    "name": "George Hilton",
-                    "nconst": "nm0385253",
-                    "character": "George Corro",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BOTNiYTgwYjMtZDZlMC00OWM1LTk4NDItNmRlODkyODY5OGJkXkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "The Case of the Scorpion's Tail",
-                      "year": 1971,
-                      "tconst": "tt0066924"
-                    }
-                  },
-                  {
-                    "name": "Edwige Fenech",
-                    "nconst": "nm0271763",
-                    "character": "Julie Wardh",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMTQ0MzUwMDA0OF5BMl5BanBnXkFtZTcwNjc2MjIyOA@@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Hostel: Part II",
-                      "year": 2007,
-                      "tconst": "tt0498353"
-                    }
-                  },
-                  {
-                    "name": "Conchita Airoldi",
-                    "nconst": "nm0014808",
-                    "character": "Carol Brandt",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMDA5MTY2MjktYThiZC00NzFlLWEzMTYtODAzZjUzOGUzMzc5XkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Duplicity",
-                      "year": 2009,
-                      "tconst": "tt1135487"
-                    }
-                  }
-                ],
-                "killCount": null,
-                "links": {
-                  "imdb": "https://www.imdb.com/title/tt0066412/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0066412",
-                  "wiki": "https://en.wikipedia.org/wiki/The_Strange_Vice_of_Mrs._Wardh"
-                }
-              }
-            },
-            {
-              "title": "Cheerleader Ninjas",
-              "year": "2002",
-              "display": "Cheerleader Ninjas (2002)",
-              "akas": [],
-              "imdbId": "tt0235280",
-              "imdbRating": 2.9,
-              "imdbVotes": 1200,
-              "info": {
-                "imdbId": "tt0235280",
-                "cleanTitle": "Cheerleader Ninjas",
-                "cleanYear": 2002,
-                "rating": 2.8,
-                "runtime": 91,
-                "genres": [
-                  "Action",
-                  "Comedy"
-                ],
-                "poster": "https://image.tmdb.org/t/p/w342/wwo1pwyCUD7hj7ixjWu3a6KJ7lC.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/9TIKCVEffhTO0vUYYTgpKqdP17C.jpg",
-                "overview": "Four perky, clueless cheerleaders from the Happy Valley High Hamsters are mistakenly blamed by the meddling Church Ladies for the invasion of the \"Internet smut\" into their children's bedrooms. The Church Ladies hire Stephen, a sexually ambiguous teacher from the local Parochial Reform School, to teach the cheerleaders a lesson. But the cheerleaders have more than Stephen to worry about...lurking in the shadows is Mr. X, an evil mastermind who is using the cheerleaders as guinea pigs to test his Internet Zombie Domination software!",
-                "certificate": "R",
-                "parentalGuide": [
-                  {
-                    "category": "Sex & Nudity",
-                    "severity": "Moderate"
-                  },
-                  {
-                    "category": "Violence & Gore",
-                    "severity": "Moderate"
-                  },
-                  {
-                    "category": "Profanity",
-                    "severity": "Moderate"
-                  },
-                  {
-                    "category": "Alcohol, Drugs & Smoking",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Frightening & Intense Scenes",
-                    "severity": "None"
-                  }
-                ],
-                "cast": [
-                  {
-                    "name": "Kira Reed",
-                    "nconst": "nm0715529",
-                    "character": "Fantasy Girl",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMWU2YzA5MzAtZmQ3YS00ZWNlLWI5MGEtMjcwMWRiOTA5MTg3XkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "The Bay",
-                      "year": 2010,
-                      "tconst": "tt1688612"
-                    }
-                  },
-                  {
-                    "name": "Angela Brubaker",
-                    "nconst": "nm0115375",
-                    "character": "Angela",
+                    "name": "Joanne Ritchie",
+                    "nconst": "nm0728582",
+                    "character": "Mrs. Shelley",
                     "photo": null,
                     "knownFor": null
                   },
                   {
-                    "name": "Jeff Nicholson",
-                    "nconst": "nm0629844",
-                    "character": "Stephen",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMTA5MzY1NzIwNzZeQTJeQWpwZ15BbWU3MDU2NzAyMzE@._V1_UX120_.jpg",
+                    "name": "Patty Mullen",
+                    "nconst": "nm0612038",
+                    "character": "Elizabeth",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMDYzNWRkYjQtYWUxNC00YTdhLWExNzgtOTMyYTQxZGE1NTYxXkEyXkFqcGc@._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "50 Bucks",
-                      "year": 2003,
-                      "tconst": "tt1453933"
+                      "title": "The Equalizer",
+                      "year": 1985,
+                      "tconst": "tt0088513"
                     }
                   }
                 ],
-                "killCount": null,
+                "killCount": 15,
                 "links": {
-                  "imdb": "https://www.imdb.com/title/tt0235280/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0235280",
-                  "wiki": "https://en.wikipedia.org/wiki/Cheerleader_Ninjas"
+                  "imdb": "https://www.imdb.com/title/tt0099611/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0099611",
+                  "wiki": "https://en.wikipedia.org/wiki/Frankenhooker"
                 }
               }
             },
             {
-              "title": "Carnal Crimes",
+              "title": "Samurai Cop",
               "year": "1991",
-              "display": "Carnal Crimes (1991)",
+              "display": "Samurai Cop (1991)",
               "akas": [],
-              "imdbId": "tt0099223",
-              "imdbRating": 4,
-              "imdbVotes": 352,
+              "imdbId": "tt0130236",
+              "imdbRating": 4.5,
+              "imdbVotes": 11683,
               "info": {
-                "imdbId": "tt0099223",
-                "cleanTitle": "Carnal Crimes",
+                "imdbId": "tt0130236",
+                "cleanTitle": "Samurai Cop",
                 "cleanYear": 1991,
                 "rating": 4.5,
-                "runtime": 94,
-                "genres": [
-                  "Thriller"
-                ],
-                "poster": "https://image.tmdb.org/t/p/w342/un5QDT3gv0CNxQzbUXh24XgIBgN.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/3du76wXUS5GQi7tUgIlWVJntKDR.jpg",
-                "overview": "Although Elise is young and beautiful, her husband is no longer interested in having vanilla sex with her. This leaves her bored, unsatisfied and with problems during public masturbation. Then she meets the mysterious photographer Renny and experiences unknown measures of lust and passion. The affair suddenly becomes deadly danger when she learns that he's suspected of killing a woman.",
-                "certificate": "R",
-                "parentalGuide": null,
-                "cast": [
-                  {
-                    "name": "Martin Hewitt",
-                    "nconst": "nm0382063",
-                    "character": "Renny",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BM2NlYjVjZjQtNDQ3NS00NDg3LTlhNTAtMmEyODM4YzNmZjk5XkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Endless Love",
-                      "year": 1981,
-                      "tconst": "tt0082329"
-                    }
-                  },
-                  {
-                    "name": "Linda Carol",
-                    "nconst": "nm0138979",
-                    "character": "Elise",
-                    "photo": null,
-                    "knownFor": {
-                      "title": "No Man's Land",
-                      "year": 1987,
-                      "tconst": "tt0093638"
-                    }
-                  },
-                  {
-                    "name": "Rich Crater",
-                    "nconst": "nm0186564",
-                    "character": "Stanley",
-                    "photo": null,
-                    "knownFor": {
-                      "title": "Cocktail",
-                      "year": 1988,
-                      "tconst": "tt0094889"
-                    }
-                  }
-                ],
-                "killCount": null,
-                "links": {
-                  "imdb": "https://www.imdb.com/title/tt0099223/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0099223",
-                  "wiki": "https://en.wikipedia.org/wiki/Carnal_Crimes"
-                }
-              }
-            }
-          ]
-        }
-      ],
-      "date": "2026-11-28"
-    },
-    {
-      "day": "Sunday",
-      "sections": [
-        {
-          "name": "The Sunday Classics",
-          "slug": "the-sunday-classics",
-          "items": [
-            {
-              "title": "Deadlier Than the Male",
-              "year": "1967",
-              "display": "Deadlier Than the Male (1967)",
-              "akas": [],
-              "imdbId": "tt0060288",
-              "imdbRating": 6.3,
-              "imdbVotes": 2339,
-              "info": {
-                "imdbId": "tt0060288",
-                "cleanTitle": "Deadlier Than the Male",
-                "cleanYear": 1967,
-                "rating": 5.8,
-                "runtime": 101,
-                "genres": [
-                  "Action",
-                  "Comedy",
-                  "Thriller"
-                ],
-                "poster": "https://image.tmdb.org/t/p/w342/ywc0tYz4Zfiok9Li40wSdRHYM8x.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/uCv98pYEvodgr5Shnfkq6SvJb3n.jpg",
-                "overview": "British agent Bulldog Drummond is assigned to stop a master criminal who uses beautiful women to do his killings.",
-                "certificate": "Approved",
-                "parentalGuide": [
-                  {
-                    "category": "Sex & Nudity",
-                    "severity": "None"
-                  },
-                  {
-                    "category": "Violence & Gore",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Profanity",
-                    "severity": "None"
-                  },
-                  {
-                    "category": "Alcohol, Drugs & Smoking",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Frightening & Intense Scenes",
-                    "severity": "Mild"
-                  }
-                ],
-                "cast": [
-                  {
-                    "name": "Richard Johnson",
-                    "nconst": "nm0426062",
-                    "character": "Hugh Drummond",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMjEyMDcxMDk1NF5BMl5BanBnXkFtZTcwMDMzOTgwMw@@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "The Boy in the Striped Pajamas",
-                      "year": 2008,
-                      "tconst": "tt0914798"
-                    }
-                  },
-                  {
-                    "name": "Elke Sommer",
-                    "nconst": "nm0813961",
-                    "character": "Irma Eckman",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMTI5MzYzOTUxOV5BMl5BanBnXkFtZTcwNDAyMTMyNA@@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "A Shot in the Dark",
-                      "year": 1964,
-                      "tconst": "tt0058586"
-                    }
-                  },
-                  {
-                    "name": "Sylva Koscina",
-                    "nconst": "nm0466977",
-                    "character": "Penelope",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BOTU1ODIzMTg2N15BMl5BanBnXkFtZTcwODI3NzE0NA@@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Judex",
-                      "year": 1963,
-                      "tconst": "tt0057207"
-                    }
-                  }
-                ],
-                "killCount": null,
-                "links": {
-                  "imdb": "https://www.imdb.com/title/tt0060288/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0060288",
-                  "wiki": "https://en.wikipedia.org/wiki/Deadlier_Than_the_Male"
-                }
-              }
-            },
-            {
-              "title": "Snake and Crane Arts of Shaolin",
-              "year": "1978",
-              "display": "Snake and Crane Arts of Shaolin (1978)",
-              "akas": [],
-              "imdbId": "tt0078251",
-              "imdbRating": 6.4,
-              "imdbVotes": 3323,
-              "info": {
-                "imdbId": "tt0078251",
-                "cleanTitle": "Snake & Crane Arts of Shaolin",
-                "cleanYear": 1978,
-                "rating": 6.5,
                 "runtime": 96,
                 "genres": [
                   "Action",
-                  "Drama"
-                ],
-                "poster": "https://image.tmdb.org/t/p/w342/r4okXfWfTdnZESaEkBeFnAJrTmI.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/AieuZkb1u3O8BNoZW5apmlBCzEz.jpg",
-                "overview": "Jackie Chan stars as the young warrior Hsu Yiu Fong. Hsu has been entrusted with the book of the \"Art of the Snake and Crane,\" after the mysterious disappearance of the eight Shaolin Masters who had written it. He must fight off numerous clans who are all attempting to steal the book from him, to find out the true reason for the disappearance of the Shaolin Masters.",
-                "certificate": "Not Rated",
-                "parentalGuide": [
-                  {
-                    "category": "Sex & Nudity",
-                    "severity": "None"
-                  },
-                  {
-                    "category": "Violence & Gore",
-                    "severity": "Moderate"
-                  },
-                  {
-                    "category": "Profanity",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Alcohol, Drugs & Smoking",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Frightening & Intense Scenes",
-                    "severity": "Mild"
-                  }
-                ],
-                "cast": [
-                  {
-                    "name": "Jackie Chan",
-                    "nconst": "nm0000329",
-                    "character": "Hsu Yin-Fung",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMTk4MDM0MDUzM15BMl5BanBnXkFtZTcwOTI4MzU1Mw@@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Rush Hour",
-                      "year": 1998,
-                      "tconst": "tt0120812"
-                    }
-                  },
-                  {
-                    "name": "Nora Miao",
-                    "nconst": "nm0583963",
-                    "character": "Tang Pin-Er",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BOTgwNjkwNzA4NF5BMl5BanBnXkFtZTcwNzkxNzE0NA@@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "The Way of the Dragon",
-                      "year": 1972,
-                      "tconst": "tt0068935"
-                    }
-                  },
-                  {
-                    "name": "Cheng-Lan Chin",
-                    "nconst": "nm11407027",
-                    "character": null,
-                    "photo": null,
-                    "knownFor": {
-                      "title": "Half a Loaf of Kung Fu",
-                      "year": 1978,
-                      "tconst": "tt0080623"
-                    }
-                  }
-                ],
-                "killCount": null,
-                "links": {
-                  "imdb": "https://www.imdb.com/title/tt0078251/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0078251",
-                  "wiki": "https://en.wikipedia.org/wiki/Snake_%26_Crane_Arts_of_Shaolin"
-                }
-              }
-            },
-            {
-              "title": "Phase IV",
-              "year": "1974",
-              "display": "Phase IV (1974)",
-              "akas": [],
-              "imdbId": "tt0070531",
-              "imdbRating": 6.4,
-              "imdbVotes": 11319,
-              "info": {
-                "imdbId": "tt0070531",
-                "cleanTitle": "Phase IV",
-                "cleanYear": 1974,
-                "rating": 6.3,
-                "runtime": 86,
-                "genres": [
-                  "Horror",
-                  "Science Fiction"
-                ],
-                "poster": "https://image.tmdb.org/t/p/w342/h8aBtf6I3OkpqCMkDXtTbqgSOmk.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/jvEvVMzC5T9NsBnnpSRzvXip0Lq.jpg",
-                "overview": "Arizona ants mock the food chain on their way to a desert lab to get two scientists and a woman.",
-                "certificate": "PG",
-                "parentalGuide": [
-                  {
-                    "category": "Sex & Nudity",
-                    "severity": "None"
-                  },
-                  {
-                    "category": "Violence & Gore",
-                    "severity": "Moderate"
-                  },
-                  {
-                    "category": "Profanity",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Alcohol, Drugs & Smoking",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Frightening & Intense Scenes",
-                    "severity": "Mild"
-                  }
-                ],
-                "cast": [
-                  {
-                    "name": "Nigel Davenport",
-                    "nconst": "nm0202638",
-                    "character": "Dr. Ernest D. Hubbs",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMTU4MDg3NTAyNF5BMl5BanBnXkFtZTcwNTg4MzA3NA@@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Chariots of Fire",
-                      "year": 1981,
-                      "tconst": "tt0082158"
-                    }
-                  },
-                  {
-                    "name": "Michael Murphy",
-                    "nconst": "nm0614526",
-                    "character": "James R. Lesko",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMjIyZDk0ODUtYTdmMS00MWNlLTgxYTctY2U3MmQ0OTM0ZDUwXkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Manhattan",
-                      "year": 1979,
-                      "tconst": "tt0079522"
-                    }
-                  },
-                  {
-                    "name": "Lynne Frederick",
-                    "nconst": "nm0292802",
-                    "character": "Kendra Eldridge",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BZDU1YjdlMjItYWQ5Zi00YjcyLWJmMGEtYWM5ZWUyOWZhYzliXkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Nicholas and Alexandra",
-                      "year": 1971,
-                      "tconst": "tt0067483"
-                    }
-                  }
-                ],
-                "killCount": null,
-                "links": {
-                  "imdb": "https://www.imdb.com/title/tt0070531/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0070531",
-                  "wiki": "https://en.wikipedia.org/wiki/Phase_IV_(1974_film)"
-                }
-              }
-            }
-          ]
-        },
-        {
-          "name": "Sunday Slop-O-Rama",
-          "slug": "sunday-slop-o-rama",
-          "items": [
-            {
-              "title": "Abducted",
-              "year": "1986",
-              "display": "Abducted (1986)",
-              "akas": [],
-              "imdbId": "tt0090578",
-              "imdbRating": 5.2,
-              "imdbVotes": 451,
-              "info": {
-                "imdbId": "tt0090578",
-                "cleanTitle": "Abducted",
-                "cleanYear": 1986,
-                "rating": 4.6,
-                "runtime": 90,
-                "genres": [
                   "Crime",
-                  "Thriller",
-                  "Horror"
+                  "Comedy",
+                  "Thriller"
                 ],
-                "poster": "https://image.tmdb.org/t/p/w342/6aPDnIhOxja92ALAwX5QCAGlYXZ.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/2hpm7gZ0OsqoIjEZIz0k90SZrDe.jpg",
-                "overview": "A mixed-up mountain boy kidnaps a pretty college student.",
-                "certificate": "PG",
-                "parentalGuide": null,
-                "cast": [
-                  {
-                    "name": "Dan Haggerty",
-                    "nconst": "nm0353624",
-                    "character": "Joe Evans",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMjEwNzYyMDM4OV5BMl5BanBnXkFtZTcwMjY5NTYyMQ@@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Big Stan",
-                      "year": 2007,
-                      "tconst": "tt0490086"
-                    }
-                  },
-                  {
-                    "name": "Roberta Weiss",
-                    "nconst": "nm0919156",
-                    "character": "Renee",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMzMxZWY5ZDItNGJjYi00ZmJhLWE0NWMtZTMyZmRkN2I0YTE1XkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "The Dead Zone",
-                      "year": 1983,
-                      "tconst": "tt0085407"
-                    }
-                  },
-                  {
-                    "name": "Lawrence King-Phillips",
-                    "nconst": "nm0455402",
-                    "character": "Vern",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMmZhMWE4NmEtNDY5Ni00MDY1LWFhYTktNmY2YmM5ZDA3NDZlXkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "The X-Files",
-                      "year": 1993,
-                      "tconst": "tt0106179"
-                    }
-                  }
-                ],
-                "killCount": null,
-                "links": {
-                  "imdb": "https://www.imdb.com/title/tt0090578/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0090578",
-                  "wiki": "https://en.wikipedia.org/wiki/Abducted_(film)"
-                }
-              }
-            },
-            {
-              "title": "Screamboat",
-              "year": "2025",
-              "display": "Screamboat (2025)",
-              "akas": [],
-              "imdbId": "tt30766582",
-              "imdbRating": 4.1,
-              "imdbVotes": 4677,
-              "info": {
-                "imdbId": "tt30766582",
-                "cleanTitle": "Screamboat",
-                "cleanYear": 2025,
-                "rating": 5,
-                "runtime": 102,
-                "genres": [
-                  "Horror",
-                  "Comedy"
-                ],
-                "poster": "https://image.tmdb.org/t/p/w342/wi4IVtL0hTVT5kiiGXbhOo1ugsi.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/n6IPjfSwyKqLungH8EHX3ZldodS.jpg",
-                "overview": "A late-night boat ride turns into a desperate fight for survival in New York City when a mischievous mouse becomes a monstrous reality.",
+                "poster": "https://image.tmdb.org/t/p/w342/4M2FSwfTvhmP4ubF47UKS86BKYO.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/pxig3dSseDczQ5Q99CO4A3fvh36.jpg",
+                "overview": "When Japanese organized crime imbeds itself within LA, the police turn to one man to take down the deadly Yakuza — Joe Marshall, aka \"The Samurai.\" With his fearless swagger and rock hard jaw, The Samurai tears a two-fisted hole through the mob and doesn't stop until the job is done.",
                 "certificate": "Unrated",
                 "parentalGuide": [
                   {
@@ -1950,11 +403,190 @@
                   },
                   {
                     "category": "Profanity",
-                    "severity": "Severe"
+                    "severity": "Moderate"
                   },
                   {
                     "category": "Alcohol, Drugs & Smoking",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Mild"
+                  }
+                ],
+                "cast": [
+                  {
+                    "name": "Robert Z'Dar",
+                    "nconst": "nm0120494",
+                    "character": "Yamashita",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTU5NTkxMDk4MV5BMl5BanBnXkFtZTYwMDkxODAz._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Tango & Cash",
+                      "year": 1989,
+                      "tconst": "tt0098439"
+                    }
+                  },
+                  {
+                    "name": "Mathew Karedas",
+                    "nconst": "nm0360481",
+                    "character": "Joe Marshall",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTY2MzI4NDA5OF5BMl5BanBnXkFtZTgwNjY5NzY2NzE@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Samurai Cop 2: Deadly Vengeance",
+                      "year": 2015,
+                      "tconst": "tt3398252"
+                    }
+                  },
+                  {
+                    "name": "Janis Farley",
+                    "nconst": "nm0417840",
+                    "character": "Jennifer",
+                    "photo": null,
+                    "knownFor": null
+                  }
+                ],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt0130236/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0130236",
+                  "wiki": "https://en.wikipedia.org/wiki/Samurai_Cop"
+                }
+              }
+            },
+            {
+              "title": "The Prophecy",
+              "year": "1995",
+              "display": "The Prophecy (1995)",
+              "akas": [],
+              "imdbId": "tt0114194",
+              "imdbRating": 6.4,
+              "imdbVotes": 36365,
+              "info": {
+                "imdbId": "tt0114194",
+                "cleanTitle": "The Prophecy",
+                "cleanYear": 1995,
+                "rating": 6.5,
+                "runtime": 98,
+                "genres": [
+                  "Thriller",
+                  "Horror",
+                  "Action",
+                  "Fantasy",
+                  "Drama"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/4ZWFhQipzBHJze2llzCzhrSIZsn.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/yvD8uPr5VZNDacY6jbJpOYo0qPA.jpg",
+                "overview": "The angel Gabriel comes to Earth to collect a soul which will end the stalemated war in Heaven. However, it is hidden inside of a Native American girl and only a former priest and a schoolteacher can stop him.",
+                "certificate": "R",
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Violence & Gore",
                     "severity": "Severe"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Moderate"
+                  }
+                ],
+                "cast": [
+                  {
+                    "name": "Christopher Walken",
+                    "nconst": "nm0000686",
+                    "character": "Gabriel",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMjA4ODUyNDQ2NV5BMl5BanBnXkFtZTYwODk2MTYz._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Catch Me If You Can",
+                      "year": 2002,
+                      "tconst": "tt0264464"
+                    }
+                  },
+                  {
+                    "name": "Elias Koteas",
+                    "nconst": "nm0000480",
+                    "character": "Det. Thomas Dagget",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BNTEwMTEzODkzNF5BMl5BanBnXkFtZTcwMjI1NDAyMw@@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Shooter",
+                      "year": 2007,
+                      "tconst": "tt0822854"
+                    }
+                  },
+                  {
+                    "name": "Virginia Madsen",
+                    "nconst": "nm0000515",
+                    "character": "Katherine",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BNjUyMDcxNTU3N15BMl5BanBnXkFtZTcwMDAwNjQzMg@@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Sideways",
+                      "year": 2004,
+                      "tconst": "tt0375063"
+                    }
+                  }
+                ],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt0114194/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0114194",
+                  "wiki": "https://en.wikipedia.org/wiki/The_Prophecy"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "Friday Night Freak Show",
+          "slug": "friday-night-freak-show",
+          "items": [
+            {
+              "title": "Blood Sucking Freaks",
+              "year": "1976",
+              "display": "Blood Sucking Freaks (1976)",
+              "akas": [],
+              "imdbId": "tt0077247",
+              "imdbRating": 4.7,
+              "imdbVotes": 6791,
+              "info": {
+                "imdbId": "tt0077247",
+                "cleanTitle": "The Incredible Torture Show",
+                "cleanYear": 1976,
+                "rating": 4.9,
+                "runtime": 88,
+                "genres": [
+                  "Horror",
+                  "Comedy"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/sRFWfces1Aa2yPRzDt4NVuYrysQ.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/1BNv6MqZw5wFoblckm4fydIbmoR.jpg",
+                "overview": "Sardu, master of the Theatre of the Macabre, and his assistant Ralphus run a show in which, under the guise of 'magic', they torture and murder people in front of their audience. But what the punters see as a trick is actually real.",
+                "certificate": "Unrated",
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "Severe"
+                  },
+                  {
+                    "category": "Violence & Gore",
+                    "severity": "Severe"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
+                    "severity": "Mild"
                   },
                   {
                     "category": "Frightening & Intense Scenes",
@@ -1963,78 +595,384 @@
                 ],
                 "cast": [
                   {
-                    "name": "Tyler Posey",
-                    "nconst": "nm0692677",
-                    "character": "Radio Operator Mike",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BOTBlZGE1NWUtNzllMC00NTgyLWFjMmUtNWVmZTFjYTRjNzg4XkEyXkFqcGc@._V1_UX120_.jpg",
+                    "name": "Seamus O'Brien",
+                    "nconst": "nm0639804",
+                    "character": "Sardu",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BYTRhNTViZTUtYzg5Yi00Mjg0LTg2OTYtMDY3NTgzNzM3ZDJjXkEyXkFqcGc@._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "Teen Wolf",
-                      "year": 2011,
-                      "tconst": "tt1567432"
+                      "title": "The Bob Braun Show",
+                      "year": 1967,
+                      "tconst": "tt1229032"
                     }
                   },
                   {
-                    "name": "David Howard Thornton",
-                    "nconst": "nm7476686",
-                    "character": "Screamboat Willie",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMTY5NTQ1MjE5NF5BMl5BanBnXkFtZTgwMzEyOTY0NjE@._V1_UX120_.jpg",
+                    "name": "Viju Krem",
+                    "nconst": "nm0470769",
+                    "character": "Natasha Di Natalie",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BZjRjNGIyY2ItOGM1NS00YzkwLWFjODgtMmIyY2M2ZWU2NWI0XkEyXkFqcGc@._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "Gotham",
-                      "year": 2014,
-                      "tconst": "tt3749900"
+                      "title": "Let My Puppets Come",
+                      "year": 1976,
+                      "tconst": "tt0074788"
                     }
                   },
                   {
-                    "name": "Brian Quinn",
-                    "nconst": "nm1978079",
-                    "character": "Mitch McEverly",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BY2M4OGM5ODktNzI2NC00NjdkLWE0OGEtNDEwYjMzYjdjOGQ1XkEyXkFqcGc@._V1_UX120_.jpg",
+                    "name": "Niles McMaster",
+                    "nconst": "nm0573197",
+                    "character": "Tom Maverick",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BNTg5YWQxNWItZTA4Ny00NDYxLTk5ZTItNDU3NTA1OTcyMzA2XkEyXkFqcGc@._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "12 Monkeys",
-                      "year": 2015,
-                      "tconst": "tt3148266"
+                      "title": "Alice, Sweet Alice",
+                      "year": 1976,
+                      "tconst": "tt0076150"
                     }
                   }
                 ],
                 "killCount": null,
                 "links": {
-                  "imdb": "https://www.imdb.com/title/tt30766582/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt30766582",
-                  "wiki": "https://en.wikipedia.org/wiki/Screamboat"
+                  "imdb": "https://www.imdb.com/title/tt0077247/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0077247",
+                  "wiki": "https://en.wikipedia.org/wiki/Blood_Sucking_Freaks"
                 }
               }
             },
             {
-              "title": "C.H.U.D. II: Bud the Chud",
-              "year": "1989",
-              "display": "C.H.U.D. II: Bud the Chud (1989)",
+              "title": "Death Row",
+              "year": "2007",
+              "display": "Death Row (2007)",
               "akas": [],
-              "imdbId": "tt0097001",
-              "imdbRating": 4.2,
-              "imdbVotes": 4500,
+              "imdbId": "tt0790806",
+              "imdbRating": 3.7,
+              "imdbVotes": 815,
               "info": {
-                "imdbId": "tt0097001",
-                "cleanTitle": "C.H.U.D. II: Bud the Chud",
-                "cleanYear": 1989,
-                "rating": 4.4,
-                "runtime": 85,
+                "imdbId": "tt0790806",
+                "cleanTitle": "Death Row",
+                "cleanYear": 2006,
+                "rating": 3.7,
+                "runtime": 90,
                 "genres": [
                   "Horror",
-                  "Comedy",
+                  "Crime"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/eiTV7QcCXq6XVhisjcAmmbs7bWX.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/A6Bsg1gXoVcWNsFL9LC5CY5dJn5.jpg",
+                "overview": "Haunted Prison - AKA Death Row - a horrifying live action film based on the short story by Kevin VanHook-takes place at Isla de la Roca Penitentiary. Rumor has it the Devil himself spat up the place out of the depths of hell, and man turned it into a prison for the most dangerous prisoners in the South. The monstrous building is steeped in the evil created by centuries of murder and injustice and is haunted by vengeful ghosts. Isla de la Roca was abandoned after being soaked in blood by a horrific massacre of inmates and guards. A gang of fugitives from a cop-killing robbery seek refuge within the razor wire of the prison walls at the same time as a documentary film crew arrives to tell the story of the penitentiary. When these groups cross paths within the cruel walls of Isla de la Roca, will anyone get out alive?",
+                "certificate": "Not Rated",
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Violence & Gore",
+                    "severity": "Severe"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Severe"
+                  }
+                ],
+                "cast": [
+                  {
+                    "name": "Jake Busey",
+                    "nconst": "nm0000998",
+                    "character": "Marco",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BM2EzMzA3MzQtM2M1YS00YzRjLTg4YmYtOTY4NjI1OTU0YTU1XkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Stranger Things",
+                      "year": 2016,
+                      "tconst": "tt4574334"
+                    }
+                  },
+                  {
+                    "name": "Kyle Schmid",
+                    "nconst": "nm0772704",
+                    "character": "Keith",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BODQzNzhkYjAtZDNhZi00MGFjLTgzMmYtN2Q3NTZlYzlkNDVkXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "A History of Violence",
+                      "year": 2005,
+                      "tconst": "tt0399146"
+                    }
+                  },
+                  {
+                    "name": "Stacy Keach",
+                    "nconst": "nm0005078",
+                    "character": "John Elias",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTQwMzEwODQ4Nl5BMl5BanBnXkFtZTYwMTA0NTQz._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "The Bourne Legacy",
+                      "year": 2012,
+                      "tconst": "tt1194173"
+                    }
+                  }
+                ],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt0790806/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0790806",
+                  "wiki": "https://en.wikipedia.org/wiki/Death_Row_Records"
+                }
+              }
+            },
+            {
+              "title": "Project: Human Weapon",
+              "year": "2001",
+              "display": "Project: Human Weapon (2001)",
+              "akas": [],
+              "imdbId": "tt0369555",
+              "imdbRating": 7.8,
+              "imdbVotes": 16,
+              "info": {
+                "imdbId": "tt0369555",
+                "cleanTitle": "Human Weapon",
+                "cleanYear": 2003,
+                "rating": 7,
+                "runtime": 55,
+                "genres": [
+                  "Documentary"
+                ],
+                "poster": "https://m.media-amazon.com/images/M/MV5BZGU3MDBkNzAtYWI2OS00NDM4LTk1MWYtY2Q3NzQ4NDllOGFmXkEyXkFqcGc@._V1_.jpg",
+                "backdrop": "https://m.media-amazon.com/images/M/MV5BZGU3MDBkNzAtYWI2OS00NDM4LTk1MWYtY2Q3NzQ4NDllOGFmXkEyXkFqcGc@._V1_.jpg",
+                "overview": "A sober, in-depth examination of the complexities of the suicide bombing phenomenon.",
+                "certificate": null,
+                "parentalGuide": null,
+                "cast": [],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt0369555/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0369555",
+                  "wiki": "https://en.wikipedia.org/wiki/Underworld_(2003_film)"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "day": "Saturday",
+      "sections": [
+        {
+          "name": "Psychedelic Saturday",
+          "slug": "psychedelic-saturday",
+          "items": [
+            {
+              "title": "Fire and Ice",
+              "year": "1983",
+              "display": "Fire and Ice (1983)",
+              "akas": [],
+              "imdbId": "tt0085542",
+              "imdbRating": 6.5,
+              "imdbVotes": 15230,
+              "info": {
+                "imdbId": "tt0085542",
+                "cleanTitle": "Fire and Ice",
+                "cleanYear": 1983,
+                "rating": 6.7,
+                "runtime": 82,
+                "genres": [
+                  "Animation",
+                  "Fantasy",
+                  "Science Fiction",
+                  "Adventure"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/lmuw7qp5ldc0hOYx8HykhzAi8gH.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/4yFQG3MSIAriY02pMg0BpgZjUA5.jpg",
+                "overview": "The villainous Nekron and his mother, Queen Juliana, plot against the human race from their frigid fortress. Creating mass destruction with huge glaciers, mother and son incur the wrath of Larn, a warrior whose entire village was destroyed by ice. When Nekron's underlings kidnap the beautiful Princess Teegra, Larn sets out to rescue her, assisted by the fierce and enigmatic Darkwolf.",
+                "certificate": "PG",
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Violence & Gore",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
+                    "severity": "None"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Moderate"
+                  }
+                ],
+                "cast": [
+                  {
+                    "name": "Randy Norton",
+                    "nconst": "nm0636278",
+                    "character": "Larn",
+                    "photo": null,
+                    "knownFor": {
+                      "title": "Butcher, Baker, Nightmare Maker",
+                      "year": 1981,
+                      "tconst": "tt0082813"
+                    }
+                  },
+                  {
+                    "name": "Cynthia Leake",
+                    "nconst": "nm0495021",
+                    "character": "Teegra",
+                    "photo": null,
+                    "knownFor": {
+                      "title": "The Great Muppet Caper",
+                      "year": 1981,
+                      "tconst": "tt0082474"
+                    }
+                  },
+                  {
+                    "name": "Steve Sandor",
+                    "nconst": "nm0762080",
+                    "character": "Darkwolf",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BNTQ0MDMyODAxMF5BMl5BanBnXkFtZTgwODc5MTM0MjE@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Star Trek",
+                      "year": 1966,
+                      "tconst": "tt0060028"
+                    }
+                  }
+                ],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt0085542/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0085542",
+                  "wiki": "https://en.wikipedia.org/wiki/Fire_and_Ice_(1983_film)"
+                }
+              }
+            },
+            {
+              "title": "Food of the Gods II",
+              "year": "1989",
+              "display": "Food of the Gods II (1989)",
+              "akas": [],
+              "imdbId": "tt0097371",
+              "imdbRating": 4.2,
+              "imdbVotes": 1552,
+              "info": {
+                "imdbId": "tt0097371",
+                "cleanTitle": "Food of the Gods II",
+                "cleanYear": 1989,
+                "rating": 4.4,
+                "runtime": 91,
+                "genres": [
+                  "Horror",
                   "Science Fiction"
                 ],
-                "poster": "https://image.tmdb.org/t/p/w342/zQWaE9q97jXzzRGEHzLXu9Cq4an.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/vJZYvZ5qwn3g7WrNrUbgE0uaTwo.jpg",
-                "overview": "A military experiment to create a race of super-warriors goes awry, as legions of murderous zombies are unleashed upon a suburban neighborhood.",
+                "poster": "https://image.tmdb.org/t/p/w342/qraPjfqWfNNBQsXIqRfCTv52LMw.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/kFzsCAntTMa8TpJwD6mkdb3BJdC.jpg",
+                "overview": "A growth hormone experiment gets out of hand, when the the resulting giant man-eating rats escape, reaking havoc on the unsuspecting campus. Much blood-letting follows.",
                 "certificate": "R",
                 "parentalGuide": [
                   {
                     "category": "Sex & Nudity",
-                    "severity": "None"
+                    "severity": "Mild"
                   },
                   {
                     "category": "Violence & Gore",
+                    "severity": "Severe"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
                     "severity": "Mild"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Severe"
+                  }
+                ],
+                "cast": [
+                  {
+                    "name": "Paul Coufos",
+                    "nconst": "nm0183310",
+                    "character": "Neil Hamilton",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BNjhlMWQ0NWYtMThhZi00ZTY3LWI5OWYtMGYwMzJiZGE0OGUyXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Chopping Mall",
+                      "year": 1986,
+                      "tconst": "tt0090837"
+                    }
+                  },
+                  {
+                    "name": "Lisa Schrage",
+                    "nconst": "nm0775076",
+                    "character": "Alex Reed",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTY3MzAxMzA3Nl5BMl5BanBnXkFtZTcwOTM0OTgwMw@@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "The Twilight Zone",
+                      "year": 1985,
+                      "tconst": "tt0088634"
+                    }
+                  },
+                  {
+                    "name": "Réal Andrews",
+                    "nconst": "nm0028837",
+                    "character": "Mark",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BNzMyMzY0ODk5N15BMl5BanBnXkFtZTYwMDc5NzE1._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Police Academy 3: Back in Training",
+                      "year": 1986,
+                      "tconst": "tt0091777"
+                    }
+                  }
+                ],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt0097371/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0097371",
+                  "wiki": "https://en.wikipedia.org/wiki/Food_of_the_Gods_II"
+                }
+              }
+            },
+            {
+              "title": "Crash and Burn",
+              "year": "1990",
+              "display": "Crash and Burn (1990)",
+              "akas": [],
+              "imdbId": "tt0099313",
+              "imdbRating": 5,
+              "imdbVotes": 1802,
+              "info": {
+                "imdbId": "tt0099313",
+                "cleanTitle": "Crash and Burn",
+                "cleanYear": 1990,
+                "rating": 4.3,
+                "runtime": 85,
+                "genres": [
+                  "Science Fiction",
+                  "Thriller",
+                  "Action"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/5tysnCndwYJ6I7D8lw1lHdD3AsF.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/1whofsphkHvYCKssSiOAgvZAfkw.jpg",
+                "overview": "Unicom is a powerful organization overseeing most of the world after its economic collapse. They have banned computers and robots in an attempt to insure \"life, liberty, and the pursuit of economic stability\". When a Unicom Synth robot infiltrates a southwest TV station and kills the manager, a revolutionary against the gestapo-like corporation, a lowly Unicom delivery man must help the rest of the station survive through the incoming \"thermal storm\".",
+                "certificate": "R",
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Violence & Gore",
+                    "severity": "Moderate"
                   },
                   {
                     "category": "Profanity",
@@ -2051,44 +989,1012 @@
                 ],
                 "cast": [
                   {
-                    "name": "Brian Robbins",
-                    "nconst": "nm0005367",
-                    "character": "Steve Williams",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMjA0MjczNjc0OV5BMl5BanBnXkFtZTYwODY3MTY2._V1_UX120_.jpg",
+                    "name": "Paul Ganus",
+                    "nconst": "nm0304649",
+                    "character": "Tyson Keen",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BY2JmOThhYzAtNTVkMy00MjRlLWE2ZWUtNzM0NzRlM2YwODA1XkEyXkFqcGc@._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "Coach Carter",
-                      "year": 2005,
-                      "tconst": "tt0393162"
+                      "title": "The Mask of Zorro",
+                      "year": 1998,
+                      "tconst": "tt0120746"
                     }
                   },
                   {
-                    "name": "Bill Calvert",
-                    "nconst": "nm0130785",
-                    "character": "Kevin",
-                    "photo": null,
+                    "name": "Megan Ward",
+                    "nconst": "nm0911725",
+                    "character": "Arren",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BNjhkZWI2YTgtNzE0Zi00MzJjLTgwMjgtMDZhNmJhMTk4MjIzXkEyXkFqcGc@._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "Spider-Man",
-                      "year": 2002,
-                      "tconst": "tt0145487"
+                      "title": "Encino Man",
+                      "year": 1992,
+                      "tconst": "tt0104187"
                     }
                   },
                   {
-                    "name": "Tricia Leigh Fisher",
-                    "nconst": "nm0279826",
-                    "character": "Katie Norton",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BOTk2OTE5ODM2MV5BMl5BanBnXkFtZTYwNDA5MDc1._V1_UX120_.jpg",
+                    "name": "Ralph Waite",
+                    "nconst": "nm0906627",
+                    "character": "Lathan Hooks",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTU2NDM5YzgtMTZiNi00MmJhLTgwNGYtM2RkZjc3YTA1ZGM1XkEyXkFqcGc@._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "No Ordinary Family",
-                      "year": 2010,
-                      "tconst": "tt1591493"
+                      "title": "The Bodyguard",
+                      "year": 1992,
+                      "tconst": "tt0103855"
                     }
                   }
                 ],
                 "killCount": null,
                 "links": {
-                  "imdb": "https://www.imdb.com/title/tt0097001/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0097001",
-                  "wiki": "https://en.wikipedia.org/wiki/C.H.U.D."
+                  "imdb": "https://www.imdb.com/title/tt0099313/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0099313",
+                  "wiki": "https://en.wikipedia.org/wiki/Crash_and_Burn_(1990_film)"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "Saturday Prime Time Drive-In",
+          "slug": "saturday-prime-time-drive-in",
+          "items": [
+            {
+              "title": "Microwave Massacre",
+              "year": "1983",
+              "display": "Microwave Massacre (1983)",
+              "akas": [],
+              "imdbId": "tt0085937",
+              "imdbRating": 4.2,
+              "imdbVotes": 3690,
+              "info": {
+                "imdbId": "tt0085937",
+                "cleanTitle": "Microwave Massacre",
+                "cleanYear": 1983,
+                "rating": 4.3,
+                "runtime": 76,
+                "genres": [
+                  "Comedy",
+                  "Horror"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/saPYOf3E92zNy6eM0aA738JN75X.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/gt8M1FhIQqnXVMoirRRSWfqQs87.jpg",
+                "overview": "Construction worker Donald is having a hard time getting anything good to eat since his wife has decided to only cook gourmet foods. That and her constant harping causes him to snap, so he whacks her. Somewhere in the confusion he comes up with a new use for the microwave oven, and begins to eat much better. Soon he's experimenting with different recipes. And different meats.",
+                "certificate": "Not Rated",
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Violence & Gore",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Mild"
+                  }
+                ],
+                "cast": [
+                  {
+                    "name": "Jackie Vernon",
+                    "nconst": "nm0894682",
+                    "character": "Donald",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTg5NDgzNDc4MF5BMl5BanBnXkFtZTgwODEzNDczMjE@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Frosty the Snowman",
+                      "year": 1969,
+                      "tconst": "tt0064349"
+                    }
+                  },
+                  {
+                    "name": "Loren Schein",
+                    "nconst": "nm0770623",
+                    "character": "Roosevelt",
+                    "photo": null,
+                    "knownFor": {
+                      "title": "Hitch Hike to Hell",
+                      "year": 1977,
+                      "tconst": "tt0140174"
+                    }
+                  },
+                  {
+                    "name": "Al Troupe",
+                    "nconst": "nm0873764",
+                    "character": "Philip",
+                    "photo": null,
+                    "knownFor": {
+                      "title": "L.A. Heat",
+                      "year": 1996,
+                      "tconst": "tt0115237"
+                    }
+                  }
+                ],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt0085937/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0085937",
+                  "wiki": "https://en.wikipedia.org/wiki/Le_Baron"
+                }
+              }
+            },
+            {
+              "title": "Shadowzone",
+              "year": "1990",
+              "display": "Shadowzone (1990)",
+              "akas": [],
+              "imdbId": "tt0100586",
+              "imdbRating": 5,
+              "imdbVotes": 1878,
+              "info": {
+                "imdbId": "tt0100586",
+                "cleanTitle": "Shadowzone",
+                "cleanYear": 1990,
+                "rating": 4.9,
+                "runtime": 88,
+                "genres": [
+                  "Horror",
+                  "Science Fiction"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/1cjKHs3zD3vScNvmGfY4i0HyGEB.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/hG5hqg1HeA8lON7Yz0rgqrhTNqp.jpg",
+                "overview": "After someone is killed in the subterranean project called \"Shadowzone,\" a NASA captain is called in to investigate. In the project, sleeping subjects are induced into a deep EDS state whereby they become portals to a parallel universe. Unfortunately this causes adverse reactions in the subject, and something gets through the portal, the consequence of which is an attrition problem.",
+                "certificate": "R",
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Violence & Gore",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
+                    "severity": "None"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Moderate"
+                  }
+                ],
+                "cast": [
+                  {
+                    "name": "Louise Fletcher",
+                    "nconst": "nm0001221",
+                    "character": "Dr. Erhardt",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTIzOTcwNzYzMl5BMl5BanBnXkFtZTYwMjQ3MTI0._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "One Flew Over the Cuckoo's Nest",
+                      "year": 1975,
+                      "tconst": "tt0073486"
+                    }
+                  },
+                  {
+                    "name": "David Beecroft",
+                    "nconst": "nm0066356",
+                    "character": "Capt. Hickock",
+                    "photo": null,
+                    "knownFor": {
+                      "title": "Creepshow 2",
+                      "year": 1987,
+                      "tconst": "tt0092796"
+                    }
+                  },
+                  {
+                    "name": "James Hong",
+                    "nconst": "nm0393222",
+                    "character": "Dr. Van Fleet",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMjM0MTQxOTA4MF5BMl5BanBnXkFtZTgwODE1OTcyMjE@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Everything Everywhere All at Once",
+                      "year": 2022,
+                      "tconst": "tt6710474"
+                    }
+                  }
+                ],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt0100586/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0100586",
+                  "wiki": "https://en.wikipedia.org/wiki/Shadowzone_(film)"
+                }
+              }
+            },
+            {
+              "title": "Hard to Die",
+              "year": "1990",
+              "display": "Hard to Die (1990)",
+              "akas": [],
+              "imdbId": "tt0103111",
+              "imdbRating": 4.8,
+              "imdbVotes": 1711,
+              "info": {
+                "imdbId": "tt0103111",
+                "cleanTitle": "Hard to Die",
+                "cleanYear": 1990,
+                "rating": 6,
+                "runtime": 84,
+                "genres": [
+                  "Action",
+                  "Comedy",
+                  "Thriller"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/sQPdz28o3LmEaknwwnKB8zqqIYF.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/5wHcVeMuUNlgQ2JvN0bVQ4sSDeM.jpg",
+                "overview": "While doing the inventory for a lingerie outlet in a high rise office building, five attractive women are terrorized by a series of bizarre killings. They suspect that the strange janitor, who witnessed another series of killings six months previously, is at the bottom of the whole thing. Little do they know the real horror that they face in the end.",
+                "certificate": "NC-17",
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Violence & Gore",
+                    "severity": "Severe"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
+                    "severity": "None"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Mild"
+                  }
+                ],
+                "cast": [
+                  {
+                    "name": "Gail Thackray",
+                    "nconst": "nm0364703",
+                    "character": "Dawn",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BZTRmY2NlODItMTNlMy00YWQ3LWEwNjYtYTFiZTU1Yzc2ZWJhXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Baywatch",
+                      "year": 1989,
+                      "tconst": "tt0096542"
+                    }
+                  },
+                  {
+                    "name": "Karen Mayo-Chandler",
+                    "nconst": "nm0562927",
+                    "character": "Diana",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BNjhjZTBlNTItNWI5YS00ODliLTk3M2ItNjg2ZGYzMmUxMDhhXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Beverly Hills Cop",
+                      "year": 1984,
+                      "tconst": "tt0086960"
+                    }
+                  },
+                  {
+                    "name": "Deborah Dutch",
+                    "nconst": "nm0244740",
+                    "character": "Jackie",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTlhZDc5ODMtMjdjYS00ZGZlLTllMGYtNDlhZDE3YjEzYjU4XkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Torchlight",
+                      "year": 1984,
+                      "tconst": "tt0088287"
+                    }
+                  }
+                ],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt0103111/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0103111",
+                  "wiki": "https://en.wikipedia.org/wiki/Die_Hard_2"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "Red Light Saturday Night",
+          "slug": "red-light-saturday-night",
+          "items": [
+            {
+              "title": "Female Trouble",
+              "year": "1974",
+              "display": "Female Trouble (1974)",
+              "akas": [],
+              "imdbId": "tt0072979",
+              "imdbRating": 7.1,
+              "imdbVotes": 12022,
+              "info": {
+                "imdbId": "tt0072979",
+                "cleanTitle": "Female Trouble",
+                "cleanYear": 1976,
+                "rating": 6.9,
+                "runtime": 98,
+                "genres": [
+                  "Comedy",
+                  "Crime"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/cqhIufhoORDMuFKEinV1IIYUBxD.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/utsFSjBd6Ai56BwFB8s80S1a9bC.jpg",
+                "overview": "Teenage delinquent Dawn Davenport, incensed after her parents do not give her the cha-cha heels she wanted for Christmas, runs away from home. After an illegitimate child and hairstylist husband bring her more misery, she's enticed into a life of crime when the owners of her husband's salon promise her fame and fortune.",
+                "certificate": "NC-17",
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "Severe"
+                  },
+                  {
+                    "category": "Violence & Gore",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "Severe"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Moderate"
+                  }
+                ],
+                "cast": [
+                  {
+                    "name": "Divine",
+                    "nconst": "nm0001145",
+                    "character": "Dawn Davenport",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMjg5Njc3NjI2N15BMl5BanBnXkFtZTcwNzU3NTU0NA@@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Pink Flamingos",
+                      "year": 1972,
+                      "tconst": "tt0069089"
+                    }
+                  },
+                  {
+                    "name": "David Lochary",
+                    "nconst": "nm0516634",
+                    "character": "Donald Dasher",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BZWY3OWUyYmEtODUwMS00ODQ2LTk3NmUtMWE2OTExYWFmNjllXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Pink Flamingos",
+                      "year": 1972,
+                      "tconst": "tt0069089"
+                    }
+                  },
+                  {
+                    "name": "Mary Vivian Pearce",
+                    "nconst": "nm0668976",
+                    "character": "Donna Dasher",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BYjQ5YWRhMzMtMzQ3ZC00NmY1LTg2YjgtMjM5ZDI4YTYzYmJjXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Pink Flamingos",
+                      "year": 1972,
+                      "tconst": "tt0069089"
+                    }
+                  }
+                ],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt0072979/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0072979",
+                  "wiki": "https://en.wikipedia.org/wiki/Lipstick_(1976_film)"
+                }
+              }
+            },
+            {
+              "title": "Night Angel",
+              "year": "1990",
+              "display": "Night Angel (1990)",
+              "akas": [],
+              "imdbId": "tt0100247",
+              "imdbRating": 4.6,
+              "imdbVotes": 953,
+              "info": {
+                "imdbId": "tt0100247",
+                "cleanTitle": "Night Angel",
+                "cleanYear": 1990,
+                "rating": 4.4,
+                "runtime": 90,
+                "genres": [
+                  "Horror"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/jutgNYkkZ86a6EZbG1xnKTiDVyW.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/iGNYj9xdXxpwQK7arMnKhczxx7o.jpg",
+                "overview": "A legendary she-demon, in the updated guise of a beautiful model, infiltrates the offices of a successful fashion magazine with the aim of corrupting the world via mass media.",
+                "certificate": "R",
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Violence & Gore",
+                    "severity": "Severe"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Moderate"
+                  }
+                ],
+                "cast": [
+                  {
+                    "name": "Isa Jank",
+                    "nconst": "nm0026164",
+                    "character": "Lilith",
+                    "photo": null,
+                    "knownFor": {
+                      "title": "Real Men",
+                      "year": 1987,
+                      "tconst": "tt0093828"
+                    }
+                  },
+                  {
+                    "name": "Linden Ashby",
+                    "nconst": "nm0000798",
+                    "character": "Craig",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BYjNmMDM1YTQtYTM4Ni00MGNhLWI2OWQtNmMzOWU5ZTM1OTJjXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Resident Evil: Extinction",
+                      "year": 2007,
+                      "tconst": "tt0432021"
+                    }
+                  },
+                  {
+                    "name": "Debra Feuer",
+                    "nconst": "nm0275391",
+                    "character": "Kirstie",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BODIxMzM5ODA4M15BMl5BanBnXkFtZTcwOTU2NTg2OA@@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "To Live and Die in L.A.",
+                      "year": 1985,
+                      "tconst": "tt0090180"
+                    }
+                  }
+                ],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt0100247/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0100247",
+                  "wiki": "https://en.wikipedia.org/wiki/Night_Angel"
+                }
+              }
+            },
+            {
+              "title": "Virtual Girl 2: Virtual Vegas",
+              "year": "2001",
+              "display": "Virtual Girl 2: Virtual Vegas (2001)",
+              "akas": [],
+              "imdbId": "tt0301987",
+              "imdbRating": 4.1,
+              "imdbVotes": 318,
+              "info": {
+                "imdbId": "tt0301987",
+                "cleanTitle": "Virtual Girl 2: Virtual Vegas",
+                "cleanYear": 2001,
+                "rating": 3,
+                "runtime": 85,
+                "genres": [
+                  "Science Fiction"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/yTnZGBMBPAFM5vvkQ03aSxytktl.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/aVp10j0uFwt5ckx6T5B6ZAwZl1u.jpg",
+                "overview": "When the VirTech Corporation unveils one of the most controversial and sought after virtual reality machines ever to be developed, it takes a Las Vegas show by storm. The machine is able to make any fantasy come to life, and everyone wants to try it out. But the popular machine should have undergone more testing and when several clients suffer ad deadly reaction to their wild virtual experience, the company must race to cover up their responsibility at any cost. Life in the Cyber Universe has never been so tempting - or so deadly...",
+                "certificate": "R",
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "Severe"
+                  },
+                  {
+                    "category": "Violence & Gore",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Mild"
+                  }
+                ],
+                "cast": [
+                  {
+                    "name": "Susan Featherly",
+                    "nconst": "nm0269947",
+                    "character": "Sharon",
+                    "photo": null,
+                    "knownFor": {
+                      "title": "Fast Lane to Malibu",
+                      "year": 2000,
+                      "tconst": "tt0240500"
+                    }
+                  },
+                  {
+                    "name": "Jason Schnuit",
+                    "nconst": "nm0774238",
+                    "character": "Kevin Pallone",
+                    "photo": null,
+                    "knownFor": {
+                      "title": "Virgins of Sherwood Forest",
+                      "year": 2000,
+                      "tconst": "tt0266000"
+                    }
+                  },
+                  {
+                    "name": "Amber Newman",
+                    "nconst": "nm0628002",
+                    "character": "Molly",
+                    "photo": null,
+                    "knownFor": {
+                      "title": "Pleasurecraft",
+                      "year": 1999,
+                      "tconst": "tt0197770"
+                    }
+                  }
+                ],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt0301987/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0301987",
+                  "wiki": "https://en.wikipedia.org/wiki/Digital_Playground"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "date": "2026-12-05"
+    },
+    {
+      "day": "Sunday",
+      "sections": [
+        {
+          "name": "The Sunday Classics",
+          "slug": "the-sunday-classics",
+          "items": [
+            {
+              "title": "The Cremators",
+              "year": "1972",
+              "display": "The Cremators (1972)",
+              "akas": [],
+              "imdbId": "tt0068425",
+              "imdbRating": 2.6,
+              "imdbVotes": 567,
+              "info": {
+                "imdbId": "tt0068425",
+                "cleanTitle": "The Cremators",
+                "cleanYear": 1972,
+                "rating": 2.8,
+                "runtime": 72,
+                "genres": [
+                  "Science Fiction",
+                  "Horror"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/7lOox9krlgwCcIr8IaCNmYiybHk.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/w0fkX7sLwR8OfiICwbbyj7nSZj3.jpg",
+                "overview": "An alien life form, resembling glowing rocks, summons forth a huge, rolling ball of fire, whenever threatened, that incinerates people.",
+                "certificate": "PG",
+                "parentalGuide": null,
+                "cast": [
+                  {
+                    "name": "Maria De Aragon",
+                    "nconst": "nm0207117",
+                    "character": "Jeanne",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BZDMxODAxNDAtMWYyYi00NWU0LWFkMzUtNTcxNzQ5YzRjZDE2XkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Wonder Women",
+                      "year": 1973,
+                      "tconst": "tt0070926"
+                    }
+                  },
+                  {
+                    "name": "Marvin Howard",
+                    "nconst": "nm0397485",
+                    "character": "Dr. Iane Thorne",
+                    "photo": null,
+                    "knownFor": {
+                      "title": "In Our Lives",
+                      "year": 1981,
+                      "tconst": "tt0124243"
+                    }
+                  },
+                  {
+                    "name": "Eric Sinclair",
+                    "nconst": "nm0801612",
+                    "character": "Dr. Willy Seppel",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BNGI1MmFkYjYtMDc4Yi00ZTk3LThhMTMtZWY4MDA1ZjVkOWI5XkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Butch Cassidy and the Sundance Kid",
+                      "year": 1969,
+                      "tconst": "tt0064115"
+                    }
+                  }
+                ],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt0068425/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0068425",
+                  "wiki": "https://en.wikipedia.org/wiki/The_Cremators"
+                }
+              }
+            },
+            {
+              "title": "Gone with the Pope",
+              "year": "1975",
+              "display": "Gone with the Pope (1975)",
+              "akas": [],
+              "imdbId": null,
+              "imdbRating": null,
+              "imdbVotes": null,
+              "info": null
+            },
+            {
+              "title": "The Last House on Dead End Street",
+              "year": "1973",
+              "display": "The Last House on Dead End Street (1973)",
+              "akas": [],
+              "imdbId": "tt0076295",
+              "imdbRating": 5,
+              "imdbVotes": 2601,
+              "info": {
+                "imdbId": "tt0076295",
+                "cleanTitle": "The Fun House",
+                "cleanYear": 1977,
+                "rating": 4.8,
+                "runtime": 78,
+                "genres": [
+                  "Horror"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/wYeiI8HrVEwQIgYyXAKB4lQr54H.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/lkAGt2UB9wtdGlX3eX6YlBvBSjW.jpg",
+                "overview": "After being released from prison, a young gangster with a chip on his shoulder decides to punish society by making snuff films.",
+                "certificate": "R",
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Violence & Gore",
+                    "severity": "Severe"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
+                    "severity": "Severe"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Severe"
+                  }
+                ],
+                "cast": [
+                  {
+                    "name": "Roger Watkins",
+                    "nconst": "nm0382942",
+                    "character": "Terry Hawkins",
+                    "photo": null,
+                    "knownFor": {
+                      "title": "Corruption",
+                      "year": 1983,
+                      "tconst": "tt0085367"
+                    }
+                  },
+                  {
+                    "name": "Ken Fisher",
+                    "nconst": "nm1262799",
+                    "character": "Ken Hardy",
+                    "photo": null,
+                    "knownFor": null
+                  },
+                  {
+                    "name": "Bill Schlageter",
+                    "nconst": "nm1288497",
+                    "character": "Bill Drexel",
+                    "photo": null,
+                    "knownFor": null
+                  }
+                ],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt0076295/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0076295",
+                  "wiki": "https://en.wikipedia.org/wiki/House_(1977_film)"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "Sunday Slop-O-Rama",
+          "slug": "sunday-slop-o-rama",
+          "items": [
+            {
+              "title": "Gamera: Guardian of the Universe",
+              "year": "1995",
+              "display": "Gamera: Guardian of the Universe (1995)",
+              "akas": [],
+              "imdbId": "tt0113142",
+              "imdbRating": 6.7,
+              "imdbVotes": 4756,
+              "info": {
+                "imdbId": "tt0113142",
+                "cleanTitle": "Gamera: The Guardian of the Universe",
+                "cleanYear": 1995,
+                "rating": 7.4,
+                "runtime": 96,
+                "genres": [
+                  "Fantasy",
+                  "Science Fiction",
+                  "Action",
+                  "Horror"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/iZ8yFxavjqsZXfZhkfPqrc4NauY.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/1Un7cFDgA04xhBChOKEY5yROov8.jpg",
+                "overview": "A ship runs aground on a mysterious atoll leading to an investigation by insurance representative Kusanagi, who discovers an ancient bead that he gives to his daughter Asagi. Meanwhile, ornithologist Nagamine investigates reports of a new species of large bird named Gyaos. As the Gyaos begin to attack, an ancient guardian with a bond to Asagi emerges.",
+                "certificate": "Unrated",
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "None"
+                  },
+                  {
+                    "category": "Violence & Gore",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "None"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Mild"
+                  }
+                ],
+                "cast": [
+                  {
+                    "name": "Tsuyoshi Ihara",
+                    "nconst": "nm0407296",
+                    "character": "Yoshinari Yonemori",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTA5NjQzNjMzMzheQTJeQWpwZ15BbWU3MDE2NzkyMTQ@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Letters from Iwo Jima",
+                      "year": 2006,
+                      "tconst": "tt0498380"
+                    }
+                  },
+                  {
+                    "name": "Akira Onodera",
+                    "nconst": "nm0648784",
+                    "character": "Naoya Kusangi",
+                    "photo": null,
+                    "knownFor": {
+                      "title": "The Brothers Karamazov",
+                      "year": 2013,
+                      "tconst": "tt2558242"
+                    }
+                  },
+                  {
+                    "name": "Shinobu Nakayama",
+                    "nconst": "nm0620429",
+                    "character": "Mayumi Nagamine",
+                    "photo": null,
+                    "knownFor": {
+                      "title": "Fist of Legend",
+                      "year": 1994,
+                      "tconst": "tt0110200"
+                    }
+                  }
+                ],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt0113142/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0113142",
+                  "wiki": "https://en.wikipedia.org/wiki/Gamera%3A_Guardian_of_the_Universe"
+                }
+              }
+            },
+            {
+              "title": "Mortuary",
+              "year": "1982",
+              "display": "Mortuary (1982)",
+              "akas": [],
+              "imdbId": "tt0087746",
+              "imdbRating": 5.1,
+              "imdbVotes": 3757,
+              "info": {
+                "imdbId": "tt0087746",
+                "cleanTitle": "Mortuary",
+                "cleanYear": 1982,
+                "rating": 5.1,
+                "runtime": 92,
+                "genres": [
+                  "Horror"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/lFjv4XTWRW1Q84A42ACzkQgBIDR.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/bqoLLF8tjgAaXUWsVTtz3R771S1.jpg",
+                "overview": "Christie Parson has constant nightmares of her father's death whom died in a swimming pool. Christie's mother thinks it was an accident, but Christie believes it was murder. Christie then sees an unknown figure dressed in a cape following her and harassing her. But still nobody believes her, until her boyfriend sees the figure himself. The figure hides in the town mortuary which is owned by Hank Andrews and his demented son, Paul. Both are trying to form rituals to bring back Dr. Parson's spirit. But, who is this figure and why is he harassing Christie?",
+                "certificate": "R",
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Violence & Gore",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Mild"
+                  }
+                ],
+                "cast": [
+                  {
+                    "name": "Mary Beth McDonough",
+                    "nconst": "nm0568169",
+                    "character": "Christie Parson",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BOTY4OTAwMjQzMF5BMl5BanBnXkFtZTcwNzM2MjgxOA@@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "The West Wing",
+                      "year": 1999,
+                      "tconst": "tt0200276"
+                    }
+                  },
+                  {
+                    "name": "David Wysocki",
+                    "nconst": "nm0908594",
+                    "character": "Greg Stevens",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BYjlkYzcyNGQtMDgyNC00MzMxLWIzOTMtNTBlY2VhYjA4MWQ5XkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Days of Our Lives",
+                      "year": 1965,
+                      "tconst": "tt0058796"
+                    }
+                  },
+                  {
+                    "name": "Bill Paxton",
+                    "nconst": "nm0000200",
+                    "character": "Paul Andrews",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BNjY2NTQwOTAyNV5BMl5BanBnXkFtZTcwNTUyNjYwMw@@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Aliens",
+                      "year": 1986,
+                      "tconst": "tt0090605"
+                    }
+                  }
+                ],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt0087746/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0087746",
+                  "wiki": "https://en.wikipedia.org/wiki/Mortuary_(1982_film)"
+                }
+              }
+            },
+            {
+              "title": "The Crawlers",
+              "year": "1990",
+              "display": "The Crawlers (1990) aka Contamination 7",
+              "akas": [
+                "Contamination 7"
+              ],
+              "imdbId": "tt0106620",
+              "imdbRating": 3,
+              "imdbVotes": 1876,
+              "info": {
+                "imdbId": "tt0106620",
+                "cleanTitle": "The Crawlers",
+                "cleanYear": 1991,
+                "rating": 3.9,
+                "runtime": 95,
+                "genres": [
+                  "Horror"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/yI5V7KFXGhHZl8TEfgaDZ8CVhaQ.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/oKQ3kSui8T5zYPu4FLOGsCsRa21.jpg",
+                "overview": "People from a small town are attacked by evil radioactive tree roots growing in the forest.",
+                "certificate": "R",
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "None"
+                  },
+                  {
+                    "category": "Violence & Gore",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Moderate"
+                  }
+                ],
+                "cast": [
+                  {
+                    "name": "Wanja Mary Sellers",
+                    "nconst": "nm0783325",
+                    "character": "Josie",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BNzA4ZmMxNDUtNDBmYi00OTk1LWJjM2YtMmEyMjY2MjgwYzlkXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "StageFright",
+                      "year": 1987,
+                      "tconst": "tt0092576"
+                    }
+                  },
+                  {
+                    "name": "Jason Saucier",
+                    "nconst": "nm0766541",
+                    "character": "Matt",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BOWI5ZTVmNzktZWFhNS00ZGY0LTliZDktMGMxZDE3OWEwNDhiXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Outer Banks",
+                      "year": 2020,
+                      "tconst": "tt10293938"
+                    }
+                  },
+                  {
+                    "name": "Bubba Reeves",
+                    "nconst": "nm0716168",
+                    "character": "Taylor",
+                    "photo": null,
+                    "knownFor": {
+                      "title": "China O'Brien",
+                      "year": 1990,
+                      "tconst": "tt0099260"
+                    }
+                  }
+                ],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt0106620/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0106620",
+                  "wiki": "https://en.wikipedia.org/wiki/The_Sky_Crawlers_(film)"
                 }
               }
             }
@@ -2099,151 +2005,229 @@
           "slug": "last-call-sunday-night",
           "items": [
             {
-              "title": "The Shadow Men",
+              "title": "T.N.T.",
               "year": "1997",
-              "display": "The Shadow Men (1997)",
+              "display": "T.N.T. (1997)",
               "akas": [],
-              "imdbId": "tt0127276",
-              "imdbRating": 4.6,
-              "imdbVotes": 1417,
+              "imdbId": "tt0131046",
+              "imdbRating": 3.7,
+              "imdbVotes": 872,
               "info": {
-                "imdbId": "tt0127276",
-                "cleanTitle": "The Shadow Men",
-                "cleanYear": 1997,
-                "rating": 4.6,
-                "runtime": 94,
-                "genres": [
-                  "Horror",
-                  "Science Fiction",
-                  "Thriller"
-                ],
-                "poster": "https://image.tmdb.org/t/p/w342/22ktdHAtF2YrgrzUhaMGXglpV79.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/aRqSMQCLPAGBe5H8KpKZzSKl4ln.jpg",
-                "overview": "An innocent family outing becomes an exercise in terror when a blinding light from the sky descends on the Wilsons - Bob, Dez, and their son Andy, rendering them unconscious. They awake the following morning with no memory of the incident, yet they are all plagued by images of extraterrestrials and inexplicable anxiety.",
-                "certificate": null,
-                "parentalGuide": null,
-                "cast": [
-                  {
-                    "name": "Eric Roberts",
-                    "nconst": "nm0000616",
-                    "character": "Bob Wilson",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMTQ2MTk3OTgwM15BMl5BanBnXkFtZTcwODE1OTIwMw@@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "The Dark Knight",
-                      "year": 2008,
-                      "tconst": "tt0468569"
-                    }
-                  },
-                  {
-                    "name": "Sherilyn Fenn",
-                    "nconst": "nm0000145",
-                    "character": "Dez Wilson",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMjA2MDYwNTEyMV5BMl5BanBnXkFtZTYwMzM3NDk1._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Twin Peaks",
-                      "year": 1990,
-                      "tconst": "tt0098936"
-                    }
-                  },
-                  {
-                    "name": "Dean Stockwell",
-                    "nconst": "nm0001777",
-                    "character": "Stan Mills",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BNjM3NTk3OTcwOV5BMl5BanBnXkFtZTcwNTUzNzgwMw@@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Air Force One",
-                      "year": 1997,
-                      "tconst": "tt0118571"
-                    }
-                  }
-                ],
-                "killCount": null,
-                "links": {
-                  "imdb": "https://www.imdb.com/title/tt0127276/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0127276",
-                  "wiki": "https://en.wikipedia.org/wiki/The_Shadow_Men_(1997_film)"
-                }
-              }
-            },
-            {
-              "title": "Mindfield",
-              "year": "1989",
-              "display": "Mindfield (1989)",
-              "akas": [],
-              "imdbId": "tt0097886",
-              "imdbRating": 4.9,
-              "imdbVotes": 513,
-              "info": {
-                "imdbId": "tt0097886",
-                "cleanTitle": "Mindfield",
-                "cleanYear": 1989,
+                "imdbId": "tt0131046",
+                "cleanTitle": "T.N.T.",
+                "cleanYear": 1998,
                 "rating": 4.8,
-                "runtime": 92,
+                "runtime": 90,
                 "genres": [
-                  "Thriller"
+                  "Action"
                 ],
-                "poster": "https://image.tmdb.org/t/p/w342/i2M2eBe9oRSUzDs0oZ5jgxX00TG.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/9OccRzgvkI6shAIx2gK8AzPwC30.jpg",
-                "overview": "In the long shadow of an experimental CIA mind control program, Sergeant Kellen O'Reilly begins experiencing violent flashbacks of his “treatments” at the hands of the sinister Dr. Satorius. When the body count on his latest case inexplicably begins pointing toward his own fragmented past, a romance with Satorius’ criminal prosecutor raises the stakes. O'Reilly must forge a path forward through a hall-of-mirrors conspiracy stretching from the Mafia to the highest levels of the CIA, culminating in a shocking, stadium-sized confrontation.",
+                "poster": "https://image.tmdb.org/t/p/w342/myMdmuMNMJqQMTpkMtXxRj76ncg.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/eFNl6IuZ5YymXJnUEGtCV2vUQcI.jpg",
+                "overview": "The Tactical Neutralization Team, or T.N.T., is a squad of elite soldiers sent on top-secret, near-suicidal missions around the world. After one of their missions ends in failure, team member Alex decides he's had enough of the special-op life and calls it quits. His commanding officer, however, doesn't want the security risk of a former member walking around, so he assigns another member of the team to hunt down Alex and retire him permanently.",
                 "certificate": "R",
                 "parentalGuide": null,
                 "cast": [
                   {
-                    "name": "Michael Ironside",
-                    "nconst": "nm0000461",
-                    "character": "Kellen O'Reilly",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BYWI1YzNmOTQtM2M1Yi00M2E1LWIyZTItY2FjODZlZDAzN2NkXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "name": "Olivier Gruner",
+                    "nconst": "nm0344603",
+                    "character": "Alex",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BN2JkMWU4MWMtYWY3ZC00ZWVlLTg0YjQtOTBhNGY0NDA1ZWE3XkEyXkFqcGc@._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "Top Gun",
-                      "year": 1986,
-                      "tconst": "tt0092099"
+                      "title": "Space Wars: Quest for the Deepstar",
+                      "year": 2022,
+                      "tconst": "tt16235342"
                     }
                   },
                   {
-                    "name": "Lisa Langlois",
-                    "nconst": "nm0486590",
-                    "character": "Sarah Paradis",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BY2M1MWQxZGYtZjFkOC00NTlkLTg0MGMtYTUyMjI2MzNiNjA3XkEyXkFqcGc@._V1_UX120_.jpg",
+                    "name": "Randy Travis",
+                    "nconst": "nm0871430",
+                    "character": "Jim",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTAyODY5ODUxMDdeQTJeQWpwZ15BbWU4MDI0NjAyMzQz._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "Class of 1984",
-                      "year": 1982,
-                      "tconst": "tt0083739"
+                      "title": "National Treasure: Book of Secrets",
+                      "year": 2007,
+                      "tconst": "tt0465234"
                     }
                   },
                   {
-                    "name": "Christopher Plummer",
-                    "nconst": "nm0001626",
-                    "character": "Doctor Satorius",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMTU5MzQ5MDY3NF5BMl5BanBnXkFtZTcwNzMxOTU5Ng@@._V1_UX120_.jpg",
+                    "name": "Rebecca Staab",
+                    "nconst": "nm0820847",
+                    "character": "Jamie Wheeler",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BNTllOTY3MDQtMTQwYS00NmVmLWE2OWQtZDcxNTZkOTYxMWI2XkEyXkFqcGc@._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "The Insider",
-                      "year": 1999,
-                      "tconst": "tt0140352"
+                      "title": "The Night Agent",
+                      "year": 2023,
+                      "tconst": "tt13918776"
                     }
                   }
                 ],
                 "killCount": null,
                 "links": {
-                  "imdb": "https://www.imdb.com/title/tt0097886/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0097886",
-                  "wiki": "https://en.wikipedia.org/wiki/Mindfield"
+                  "imdb": "https://www.imdb.com/title/tt0131046/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0131046",
+                  "wiki": "https://en.wikipedia.org/wiki/T.N.T._(album)"
                 }
               }
             },
             {
-              "title": "Darktown",
-              "year": "2004",
-              "display": "Darktown (2004)",
+              "title": "Murder By Moonlight",
+              "year": "1989",
+              "display": "Murder By Moonlight (1989)",
               "akas": [],
-              "imdbId": null,
-              "imdbRating": null,
-              "imdbVotes": null,
-              "info": null
+              "imdbId": "tt0097931",
+              "imdbRating": 4.5,
+              "imdbVotes": 343,
+              "info": {
+                "imdbId": "tt0097931",
+                "cleanTitle": "Murder on the Moon",
+                "cleanYear": 1989,
+                "rating": 3.8,
+                "runtime": 100,
+                "genres": [
+                  "Mystery",
+                  "Science Fiction",
+                  "TV Movie",
+                  "Action"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/dOV3hkblMiubMt60j40lV5S1RnV.jpg",
+                "backdrop": "https://m.media-amazon.com/images/M/MV5BODZhM2ZhZmUtNWI3ZS00OTI2LThiYzEtM2RkOGFkNzA0MWQ0XkEyXkFqcGc@._V1_.jpg",
+                "overview": "After a nuclear war on Earth, the Soviet Union and the U.S. both establish outposts on the moon. When a murder occurs on the outpost, both U.S. and Soviet investigators are forced to work on the case together.",
+                "certificate": "PG-13",
+                "parentalGuide": null,
+                "cast": [
+                  {
+                    "name": "Brigitte Nielsen",
+                    "nconst": "nm0000557",
+                    "character": "Maggie Bartok",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BYjk0NmU5YzQtZWYwOS00ZmZmLWE3ZDMtMDQ0YWQ1NmMzOWE0XkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Beverly Hills Cop II",
+                      "year": 1987,
+                      "tconst": "tt0092644"
+                    }
+                  },
+                  {
+                    "name": "Julian Sands",
+                    "nconst": "nm0001696",
+                    "character": "Maj. Stepan Gregorivitj Kirilenko",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BN2RhOWNhZDYtNTNjNi00MjExLWIwNDYtNDAwNjI3NGQ5N2FjXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Arachnophobia",
+                      "year": 1990,
+                      "tconst": "tt0099052"
+                    }
+                  },
+                  {
+                    "name": "Gerald McRaney",
+                    "nconst": "nm0574468",
+                    "character": "Dennis Huff",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTIxMDY4NjQzNF5BMl5BanBnXkFtZTYwNTQ1ODgz._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Focus",
+                      "year": 2015,
+                      "tconst": "tt2381941"
+                    }
+                  }
+                ],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt0097931/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0097931",
+                  "wiki": "https://en.wikipedia.org/wiki/Intruder_(1989_film)"
+                }
+              }
+            },
+            {
+              "title": "Bad Sister",
+              "year": "2015",
+              "display": "Bad Sister (2015)",
+              "akas": [],
+              "imdbId": "tt5304688",
+              "imdbRating": 4.6,
+              "imdbVotes": 2422,
+              "info": {
+                "imdbId": "tt5304688",
+                "cleanTitle": "Bad Sister",
+                "cleanYear": 2015,
+                "rating": 6.6,
+                "runtime": 85,
+                "genres": [
+                  "Thriller",
+                  "TV Movie"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/hlJSkTnCZsotjOJjAA5jrdckH0o.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/8Sh04np6IA2shSycI9uy5xrjC6I.jpg",
+                "overview": "As a top student at St. Adeline's Catholic Boarding School, Zoe senses that something is not quite right about the school's new nun-- a sense proven to be true when it is revealed the \"good' nun is an imposter with a fatal attraction to Zoe's brother.",
+                "certificate": "TV-14",
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Violence & Gore",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "None"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Mild"
+                  }
+                ],
+                "cast": [
+                  {
+                    "name": "Alyshia Ochse",
+                    "nconst": "nm1865462",
+                    "character": "Laura",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BNjZkZmY1NDAtZWFhZi00ZDNjLWFiNjMtMDZhYWJiNmFiMWExXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "True Detective",
+                      "year": 2014,
+                      "tconst": "tt2356777"
+                    }
+                  },
+                  {
+                    "name": "Devon Werkheiser",
+                    "nconst": "nm0973974",
+                    "character": "Jason Brady",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BYjFkODkxNzAtZTVlOS00ODI1LWEzYmUtODc2ZDI2OThmMzI4XkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Ned's Declassified School Survival Guide",
+                      "year": 2004,
+                      "tconst": "tt0405576"
+                    }
+                  },
+                  {
+                    "name": "Ryan Whitney",
+                    "nconst": "nm1707018",
+                    "character": "Zoe Brady",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BZDVlMjBjOTktYThhYy00NWNkLTkzNzMtNjQ2YzQ1YmFmNzQxXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Monster House",
+                      "year": 2006,
+                      "tconst": "tt0385880"
+                    }
+                  }
+                ],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt5304688/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt5304688",
+                  "wiki": "https://en.wikipedia.org/wiki/Bad_Sister_(1931_film)"
+                }
+              }
             }
           ]
         }
       ],
-      "date": "2026-11-29"
+      "date": "2026-12-06"
     }
   ]
 }
