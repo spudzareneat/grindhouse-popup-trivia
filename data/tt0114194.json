@@ -1,0 +1,497 @@
+{
+  "schema": 1,
+  "imdbId": "tt0114194",
+  "title": "The Prophecy",
+  "year": 1995,
+  "runtimeSec": 5880,
+  "generatedAt": "2026-12-03T05:20:04.595Z",
+  "facts": [
+    {
+      "t": 75,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Writer-director Gregory Widen wrote the role of Gabriel with Christopher Walken in mind, and Walken was the first actor to sign on.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0000686",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjA4ODUyNDQ2NV5BMl5BanBnXkFtZTYwODk2MTYz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 140,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Most of The Prophecy was shot in Arizona, but IMDb lists a Los Angeles church, St. Vincent Catholic Church on West Adams Blvd., as one of its locations.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The script went by the titles Daemons and God's Army during development. The European release kept the latter title, God's Army.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 365,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The St. Paul verse about \"angels carrying savage weapons\" that Thomas Dagget recites isn't in the Bible. Writer-director Gregory Widen invented it for the film.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 450,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Gregory Widen wrote Highlander (1986) as a UCLA student thesis and sold it for $500,000. The Prophecy was his only feature as director.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/the-prophecy-wtf/"
+      },
+      "person": "nm0927074"
+    },
+    {
+      "t": 600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Star Eric Stoltz was cast as Marty McFly in Back to the Future, then fired after five weeks as \"too intense.\" Later he played the title role in The Fly II: Martin the fly.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000655",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTc1Njc5MjQyOF5BMl5BanBnXkFtZTYwNzQzNzgz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 672,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Elias Koteas (Detective Thomas Dagget) is best known to genre fans as Casey Jones in the first and third live-action Teenage Mutant Ninja Turtles movies.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/the-prophecy-wtf/"
+      },
+      "person": "nm0000480",
+      "image": "https://m.media-amazon.com/images/M/MV5BNTEwMTEzODkzNF5BMl5BanBnXkFtZTcwMjI1NDAyMw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 800,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Viggo Mortensen and Virginia Madsen both said Christopher Walken constantly ate raw garlic between takes. Madsen: \"You could smell Chris from six feet away.\" She suspected he wanted people repulsed.",
+      "icon": "mic",
+      "byline": "Virginia Madsen",
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Production ran chronically behind, especially the script. Viggo Mortensen offered to write some of his own dialogue and came up with Lucifer's introductory speech himself.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001557",
+      "image": "https://m.media-amazon.com/images/M/MV5BNDQzOTg4NzA2Nl5BMl5BanBnXkFtZTcwMzkwNjkxMg@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "David C. Williams' score for The Prophecy wasn't released until 2006, when Perseverance Records put it out, 11 years after the film opened.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1205,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The Book of Revelation has only 22 chapters. The \"23rd chapter\" about a second war in Heaven was invented for the film, which is why the characters keep saying it doesn't exist.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Filming ran from late September to early November 1993 in Arizona. A lightning storm with 120 mph winds destroyed a cliffside Indian village set during production.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1302,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The drawing of Gabriel in the book on screen is actually a picture of the Archangel Michael, an engraving by Martin Schongauer.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1445,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Moriah \"Shining Dove\" Snyder, who plays little Mary, came back as Mary in The Prophecy 3: The Ascent (2000), one of the few cast members to return for a sequel.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/The_Prophecy_(film_series)"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film was shot in 1993 but released in September 1995. Miramax, run by the Weinsteins under Disney, often held films for a year or two.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/the-prophecy-wtf/"
+      }
+    },
+    {
+      "t": 1550,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "In a photo in Jerry's house, the woman posing with Adam Goldberg (Jerry) is set decorator Michele Spadaro. It was her only film appearance.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1750,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Christopher Walken, Eric Stoltz and Amanda Plummer were all in Pulp Fiction (1994) but never shared a scene there. In The Prophecy, Walken finally shares screen time with both.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1830,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Virginia Madsen (schoolteacher Katherine) had starred in Candyman (1992) and later got an Oscar nomination for Sideways (2004). She made this film between those two.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0000515",
+      "image": "https://m.media-amazon.com/images/M/MV5BNjUyMDcxNTU3N15BMl5BanBnXkFtZTcwMDAwNjQzMg@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "In 1993, Christopher Walken played the silent Angel of Death in Madonna's \"Bad Girl\" video. His slicked hair, pale skin and black wardrobe look a lot like his Gabriel.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000686",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjA4ODUyNDQ2NV5BMl5BanBnXkFtZTYwODk2MTYz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2125,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Virginia Madsen told The A.V. Club the cast stayed at a nearly empty, rundown resort with kitchenette rooms. Christopher Walken cooked elaborate meals there, including a dinner for her and a friend.",
+      "icon": "mic",
+      "byline": "Virginia Madsen",
+      "source": {
+        "type": "interview",
+        "url": "https://www.avclub.com/virginia-madsen-on-smelling-christopher-walken-getting-1798239442"
+      },
+      "person": "nm0000515",
+      "image": "https://m.media-amazon.com/images/M/MV5BNjUyMDcxNTU3N15BMl5BanBnXkFtZTcwMDAwNjQzMg@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Production money: The Prophecy cost about $8 million and grossed about $16.1 million in the US.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.the-numbers.com/movie/Prophecy-The"
+      }
+    },
+    {
+      "t": 2320,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Look at Colonel Hawthorne's gravestone: a large upside-down cross is carved on its left side.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2500,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The Prophecy opened Sept. 1, 1995, in 1,663 theaters. Its $7.5 million weekend placed third, behind Mortal Kombat and Dangerous Minds.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.the-numbers.com/movie/Prophecy-The"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria gave the film four stars. He said Christopher Walken, as Gabriel, \"has the most fun he appears to have had in a role in some years.\"",
+      "icon": "star",
+      "byline": "Richard Scheib, Moria",
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/horror/prophecy-1995.htm"
+      }
+    },
+    {
+      "t": 2900,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Gabriel's blasting of a horn in the school scene is a Biblical nod: Gabriel's trumpet signals the end of the world. Gabriel also gave the prophet Daniel his apocalyptic visions.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Before he was a movie star, Christopher Walken worked briefly as a lion tamer in a circus at age 15.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000686",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjA4ODUyNDQ2NV5BMl5BanBnXkFtZTYwODk2MTYz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3136,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Birds symbolize the angels in this series. Gabriel perches on a church bench and looks just like a bird in silhouette, and later films use doves and crows for angels' exits.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Elias Koteas (Detective Thomas Dagget) is named for Doubting Thomas, the Apostle who doubted the Resurrection. Fitting for a priest who lost his faith.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000480",
+      "image": "https://m.media-amazon.com/images/M/MV5BNTEwMTEzODkzNF5BMl5BanBnXkFtZTcwMjI1NDAyMw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3424,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The dead Colonel Arnold Hawthorne is played by Patrick McAllister, who appeared in It's Alive (1974). He is uncredited in the cast but thanked in the credits as Patrick Kerlee McAllister.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Elias Koteas later said of the role, \"I was given an opportunity, a great character, but I just felt like I missed the boat on that one,\" in a 2011 interview.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/the-prophecy-wtf/"
+      },
+      "person": "nm0000480",
+      "image": "https://m.media-amazon.com/images/M/MV5BNTEwMTEzODkzNF5BMl5BanBnXkFtZTcwMjI1NDAyMw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3775,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Christopher Walken returned for The Prophecy II (1998) with Jennifer Beals and Brittany Murphy. During that shoot he was robbed at Venice airport, and his script was among the items recovered.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/The_Prophecy_(film_series)"
+      }
+    },
+    {
+      "t": 3950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The climax was shot on Native American land. The tribal authority was concerned about conservation, and the cinematographer says the crew van hit an owl after leaving the location one night.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4300,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "At the abandoned Chimney Rock school, this was filmed at Superior High School in Superior, Arizona, a former copper-mining town. Picketpost Mountain and Apache Leap are nearby.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4380,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Richard Scheib of Moria said Viggo Mortensen \"makes for an intense and darkly captivating Lucifer.\" Horror fans knew Mortensen from Leatherface: The Texas Chainsaw Massacre Part III.",
+      "icon": "star",
+      "byline": "Richard Scheib, Moria",
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/horror/prophecy-1995.htm"
+      },
+      "person": "nm0001557",
+      "image": "https://m.media-amazon.com/images/M/MV5BNDQzOTg4NzA2Nl5BMl5BanBnXkFtZTcwMzkwNjkxMg@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The European cut, titled God's Army, runs 90 minutes. It opens with a sepia sequence of young Thomas Dagget with Lucifer, and the exorcism has no special effects.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4850,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Viggo Mortensen is also a painter. He painted the large murals in the artist's studio seen in A Perfect Murder (1998).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001557",
+      "image": "https://m.media-amazon.com/images/M/MV5BNDQzOTg4NzA2Nl5BMl5BanBnXkFtZTcwMzkwNjkxMg@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film's reviews were split. Variety's Eric Hansen called it \"daring and unique on the one hand, but hard to swallow on the other.\" Entertainment Weekly gave it a D-.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Stephen Holden of The New York Times was harsh. He wrote that the film was bad enough to end the recent run of religious thrillers.",
+      "icon": "reel",
+      "byline": "Stephen Holden, The New York Times",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5220,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The German TV version of The Prophecy was trimmed for gore to earn a \"Not under 16\" rating.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5350,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The film became a cult favorite and spawned four direct-to-video sequels. Christopher Walken returned as Gabriel in the second and third.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5700,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Skid Row's \"Breakin' Down\" plays over the closing credits.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    }
+  ]
+}
