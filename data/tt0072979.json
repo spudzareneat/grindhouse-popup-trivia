@@ -1,0 +1,620 @@
+{
+  "schema": 1,
+  "imdbId": "tt0072979",
+  "title": "Female Trouble",
+  "year": 1974,
+  "runtimeSec": 5820,
+  "generatedAt": "2026-12-03T05:56:08.147Z",
+  "facts": [
+    {
+      "t": 75,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The wooden toy helicopter in the opening credits was made by Manson Family member Charles \"Tex\" Watson. Director John Waters met him on prison visits, and the film is dedicated to him.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Female Trouble was shot in Baltimore on a budget of about $25,000. The TMDB database lists its revenue at only $9,118.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikidata"
+      }
+    },
+    {
+      "t": 340,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Critic Rex Reed asked of the film's people, \"Where do they go when the sun goes down? Isn't there a law or something?\" The quote ran on posters and ads, and later on the DVD box.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 480,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director John Waters' early working title was \"Rotten Mind, Rotten Face.\" He dropped it for fear critics would simply add \"Rotten Movie.\"",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 550,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The first shot of the whole movie was this junkyard love scene, with Divine as the man, Earl Peterson. Director John Waters shot it first because Divine then had to shave off his eyebrows and hair.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.insidehook.com/film/john-waters-female-trouble-pink-flamingos"
+      }
+    },
+    {
+      "t": 620,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The title came from Dreamlander Cookie Mueller. In the hospital with pelvic inflammatory disease, she told John Waters it was \"just a little female trouble, hon.\"",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 760,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The birth scene's baby was the real newborn son of Dreamlander Susan Lowe, who played the salon receptionist. His umbilical cord was condoms filled with liver.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Susan Lowe's mother-in-law was visiting from England to meet her new grandson for the first time. She arrived on the set on the day of the birth scene, according to director John Waters.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1040,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Dawn Davenport's look was based on the woman in Diane Arbus' 1966 photo of a Brooklyn family on a Sunday outing, director John Waters said in a 2015 interview.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1180,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "John Waters based Dawn Davenport on two delinquent teenage girls he knew in high school. The script was written as a vehicle for star Divine.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1320,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Dawn is picked up in a 1959 Edsel Villager that John Waters borrowed because he wanted an Edsel in the picture. By his account it broke down repeatedly.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1390,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Michael Potter, who plays Dawn's husband Gater, wasn't an actor. Director John Waters said he was found walking down the street after his first choice, Danny Mills, wasn't available.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.insidehook.com/film/john-waters-female-trouble-pink-flamingos"
+      }
+    },
+    {
+      "t": 1460,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "It took three people to squeeze Edith Massey (Aunt Ida) into her tight black leather dominatrix outfit. She hated it at first, but years later had a new one made when she outgrew it.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1600,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Edith Massey often struggled to remember her lines in John Waters' films, so she would write them out hundreds of times to learn them.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1740,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Dashers' home and the salon interview corner were John Waters' own apartment, filled with his own belongings.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1880,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The wedding scene was shot in a church. Years later divorce lawyers claimed a church official was paid for a \"porno\" shoot there. John Waters said he never paid the man a nickel.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2020,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Dawn's shot of liquid eyeliner involved a real needle injection into Divine. A nurse was on set to supervise.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2090,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Asked about modern cosmetic extremes, director John Waters joked to Sight & Sound's Kim Morgan: \"Nobody's shot up liquid eyeliner yet.\"",
+      "icon": "mic",
+      "byline": "John Waters — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.bfi.org.uk/sight-and-sound/interviews/john-waters-interviewed-kim-morgan"
+      }
+    },
+    {
+      "t": 2160,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Divine was given a vomit-inducing drug for one scene but it had no effect at first, so the vomiting on screen had to be faked.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Hilary Taylor was nine years old when she played young Taffy. Her scenes were filmed on weekends.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2440,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Designer Vincent Peranio built Dawn's apartment in a condemned suite above a friend's store.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2510,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Austin Chronicle's Marjorie Baumgarten called Divine's lead turn a \"tour-de-force\" and said Edith Massey (Aunt Ida) \"manages to top(less)\" her Egg Lady role from Pink Flamingos.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.austinchronicle.com/screens/female-trouble-11917297/"
+      }
+    },
+    {
+      "t": 2580,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The salon customer who gets charged $104 for a wash and set would be about $540 in 2019 money.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2720,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Actress Sally Albaugh played the salon customer who tells Dribbles to make a wish. She also doubled for Divine in the junkyard sex scene.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2790,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director John Waters, who shot this in fall 1973 at age 27, calls Female Trouble \"pro-abortion and anti-capital punishment\" and says, \"All my movies are politically correct.\"",
+      "icon": "mic",
+      "byline": "John Waters — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.insidehook.com/film/john-waters-female-trouble-pink-flamingos"
+      }
+    },
+    {
+      "t": 2860,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "John Waters filmed Divine as Dawn strolling a city street, hoping for double-takes. Nobody reacted. He believes passersby assumed Divine was a mentally ill woman.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The man who pops out his glass eye in the street scene was a friend of director John Waters.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3140,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Co-star David Lochary (Donald Dasher) was out of Waters' next film, Desperate Living, after turning up on PCP. He died in 1977, and Female Trouble was their last film together.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3280,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film was shot on 16mm and blown up to 35mm for theaters. The 16mm college release ran 92 minutes and the theatrical cut 89. A restored 97-minute cut has played in Europe since release.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3350,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Cookie Mueller (Concetta) got into Waters' films by winning a raffle: the prize was a hamburger and a screen test with the director. She was paying Baltimore rent by selling LSD at the time.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://therumpus.net/2023/05/09/female-trouble-cookie-muellers-walking-through-clear-water-in-a-pool-painted-black/"
+      }
+    },
+    {
+      "t": 3420,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Waters also served as cinematographer and co-editor, making this his follow-up to Pink Flamingos (1972) in the same low-budget style with much of the same cast.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3560,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "UK video releases cut 5 seconds of Earl's disfigured penis from the attempted-rape scene. The cut was waived for a 2007 DVD.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3630,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Maryland censor Mary Avara once made director John Waters cut his best print of Female Trouble with a pair of scissors. Waters calls her \"a moron\" in his book Crackpot.",
+      "icon": "censor",
+      "byline": "John Waters — Director",
+      "source": {
+        "type": "web",
+        "url": "https://washingtonian.com/2019/07/26/this-weekend-you-can-learn-why-maryland-censored-movies-until-1981/"
+      }
+    },
+    {
+      "t": 3700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Some censored prints show the Maryland Censor Board logo over an oral sex scene between Dawn and Gator.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3840,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Aunt Ida's testimony is dated April 22, which is director John Waters' own birthday.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3910,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director John Waters says the film's crime-and-beauty idea came from Jean Genet, whom he read in high school. His summary: \"Everybody looks better under arrest.\"",
+      "icon": "mic",
+      "byline": "John Waters — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.bfi.org.uk/sight-and-sound/interviews/john-waters-interviewed-kim-morgan"
+      }
+    },
+    {
+      "t": 3980,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Andy Warhol, David Bowie and William S. Burroughs all admired Female Trouble. A Los Angeles theater, the NuArt, billed it as \"John Waters' Citizen Kane.\"",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.tcm.com/articles/1552555/female-trouble"
+      }
+    },
+    {
+      "t": 4050,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director John Waters told Sight & Sound that Priscilla Presley's bridal look \"didn't look that different from Divine in Female Trouble.\" He calls Dawn's Diane Arbus-inspired look \"a direct quote.\"",
+      "icon": "mic",
+      "byline": "John Waters — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.bfi.org.uk/sight-and-sound/interviews/john-waters-interviewed-kim-morgan"
+      }
+    },
+    {
+      "t": 4120,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "TCM's article reads the film's \"crime is beauty\" theme as an echo of writer Jean Genet and the ending of The 400 Blows, both turned vaudevillian by Waters.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.tcm.com/articles/1552555/female-trouble"
+      }
+    },
+    {
+      "t": 4190,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "TCM links the film to later \"Waters-esque\" queer comedies, including Jamie Babbit's But I'm a Cheerleader (1999), which stars Female Trouble's Mink Stole, and Bruce La Bruce's The Misandrists (2017).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.tcm.com/articles/1552555/female-trouble"
+      }
+    },
+    {
+      "t": 4260,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The 1989 punk song \"I Don't Want to Be a Homosexual\" by Sloppy Seconds opens with the Gater and Aunt Ida conversation from this film.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Star Divine also played Earl Peterson, the macho hitchhiker who picks up Dawn, in the same film. Divine plays both parts.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.tcm.com/articles/1552555/female-trouble"
+      }
+    },
+    {
+      "t": 4540,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The title song lyrics were written by John Waters and set to an instrumental track, \"Black Velvet Soul\" by jazz musician Cookie Thomas.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4610,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Mink Stole (Taffy) says Divine was \"always very focused\" on set and more relaxed off it. The cast showed up on time and knew lines partly from fear of Waters: \"you didn't want to make him mad.\"",
+      "icon": "mic",
+      "byline": "Mink Stole — Taffy",
+      "source": {
+        "type": "web",
+        "url": "https://www.eyeforfilm.co.uk/feature/2014-07-15-interview-with-mink-stole-about-divine-feature-story-by-jennie-kermode"
+      }
+    },
+    {
+      "t": 4680,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Divine's nightclub act was based on his real stage show, in which he wheeled a shopping cart of mackerel on stage and hurled the fish at the audience.",
+      "icon": "disco",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Divine took trampoline lessons at a local YMCA and did the trampoline stunt in one take. He was terrified of breaking his neck.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4960,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Divine did a river crossing in full drag in November sleet, hitting his mark on the far bank without losing his wig, despite the swift current.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5030,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Divine's courtroom screaming of \"Liar!\" was drawn from the Alice Crimmins murder trial and the Manson trial proceedings that director John Waters attended himself.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.insidehook.com/film/john-waters-female-trouble-pink-flamingos"
+      }
+    },
+    {
+      "t": 5100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The jury in the trial scene was made up of relatives of the cast and crew, including David Lochary's mother and brother and the mother of Ed and Vincent Peranio.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5240,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "A scene in which Cookie Mueller (Concetta) bursts into the courtroom to rescue Divine was cut. John Waters said it was technically bad, with a visible boom mic and light poles.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5380,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Dawn's electric-chair scene was shot when Maryland had no death penalty. The day before Waters' sneak premiere at a prison, the state reinstated it. Waters still keeps the chair at his home.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5450,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Divine carried the electric chair across a real Maryland prison yard in drag. John Waters said Divine was \"very nervous\"; inmates who'd seen the gas chamber shouted that the chair was back too.",
+      "icon": "camera",
+      "byline": "John Waters — Director",
+      "source": {
+        "type": "web",
+        "url": "https://faroutmagazine.co.uk/ballsy-scene-made-divine-nervous-john-waters/"
+      }
+    },
+    {
+      "t": 5520,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film's Los Angeles premiere was at the Las Palmas Theatre. Divine accidentally stepped in the wet cement meant for her hand prints, ruining the block.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5660,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Rotten Tomatoes gives Female Trouble 90% approval. Its Criterion Blu-ray, spine #929, came out in June 2018.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    }
+  ]
+}
