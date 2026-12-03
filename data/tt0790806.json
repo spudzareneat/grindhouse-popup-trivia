@@ -1,0 +1,422 @@
+{
+  "schema": 1,
+  "imdbId": "tt0790806",
+  "title": "Death Row",
+  "year": 2006,
+  "runtimeSec": 5400,
+  "generatedAt": "2026-12-03T05:26:00.644Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "This movie also goes by the title Haunted Prison. It premiered on the Sci-Fi Channel on Friday, October 13, 2006, just in time for Friday the 13th.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/reviews/4421/haunted-prison-2006"
+      }
+    },
+    {
+      "t": 300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The prison is fictional: the Isla de la Roca Penitentiary, an island lockup. Fatally Yours reviewer Sarah Jahier noted the film wasn't shot at a real haunted site.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://fatallyyoursreviews.blogspot.com/2007/03/death-row-2006.html"
+      }
+    },
+    {
+      "t": 450,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Kevin VanHook and producer Karen Bailey made a run of films for the Sci Fi Channel starting 2006. Slayer, a vampire movie with Casper Van Dien, was one of them.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Kevin_VanHook"
+      }
+    },
+    {
+      "t": 600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Dread Central's Mike Phalin gave the film 2½ out of 5. He called it a passable horror movie, but only if the death scenes survive the TV edit.",
+      "icon": "censor",
+      "byline": "Mike Phalin — Dread Central",
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/reviews/4421/haunted-prison-2006"
+      }
+    },
+    {
+      "t": 750,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Dread Central's Mike Phalin admitted he usually avoids Sci Fi Channel movies because they're so hit or miss. He reviewed this one anyway, as a DVD screener from Starz Media.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/reviews/4421/haunted-prison-2006"
+      }
+    },
+    {
+      "t": 900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Dread Central's Mike Phalin liked that the college-kid characters in this one actually look college-age, unlike the thirty-somethings who usually play teens in horror.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/reviews/4421/haunted-prison-2006"
+      }
+    },
+    {
+      "t": 1050,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Dread Central's Mike Phalin said the CGI shots of the prison exterior looked out of place, like test footage that never got replaced.",
+      "icon": "robot",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/reviews/4421/haunted-prison-2006"
+      }
+    },
+    {
+      "t": 1200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Dread Central's Mike Phalin called Jake Busey's performance as jewel-thief leader Marco the highlight of the film, adding fun to a weak script.",
+      "icon": "star",
+      "byline": "Mike Phalin — Dread Central",
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/reviews/4421/haunted-prison-2006"
+      },
+      "person": "nm0000998",
+      "image": "https://m.media-amazon.com/images/M/MV5BM2EzMzA3MzQtM2M1YS00YzRjLTg4YmYtOTY4NjI1OTU0YTU1XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Claire Coffee (Missy) later became best known as Adalind Schade, the scheming witch of the NBC fantasy series Grimm.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm1309643",
+      "image": "https://m.media-amazon.com/images/M/MV5BZWI2YjI2NTgtZmE3ZS00NGQyLWJhNGUtMjI3NTMyM2JmODcwXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1650,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "DVD Talk's Scott Weinberg called the film's gore 'surprisingly creative.' He said it isn't a good movie, but it's 'passably silly fun' and a rental for schlock fans.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dvdtalk.com/reviews/review/27070"
+      }
+    },
+    {
+      "t": 1800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Fatally Yours review blog called this possibly the goriest Sci-Fi Channel Original it had seen, and singled out a man's flesh forced through a steel gate.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://fatallyyoursreviews.blogspot.com/2007/03/death-row-2006.html?m=1"
+      }
+    },
+    {
+      "t": 1950,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Fatally Yours' Sarah Jahier said the ghosts' makeup was rendered blurry and wavy on screen, and that the CGI fire looked cheesy. She still singled out the gore as the film's highlight.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://fatallyyoursreviews.blogspot.com/2007/03/death-row-2006.html"
+      }
+    },
+    {
+      "t": 2100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Scott Whyte (Brian) was Chris Anderson on the teen sitcom City Guys and played hockey players in the Mighty Ducks sequels D2 and D3.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0926697"
+    },
+    {
+      "t": 2250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Scott Whyte (Brian) is the announcer voice in the well-known David Spade 7UP commercials. He also fronts a band called Say Hello To Jimmy.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0926697"
+    },
+    {
+      "t": 2400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Danny Trejo, the scarred tough guy of Desperado and Machete, has a cameo in this film as a priest, according to the Fatally Yours review blog.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://fatallyyoursreviews.blogspot.com/2007/03/death-row-2006.html?m=1"
+      }
+    },
+    {
+      "t": 2550,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Fatally Yours' Sarah Jahier wasn't kind: 'a real snoozefest complete with bad acting, poor scripting and pretty cheesy effects.' She still called it maybe the goriest Sci-Fi Original she'd seen.",
+      "icon": "mic",
+      "byline": "Sarah Jahier — Fatally Yours",
+      "source": {
+        "type": "web",
+        "url": "https://fatallyyoursreviews.blogspot.com/2007/03/death-row-2006.html"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film's characters joke about Ghostbusters, and one riffs on 'don't cross the streams.' It also nods to Star Wars and Scooby-Doo, Where Are You!",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2850,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Jake Busey (Marco) told Den of Geek he turned down Fight Club, Twelve Monkeys, Zoolander and Requiem for a Dream, and regrets some of it. He says he never made 'the leap to hyperspace.'",
+      "icon": "mic",
+      "byline": "Jake Busey",
+      "source": {
+        "type": "web",
+        "url": "https://www.denofgeek.com/movies/jake-busey-interview-sparks-contact-starship-troopers/"
+      },
+      "person": "nm0000998",
+      "image": "https://m.media-amazon.com/images/M/MV5BM2EzMzA3MzQtM2M1YS00YzRjLTg4YmYtOTY4NjI1OTU0YTU1XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Kevin VanHook is also a comic book writer and artist, and a visual effects supervisor whose credits include I, Robot (2004) and Daredevil (2003).",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0889099"
+    },
+    {
+      "t": 3150,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Dread Central's Mike Phalin loved the film's blunt-instrument and gun deaths, but found the electrocutions weak. He wondered if the budget explained why the barbed-wire death isn't more graphic.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/reviews/4421/haunted-prison-2006"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Kyle Schmid (Keith) later played vampire Henry Durham in Being Human on Syfy, and plays NCIS Special Agent Mike Franks in NCIS: Origins.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0772704",
+      "image": "https://m.media-amazon.com/images/M/MV5BODQzNzhkYjAtZDNhZi00MGFjLTgzMmYtN2Q3NTZlYzlkNDVkXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3450,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Claire Coffee (Missy) married her boyfriend of two years, Chris Thile, on December 23, 2013, at Blackberry Farm in Walland, Tennessee.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm1309643",
+      "image": "https://m.media-amazon.com/images/M/MV5BZWI2YjI2NTgtZmE3ZS00NGQyLWJhNGUtMjI3NTMyM2JmODcwXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Star Stacy Keach, who plays old guard John Elias, narrated the long-running docu-series American Greed and played Ernest Hemingway in a miniseries that won him a Golden Globe.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0005078",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTQwMzEwODQ4Nl5BMl5BanBnXkFtZTYwMTA0NTQz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3750,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Kevin VanHook co-created the comic hero Bloodshot for Valiant Comics and wrote Bloodshot issues #1-39. He also wrote the Flash Gordon newspaper strip in 1993-94.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Kevin_VanHook"
+      },
+      "person": "nm0889099"
+    },
+    {
+      "t": 3900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Kyle Schmid (Keith) is from Etobicoke, Ontario. Acting coach Deborah Martin Chace convinced him to move to Los Angeles after a brief stint in commercials.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0772704",
+      "image": "https://m.media-amazon.com/images/M/MV5BODQzNzhkYjAtZDNhZi00MGFjLTgzMmYtN2Q3NTZlYzlkNDVkXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4050,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Schmid announced his engagement to actress Caity Lotz on May 6, 2022.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0772704",
+      "image": "https://m.media-amazon.com/images/M/MV5BODQzNzhkYjAtZDNhZi00MGFjLTgzMmYtN2Q3NTZlYzlkNDVkXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Stacy Keach, who plays John Elias, served a 1984 drug sentence at England's Reading Gaol. He later modeled his Prison Break warden Henry Pope on the warden there.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0005078",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTQwMzEwODQ4Nl5BMl5BanBnXkFtZTYwMTA0NTQz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jake Busey (Marco) made his film debut in 1978's Straight Time, playing a boy named Henry Darin. His father Gary Busey and Dustin Hoffman were in the cast.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Jake_Busey"
+      },
+      "person": "nm0000998",
+      "image": "https://m.media-amazon.com/images/M/MV5BM2EzMzA3MzQtM2M1YS00YzRjLTg4YmYtOTY4NjI1OTU0YTU1XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Dread Central worried this film's death scenes might not survive the October 2006 TV edit. Anchor Bay's unrated DVD followed on March 6, 2007.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dvdtalk.com/reviews/review/27070"
+      }
+    },
+    {
+      "t": 4650,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "VanHook also worked on visual effects for Miss Congeniality and Hart's War. He later supervised effects on Rizzoli & Isles for four seasons.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Kevin_VanHook"
+      },
+      "person": "nm0889099"
+    },
+    {
+      "t": 4800,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Jake Busey (Marco) is the son of Gary Busey. He's also the serial killer Johnny Bartlett in The Frighteners (1996) and Ace Levy in Starship Troopers (1997).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0000998",
+      "image": "https://m.media-amazon.com/images/M/MV5BM2EzMzA3MzQtM2M1YS00YzRjLTg4YmYtOTY4NjI1OTU0YTU1XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Fans of bad movies kept it alive. Later no-budget movies like Russian Terminator and Ninja Vengeance reference it, as part of 2013-era B-movie parody lists.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Stacy Keach, who plays John Elias here, died in November 2026 at age 85, at his home in Magdalenka, Poland, according to his wife's statement.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.ajc.com/news/2026/11/stacy-keach-star-of-stage-and-mike-hammer-series-dies-at-85/"
+      },
+      "person": "nm0005078",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTQwMzEwODQ4Nl5BMl5BanBnXkFtZTYwMTA0NTQz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    }
+  ]
+}
