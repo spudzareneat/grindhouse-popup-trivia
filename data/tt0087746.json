@@ -1,0 +1,432 @@
+{
+  "schema": 1,
+  "imdbId": "tt0087746",
+  "title": "Mortuary",
+  "year": 1982,
+  "runtimeSec": 5580,
+  "generatedAt": "2026-12-03T06:13:22.578Z",
+  "facts": [
+    {
+      "t": 160,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Mary Beth McDonough (Christie) was best known as Erin Walton on TV's The Waltons, which she played from 1972 to 1981, right before this slasher.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0568169",
+      "image": "https://m.media-amazon.com/images/M/MV5BOTY4OTAwMjQzMF5BMl5BanBnXkFtZTcwNzM2MjgxOA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 330,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The film's May 1982 Tucson premiere had a casket with a mannequin in a wedding dress in the lobby. Director Howard Avedis and producer Marlene Schmidt also drove a title-painted hearse around campus.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.hysteria-lives.co.uk/Mortuary.html"
+      }
+    },
+    {
+      "t": 445,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Variety reported that filming on Mortuary, from director Howard Avedis, began at the end of October 1981 around Los Angeles. Cinematographer Gary Graver shot it.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.hysteria-lives.co.uk/Mortuary.html"
+      }
+    },
+    {
+      "t": 560,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Paramount reportedly picked up the film first and tested it in Tucson in 1982. It underperformed, so it was sold to Film Ventures International, which released it in 1983.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 740,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The roller-disco rink scenes were shot at a skating rink in Reseda, California, per star Mary Beth McDonough. Other locations included Malibu's Gulls Way Estate and CSU Northridge.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.hysteria-lives.co.uk/hysterialives/Hysteria/loose_talk_loses_lives_28.htm"
+      }
+    },
+    {
+      "t": 995,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Mary Beth McDonough says Bill Paxton (Paul) was 'totally into the part.' When they shot in a real mortuary, he actually sat in on an embalming.",
+      "icon": "mic",
+      "byline": "Mary Beth McDonough",
+      "source": {
+        "type": "interview",
+        "url": "https://www.hysteria-lives.co.uk/hysterialives/Hysteria/loose_talk_loses_lives_28.htm"
+      },
+      "person": "nm0000200",
+      "image": "https://m.media-amazon.com/images/M/MV5BNjY2NTQwOTAyNV5BMl5BanBnXkFtZTcwNTUyNjYwMw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1040,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Mortuary is name-checked in Nekromantik (1988), the documentary Going to Pieces (2006) and Video Nasties: Moral Panic, Censorship & Videotape (2010).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1200,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Christopher George and Lynda Day George, playing opposites here, met on a fashion shoot where they posed as bride and groom. They later co-starred in about eight films, including Pieces.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.triskaidekafiles.com/reviews/2024/8/13/mortuary-1983"
+      }
+    },
+    {
+      "t": 1450,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The film's trailer shows Michael Berryman digging a grave, but he's not in the movie. Mary Beth McDonough noted: 'No one gets buried, Bill keeps them alive!!'",
+      "icon": "mic",
+      "byline": "Mary Beth McDonough",
+      "source": {
+        "type": "interview",
+        "url": "https://www.hysteria-lives.co.uk/hysterialives/Hysteria/loose_talk_loses_lives_28.htm"
+      }
+    },
+    {
+      "t": 1560,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Mondo Digital's review calls John Cacavas' score for Mortuary 'lyrical and surprisingly effective.' Cacavas is also known for scoring the killer-bear thriller Grizzly's era of 70s genre films and TV.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/mortuary.html"
+      }
+    },
+    {
+      "t": 1677,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The hooded, caped killer look has been speculated, though never confirmed, as an inspiration for Ghostface in Scream (1996).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.hysteria-lives.co.uk/Mortuary.html"
+      }
+    },
+    {
+      "t": 1800,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Howard Avedis was born Hikmet Labib Avedis in Iraq. His other films include The Stepmother (1972), The Teacher (1974) and The Fifth Floor (1978).",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0042849"
+    },
+    {
+      "t": 1917,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Christopher George (mortician Hank Andrews) died of a heart attack in November 1983, about two months after the film's wide release. This was his final film.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0313387",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTM3MjAzNjk0Nl5BMl5BanBnXkFtZTcwNDM2NTgzNA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Mary Beth McDonough asked Lynda Day George to really slap her because fake slaps kept looking phony. 'WOW, she had a good swing!' McDonough recalled.",
+      "icon": "mic",
+      "byline": "Mary Beth McDonough",
+      "source": {
+        "type": "interview",
+        "url": "https://www.hysteria-lives.co.uk/hysterialives/Hysteria/loose_talk_loses_lives_28.htm"
+      }
+    },
+    {
+      "t": 2250,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Lynda Day George was a Mission: Impossible regular from 1971 to 1973. She also starred with husband Christopher George in the slasher Pieces (1982).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0313519",
+      "image": "https://m.media-amazon.com/images/M/MV5BMmEyN2Y2ZDMtYmNiZi00ZGEyLWIzOGEtOGI3YWVmY2FiY2YzXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2331,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Mary Beth McDonough disliked the line 'Hey boogeyman, let's boogie!' She felt it was dated even when they filmed it.",
+      "icon": "mic",
+      "byline": "Mary Beth McDonough",
+      "source": {
+        "type": "interview",
+        "url": "https://www.hysteria-lives.co.uk/hysterialives/Hysteria/loose_talk_loses_lives_28.htm"
+      }
+    },
+    {
+      "t": 2465,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Actor Curt Ayers said Mortuary director Howard Avedis 'knew how to cut a corner to save a buck.' Reported budgets for the film range from $250,000 to $900,000.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.hysteria-lives.co.uk/Mortuary.html"
+      }
+    },
+    {
+      "t": 2600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Mary Beth McDonough reportedly lost 19 pounds in three weeks for the role of Christie.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.hysteria-lives.co.uk/Mortuary.html"
+      }
+    },
+    {
+      "t": 2800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Variety called Mortuary superior to the average 'stab-and-slab' horror film. The Sacramento Bee's George Williams said it was so bad its makers shelved it 'as an act of mercy.'",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2950,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Mary Beth McDonough refused nudity, calling it 'really gratuitous,' so a body double was used. She joked that her double 'has tan lines!!!' David Wallace also used doubles.",
+      "icon": "mic",
+      "byline": "Mary Beth McDonough",
+      "source": {
+        "type": "interview",
+        "url": "https://www.hysteria-lives.co.uk/hysterialives/Hysteria/loose_talk_loses_lives_28.htm"
+      }
+    },
+    {
+      "t": 3000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The Pittsburgh Press's Ed Blank headlined his review 'Mortuary dying a quick death.' Lou Cedrone of The News-Journal said it was silly enough to make audiences want refunds.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.hysteria-lives.co.uk/Mortuary.html"
+      }
+    },
+    {
+      "t": 3120,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Michael Blowen of the Boston Globe called Mortuary 'the latest gore bore,' with 'crippled direction and acting as moving as the corpses.'",
+      "icon": "mic",
+      "byline": "Michael Blowen — Boston Globe",
+      "source": {
+        "type": "web",
+        "url": "https://www.hysteria-lives.co.uk/Mortuary.html"
+      }
+    },
+    {
+      "t": 3250,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Bill Paxton (Paul) went on to direct the 2001 horror film Frailty, earning Saturn Award nominations for Best Director and Best Horror Film.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0000200",
+      "image": "https://m.media-amazon.com/images/M/MV5BNjY2NTQwOTAyNV5BMl5BanBnXkFtZTcwNTUyNjYwMw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3330,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Star Mary Beth McDonough (Christie) was hurt making this film. She injured her hand on breakaway glass and fell down stairs, leaving her on crutches for two weeks.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.hysteria-lives.co.uk/Mortuary.html"
+      },
+      "person": "nm0568169",
+      "image": "https://m.media-amazon.com/images/M/MV5BOTY4OTAwMjQzMF5BMl5BanBnXkFtZTcwNzM2MjgxOA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Mortuary took just $763,184 in 146 theaters in fall 1983 but reached about $4.3 million worldwide. It ranked among the top twenty US films in January 1984.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3550,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Curt Ayers says Bill Paxton was a last-minute replacement for another actor in the role of Paul. Paxton later worked with director James Cameron on The Terminator, Aliens, True Lies and Titanic.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.hysteria-lives.co.uk/Mortuary.html"
+      },
+      "person": "nm0000200",
+      "image": "https://m.media-amazon.com/images/M/MV5BNjY2NTQwOTAyNV5BMl5BanBnXkFtZTcwNTUyNjYwMw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Marketing was retooled to suggest zombies. The poster echoed Carrie (1976), and a new trailer was shot with Michael Berryman as a gravedigger.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.hysteria-lives.co.uk/Mortuary.html"
+      }
+    },
+    {
+      "t": 4000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Co-writer and producer Marlene Schmidt, who made the film with her husband, director Howard Avedis, was a former Miss Universe.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.hysteria-lives.co.uk/Mortuary.html"
+      }
+    },
+    {
+      "t": 4100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The German Vestron VHS was trimmed by 48 seconds for a 'Not under 18' rating, shortening two stabbing scenes. It was still indexed by the BPjM from 1987 to 2012.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Bill Paxton and Christopher George played son and father here. Both died young of aortic valve problems, and Paxton died on February 25, 2017, which was George's birthday.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film's budget was announced in 1980 at about $850,000 to $900,000. Some promo reports inflated it to $7-9 million.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4500,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Audiences laughed at Lynda Day George (Eve Parson) because her breathing is visible while her character lies dead on the mortuary slab.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.hysteria-lives.co.uk/Mortuary.html"
+      }
+    },
+    {
+      "t": 4600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Linda Gross of the Los Angeles Times praised cinematographer Gary Graver's work as 'classy, and at times, very beautiful.' She also said the screenplay 'goes overboard on the gore.'",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Mortuary sat on the shelf for about a year after its May 1982 Tucson premiere. Its regional rollout through Film Ventures International came in March 1983. Film Ventures went bankrupt in 1985.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.hysteria-lives.co.uk/Mortuary.html"
+      }
+    },
+    {
+      "t": 5200,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "J.A. Conner of the Santa Cruz Sentinel argued that director Howard Avedis had missed the memo that teen slashers were already out of fashion by the time Mortuary came out.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.hysteria-lives.co.uk/Mortuary.html"
+      }
+    }
+  ]
+}
