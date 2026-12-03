@@ -1,0 +1,302 @@
+{
+  "schema": 1,
+  "imdbId": "tt0106620",
+  "title": "The Crawlers",
+  "year": 1990,
+  "runtimeSec": 5460,
+  "generatedAt": "2026-12-03T06:16:20.495Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Watch the opening credits: actor Eddy Eby's name is misspelled as \"Edy Eby\" in the titles of The Crawlers.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 330,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Despite being sold as Troll 3 in some countries, this movie has no trolls and no link to Troll (1986) or Troll 2 (1990). Only the title was borrowed.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 480,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Mary Sellers (Josie) was born in Nairobi, Kenya, and moved to Rome, where she debuted in a short film, The Immigrant, directed by Fabrizio Laurenti, the man who later directed this movie.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Mary_Sellers"
+      },
+      "person": "nm0783325",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzA4ZmMxNDUtNDBmYi00OTk1LWJjM2YtMmEyMjY2MjgwYzlkXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 640,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Credited director Fabrizio Laurenti used the fake name Martin Newlin. Producer Joe D'Amato, a prolific Italian exploitation filmmaker, also directed parts of it uncredited.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 790,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The director's wife stars here: Mary Sellers (Josie) married director Fabrizio Laurenti. Their children Diego and Rosabell Laurenti Sellers became actors too.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Mary_Sellers"
+      },
+      "person": "nm0491286"
+    },
+    {
+      "t": 950,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "It was shot in Porterville, Utah, the same tiny town where the infamous Troll 2 was filmed.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The costumes were designed by Laura Gemser, the star of D'Amato's Black Emanuelle erotic film series.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2021/12/13/joe-damato-week-the-crawlers-1993"
+      }
+    },
+    {
+      "t": 1410,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Two unrelated films wear the Troll 3 label: this one, and the fantasy Quest for the Mighty Sword (1990), which was released as Troll 3 in Germany. Mental Floss lists both.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.mentalfloss.com/entertainment/movies/10-hospitable-facts-about-troll-2"
+      }
+    },
+    {
+      "t": 1560,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film reuses music from two other Italian horror movies, Ghosthouse and Hitcher in the Dark. Jason Saucier (Matt) was also in Hitcher in the Dark.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1870,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The synth score is by Carlo Maria Cordio, who also scored Troll 2 and Killing Birds.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2021/12/13/joe-damato-week-the-crawlers-1993"
+      }
+    },
+    {
+      "t": 2025,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Blu-ray.com's Dr. Svet Atanasov gave the 2017 disc 2.5/5, calling the film too silly and often amateurish, but praised Carlo Maria Cordio's score as the strongest element.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.blu-ray.com/movies/Contamination-.7-Blu-ray/171625/"
+      }
+    },
+    {
+      "t": 2180,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "A banjo-heavy song from Troll 2 can be heard in the background of a bar scene, which is one more nod to the Troll 2 connection.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesandmania.com/2014/09/22/contamination-7-the-crawlers-1993-italian-horror-film-overview-cast-plot-reviews-blu-ray"
+      }
+    },
+    {
+      "t": 2490,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Movies & Mania notes an early script seems to have been written with the cast of the original Troll in mind, though none of them appear in the finished film.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesandmania.com/2014/09/22/contamination-7-the-crawlers-1993-italian-horror-film-overview-cast-plot-reviews-blu-ray"
+      }
+    },
+    {
+      "t": 2650,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Reel Reviews' Loron Hays said it works best as a beer-fueled party movie, and called it a grand example of camp being repeatedly crucified for no real purpose.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://reelreviews.com/home-video/badsass-sinema-unearthed/contamination-7-blu-ray-review"
+      }
+    },
+    {
+      "t": 2800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Italian actor Gabriele Tinti reportedly appears uncredited because he was visiting the Utah set on vacation with his wife.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2021/12/13/joe-damato-week-the-crawlers-1993"
+      }
+    },
+    {
+      "t": 2950,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Reel Reviews credits Rossella Drudi as screenwriter. Drudi is the same writer behind Troll 2's script, which is another reason the two films get mixed up.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://reelreviews.com/home-video/badsass-sinema-unearthed/contamination-7-blu-ray-review"
+      }
+    },
+    {
+      "t": 3100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Filming reportedly began in summer 1990 and wrapped in summer 1991, a long shoot for a low-budget Italian production.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3400,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "A US theatrical release was planned for 1992, but financial trouble sent it straight to video in 1993 as The Crawlers, from Columbia TriStar Home Entertainment.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Joe D'Amato directed around 200 films. His best-known horror titles are Beyond the Darkness and Antropophagus, and he produced this one through his company Filmirage.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The Rubber Monster Fetishism blog told viewers to avoid it, noting no nudity and no meaningful gore. Bloody Good Horror gave it 2/10.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesandmania.com/2014/09/22/contamination-7-the-crawlers-1993-italian-horror-film-overview-cast-plot-reviews-blu-ray"
+      }
+    },
+    {
+      "t": 4350,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The Japanese RCA/Columbia VHS release, titled Contamination .7, runs about 3 minutes longer than the US Columbia TriStar VHS of The Crawlers.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4575,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Producer Joe D'Amato renamed his company Filmirage in 1980 and from 1987 made films for the international market. He is credited on Troll 2 under the pseudonym David Hills.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Joe_D%27Amato"
+      }
+    },
+    {
+      "t": 4800,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Look at the clouds outside the helicopter window in the close-ups: they don't move, because the helicopter is sitting on the ground.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Scream Factory released it on Blu-ray in April 2017 under the title Contamination .7. The Troll 3 name was dropped.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Producer Joe D'Amato died of a heart attack on January 23, 1999, near Rome. According to Luigi Cozzi, it was unexpected, as D'Amato was busy preparing a new film.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Joe_D%27Amato"
+      }
+    }
+  ]
+}
