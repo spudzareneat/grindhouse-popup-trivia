@@ -1,0 +1,542 @@
+{
+  "schema": 1,
+  "imdbId": "tt0130236",
+  "title": "Samurai Cop",
+  "year": 1991,
+  "runtimeSec": 5760,
+  "generatedAt": "2026-12-03T05:16:23.251Z",
+  "facts": [
+    {
+      "t": 100,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "That robotic henchman voice? Director Amir Shervan dubbed many minor roles himself when actors couldn't return, then warped his own voice in post. The result sounds like a robot.",
+      "icon": "robot",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 145,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Look closely at the reflection in Fujiyama's sunglasses: the cameraman is visible in them in this opening scene.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 200,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Robert Z'Dar (Yamashita) had cherubism, a rare condition that enlarges the jaw. He turned it into a villain career, from Maniac Cop to Tango & Cash, where he played a character literally named Face.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0120494",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTU5NTkxMDk4MV5BMl5BanBnXkFtZTYwMDkxODAz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 260,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The whole movie takes place in daylight because director Amir Shervan couldn't afford lighting for night shoots.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 330,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Melissa Moore, who plays helicopter pilot Peggy Lee Thomas, was a B-movie scream queen who even got her own comic book, 'Melissa Moore, Bodyguard.'",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0601611",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjE1MjIyMjE3N15BMl5BanBnXkFtZTgwMDAwMjYwODE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 375,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Star Matt Hannon says he slipped in small visual gags of his own during filming, like hand signals and an Elvis-style gesture in the helicopter scenes. Director Amir Shervan kept them.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://proudlyresents.com/matt-hannon/"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Star Matt Hannon cut his long hair after he thought filming was over. Director Amir Shervan then called him back for reshoots and could only find a woman's wig, which is why Joe's hair keeps changing.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0360481",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTY2MzI4NDA5OF5BMl5BanBnXkFtZTgwNjY5NzY2NzE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 500,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Watch the rear tire on Frank's car while waiting at the marina: it's flat with no hubcap. In the chase right after, it's inflated with a hubcap.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Almost every shot was a single take to save film stock. That's why so many flubbed lines and shaky, overexposed ends of shots stayed in the final cut.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 700,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The van chase hops across Los Angeles in impossible ways, and some of the footage is visibly sped up, judging by the too-fast traffic in the background.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 745,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "To cut costs, director Amir Shervan shot by day to avoid buying lights and used his own production van for the car chases.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Amir_Shervan"
+      }
+    },
+    {
+      "t": 830,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "After the van explodes, the burning driver (the mustachioed Orlando Quijano) becomes a clean-shaven stuntman, who stares into the camera without a burned lip in sight.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1060,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Mark Frazer, who plays Frank Washington, auditioned at director Amir Shervan's house and was cast on the spot, without seeing the script or even learning which character he'd be playing.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1125,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The 'hospital' is obviously a dentist's office. A sign reading 'Dental Office - Inna Sherr, DDS' is visible in the shot.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1190,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Director Amir Shervan thought the infamous nurse dialogue was funny and kept it word for word, according to a profile of star Matt Hannon. The actors played it totally straight.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://proudlyresents.com/matt-hannon/"
+      }
+    },
+    {
+      "t": 1400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Cast members wore their own clothes and mostly drove their own cars, because the budget couldn't cover wardrobe or vehicles.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1560,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Star Matt Hannon admitted he deliberately ruined takes out of frustration with the dialogue, wrongly assuming director Amir Shervan wouldn't use them. Shervan, shooting singles, used them anyway.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1730,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Joe is meant to be fluent in Japanese, yet says 'katana' means 'Japanese sword.' The word for a Japanese sword generally is 'nihonto'; a katana is the long samurai sword.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1850,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The restaurant is a real spot: Carlos and Charlie's on Sunset Boulevard in Hollywood, a celebrity hangout of the era.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1940,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Joe's famous speech was shot months after the rest of the scene, in director Amir Shervan's office. Matt Hannon performed it alone, talking to a chair and a lamp.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0360481",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTY2MzI4NDA5OF5BMl5BanBnXkFtZTgwNjY5NzY2NzE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1995,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Director Amir Shervan wrote every line and insisted actors say them exactly as written, per star Matt Hannon in Vice. That includes the speech's 'son of a bitches,' which Shervan wouldn't change.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.vice.com/en/article/samurai-cop-matt-hannon-interview-908"
+      }
+    },
+    {
+      "t": 2187,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The production only had a handful of guns, so the same revolvers turn up in the hands of both heroes and villains. Only Joe's pistol and Yamashita's weapon belong to a single character.",
+      "icon": "crosshair",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Star Matt Hannon told Vice the film was 'basically intended to be a low budget Lethal Weapon rip-off.' He also said director Amir Shervan sincerely believed he was making serious American cinema.",
+      "icon": "mic",
+      "byline": "Matt Hannon — Joe Marshall",
+      "source": {
+        "type": "interview",
+        "url": "https://www.vice.com/en/article/samurai-cop-matt-hannon-interview-908"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Shooting began in June 1990 and wrapped that August, with pickup shots added in the fall, star Matt Hannon told Vice. The film then sat on a shelf with no theatrical release.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "interview",
+        "url": "https://www.vice.com/en/article/samurai-cop-matt-hannon-interview-908"
+      }
+    },
+    {
+      "t": 3000,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Gerald Okamura, who plays Okamura, choreographed the film's fights, supplied his own weapons, and worked with Robert Z'Dar. Some fights were planned just fifteen minutes before shooting.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3150,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Joe chases Okamura through dense forest, but the fight happens in a backyard. A decorative footbridge here pops up again in a later gunfight at a different location.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3260,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "As Fujiyama paces and talks to Yamashita, the shadow of the boom mic can be seen gliding across the drapes behind him.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3400,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Amir Shervan filmed many scenes without permits. Star Matt Hannon says Shervan once told police the crew was second unit for TV's Hunter, and park rangers interrupted fight scenes.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://proudlyresents.com/matt-hannon/"
+      }
+    },
+    {
+      "t": 3560,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The church exterior Joe stalks Jennifer outside is a different building than the one used in other shots. The location was the Church of the Good Shepherd in Beverly Hills.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3700,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Matt Hannon says he ate nothing but shredded chicken during filming, believing it kept him lean.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0360481",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTY2MzI4NDA5OF5BMl5BanBnXkFtZTgwNjY5NzY2NzE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3925,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Star Matt Hannon told Vice he didn't realize Samurai Cop had become a cult favorite until around 2009, when clips and comments on YouTube started surfacing.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.vice.com/en/article/samurai-cop-matt-hannon-interview-908"
+      }
+    },
+    {
+      "t": 4150,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Matt Hannon was Sylvester Stallone's bodyguard. He met director Amir Shervan, was told he was perfect, got the script, and the film was in production within a week.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0360481",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTY2MzI4NDA5OF5BMl5BanBnXkFtZTgwNjY5NzY2NzE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4275,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The sequel, Samurai Cop 2: Deadly Vengeance, was made by Cinema Epoch's Gregory Hatanaka and funded partly through Kickstarter. Matt Hannon and Mark Frazer returned as Joe and Frank.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.vice.com/en/article/samurai-cop-matt-hannon-interview-908"
+      }
+    },
+    {
+      "t": 4400,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Matt Hannon told Red Letter Media that director Amir Shervan voiced about 80% of the film's dubbed dialogue, and Shervan shot pickup shots from his office during those dubbing sessions.",
+      "icon": "mic",
+      "byline": "Matt Hannon — Joe Marshall",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4600,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Fans once thought star Matt Hannon had died, since another Matt Hannon had reportedly passed away. His daughter nudged him to post a YouTube video proving he was alive.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0360481",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTY2MzI4NDA5OF5BMl5BanBnXkFtZTgwNjY5NzY2NzE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film never got a proper theatrical release. Director Amir Shervan took it to the American Film Market, and a Polish company, Demel International, released it on VHS in Europe.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Cinema Epoch founder Gregory Hatanaka's rediscovery story: an employee found the original 35mm print in a film vault. The 'found in a castle' rumor is only partly true, he says.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5010,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Amir Shervan recycled locations across his films: the estate used for this film's finale is also the main setting of his Killing American Style and the climax of his Hollywood Cop.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Amir_Shervan"
+      }
+    },
+    {
+      "t": 5100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Amir Shervan was a successful Tehran-based director before Iran's 1979 revolution, then made five grade-Z American features between 1987 and 1992, Samurai Cop among them.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://keyframe.fandor.com/?p=12020"
+      },
+      "person": "nm0792763"
+    },
+    {
+      "t": 5180,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Robert Z'Dar, who plays Yamashita, arrives at the final battle in a Suzuki Samurai, a fitting little bit of car-name trivia.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The VHS cover echoes Maniac Cop's, down to a near-identical catchphrase. Robert Z'Dar, who plays Yamashita, starred in Maniac Cop too.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5350,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The Mystery Science Theater 3000 crew, Michael J. Nelson, Bill Corbett and Kevin Murphy, riffed the film as RiffTrax Live: Samurai Cop in 2017 in a Fathom Events theatrical run.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5450,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "In 2018 Dave Matthews Band recorded a song called 'Samurai Cop.' Dave Matthews said on Jimmy Fallon's show that the movie was playing in the studio and the title just stuck.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5550,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Jackass star Johnny Knoxville has named Samurai Cop one of his favorite films, and the podcast How Did This Get Made? has covered it.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5650,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "In Germany the VHS was cut by about 5 minutes and landed on the BPjM index in 1992. It stayed there until 2017, and an uncut version only got an FSK-18 rating in 2024.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5705,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Samurai Cop gets name-dropped in the comedy Space Cop (2016) and in several episodes of the Red Letter Media series Wheel of the Worst, which kept the film's cult alive.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    }
+  ]
+}
