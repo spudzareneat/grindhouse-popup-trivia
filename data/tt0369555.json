@@ -1,0 +1,352 @@
+{
+  "schema": 1,
+  "imdbId": "tt0369555",
+  "title": "Human Weapon",
+  "year": 2002,
+  "runtimeSec": 3300,
+  "generatedAt": "2026-12-03T05:30:25.590Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Ilan Ziv says he started Human Weapon before the September 11, 2001 attacks. The film still ended up feeling eerily timely.",
+      "icon": "camera",
+      "byline": "Ilan Ziv — Director",
+      "source": {
+        "type": "web",
+        "url": "https://therevealer.org/human-weapon-2/"
+      },
+      "person": "nm0957310",
+      "image": "https://m.media-amazon.com/images/M/MV5BMWE1ZGMzNGEtMGEwNS00NDg3LWFlYjktYThiNmNiMjExZTI2XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 210,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Human Weapon was a France-Israel-US co-production: director Ilan Ziv's company AT Media teamed with Serge Gordey's Paris-based Point du Jour Productions. It premiered at IDFA 2002 in Amsterdam.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.idfa.nl/en/film/bc8a97fe-33ee-4d63-b138-de4050509016/human-weapon"
+      }
+    },
+    {
+      "t": 300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Ilan Ziv calls the film an essay rather than an anthropological study, and says he chose the graphic imagery deliberately.",
+      "icon": "mic",
+      "byline": "Ilan Ziv — Director",
+      "source": {
+        "type": "web",
+        "url": "https://therevealer.org/human-weapon-2/"
+      },
+      "person": "nm0957310",
+      "image": "https://m.media-amazon.com/images/M/MV5BMWE1ZGMzNGEtMGEwNS00NDg3LWFlYjktYThiNmNiMjExZTI2XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 480,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Ilan Ziv on suicide bombing: \"It's not the number that I kill, it's the political statement I make when I kill.\"",
+      "icon": "mic",
+      "byline": "Ilan Ziv — Director",
+      "source": {
+        "type": "web",
+        "url": "https://therevealer.org/human-weapon-2/"
+      },
+      "person": "nm0957310",
+      "image": "https://m.media-amazon.com/images/M/MV5BMWE1ZGMzNGEtMGEwNS00NDg3LWFlYjktYThiNmNiMjExZTI2XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 570,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Ilan Ziv fought in Israel's 1973 Yom Kippur War, then moved to the US. Decades later he made a film interviewing the people who send bombers into crowds.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://hrp.bard.edu/ilan-zivs-human-weapon/"
+      },
+      "person": "nm0957310",
+      "image": "https://m.media-amazon.com/images/M/MV5BMWE1ZGMzNGEtMGEwNS00NDg3LWFlYjktYThiNmNiMjExZTI2XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 660,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Former CIA officer Robert Baer, who investigated the 1983 US Embassy bombing in Beirut, appears in the film. He links it to the later World Trade Center attacks.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://therevealer.org/human-weapon-2/"
+      }
+    },
+    {
+      "t": 750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Filming spanned Iran, Lebanon, Sri Lanka, Israel, Palestine, Europe and the US. Interviewees include Hizbollah leaders, failed suicide bombers, Israeli doctors and Palestinian psychiatrists.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://icarusfilms.com/if-hw"
+      }
+    },
+    {
+      "t": 840,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The film features three former Iranian Basiji living in exile in Germany. The Basij recruited boys as young as 11 or 12 during the Iran-Iraq War, and director Ilan Ziv sees them as the prototype.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.villagevoice.com/?p=33987"
+      }
+    },
+    {
+      "t": 930,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Ilan Ziv told NYU's The Revealer in 2004 that the nihilism behind suicide bombing is new: \"I think this nihilism is very new.\" He also described bombers' ambitions as made for media.",
+      "icon": "mic",
+      "byline": "Ilan Ziv — Director",
+      "source": {
+        "type": "web",
+        "url": "https://therevealer.org/human-weapon/"
+      }
+    },
+    {
+      "t": 1020,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Exiled Iranian theologian Mendi Haeri appears in the film to discuss the promises Ayatollah Khomeini made to Basij fighters.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://therevealer.org/human-weapon-2/"
+      }
+    },
+    {
+      "t": 1200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Ziv argues the practice reached maturity in Sri Lanka: roughly 10,000 Tamil Tigers fighters achieved \"strategic parity\" with about 200,000 state troops.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://therevealer.org/human-weapon-2/"
+      }
+    },
+    {
+      "t": 1380,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Former Sri Lankan Air Force chief Harry Goonetileke says in the film that there is no known antidote to suicide bombing.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://therevealer.org/human-weapon-2/"
+      }
+    },
+    {
+      "t": 1470,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Video Librarian's J. Carlson gave Human Weapon 3 of 5 in January 2003. Carlson called it a \"very disturbing, often graphic look\" and still recommended it.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://videolibrarian.com/reviews/documentary/human-weapon/"
+      }
+    },
+    {
+      "t": 1560,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Ziv cites Japanese kamikaze pilots and Irish hunger strikers as historical precedents, calling suicide attacks \"a powerful weapon of the poor.\"",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.villagevoice.com/?p=33987"
+      }
+    },
+    {
+      "t": 1740,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Ziv, a Tel Aviv native, called Israel \"quite a horrible laboratory\" for the psychological waves suicide bombing spreads, saying the real danger isn't the body count.",
+      "icon": "mic",
+      "byline": "Ilan Ziv — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.villagevoice.com/?p=33987"
+      },
+      "person": "nm0957310",
+      "image": "https://m.media-amazon.com/images/M/MV5BMWE1ZGMzNGEtMGEwNS00NDg3LWFlYjktYThiNmNiMjExZTI2XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1920,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Ziv's film includes a Hamas tape of a West Bank girls' choir praising jihad, one of the unsettling propaganda finds he gathered.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.villagevoice.com/?p=33987"
+      }
+    },
+    {
+      "t": 2010,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The New York Daily News' Jack Mathews gave Human Weapon 2.5 of 4 stars. He said it helped \"shed light on the whos and whys of the bomber volunteers.\"",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.rottentomatoes.com/m/human_weapon_2003"
+      }
+    },
+    {
+      "t": 2100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Ziv on bomber farewell videos: \"When they make the videos, they're already dead.\"",
+      "icon": "mic",
+      "byline": "Ilan Ziv — Director",
+      "source": {
+        "type": "web",
+        "url": "https://therevealer.org/human-weapon-2/"
+      },
+      "person": "nm0957310",
+      "image": "https://m.media-amazon.com/images/M/MV5BMWE1ZGMzNGEtMGEwNS00NDg3LWFlYjktYThiNmNiMjExZTI2XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2280,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Psychiatrist and author Robert Jay Lifton, known for studying Nazi doctors, is interviewed on the apocalyptic aura around suicide bombing.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://icarusfilms.com/if-hw"
+      }
+    },
+    {
+      "t": 2370,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "TV Guide's Ken Fox gave it 3.5 of 5. He praised its \"important insights into a phenomenon that's only gaining momentum.\" The Newark Star-Ledger's Bob Campbell called it \"powerfully analytical.\"",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.rottentomatoes.com/m/human_weapon_2003"
+      }
+    },
+    {
+      "t": 2460,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The New York Times' Stephen Holden called Human Weapon \"a gripping and important documentary.\"",
+      "icon": "trophy",
+      "byline": "Stephen Holden — New York Times",
+      "source": {
+        "type": "web",
+        "url": "https://icarusfilms.com/if-hw"
+      }
+    },
+    {
+      "t": 2640,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film won a Special Commendation at the 2002 Prix Europa and screened at the Middle East Studies Association FilmFest.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://icarusfilms.com/if-hw"
+      }
+    },
+    {
+      "t": 2730,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Every critic counted on Rotten Tomatoes liked Human Weapon, so it holds a 100% score. It is director Ilan Ziv's best-rated film there.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.rottentomatoes.com/m/human_weapon_2003"
+      },
+      "person": "nm0957310",
+      "image": "https://m.media-amazon.com/images/M/MV5BMWE1ZGMzNGEtMGEwNS00NDg3LWFlYjktYThiNmNiMjExZTI2XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2820,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Christian Science Monitor's David Sterritt gave it four stars, calling it \"chilling and instructive.\"",
+      "icon": "trophy",
+      "byline": "David Sterritt — Christian Science Monitor",
+      "source": {
+        "type": "web",
+        "url": "https://icarusfilms.com/if-hw"
+      }
+    },
+    {
+      "t": 3000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Ilan Ziv co-founded the documentary distributor Icarus Films, which now distributes this film, then left in 1980 to make documentaries himself.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://val.icarusfilms.com/index.php/other/filmmaker/ziv.html"
+      },
+      "person": "nm0957310",
+      "image": "https://m.media-amazon.com/images/M/MV5BMWE1ZGMzNGEtMGEwNS00NDg3LWFlYjktYThiNmNiMjExZTI2XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Ilan Ziv brought the film to Bard College on September 9, 2002, two days before the first anniversary of 9/11, as part of the school's Human Rights Project.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://hrp.bard.edu/ilan-zivs-human-weapon/"
+      },
+      "person": "nm0957310",
+      "image": "https://m.media-amazon.com/images/M/MV5BMWE1ZGMzNGEtMGEwNS00NDg3LWFlYjktYThiNmNiMjExZTI2XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3200,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film opened in New York at Film Forum, on a double bill with the documentary My Terrorist.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.villagevoice.com/?p=33987"
+      }
+    }
+  ]
+}
