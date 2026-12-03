@@ -1,0 +1,397 @@
+{
+  "schema": 1,
+  "imdbId": "tt0100586",
+  "title": "Shadowzone",
+  "year": 1990,
+  "runtimeSec": 5280,
+  "generatedAt": "2026-12-03T05:49:17.299Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Shadowzone was first planned as \"Dream Invaders,\" to be shot in Rome in 1986 by Charles Band's earlier company, Empire Entertainment, before it landed at Full Moon.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The real Jackass Flats, Nevada hosted nuclear-powered rocket engine tests under Project Rover and NERVA. Shadowzone borrows the name for its underground research base.",
+      "icon": "radioactive",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Jackass_Flats"
+      }
+    },
+    {
+      "t": 200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Writer-director J.S. Cardone got attention from his 1982 slasher The Slayer. That led to a meeting with producer Charles Band and a two-picture deal.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://film-nerd.com/shadowzone-1990"
+      }
+    },
+    {
+      "t": 310,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Producer Charles Band wanted his new Full Moon company to be \"the comic books of the '90s.\" An October 1988 Variety ad announced its home-video partnership with Paramount.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.theringer.com/2018/10/29/movies/full-moon-horror-charles-band-puppet-master"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Charles Band had just signed a distribution deal with Paramount, which needed product. He reportedly offered J.S. Cardone $1 million to make Shadowzone.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://film-nerd.com/shadowzone-1990"
+      }
+    },
+    {
+      "t": 560,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Effects artist Mark Shostrom, who did Shadowzone's creature gore, was born in Hong Kong. At 13 he befriended Evelyn Karloff, Boris Karloff's widow, which pushed him toward makeup.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Mark_Shostrom"
+      }
+    },
+    {
+      "t": 700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Shadowzone's shoot was reportedly a tight 24 days, and director J.S. Cardone says he had complete creative control.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://film-nerd.com/shadowzone-1990"
+      }
+    },
+    {
+      "t": 830,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Composer Richard Band is producer Charles Band's brother. His score for Stuart Gordon's From Beyond won Best Original Soundtrack at Sitges, and he also scored Re-Animator.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Richard_Band"
+      }
+    },
+    {
+      "t": 960,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director J.S. Cardone brought along his wife, producer Carol Kottenbrook, and effects artist Mark Shostrom (Evil Dead II, From Beyond) as part of his Full Moon deal.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://film-nerd.com/shadowzone-1990"
+      }
+    },
+    {
+      "t": 1100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Frederick Flynn (maintenance man Tommy Shivers) was a regular in director J.S. Cardone's films. He was also in Cardone's 1982 slasher The Slayer.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1250,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Louise Fletcher (Dr. Erhardt) is the only Oscar winner to star in a Full Moon production. She won Best Actress for playing Nurse Ratched in One Flew Over the Cuckoo's Nest.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "James Hong (Dr. Van Fleet) auditioned for Sulu on the original Star Trek, but George Takei got it. Twenty years later their characters faced off in the 1986 film The Wish Child.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1550,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Louise Fletcher's parents were both deaf. At her 1976 Oscar win she signed a thank-you to them in American Sign Language.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "David Beecroft (Capt. Hickock) was best known for TV: he played Nick Agretti on Falcon Crest and later appeared in Melrose Place and Dr. Quinn, Medicine Woman. He was also in Creepshow 2.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1850,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "James Hong (Dr. Van Fleet) has over 600 acting credits, including Blade Runner, Big Trouble in Little China and the Oscar-winning Everything Everywhere All at Once.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2000,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Miguel A. Núñez Jr. (computer engineer Wiley) played Spider in The Return of the Living Dead. His mother co-wrote \"It's a Man's, Man's, Man's World\" with James Brown.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Miguel_A._N%C3%BA%C3%B1ez_Jr."
+      }
+    },
+    {
+      "t": 2150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Shawn Weatherly (Dr. Kidwell) won Miss Universe in 1980. She later starred in Police Academy 3 and the first season of Baywatch.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Shawn Weatherly (Dr. Kidwell) won Miss Universe 1980 in Seoul, South Korea, the first time the pageant was held in Asia.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2450,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Shadowzone was the second film released under the Full Moon Productions name, after Puppet Master (1989). Full Moon later renamed itself Full Moon Entertainment.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2600,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Louise Fletcher's Nurse Ratched role in One Flew Over the Cuckoo's Nest was turned down by Anne Bancroft, Ellen Burstyn, Colleen Dewhurst and Jane Fonda. Fletcher won the Oscar.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Phil Wheat of Nerdly called Shadowzone his \"favorite non-franchise Full Moon flick,\" praising Mark Shostrom's creature and gore effects.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Swampflix's Brandon Ledet rated it 2.5 stars. He said the creature reveal borrows from Altered States and the invisible-killer premise from The Thing.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://swampflix.com/2024/10/07/shadowzone-1990/"
+      }
+    },
+    {
+      "t": 3050,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Starburst Magazine's Julian White gave Shadowzone 7/10 in 2014. He said Louise Fletcher's performance is \"so good it makes you weep\" that Hollywood didn't appreciate her more.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Goof spotters have counted maintenance man Tommy Shivers (Frederick Flynn) firing his pump-action shotgun 15 times without reloading.",
+      "icon": "crosshair",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3350,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Shadowzone is name-checked in the cult movies Silent Night, Deadly Night 4, The Arrival and Seedpeople. It also turns up in video-store documentaries like Rewind This!",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Confluence of Cult's review says Shadowzone did less well with audiences than Full Moon's Puppet Master and is less remembered, though the reviewer finds it the stronger film.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://confluenceofcult.squarespace.com/reviews/review-shadowzone-1990"
+      }
+    },
+    {
+      "t": 3650,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Silver Emulsion's review noted the film's Full Moon streaming poster cites Alien and The Thing as comparisons. It also saw more time and money in the effects than typical Full Moon fare.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.silveremulsion.com/2016/07/18/shadowzone-1990/"
+      }
+    },
+    {
+      "t": 3800,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "HorrorNews.net gave Shadowzone 4/5 in 2012 and praised the effects. It added that the film is \"overshadowed by films like The Thing\" that handle the subject more effectively.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3950,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Shadowzone hit VHS from Paramount Home Entertainment on February 22, 1990, after a January 1990 premiere in New York City.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://film-nerd.com/shadowzone-1990"
+      }
+    },
+    {
+      "t": 4130,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Distributor Castle Hill was named in a January 1990 Los Angeles Times \"Coming Soon\" list as the company set to release Shadowzone, weeks before Paramount's VHS.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "A longer 101-minute alternate cut, \"Shadowzone The Director's Cut,\" has been available on Amazon Prime Video.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "James Hong (Dr. Van Fleet) was a founding member of East West Players, the Asian American theatre company formed in Los Angeles in 1965. It is still running today.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Shadowzone was shot partly at Bronson Caves in Griffith Park, Los Angeles. The same caves served as the Batcave in the 1960s Batman TV series.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film's tagline on TMDB: \"On the dark side of dreams, a new terror takes shape.\"",
+      "icon": "saucer",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    }
+  ]
+}
