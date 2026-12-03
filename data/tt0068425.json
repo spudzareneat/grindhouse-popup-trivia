@@ -1,0 +1,299 @@
+{
+  "schema": 1,
+  "imdbId": "tt0068425",
+  "title": "The Cremators",
+  "year": 1972,
+  "runtimeSec": 4500,
+  "generatedAt": "2026-12-03T06:04:19.827Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The Cremators is based on 'Dune Roller', a 1951 story in Astounding magazine by Julian May. May was credited on screen under her married name, Judy Dikty, misspelled 'Ditky'.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://sf-encyclopedia.com/entry/cremators_the"
+      }
+    },
+    {
+      "t": 135,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The University of Sydney's Theory & Practice blog panned the opening: a Native American character runs down a hill in what it called a five-minute loop. Its verdict: 'So bad that it's bad.'",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://theory-practice.sydney.edu.au/2018/11/the-cremators-1972/"
+      }
+    },
+    {
+      "t": 300,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Our hero is Dr. Iane Thorne. 'Ian Thorne' was one of the pen names of Julian May, the author of the story this movie is based on.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 450,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Author Julian May sold 'Dune Roller', the story behind this film, as her first pro fiction. In 1952 she became the first woman to chair a World Science Fiction Convention, in Chicago.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Julian_May"
+      }
+    },
+    {
+      "t": 600,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Maria De Aragon (Jeanne) went on to play Greedo, the green alien Han Solo shoots in the Mos Eisley cantina in Star Wars (1977). She was uncredited in that one.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2023/03/06/new-world-pictures-month-the-cremators-1972/"
+      },
+      "person": "nm0207117",
+      "image": "https://m.media-amazon.com/images/M/MV5BZDMxODAxNDAtMWYyYi00NWU0LWFkMzUtNTcxNzQ5YzRjZDE2XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 760,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Maria De Aragon (Jeanne) was born in Montreal. She got her first screen credit in the Italian film Come l'amore (1968) and made her last film, Street Wars, in 1991.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.legacy.com/news/maria-de-aragon-1942-2024-actress-who-played-greedo-in-star-wars"
+      }
+    },
+    {
+      "t": 900,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Harry Essex wrote Creature from the Black Lagoon (1954) and It Came from Outer Space (1953). The Cremators was his last film as a director.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2023/03/06/new-world-pictures-month-the-cremators-1972/"
+      },
+      "person": "nm0261400"
+    },
+    {
+      "t": 1050,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Harry Essex also directed I, the Jury (1953), the first Mike Hammer movie. It was shot in 3-D, grossed about $1.4 million, and was mostly panned.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/I,_the_Jury_(1953_film)"
+      }
+    },
+    {
+      "t": 1200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Budget: about $50,000. The film runs 75 minutes, and it was released by Roger Corman's New World Pictures.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://sf-encyclopedia.com/entry/cremators_the"
+      }
+    },
+    {
+      "t": 1350,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Essex's previous film, Octaman (1971), cost about $250,000, five times this one's $50,000. Its octopus suit was designed by Rick Baker with Doug Beswick, the effects artist who also worked here.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Octaman"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film also circulated under the title 'Dune Rollers', closer to its source story's name.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://sf-encyclopedia.com/entry/cremators_the"
+      }
+    },
+    {
+      "t": 1650,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The blog Every 70s Movie said this could have been made in 1952. It listed repetitive coming-at-you monster shots, constant background music and theremin solos among the clichés.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://every70smovie.blogspot.com/2014/07/the-cremators-1972.html"
+      }
+    },
+    {
+      "t": 1800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The story was dramatized before this film on the TV series Tales of Tomorrow, which ran 1951 to 1953.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://sf-encyclopedia.com/entry/cremators_the"
+      }
+    },
+    {
+      "t": 1950,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Eric Sinclair (Dr. Willy Seppel) was born William Allison Walker. He also appeared in War of the Satellites (1959) and Butch Cassidy and the Sundance Kid (1969).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0801612",
+      "image": "https://m.media-amazon.com/images/M/MV5BNGI1MmFkYjYtMDc4Yi00ZTk3LThhMTMtZWY4MDA1ZjVkOWI5XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The SF Encyclopedia calls the film a weak adaptation: it never explains why the alien is hostile. It rates it slightly better than director Harry Essex's previous film, Octaman (1971).",
+      "icon": "saucer",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://sf-encyclopedia.com/entry/cremators_the"
+      }
+    },
+    {
+      "t": 2400,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The 'Dune Roller' episode of Tales of Tomorrow aired live on January 4, 1952. The same live series had Lon Chaney Jr. as Frankenstein's monster and featured James Dean and Paul Newman.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Tales_of_Tomorrow"
+      }
+    },
+    {
+      "t": 2550,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Julian May's best-known work is the Saga of Pliocene Exile, starting with The Many-Colored Land (1981). As 'Ian Thorne' she wrote ten monster books for young readers at Crestwood.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2023/03/06/new-world-pictures-month-the-cremators-1972/"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Wikipedia says this was one of the first movies from special effects artist Doug Beswick, who later worked on bigger pictures.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3000,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Harry Essex co-wrote the 1951 film The Fat Man with Dashiell Hammett, author of The Maltese Falcon. He later wrote the John Wayne western The Sons of Katie Elder (1965).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Harry_Essex"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Filming locations included Agoura, Westlake Village, Palos Verdes and Griffith Park in Los Angeles. The 'lake country' is all Southern California.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3360,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The tagline promised 'Fire-People' from the sun, plus 'Great Balls of Fire'. The movie has only a rolling fireball effect and no fire people. The advertising oversold it.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 3600,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The review site B&S About Movies, covering New World Pictures month, compared this rolling, growing ball of doom to the video game Katamari Damacy.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2023/03/06/new-world-pictures-month-the-cremators-1972/"
+      }
+    },
+    {
+      "t": 4200,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Later movies referenced The Cremators: Bikini Drive-in (1995), The Thirsty Dead (2010) and the 2019 VHS-nostalgia film Our VHS Collection.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4350,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Maria De Aragon (Jeanne), best known as Greedo in Star Wars, died in April 2024 at age 81 in Canada.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.legacy.com/news/maria-de-aragon-1942-2024-actress-who-played-greedo-in-star-wars"
+      },
+      "person": "nm0207117",
+      "image": "https://m.media-amazon.com/images/M/MV5BZDMxODAxNDAtMWYyYi00NWU0LWFkMzUtNTcxNzQ5YzRjZDE2XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    }
+  ]
+}
