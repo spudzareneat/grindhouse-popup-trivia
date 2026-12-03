@@ -1,0 +1,654 @@
+{
+  "schema": 1,
+  "imdbId": "tt0099611",
+  "title": "Frankenhooker",
+  "year": 1990,
+  "runtimeSec": 5100,
+  "generatedAt": "2026-12-03T05:12:34.461Z",
+  "facts": [
+    {
+      "t": 70,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The brain on the table recreates the poster art of The Brain That Wouldn't Die (1962), though that image never appears in that film. Director Frank Henenlotter still owns the scalpel stabbed into it.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 150,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Patty Mullen wore body padding in this birthday scene so Elizabeth looks chubbier. It makes her slim, reassembled body later on a bigger contrast.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0612038",
+      "image": "https://m.media-amazon.com/images/M/MV5BMDYzNWRkYjQtYWUxNC00YTdhLWExNzgtOTMyYTQxZGE1NTYxXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 240,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "To avoid knee-jerk reactions while scouting props and locations, director Frank Henenlotter used the fake title Frankenstein '90 on scripts and official paperwork.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0376963",
+      "image": "https://m.media-amazon.com/images/M/MV5BOWVmZmM1ZjMtNTA4MC00MGY2LThiYTItYzYyODM1MzRhNTNiXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 330,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Frank Henenlotter improvised the film's basic story right at the pitch meeting. Only after getting the green light did he write the script.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0376963",
+      "image": "https://m.media-amazon.com/images/M/MV5BOWVmZmM1ZjMtNTA4MC00MGY2LThiYTItYzYyODM1MzRhNTNiXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 420,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Frankenhooker cost about $2.5 million but grossed only $205,068 at the box office. It found its audience later, on video.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikidata"
+      }
+    },
+    {
+      "t": 520,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The ratings board head told the production company, \"Congratulations, you're the first film rated S.\" S for sex? No, \"S for shit.\" The film ended up released unrated.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 620,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Elizabeth's surname, Shelley, is a nod to Mary Shelley, who wrote the original novel Frankenstein.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Bill Murray was quoted as saying \"If you see one movie this year, it should be Frankenhooker.\" He'd been editing Quick Change nearby and hung out with the crew.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 760,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Louise Lasser, who plays Jeffrey's mother, recovered from illness just before shooting. She used cue cards, and her gruff voice meant most of her lines were re-recorded later.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 850,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "After the director of photography dropped out, writer-director Frank Henenlotter reportedly shot the cinematography himself, according to JoBlo's retrospective.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/what-happened-to-frankenhooker/"
+      },
+      "person": "nm0376963",
+      "image": "https://m.media-amazon.com/images/M/MV5BOWVmZmM1ZjMtNTA4MC00MGY2LThiYTItYzYyODM1MzRhNTNiXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Frankenhooker co-writer Bob Martin was an editor at Fangoria magazine. He also wrote the novelization of director Frank Henenlotter's earlier film Brain Damage (1988).",
+      "icon": "camera",
+      "byline": "Bob Martin — Co-writer",
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/what-happened-to-frankenhooker/"
+      }
+    },
+    {
+      "t": 950,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Variety called it \"a grisly, grotesque horror comedy recommended only for the stout of heart and strong of stomach.\"",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1050,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Frankenhooker was shot at New York's Pier 40, back to back with Basket Case 2. Everyone said a noisy truck depot would ruin the sound, but the concrete walls kept it quiet.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1150,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Before landing the lead, star James Lorinz (Jeffrey Franken) was an usher at the Beekman theater in New York City.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0521033",
+      "image": "https://m.media-amazon.com/images/M/MV5BMGIzZjFkNDItMDdiOS00ZTMwLTljYWQtNzY3ZmE4NTQxNmFkXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1250,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Henenlotter co-wrote the script with Bob Martin. Henenlotter told Vice they hadn't settled on the ending, or how the killings would happen, until well into the script.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.vice.com/en/article/a-fist-in-the-face-of-god-meets-frank-henenlotter/"
+      },
+      "person": "nm0376963",
+      "image": "https://m.media-amazon.com/images/M/MV5BOWVmZmM1ZjMtNTA4MC00MGY2LThiYTItYzYyODM1MzRhNTNiXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1341,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The weatherman with forecasts for \"mad doctors\" is John Zacherle, a legendary TV horror host who hosted Shock Theater and Chiller.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1440,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Henenlotter told Vice he cast former Penthouse Pet Patty Mullen for a wholesome, girl-next-door look rather than a typical scream queen.",
+      "icon": "mic",
+      "byline": "Frank Henenlotter — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.vice.com/en/article/a-fist-in-the-face-of-god-meets-frank-henenlotter/"
+      },
+      "person": "nm0612038",
+      "image": "https://m.media-amazon.com/images/M/MV5BMDYzNWRkYjQtYWUxNC00YTdhLWExNzgtOTMyYTQxZGE1NTYxXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1490,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Frank Henenlotter wrote the scripts for Frankenhooker and its back-to-back sibling Basket Case 2 in the same three-month stretch.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/what-happened-to-frankenhooker/"
+      }
+    },
+    {
+      "t": 1543,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Jeffrey's cruise for women was shot from the open door of a moving van in what is now Tribeca. The women are real working prostitutes, who were later made SAG members.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1650,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "SAG sent actresses unwilling to do nudity, so director Frank Henenlotter hired strippers from Billy's Topless Bar. Each was cast for a specific degree of nudity, and SAG made them members.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0376963",
+      "image": "https://m.media-amazon.com/images/M/MV5BOWVmZmM1ZjMtNTA4MC00MGY2LThiYTItYzYyODM1MzRhNTNiXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1756,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The bar's name, Huevos Grandes, is Spanish for \"big eggs\", slang for \"big balls\".",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1885,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Joseph Gonzalez, who plays pimp Zorro, had only one prior acting credit: Henenlotter's Brain Damage (1988), per JoBlo.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/what-happened-to-frankenhooker/"
+      }
+    },
+    {
+      "t": 1945,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "This shouting talk show is a parody of The Morton Downey Jr. Show, the confrontational 1987 TV talk show.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1995,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Beverly Bonner plays activist Casey, a character who also appears in director Frank Henenlotter's Basket Case, Brain Damage and Basket Case 2.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2040,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Goof alert: around now, when Jeffrey seems to drill into his own head, the drill bit visibly retracts into the drill.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Henenlotter told Vice the \"super-crack\" idea came from the crack epidemic then ravaging New York City.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.vice.com/en/article/a-fist-in-the-face-of-god-meets-frank-henenlotter/"
+      },
+      "person": "nm0376963",
+      "image": "https://m.media-amazon.com/images/M/MV5BOWVmZmM1ZjMtNTA4MC00MGY2LThiYTItYzYyODM1MzRhNTNiXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2243,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Jeffrey calls the thigh a \"perfect 18 in diameter\", but he's measuring circumference, not diameter.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2330,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Frank Henenlotter says he never made \"horror films\", just exploitation films with an attitude: \"a little ruder, a little raunchier.\"",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0376963",
+      "image": "https://m.media-amazon.com/images/M/MV5BOWVmZmM1ZjMtNTA4MC00MGY2LThiYTItYzYyODM1MzRhNTNiXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2440,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Someone stole the flexible prop body parts from the set, so the lab scenes had to use stiff, mannequin-like limbs.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2530,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Italian horror master Dario Argento reportedly called Frankenhooker one of the best films of 1990.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2578,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Makeup effects artist Gabe Bartalos landed his start with director Frank Henenlotter after a note asking him to call back. He has worked on nearly every Henenlotter film since, Frankenhooker included.",
+      "icon": "camera",
+      "byline": "Gabe Bartalos — Effects artist",
+      "source": {
+        "type": "web",
+        "url": "https://www.vice.com/en/article/off-hollywood-gabe-bartalos"
+      }
+    },
+    {
+      "t": 2626,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Producers said the pyrotechnics budget was spent on these exploding hookers. Henenlotter asked how he'd film the lab scene, then called in a favor for \"unlicensed pyrotechnics\".",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0376963",
+      "image": "https://m.media-amazon.com/images/M/MV5BOWVmZmM1ZjMtNTA4MC00MGY2LThiYTItYzYyODM1MzRhNTNiXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2710,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "For the exploding hookers, effects artist Gabe Bartalos made full-body molds of the actresses and swapped them in right before the blasts, per JoBlo.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/what-happened-to-frankenhooker/"
+      }
+    },
+    {
+      "t": 2800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The R-rated cut trimmed the exploding prostitutes from seven to six, to appease the ratings board.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jennifer Delora was first hired to play Elizabeth, but Penthouse Pet Patty Mullen got the lead as a bigger name. Delora got the role of the prostitute Angel as consolation.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3000,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The 1990 VHS came in a talking box. Press the subway-sign button and it squawked \"Wanna date?\". Some store owners and customers were not amused.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3150,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "David Lipman, who plays Patty Mullen's first john, is also the Miracle Whip pitchman from a string of commercials.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3250,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "E! Entertainment Television's Attack of the Killer B's segment named Frankenhooker its \"Killer B Film of the Year for 1990\".",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3310,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Asked about a Frankenhooker remake, director Frank Henenlotter said he isn't thrilled but would likely take the money: 'Well, who cares? My version still exists.'",
+      "icon": "mic",
+      "byline": "Frank Henenlotter — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/?p=368842"
+      }
+    },
+    {
+      "t": 3365,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Elizabeth doesn't come back as Frankenhooker until about 56 minutes into the film.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3450,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Once Frankenhooker is walking and talking, every line she speaks was previously said by one of the prostitutes whose parts she's made from.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3550,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Henenlotter told Vice his debut Basket Case (1981) cost about $35,000, a far cry from Frankenhooker's budget.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.vice.com/en/article/a-fist-in-the-face-of-god-meets-frank-henenlotter/"
+      },
+      "person": "nm0376963",
+      "image": "https://m.media-amazon.com/images/M/MV5BOWVmZmM1ZjMtNTA4MC00MGY2LThiYTItYzYyODM1MzRhNTNiXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3650,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Kevin Thomas of the Los Angeles Times called it \"hilarious, totally outrageous grin-and-gore comedy.\" The New York Times' Vincent Canby saw a \"legitimate sense of the absurd\" buried in it.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3745,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Frank Henenlotter once mused about a stage version of Frankenhooker: 'You've got a built-in chorus line of hookers.'",
+      "icon": "mic",
+      "byline": "Frank Henenlotter — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.moviemaker.com/frank-henenlotter-bad-biology-frankenhooker-20090724"
+      }
+    },
+    {
+      "t": 3837,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The Swedish Batman-shirt passerby is Norwegian actor Arvind Harum, who worked with Henenlotter before. His lines were unscripted, written minutes before shooting by Henenlotter and James Lorinz.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Frank Henenlotter's conservative parents insisted on attending the New York premiere. He was surprised they weren't offended.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0376963",
+      "image": "https://m.media-amazon.com/images/M/MV5BOWVmZmM1ZjMtNTA4MC00MGY2LThiYTItYzYyODM1MzRhNTNiXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4050,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film's distributor Shapiro-Glickenhaus Entertainment had its catalog bought by Troma Entertainment in 2021, per JoBlo.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/what-happened-to-frankenhooker/"
+      }
+    },
+    {
+      "t": 4155,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Frank Henenlotter told MovieMaker that Frankenhooker and his later Bad Biology have 'obvious, gratuitous sex and violence, which is half the fun of it.'",
+      "icon": "mic",
+      "byline": "Frank Henenlotter — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.moviemaker.com/frank-henenlotter-bad-biology-frankenhooker-20090724"
+      }
+    },
+    {
+      "t": 4260,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Henenlotter never meant this to be a horror film. He dismisses complaints that it's too bloodless, since he set out to make a comedy.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0376963",
+      "image": "https://m.media-amazon.com/images/M/MV5BOWVmZmM1ZjMtNTA4MC00MGY2LThiYTItYzYyODM1MzRhNTNiXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4380,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The unrated version runs about 1 minute 45 seconds longer than the R cut. It has more nudity and more violence, especially in the exploding-prostitute scenes.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Henenlotter used full-frontal nudity in an early hooker party scene, then trimmed it because the graphic nature \"stepped all over the humor\".",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0376963",
+      "image": "https://m.media-amazon.com/images/M/MV5BOWVmZmM1ZjMtNTA4MC00MGY2LThiYTItYzYyODM1MzRhNTNiXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4650,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "James Lorinz also appeared in cult favorite Street Trash (1987) and in Abel Ferrara's King of New York (1990).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0521033",
+      "image": "https://m.media-amazon.com/images/M/MV5BMGIzZjFkNDItMDdiOS00ZTMwLTljYWQtNzY3ZmE4NTQxNmFkXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4784,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "For this final shot, James Lorinz spent five hours strapped into the table and prosthetic body. He recalls having to pee into coffee cups.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0521033",
+      "image": "https://m.media-amazon.com/images/M/MV5BMGIzZjFkNDItMDdiOS00ZTMwLTljYWQtNzY3ZmE4NTQxNmFkXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4950,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Henenlotter gave out the film's fake breasts as parting gifts when production wrapped.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0376963",
+      "image": "https://m.media-amazon.com/images/M/MV5BOWVmZmM1ZjMtNTA4MC00MGY2LThiYTItYzYyODM1MzRhNTNiXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    }
+  ]
+}
