@@ -1,0 +1,568 @@
+{
+  "schema": 1,
+  "imdbId": "tt0092933",
+  "title": "Dudes",
+  "year": 1987,
+  "runtimeSec": 5400,
+  "generatedAt": "2026-12-03T05:03:02.660Z",
+  "facts": [
+    {
+      "t": 70,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The punk-show opening with The Vandals playing \"Urban Struggle\" was the first scene shot, when filming began August 14, 1986.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 120,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Daniel Roebuck (Biscuit) said the real-punk extras nearly killed him and Jon Cryer in the mosh pit. Stuntmen were swapped in, and the extras never noticed they were punching doubles.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://willharris.substack.com/p/dudes-an-oral-history-of-a-punk-rock-74f"
+      },
+      "person": "nm0736263",
+      "image": "https://m.media-amazon.com/images/M/MV5BOWFlYzA2Y2QtZmUxOC00ZjA4LWJkYzUtNzAzMDVmNDQyOWU4XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 165,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Producer Herb Jaffe reportedly wanted Keanu Reeves as Grant, but director Penelope Spheeris favored Jon Cryer, and Jaffe came around. Cryer says Spheeris \"won\" that argument.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://willharris.substack.com/p/dudes-an-oral-history-of-a-punk-rock"
+      },
+      "person": "nm0001083",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjE3NTkzNDY1OF5BMl5BanBnXkFtZTYwMTQ3ODU0._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 210,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The Vandals' \"Urban Struggle\" name-checks Zubie's, a real Costa Mesa cowboy bar next door to the punk club Cuckoo's Nest, where punks and cowboys famously clashed.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 270,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The brawl over a girl played by Pamela Gidley was shot at the Atomic Cafe, a popular LA punk hangout. The Queens scenes were actually filmed in Hollywood.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 330,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Cinematographer Robert Richardson was thrown into the mosh pit with his focus puller. Jon Cryer says he told him, \"This is worse, man. This is way worse!\"",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://willharris.substack.com/p/dudes-an-oral-history-of-a-punk-rock-74f"
+      }
+    },
+    {
+      "t": 400,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The fire-escape scene was shot in downtown LA with the actors safely at ground level. Shots of stuntmen dangling from a higher level were then cut in.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 480,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Writer Randall Jahnson titled it Dudes after the Old West word for a city-slicker tenderfoot: eastern punks as fish out of water on the frontier.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 670,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The New York Times' Janet Maslin said Daredelvis, played by Pete Willcox, \"somehow worked a lot of Presley mannerisms into his act as a rodeo clown.\" She also praised the villain Lee Ving.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 780,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Penelope Spheeris had Jon Cryer, Daniel Roebuck and Flea sing \"Hava Nagila\" while headbanging in the car. She says it inspired the \"Bohemian Rhapsody\" scene in Wayne's World (1992).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0790715",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjA4NTc0MzMwN15BMl5BanBnXkFtZTYwNjcyMjY2._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 840,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Daniel Roebuck (Biscuit) was a self-described \"square\" and so embarrassed by the mohawk that he talked the crew into getting him a wig for days off.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0736263",
+      "image": "https://m.media-amazon.com/images/M/MV5BOWFlYzA2Y2QtZmUxOC00ZjA4LWJkYzUtNzAzMDVmNDQyOWU4XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 930,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Flea played bass in Lee Ving's punk band Fear from 1982. Director Penelope Spheeris met Flea through Ving, then cast him in Suburbia and Dudes.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0281359",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjEzMDU5NjAzM15BMl5BanBnXkFtZTcwOTk2ODMwMg@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1020,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The redneck attack and Milo's murder, set in Arizona, were actually filmed at Vasquez Rocks in Agua Dulce, California.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1085,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Lee Ving, frontman of LA punk band Fear, grew the scruffy beard for Missoula against usual Hollywood expectations. Director Penelope Spheeris let him keep it.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://willharris.substack.com/p/dudes-an-oral-history-of-a-punk-rock"
+      },
+      "person": "nm0898962",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjM0NTMwODExNl5BMl5BanBnXkFtZTcwOTYyOTQwOQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1170,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Dudes was the first produced script by writer Randall Jahnson, who is credited here as \"J. Randal Johnson.\" He later co-wrote Oliver Stone's The Doors (1991).",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.tcm.com/articles/1371166/dudes"
+      }
+    },
+    {
+      "t": 1260,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Director Penelope Spheeris said Flea brought a sweetness not in the script to Milo. That made his death hit harder because audiences weren't expecting it.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0281359",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjEzMDU5NjAzM15BMl5BanBnXkFtZTcwOTk2ODMwMg@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1340,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The Arizona sheriff wears Chicago Fire Department dress-uniform patches, a goof fans have noticed. Arizona cops wouldn't wear them.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Penelope Spheeris joked she jinxed the Arizona shoot by boasting she'd beaten the weather. Windstorms, sandstorms, rain and snow followed.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://willharris.substack.com/p/dudes-an-oral-history-of-a-punk-rock-74f"
+      },
+      "person": "nm0790715",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjA4NTc0MzMwN15BMl5BanBnXkFtZTYwNjcyMjY2._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1650,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Cinematographer Robert Richardson, fresh from Platoon, turned up unannounced at director Penelope Spheeris' Laurel Canyon door and said, \"I hear you're doing this movie, and I'd like to shoot it.\"",
+      "icon": "mic",
+      "byline": "Penelope Spheeris — Director",
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0790715",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjA4NTc0MzMwN15BMl5BanBnXkFtZTYwNjcyMjY2._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Producer Miguel Tejada-Flores said distributors couldn't tell how to sell a punk-rock Western with supernatural touches, comedy and romance. It got only a handful of theaters.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1980,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jon Cryer says his character Grant was originally written as a brooding type. The film's tone shifted once Penelope Spheeris cast him.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://willharris.substack.com/p/dudes-an-oral-history-of-a-punk-rock-74f"
+      },
+      "person": "nm0001083",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjE3NTkzNDY1OF5BMl5BanBnXkFtZTYwMTQ3ODU0._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2160,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Jon Cryer rarely drove in New York and struggled with the driving scenes. He also got his ear pierced for Grant's earring, and it became infected.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0001083",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjE3NTkzNDY1OF5BMl5BanBnXkFtZTYwMTQ3ODU0._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2220,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Producers Herb Jaffe and Miguel Tejada-Flores first sought Ridley Scott to direct Dudes but couldn't agree with him on the film's \"vision.\" Penelope Spheeris first read the script in March 1986.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2370,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Catherine Mary Stewart (Jessie) broke her ulna when her horse stopped short and threw her into a parked Jeep. She finished the shoot in a removable cast.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://willharris.substack.com/p/dudes-an-oral-history-of-a-punk-rock-74f"
+      }
+    },
+    {
+      "t": 2425,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Writer Randall Jahnson says Biscuit was partly inspired by Randy \"Biscuit\" Turner, singer of the Texas punk band the Big Boys.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://willharris.substack.com/p/dudes-an-oral-history-of-a-punk-rock"
+      }
+    },
+    {
+      "t": 2480,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Catherine Mary Stewart trained with a gun-play stunt specialist for Jessie. She practiced twirling the revolver into its holster constantly because she wanted it to be great.",
+      "icon": "crosshair",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2585,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Jon Cryer learned he was severely allergic to horses while filming. It led to a lung infection that he treated with plenty of Sudafed.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://willharris.substack.com/p/dudes-an-oral-history-of-a-punk-rock"
+      },
+      "person": "nm0001083",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjE3NTkzNDY1OF5BMl5BanBnXkFtZTYwMTQ3ODU0._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The soundtrack album had an early Jane's Addiction \"Mountain Song,\" a new Megadeth recording of \"These Boots Are Made for Walkin',\" and Steve Vai's \"Amazing Grace.\"",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2800,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Writer Randall Jahnson says the Native American actors in Biscuit's dream sequence included a rodeo clown, and one later showed him sacred places on reservation land.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://willharris.substack.com/p/dudes-an-oral-history-of-a-punk-rock-74f"
+      }
+    },
+    {
+      "t": 2900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Dudes was shot in Cottonwood, Arizona, about three miles from Clarkdale, where Robert De Niro and Charles Grodin stole a Blazer in Midnight Run (1988).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3040,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Director Penelope Spheeris wanted a '63 Buick for the bull-horned car because she totaled her dad's identical one as a teen. The crew found one and added the horns.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://willharris.substack.com/p/dudes-an-oral-history-of-a-punk-rock-74f"
+      },
+      "person": "nm0790715",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjA4NTc0MzMwN15BMl5BanBnXkFtZTYwNjcyMjY2._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3140,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Little Kings, heard on the soundtrack with \"Dirty Pool\" and \"Dead Dog Man,\" included a young Gore Verbinski, later director of Pirates of the Caribbean.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Gore_Verbinski"
+      }
+    },
+    {
+      "t": 3240,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Biscuit's story about scientists in a dead town looking for a meteor nods to Night of the Comet (1984), which also starred Catherine Mary Stewart.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3340,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The Peckerville rodeo was shot in Agua Dulce, California, not Wyoming. That's the same area as the Arizona-set redneck attack.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3600,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The Los Angeles Times' Michael Wilmington called it \"an entertaining movie from a bad script.\" He said director Penelope Spheeris kept it overripe, like a good Abbott and Costello movie.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Cinematographer Robert Richardson later shot Oliver Stone's The Doors, Quentin Tarantino's Kill Bill films and Martin Scorsese's The Aviator, according to writer Randall Jahnson.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://randalljahnson.com/?p=118"
+      }
+    },
+    {
+      "t": 3900,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Daniel Roebuck said the old-style smoke effects in the dream sequences made him seriously ill.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://willharris.substack.com/p/dudes-an-oral-history-of-a-punk-rock-74f"
+      },
+      "person": "nm0736263",
+      "image": "https://m.media-amazon.com/images/M/MV5BOWFlYzA2Y2QtZmUxOC00ZjA4LWJkYzUtNzAzMDVmNDQyOWU4XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4150,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "In October 1987 Heron Communications sued the film's producer, the Vista Organization, over home-video rights. The VHS release didn't come until 1991, through Avid Home Entertainment.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4290,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "1987 was busy for star Jon Cryer: besides Dudes, he led Morgan Stewart's Coming Home and Hiding Out, and played Lenny Luthor in Superman IV: The Quest for Peace.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0001083",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjE3NTkzNDY1OF5BMl5BanBnXkFtZTYwMTQ3ODU0._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4430,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The theater scene was shot in Cottonwood, Arizona's Old Town Theater, then the longest-running single-screen theater in the US (opened 1923). A 1998 fire closed it.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4480,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The movie playing in the Montana theater is Jesse James (1939), which Dudes uses as a backdrop for its gunfight.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://thereelbits.com/2012/03/30/80s-bits-dudes/"
+      }
+    },
+    {
+      "t": 4560,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The Montana sheriff is played by John Densmore, drummer of The Doors. He asked writer Randall Jahnson, then working on the Doors biopic, to find him a part.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4625,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The drunk in the Wyoming jail sings Wall of Voodoo's \"Mexican Radio\". He also asks if the Dead Kennedys are dead.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5000,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Lee Ving refused to re-enter a building during the final showdown after hearing it had asbestos. He said, \"I'm a singer. I depend on my lungs!\" The sequence was rewritten.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://willharris.substack.com/p/dudes-an-oral-history-of-a-punk-rock-74f"
+      },
+      "person": "nm0898962",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjM0NTMwODExNl5BMl5BanBnXkFtZTcwOTYyOTQwOQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Penelope Spheeris liked Flea's work so much that he was called back to film a closing appearance that wasn't in the original script.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0281359",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjEzMDU5NjAzM15BMl5BanBnXkFtZTcwOTk2ODMwMg@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5250,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Writer Randall Jahnson heard from a former video store clerk that Quentin Tarantino and Roger Avary kept renting Dudes there.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://willharris.substack.com/p/dudes-an-oral-history-of-a-punk-rock-74f"
+      }
+    }
+  ]
+}
