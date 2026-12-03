@@ -1,0 +1,467 @@
+{
+  "schema": 1,
+  "imdbId": "tt0085542",
+  "title": "Fire and Ice",
+  "year": 1983,
+  "runtimeSec": 4860,
+  "generatedAt": "2026-12-03T05:33:33.559Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Fire and Ice cost about $1.2 million. Director Ralph Bakshi raised it from some of the same investors behind his earlier film American Pop.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 150,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Painter Frank Frazetta co-produced the film and helped direct its live-action reference footage. Bakshi said his animators were so intimidated by Frazetta that some reportedly fainted when he visited.",
+      "icon": "camera",
+      "byline": "Ralph Bakshi — Director",
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 215,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Rotoscoping: the cast was filmed live action first, then animators traced every frame onto cels. That's why the fighting looks so much more fluid than standard cartoons.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 280,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The backgrounds were painted by two young artists: James Gurney, later creator of Dinotopia, and Thomas Kinkade, later the 'Painter of Light' who sold glowing cottages.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Screenwriters Roy Thomas and Gerry Conway were both Marvel Comics veterans. Thomas succeeded Stan Lee as Marvel's editor-in-chief in 1972, and both had written Conan stories.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 520,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Over a thousand background paintings were made for the film, at a pace of eight to ten a day, all in the style of Frank Frazetta.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 640,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Frank Frazetta told Heroic Fantasy in 1985 that no one could draw the film's wolves or giant lizard, so he sketched every frame of those creatures himself.",
+      "icon": "mic",
+      "byline": "Frank Frazetta — Producer",
+      "source": {
+        "type": "web",
+        "url": "https://cartoonresearch.com/index.php/animation-anecdotes-348/"
+      }
+    },
+    {
+      "t": 780,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Teegra's panther is named Shaitan, the Arabic name for Satan.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 840,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Cynthia Leake modeled Teegra on set, but Maggie Roswell voiced her. Bakshi felt Leake's southern accent didn't suit a princess. Roswell later voiced Maude Flanders on The Simpsons.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/fire-and-ice-revisited-ralph-bakshi-animated-epic/"
+      },
+      "person": "nm0495021"
+    },
+    {
+      "t": 1000,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Finding a Teegra was hard. About 50 women in bikinis stood in front of Frank Frazetta's six-foot drawings, and nobody fit. Cynthia Leake was cast anyway, then enlarged by the animators.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "JoBlo says Teegra was inspired by Frank Frazetta's 1969 painting of an Egyptian queen, while Darkwolf came from his Death Dealer. The film borrows Frazetta's own icons.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/fire-and-ice-revisited-ralph-bakshi-animated-epic/"
+      }
+    },
+    {
+      "t": 1200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Teegra's full bikini bottoms were redrawn as a thong in the animation, because actress Cynthia Leake refused to wear one for the live-action shoot.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0495021"
+    },
+    {
+      "t": 1350,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Frazetta found that a performer with an extraordinary physique looked 'less than ordinary' once traced, so he added artistic embellishment to the animation. He had never worked in animation before.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/fire-and-ice-revisited-ralph-bakshi-animated-epic/"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Frazetta told Heroic Fantasy he pushed for a classical-style score and a simple story. He also wanted the romance wholesome and the violence restrained.",
+      "icon": "mic",
+      "byline": "Frank Frazetta — Producer",
+      "source": {
+        "type": "web",
+        "url": "https://cartoonresearch.com/index.php/animation-anecdotes-348/"
+      }
+    },
+    {
+      "t": 1560,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The score is by William Kraft, who spent 26 years with the Los Angeles Philharmonic, mostly as principal timpanist, and was its composer-in-residence from 1981 to 1985.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/William_Kraft"
+      }
+    },
+    {
+      "t": 1650,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Ralph Bakshi's musical American Pop barely recouped its $5 million budget. His Lord of the Rings earned over $30 million on $4 million, which pulled him back to fantasy.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/fire-and-ice-revisited-ralph-bakshi-animated-epic/"
+      }
+    },
+    {
+      "t": 1750,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Larn, the hero, speaks no dialogue until about 29 minutes in. He and Teegra don't meet face to face until about 31 minutes.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Larn's body was actor Randy Norton, but William Ostrander voiced him. Ostrander also voiced Prince Taro and later played Buddy in Christine.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/fire-and-ice-revisited-ralph-bakshi-animated-epic/"
+      },
+      "person": "nm0636278"
+    },
+    {
+      "t": 2050,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Den of Geek's writer Jim Knipfel blames part of the film's failure on timing: the similar adult fantasy Heavy Metal beat Fire and Ice to theaters by two years.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.denofgeek.com/?p=120837"
+      }
+    },
+    {
+      "t": 2200,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Darkwolf's silhouette on horseback echoes Frazetta's famous painting Death Dealer. Darkwolf is based on Frazetta's Jaguar God, and nobody ever calls him 'Darkwolf' in the film.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0762080",
+      "image": "https://m.media-amazon.com/images/M/MV5BNTQ0MDMyODAxMF5BMl5BanBnXkFtZTgwODc5MTM0MjE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2270,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Steve Sandor (Darkwolf) was the one lead who both performed and voiced his character. He first appeared on TV as Lars in the Star Trek episode 'The Gamesters of Triskelion'.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/fire-and-ice-revisited-ralph-bakshi-animated-epic/"
+      },
+      "person": "nm0762080",
+      "image": "https://m.media-amazon.com/images/M/MV5BNTQ0MDMyODAxMF5BMl5BanBnXkFtZTgwODc5MTM0MjE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2315,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "An early script reportedly made Darkwolf and the sorceress Juliana former lovers, and Nekron their son. That motive was cut from the finished film, a change Bakshi says he didn't know about.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0762080",
+      "image": "https://m.media-amazon.com/images/M/MV5BNTQ0MDMyODAxMF5BMl5BanBnXkFtZTgwODc5MTM0MjE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2400,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Behind-the-scenes footage shows the live-action cast fighting construction equipment standing in for the film's giant lizard, which animators then traced and replaced.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/fire-and-ice-revisited-ralph-bakshi-animated-epic/"
+      }
+    },
+    {
+      "t": 2550,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "He-Man and the Masters of the Universe hit TV only months after this film. JoBlo notes its similar names, like Teela and Fire and Ice's Teegra.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/fire-and-ice-revisited-ralph-bakshi-animated-epic/"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Animator Peter Chung worked on the dragon hawks while also working for Disney. He later created the animated series Aeon Flux.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2800,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Susan Tyrrell voiced the witch Roleil's sinister cousin in power, Queen Juliana, while Eileen O'Neill performed her on camera. Voices were often cast separately from the live-action models.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/fire-and-ice-revisited-ralph-bakshi-animated-epic/"
+      }
+    },
+    {
+      "t": 3000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Frazetta gave the stuntmen playing the subhumans such specific instructions on how to move that they found it frustrating.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3250,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Fox distributed the film because of the long-running success of Bakshi's earlier Wizards. Fire and Ice was the last Bakshi film to carry a PG rating.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3380,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Sean Hannon, the live-action body of villain Nekron, kept a production diary. One entry: 'Ah, swordfights! It would seem I am destined throughout my career to ever keep the handle of my sword warm...'",
+      "icon": "mic",
+      "byline": "Sean Hannon",
+      "source": {
+        "type": "web",
+        "url": "https://www.avclub.com/fire-and-ice-1798201002"
+      }
+    },
+    {
+      "t": 3500,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The film grossed only about $760,883 in US theaters against a roughly $1.2 million budget. It has since become a cult favorite.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Janet Maslin of the New York Times wrote that it may suit comic-book lovers who can't bear turning pages, and that it helps to be a sex-obsessed 12-year-old boy.",
+      "icon": "mic",
+      "byline": "Janet Maslin — The New York Times",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3850,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Gene Siskel gave it two stars out of four, calling it like reading a comic book with pages made of lead.",
+      "icon": "mic",
+      "byline": "Gene Siskel — Chicago Tribune",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3990,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Blizzard writer Chris Metzen is a self-described Fire and Ice fan. Critics link the film to World of Warcraft's dragonhawk mounts and to Rexxar's resemblance to Darkwolf.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://reactormag.com/fire-and-ice-swords-sorcery-and-very-little-clothing/"
+      }
+    },
+    {
+      "t": 4200,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Bakshi reportedly realized his rotoscoping couldn't capture Frazetta's richly detailed paintings on the budget and schedule, so he built what Den of Geek calls an animated comic book instead.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.denofgeek.com/?p=120837"
+      }
+    },
+    {
+      "t": 4300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Tasha Robinson of The A.V. Club reviewed the film as 'a comfortable mediocrity.'",
+      "icon": "mic",
+      "byline": "Tasha Robinson — The A.V. Club",
+      "source": {
+        "type": "web",
+        "url": "https://www.avclub.com/fire-and-ice-1798201002"
+      }
+    },
+    {
+      "t": 4400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film was shot partly in Colorado, including Great Sand Dunes National Park and Aspen, for live-action reference footage.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4560,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "In 2003 the Online Film Critics Society ranked Fire and Ice the 99th greatest animated film of all time.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4650,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria gave it three stars, calling the story by-the-numbers but lifted by Bakshi's gutsy action. He notes it flopped even harder than Bakshi's Lord of the Rings.",
+      "icon": "star",
+      "byline": "Richard Scheib — Moria",
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/fantasy/fire-and-ice-1983.htm"
+      }
+    },
+    {
+      "t": 4780,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Robert Rodriguez saw Fire and Ice at a San Antonio test screening and later collected its artwork. That fandom led to his planned live-action remake.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/fireice"
+      }
+    }
+  ]
+}
