@@ -1,0 +1,432 @@
+{
+  "schema": 1,
+  "imdbId": "tt0100247",
+  "title": "Night Angel",
+  "year": 1990,
+  "runtimeSec": 5280,
+  "generatedAt": "2026-12-03T05:58:39.803Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The opening birth scene wasn't in the script. It was added later, and Reel Reviews' Loron Hays calls the opening bedroom killing the film's best sequence.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.reelreviews.com/home-video/badsass-sinema-unearthed/night-angel-blu-ray-review"
+      }
+    },
+    {
+      "t": 170,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Lilith comes from Judaic lore, where she was Adam's wife before Eve. Moria's Richard Scheib notes the film even credits an adviser on the subject, though he finds it used for routine horror.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/horror/nightangel-deliverusfromevil.htm"
+      }
+    },
+    {
+      "t": 240,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Night Angel was shot in 1988 but didn't reach theaters until 1990. It was nearly retitled \"Deliver Us From Evil\" during the long wait.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 400,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Its production company, Paragon Arts International, nearly went broke making it. Distributor Fries Entertainment then went broke too, before it could properly release the film.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 480,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "A 1989 Slaughterhouse Magazine piece by John Esposito asked what Night Angel and the following October's Halloween 5 had in common. Answer: director Dominique Othenin-Girard.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 560,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Screamin' Jay Hawkins was first lined up to sing his own \"I Put a Spell on You\" on the soundtrack. Instead he got a new original song, \"Sirens Burnin'.\"",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 640,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Philadelphia Daily News' Gary Thompson called it a cheapie and wrote that the only scary part is imagining similar behavior in your own office.",
+      "icon": "mic",
+      "byline": "Gary Thompson",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 720,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Lilith star Isa Jank went to the audition not knowing what the story was about. She then had to get past her fear of snakes to play the demon.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 880,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Isa Jank is billed as Isa Andersen. Back home in Germany she's famous as Clarissa von Anstetten on the soap Verbotene Liebe, the German answer to Dynasty's Alexis Carrington.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 960,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Writer-producer Joe Augustyn calls the shoot stressful in a 13-minute interview on the 2017 Blu-ray, and points out where the finished film departs from his original script, says DVD Talk.",
+      "icon": "camera",
+      "byline": "Joe Augustyn — Writer",
+      "source": {
+        "type": "web",
+        "url": "https://www.dvdtalk.com/reviews/72550/night-angel-aka-deliver-us-from-evil/"
+      }
+    },
+    {
+      "t": 1040,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The whole movie was shot in just 24 days.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The MPAA threatened an X rating, so some of the more explicit gore was toned down. A German VHS was cut further to earn a \"Not under 18\" rating.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1280,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Its tagline promised: 'An ancient evil has awakened and lust is her lifeforce...'",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 1360,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Effects wizard Steve Johnson built the film's chest appliance and veiny prosthetic arm, then left to work on James Cameron's The Abyss. KNB EFX did the rest.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1520,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The effects crew that finished the film included Robert Kurtzman, Greg Nicotero and Howard Berger of KNB EFX, who later worked on Evil Dead II-era cult hits and The Walking Dead.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Brian Orndorf's review says the film 'couldn't be more late-1980s if it tried,' mixing yuppie culture and a demon rising in the modeling business with Skinemax-style erotica.",
+      "icon": "mic",
+      "byline": "Brian Orndorf",
+      "source": {
+        "type": "web",
+        "url": "https://brianorndorf.com/2018/03/20/blu-ray-review-night-angel"
+      }
+    },
+    {
+      "t": 1680,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "In an earlier draft of the script, the hero was an oil engineer instead of the magazine-world characters we got.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1840,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Dominique Othenin-Girard came to Los Angeles after marrying an American woman. This was his US feature debut, before Halloween 5 in 1989 and Omen IV.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dvdtalk.com/reviews/72550/night-angel-aka-deliver-us-from-evil/"
+      }
+    },
+    {
+      "t": 2000,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Writer Joe Augustyn also wrote Night of the Demons and its sequel. DVD Talk's Ian Jane says Night Angel shares similarities with the first one.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dvdtalk.com/reviews/72550/night-angel-aka-deliver-us-from-evil/"
+      }
+    },
+    {
+      "t": 2160,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Several of the film's investors appear as extras in the party sequence.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2240,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Steve Johnson's company XFX Inc. handled the main makeup effects, and Ron Trost did mechanical effects. Howard Berger, Bob Kurtzman and Greg Nicotero added extra work.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/horror/nightangel-deliverusfromevil.htm"
+      }
+    },
+    {
+      "t": 2320,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Isa Jank used a body double for the nude scenes.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2480,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Doug Jones plays Ken here, years before he became Guillermo del Toro's go-to creature performer. DVD Talk's Ian Jane notes it's an early, prominent role.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dvdtalk.com/reviews/72550/night-angel-aka-deliver-us-from-evil/"
+      }
+    },
+    {
+      "t": 2640,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Karen Black (Rita) was Oscar-nominated for Five Easy Pieces and starred in Nashville and Trilogy of Terror. She was a figure of 70s New Hollywood.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Linden Ashby (Craig) later played Johnny Cage in 1995's Mortal Kombat and Sheriff Stilinski in MTV's Teen Wolf.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2960,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Debra Feuer (Kirstie) met her first husband Mickey Rourke on the set of Hardcase. She filed for divorce in 1989, the year before this film opened.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3040,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Debra Feuer (Kirstie) also played Sonny Crockett's love interest in the first two episodes of Miami Vice's fifth season.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0275391",
+      "image": "https://m.media-amazon.com/images/M/MV5BODIxMzM5ODA4M15BMl5BanBnXkFtZTcwOTU2NTg2OA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3120,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Helen Martin (Sadie) was a founder of the American Negro Theater. TV viewers know her as Pearl on the sitcom 227 and Wanda on Good Times.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3280,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Michael J. Weldon wrote in The Psychotronic Video Guide that much of the film is \"painfully dumb,\" yet it's \"one of the best recent erotic horror movies.\"",
+      "icon": "mic",
+      "byline": "Michael J. Weldon",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3440,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Moria's Richard Scheib gave the film 1.5 stars, praising its striking images but saying director Dominique Othenin-Girard overplays his effects.",
+      "icon": "mic",
+      "byline": "Richard Scheib",
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/horror/nightangel-deliverusfromevil.htm"
+      }
+    },
+    {
+      "t": 3520,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Reel Reviews lists the theatrical release as October 19, 1990, through Fries Distribution Company, the distributor that went broke before it could properly release the film.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.reelreviews.com/home-video/badsass-sinema-unearthed/night-angel-blu-ray-review"
+      }
+    },
+    {
+      "t": 3600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "In the UK the film was released under the title \"Hellborn.\" It was also known as \"Deliver Us From Evil.\"",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3760,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The 2017 Kino Lorber Blu-ray reportedly gave the film's tests a 37-minute reel of effects footage. DVD Talk's Ian Jane called the film \"a bit of a disaster\" yet \"fairly fascinating.\"",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dvdtalk.com/reviews/72550/night-angel-aka-deliver-us-from-evil/"
+      }
+    },
+    {
+      "t": 3920,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Reel Reviews says the film's poor box office hurt Isa Jank's career. Her only North American starring role was this one, per DVD Talk.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.reelreviews.com/home-video/badsass-sinema-unearthed/night-angel-blu-ray-review"
+      }
+    },
+    {
+      "t": 4080,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film has been referenced in the documentary The Omen Legacy (2001) and the 2019 VHS-nostalgia film Our VHS Collection.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4240,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Teen-idol singer Leif Garrett contributed 'Torn and Tattered' to the soundtrack. 'Girl from Outer Space' is by Barrence Whitfield and The Savages.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4560,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Dominique Othenin-Girard says on the Blu-ray commentary that he got into directing this film after moving to Los Angeles to marry an American woman, per DVD Talk.",
+      "icon": "camera",
+      "byline": "Dominique Othenin-Girard — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.dvdtalk.com/reviews/72550/night-angel-aka-deliver-us-from-evil/"
+      }
+    }
+  ]
+}
