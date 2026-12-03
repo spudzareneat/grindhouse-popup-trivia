@@ -1,0 +1,392 @@
+{
+  "schema": 1,
+  "imdbId": "tt0097931",
+  "title": "Murder by Moonlight",
+  "year": 1989,
+  "runtimeSec": 6000,
+  "generatedAt": "2026-12-03T06:22:57.261Z",
+  "facts": [
+    {
+      "t": 120,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Michael Lindsay-Hogg made music films for The Beatles and The Rolling Stones, including The Beatles' Let It Be and the Stones' Rock and Roll Circus, before heading to the Moon.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2023/07/22/cbs-late-movie-month-muder-on-the-moon-1989/"
+      },
+      "person": "nm0512327",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzVlMjA0MjktMTJiOS00NGIwLTk0ODktMmE0NTJhYTk4OTEwXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Cinematographer David Watkin won the Oscar for Out of Africa (1985) by using fast film for exteriors and slow film for interiors and night scenes, the reverse of normal practice.",
+      "icon": "camera",
+      "byline": "David Watkin — Cinematographer",
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/David_Watkin_(cinematographer)"
+      }
+    },
+    {
+      "t": 500,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Star Julian Sands, allergic to seafood, reportedly ate only crab meat during filming. His reason: it helped him imagine a man stuck in a spacesuit for a month.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001696",
+      "image": "https://m.media-amazon.com/images/M/MV5BN2RhOWNhZDYtNTNjNi00MjExLWIwNDYtNDAwNjI3NGQ5N2FjXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Composer Trevor Jones scored John Boorman's Excalibur (1981) on a modest budget, then went on to Jim Henson's The Dark Crystal and Labyrinth, before this lunar murder mystery.",
+      "icon": "boombox",
+      "byline": "Trevor Jones — Composer",
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Trevor_Jones_(composer)"
+      }
+    },
+    {
+      "t": 900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "This was a TV movie made for CBS. The CBS Late Movie aired it again on June 29, 1990.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2023/07/22/cbs-late-movie-month-muder-on-the-moon-1989/"
+      }
+    },
+    {
+      "t": 1100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Producer Tamara Asseyev also produced Norma Rae (1979), a $4.5M film that grossed $22.2M, was nominated for Best Picture and won Sally Field the Best Actress Oscar.",
+      "icon": "trophy",
+      "byline": "Tamara Asseyev — Producer",
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Norma_Rae"
+      }
+    },
+    {
+      "t": 1300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "It's a UK/US co-production from Tamara Asseyev Productions, London Weekend Television and Viacom, and was shot in England. It also circulates as Murder on the Moon and Murder in Space.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.moriareviews.com/sciencefiction/murder-by-moonlight-tv-1989.htm"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "A lunar base, spacesuits and a Cold War future for about $3.5 million, according to TMDB's listed budget for this CBS TV movie.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 1700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria called Brigitte Nielsen (Lt. Maggie Bartok) 'characteristically wooden', at odds with a character meant to be sharp. He still counted it among her better performances.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.moriareviews.com/sciencefiction/murder-by-moonlight-tv-1989.htm"
+      },
+      "person": "nm0000557",
+      "image": "https://m.media-amazon.com/images/M/MV5BYjk0NmU5YzQtZWYwOS00ZmZmLWE3ZDMtMDQ0YWQ1NmMzOWE0XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Celia Imrie, who plays Patsy Diehl, later won a 2006 Olivier Award for Acorn Antiques: The Musical! and appeared in Calendar Girls and The Best Exotic Marigold Hotel.",
+      "icon": "star",
+      "byline": "Celia Imrie",
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Celia_Imrie"
+      }
+    },
+    {
+      "t": 2100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Moria's Richard Scheib gave the film three stars. He praised Julian Sands' controlled performance and the sexual tension between the two leads as its strongest elements.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.moriareviews.com/sciencefiction/murder-by-moonlight-tv-1989.htm"
+      },
+      "person": "nm0001696",
+      "image": "https://m.media-amazon.com/images/M/MV5BN2RhOWNhZDYtNTNjNi00MjExLWIwNDYtNDAwNjI3NGQ5N2FjXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Novelist Anne Rice wanted star Julian Sands to play Lestat in Interview with the Vampire (1994), but the studio wanted more marquee value and the part went to Tom Cruise.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001696",
+      "image": "https://m.media-amazon.com/images/M/MV5BN2RhOWNhZDYtNTNjNi00MjExLWIwNDYtNDAwNjI3NGQ5N2FjXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Cinematographer David Watkin also shot the model effects here. Richard Scheib of Moria found the film's 1989 idea of 2015 tech amusing, with bulky cameras, videotape and 286-style computers.",
+      "icon": "robot",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.moriareviews.com/sciencefiction/murder-by-moonlight-tv-1989.htm"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Brian Cox, who plays Colonel Voronov, won a Laurence Olivier Award for Best Actor in 1988 for Titus Andronicus, the year before this film aired.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0004051",
+      "image": "https://m.media-amazon.com/images/M/MV5BNTk2MTg1MjYtMmQ5Yy00OTI0LTkyYmQtMDVlNDQ5MTQyMzU3XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2900,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The film assumes the Soviet Union still exists in 2015. It dissolved in 1991, just two years after this aired in 1989.",
+      "icon": "radioactive",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.moriareviews.com/sciencefiction/murder-by-moonlight-tv-1989.htm"
+      }
+    },
+    {
+      "t": 3100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Cinematographer David Watkin also shot Moonstruck (1987), so he lensed two moon-titled projects in three years.",
+      "icon": "camera",
+      "byline": "David Watkin — Cinematographer",
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/David_Watkin_(cinematographer)"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Brigitte Nielsen's earlier credits include Red Sonja, Rocky IV and Cobra. She was married to Sylvester Stallone, her Rocky IV co-star, when she made Cobra with him.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.moriareviews.com/sciencefiction/murder-by-moonlight-tv-1989.htm"
+      },
+      "person": "nm0000557",
+      "image": "https://m.media-amazon.com/images/M/MV5BYjk0NmU5YzQtZWYwOS00ZmZmLWE3ZDMtMDQ0YWQ1NmMzOWE0XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3500,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Star Brigitte Nielsen played Ludmilla, wife of Soviet boxer Ivan Drago, in Rocky IV (1985). It earned $300.5M and two Razzies for her. Here she faces off against the Soviets again.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Rocky_IV"
+      },
+      "person": "nm0000557",
+      "image": "https://m.media-amazon.com/images/M/MV5BYjk0NmU5YzQtZWYwOS00ZmZmLWE3ZDMtMDQ0YWQ1NmMzOWE0XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Actor David Yip, in the cast, played Wu Han in Indiana Jones and the Temple of Doom. Ricco Ross, also in the cast, played Private Frost in Aliens.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2023/07/22/cbs-late-movie-month-muder-on-the-moon-1989/"
+      }
+    },
+    {
+      "t": 3900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Composer Trevor Jones's biggest hit was The Last of the Mohicans (1992). Director Michael Mann first wanted an electronic score, then switched to orchestral late in production.",
+      "icon": "boombox",
+      "byline": "Trevor Jones — Composer",
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Trevor_Jones_(composer)"
+      }
+    },
+    {
+      "t": 4100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Brian Cox plays Colonel Voronov here. Three years earlier he was the first actor to play Hannibal Lecktor on screen, in Michael Mann's Manhunter.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.moriareviews.com/sciencefiction/murder-by-moonlight-tv-1989.htm"
+      },
+      "person": "nm0004051",
+      "image": "https://m.media-amazon.com/images/M/MV5BNTk2MTg1MjYtMmQ5Yy00OTI0LTkyYmQtMDVlNDQ5MTQyMzU3XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Gerald McRaney, who plays Dennis Huff, once tested for the role of Luke Duke on The Dukes of Hazzard.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0574468",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTIxMDY4NjQzNF5BMl5BanBnXkFtZTYwNTQ1ODgz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Gerald McRaney, who plays Dennis Huff, was a TV star on Simon & Simon. He later starred in Major Dad and won an Emmy for This Is Us.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.moriareviews.com/sciencefiction/murder-by-moonlight-tv-1989.htm"
+      },
+      "person": "nm0574468",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTIxMDY4NjQzNF5BMl5BanBnXkFtZTYwNTQ1ODgz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Jane Lapotaire, who plays Louise Mackey, was later married to director Roland Joffé. Their son, Rowan Joffé, became a screenwriter and director.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0487743",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjA1MDYxNDQ4MV5BMl5BanBnXkFtZTgwMDg2NTE1NDE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jane Lapotaire, who plays Louise Mackey, won a Tony Award for playing Édith Piaf on Broadway in Piaf (1981).",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.moriareviews.com/sciencefiction/murder-by-moonlight-tv-1989.htm"
+      },
+      "person": "nm0487743",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjA1MDYxNDQ4MV5BMl5BanBnXkFtZTgwMDg2NTE1NDE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Michael Lindsay-Hogg became Sir Michael, 5th Baronet, when his acknowledged father died in 1999. He was Tony-nominated in 1979 for directing Whose Life Is It Anyway? on Broadway.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0512327",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzVlMjA0MjktMTJiOS00NGIwLTk0ODktMmE0NTJhYTk4OTEwXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria wondered why the investigators never think of fingerprints, and said DNA evidence would settle things quickly. He did like the film's respectful view of the Soviet side.",
+      "icon": "crosshair",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.moriareviews.com/sciencefiction/murder-by-moonlight-tv-1989.htm"
+      }
+    },
+    {
+      "t": 5450,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Though set in 2015 on the Moon, the film's soundtrack features 1950s hits: The Penguins' Earth Angel and Santo and Johnny's Sleepwalk.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5600,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Michael Lindsay-Hogg's other credits include the TV serial Brideshead Revisited and the concert films Simon and Garfunkel's The Concert in Central Park and Graceland: The African Concert.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2023/07/22/cbs-late-movie-month-muder-on-the-moon-1989/"
+      },
+      "person": "nm0512327",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzVlMjA0MjktMTJiOS00NGIwLTk0ODktMmE0NTJhYTk4OTEwXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5850,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Blogger Bands About Movies noted the film saves a transgender element for its last minutes, and called it as striking now as it would have been in 1989.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2023/07/22/cbs-late-movie-month-muder-on-the-moon-1989/"
+      }
+    }
+  ]
+}
