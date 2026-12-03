@@ -1,0 +1,413 @@
+{
+  "schema": 1,
+  "imdbId": "tt0103111",
+  "title": "Hard to Die",
+  "year": 1990,
+  "runtimeSec": 4620,
+  "generatedAt": "2026-12-03T05:52:32.826Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Jim Wynorski is credited as \"Arch Stanton\", the name on the grave next to the buried gold in Sergio Leone's The Good, the Bad and the Ugly (1966).",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2022/10/03/slasher-month-hard-to-die-1990"
+      },
+      "person": "nm0691061",
+      "image": "https://m.media-amazon.com/images/M/MV5BZThlYTlmZTYtYjYyYy00ZmQ2LWFmMjItNjVjNDM0NTUxNzVlXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 260,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "This is basically a remake of Sorority House Massacre II. Producer Roger Corman loved the first version so much he asked director Jim Wynorski to make it again \"for me this time.\"",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://theschlockpit.com/2023/09/30/sorority-house-massacre-ii-1990-evil-toons-1992-hard-to-die-1990/"
+      }
+    },
+    {
+      "t": 310,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Tess's big date is with agent \"Walter Paisley,\" Dick Miller's character name in A Bucket of Blood. Director Jim Wynorski also cast Miller as janitor Walter Paisley in Chopping Mall.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The janitor Orville Ketchum's tale is told with footage borrowed from The Slumber Party Massacre (1982) to show a killer's possession and pad the runtime.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2022/10/03/slasher-month-hard-to-die-1990"
+      }
+    },
+    {
+      "t": 600,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The film was shot on leftover sets from Corporate Affairs, an office comedy Roger Corman had just produced: a reception area and a few suites, redressed as different floors.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 780,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Forrest J Ackerman, the legendary editor of Famous Monsters of Filmland, plays museum expert Dr. Ed Newton, the man who sent the mysterious box.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2022/10/03/slasher-month-hard-to-die-1990"
+      }
+    },
+    {
+      "t": 900,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Writer Mark Thomas McGee had a week for the script. He spent five days going a different way, then learned Roger Corman wanted a true remake and redrafted in two.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "It hit video under three titles: Hard to Die, Sorority House Massacre 3: Hard to Die, and Tower of Terror. It also got a 1992 theatrical release as Tower of Terror, rated NC-17.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Of the first film, director Jim Wynorski said: \"I wrote the script in four days, cast it in two and started shooting the moment they left town.\" Roger Corman was away in Europe and found out later.",
+      "icon": "mic",
+      "byline": "Jim Wynorski — Director",
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Sorority_House_Massacre_II"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The lingerie-discovery sequence existed because the office sets left the writers needing a way to get the women into underwear. Writer Mark Thomas McGee called it \"ridiculous and infantile.\"",
+      "icon": "mic",
+      "byline": "Mark Thomas McGee — Writer",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1550,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Deborah Dutch (Jackie) said director Jim Wynorski taught her the exploitation shower: lots of suds, lift a leg, and show your toes \"for the foot fetish people.\"",
+      "icon": "mic",
+      "byline": "Deborah Dutch",
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0244740",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTlhZDc5ODMtMjdjYS00ZGZlLTllMGYtNDlhZDE3YjEzYjU4XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Schlock Pit's review called this skyscraper remake an \"uproarious, post-modern probing\" of action, slasher and haunted-house conventions, with \"marvellously expressionistic photography.\"",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://theschlockpit.com/2023/09/30/sorority-house-massacre-ii-1990-evil-toons-1992-hard-to-die-1990/"
+      }
+    },
+    {
+      "t": 1900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Bob Sheridan, who plays the Cop in Lobby, also wrote and sang the songs under the name \"Mr. Moderation.\" Amelia Sheridan plays Dr. Newton's assistant Helga.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The title is a joke on Die Hard (1988), which the film spoofs, and TMDB tags it a lighthearted absurd erotic comedy. Its tagline: \"She's a killer in a G-string!\"",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 2100,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Gail Harris (Dawn) described her role this way: \"I was the Bruce Willis character, but wearing a red teddy and shooting a semi-automatic.\" Her Die Hard parody was done in lingerie.",
+      "icon": "mic",
+      "byline": "Gail Harris — Dawn",
+      "source": {
+        "type": "interview",
+        "url": "https://www.runningwithwolvesbook.com/Filmography/hard-to-die"
+      },
+      "person": "nm0364703",
+      "image": "https://m.media-amazon.com/images/M/MV5BZTRmY2NlODItMTNlMy00YWQ3LWEwNjYtYTFiZTU1Yzc2ZWJhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Karen Mayo-Chandler (Diana) was a British model who appeared in Vogue. In Playboy's December 1989 issue she recounted her former relationship with Jack Nicholson.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0562927",
+      "image": "https://m.media-amazon.com/images/M/MV5BNjhjZTBlNTItNWI5YS00ODliLTk3M2ItNjg2ZGYzMmUxMDhhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The first film, Sorority House Massacre II, was originally titled \"Jim Wynorski's House of Babes,\" then \"Nightie Nightmares.\" Wynorski had never even seen the original Sorority House Massacre.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://certifiedforgotten.com/sorority-house-massacre-2"
+      }
+    },
+    {
+      "t": 2800,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Melissa Moore (Tess) was a college valedictorian and equestrian who later became a horse trainer. She even had a comic book, \"Melissa Moore, Bodyguard.\"",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0601611",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjE1MjIyMjE3N15BMl5BanBnXkFtZTgwMDAwMjYwODE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Certified Forgotten says Roger Corman wanted this remake partly to have a version he owned outright. He wasn't sure Warner Bros. had cleared the rights to the original Sorority House Massacre.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://certifiedforgotten.com/sorority-house-massacre-2"
+      }
+    },
+    {
+      "t": 3000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film shot in about ten days. It was written and filmed under the title Nightie Nightmare II, after Sorority House Massacre II's working title.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The 2009 documentary Popatopolis, named for one of director Jim Wynorski's pseudonyms, Tom Popatopolous, chronicles his B-movie career.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0691061",
+      "image": "https://m.media-amazon.com/images/M/MV5BZThlYTlmZTYtYjYyYy00ZmQ2LWFmMjItNjVjNDM0NTUxNzVlXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3320,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "In the earlier film, Sorority House Massacre II, this scene was set in a strip club. For this remake it became a porn shoot, per Certified Forgotten's comparison of the two films.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://certifiedforgotten.com/sorority-house-massacre-2"
+      }
+    },
+    {
+      "t": 3400,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Monique Gabrielle, credited as Carolet Girard, cameos as porn actress Fifi Latour. Kelli Maroney also cameos, credited as D. Mason Keener, the name of her love interest in Night of the Comet.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2022/10/03/slasher-month-hard-to-die-1990"
+      }
+    },
+    {
+      "t": 3500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Karen Mayo-Chandler (Diana) made her uncredited film debut as a teenager in Ken Russell's Lisztomania (1975), years before moving to Los Angeles and into B-movies.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0562927",
+      "image": "https://m.media-amazon.com/images/M/MV5BNjhjZTBlNTItNWI5YS00ODliLTk3M2ItNjg2ZGYzMmUxMDhhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The sister film Sorority House Massacre II named its house \"The Old Hockstatter Place\" after Wynorski collaborator, cinematographer Zoran Hochstatter. The name carries over to this film's villain.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://theschlockpit.com/2023/09/30/sorority-house-massacre-ii-1990-evil-toons-1992-hard-to-die-1990/"
+      }
+    },
+    {
+      "t": 3700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Gail Thackray (Dawn) was a British Page 3 girl who later published adult magazines for Larry Flynt. She met her husband while skydiving.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0364703",
+      "image": "https://m.media-amazon.com/images/M/MV5BZTRmY2NlODItMTNlMy00YWQ3LWEwNjYtYTFiZTU1Yzc2ZWJhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "In 1988 Gail Harris (Dawn) created Barely Legal for Larry Flynt Publications. Wikipedia says it became one of Flynt's best-sellers and spawned 22 copycat titles.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Gail_Harris"
+      },
+      "person": "nm0364703",
+      "image": "https://m.media-amazon.com/images/M/MV5BZTRmY2NlODItMTNlMy00YWQ3LWEwNjYtYTFiZTU1Yzc2ZWJhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Deborah Dutch (Jackie) is a great-great-great-granddaughter of John Augustus Roebling, designer of the Brooklyn Bridge. Wynorski created her role specifically for her.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0244740",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTlhZDc5ODMtMjdjYS00ZGZlLTllMGYtNDlhZDE3YjEzYjU4XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3960,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Gail Harris (Dawn) says she took a short army firearms course for the film. The crew stood behind bulletproof screens while she fired real guns in lingerie.",
+      "icon": "crosshair",
+      "byline": null,
+      "source": {
+        "type": "interview",
+        "url": "https://www.runningwithwolvesbook.com/Filmography/hard-to-die"
+      },
+      "person": "nm0364703",
+      "image": "https://m.media-amazon.com/images/M/MV5BZTRmY2NlODItMTNlMy00YWQ3LWEwNjYtYTFiZTU1Yzc2ZWJhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4005,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "A fourth entry, Sorority House Massacre: The Final Exam, finished shooting in 2002 but was never released after Roger Corman's Concorde Pictures closed.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Gail Harris says Wynorski shot this on a shoestring in about two weeks, using the big set Roger Corman built for his own pricier film. She claims it out-grossed that film.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "interview",
+        "url": "https://www.runningwithwolvesbook.com/Filmography/hard-to-die"
+      },
+      "person": "nm0364703",
+      "image": "https://m.media-amazon.com/images/M/MV5BZTRmY2NlODItMTNlMy00YWQ3LWEwNjYtYTFiZTU1Yzc2ZWJhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film's mock credits promise \"livestock provided by G. Orwell's Animal Farm\" and a sequel, \"Orville in Orbit.\"",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4450,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Unlike the first film's cruel twist, this remake's final girl, Gail Harris' Dawn, escapes possession and is saved by Orville. It ends with their hands joined and \"The End\" in a heart.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://certifiedforgotten.com/sorority-house-massacre-2"
+      }
+    }
+  ]
+}
