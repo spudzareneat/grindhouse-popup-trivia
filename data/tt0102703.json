@@ -1,0 +1,445 @@
+{
+  "schema": 1,
+  "imdbId": "tt0102703",
+  "title": "Prayer of the Rollerboys",
+  "year": 1990,
+  "runtimeSec": 5700,
+  "generatedAt": "2026-12-03T05:09:01.580Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Writer W. Peter Iliff pitched his script as \"A Clockwork Orange meets Blade Runner via Lord of the Flies.\" He later created the short-lived TV series Blade Squad.",
+      "icon": "reel",
+      "byline": "W. Peter Iliff — Writer",
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 195,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "In the film, a TV ad says Harvard has moved to Japan. Real-life Japanese firms Gaga, TV Tokyo and Victor Company paid for the movie itself.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Japanese companies Gaga Communications, TV Tokyo and Victor Company backed the film. Per Wikipedia, they figured a simple script and a rollerblading hook would sell.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 410,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Shot in spring 1990, the film didn't premiere until August 30, 1991 in Los Angeles. Castle Hill Productions released it.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 520,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The whole film cost about $2.4 million, which is roughly $6.2 million in today's money. Not much for a futuristic L.A. full of gang armies.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 630,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The gun nerds' version: Gary Lee (Christopher Collet) carries a Smith & Wesson Model 3913 pistol. Rollerboys carry M16s, later swapped for Ruger Mini-14s.",
+      "icon": "crosshair",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 740,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Cameras rolled on March 8, 1990, and shooting continued into the following month. Venice, Santa Monica and the Los Angeles Harbor stood in for a ruined future America.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 850,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Locations include the Looff Hippodrome on the Santa Monica Pier, the Venice Canals, Fort MacArthur in San Pedro and the Port of Los Angeles.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 960,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Star Corey Haim (Griffin) did most of his own stunts, including the skating.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000433",
+      "image": "https://m.media-amazon.com/images/M/MV5BNGNjYTk2NDAtYmE0OS00ZGE2LTgxYTctYWU3MzljNTdkODZmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1070,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Time Out called it a \"tame, teen-movie rip-off of Red Dawn, A Clockwork Orange and Surf Nazis Must Die\" and said the violence was toned down.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1180,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film used 78 black shirts in rotation for the Rollerboys uniforms, because the cast sweated through them so quickly.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1290,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Rick King told Hidden Films he had trouble on set with star Corey Haim's drug dependence and hypochondria, but stayed fond of him. King calls the movie campy dystopian trash.",
+      "icon": "mic",
+      "byline": "Rick King — Director",
+      "source": {
+        "type": "web",
+        "url": "https://hidden-films.com/2013/05/28/without-him-thered-be-no-point-break-the-diverse-work-of-filmmaker-rick-king/"
+      }
+    },
+    {
+      "t": 1400,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Stunt coordinator Dan Bradley handled the skating mayhem. He later worked on The Bourne Supremacy, per Outlaw Vern's review.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://outlawvern.com/?p=68694"
+      }
+    },
+    {
+      "t": 1510,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "British critic Derek Winnert said Corey Haim's \"sterling performance\" proved him \"a little star,\" and found \"wild fun\" in the film despite its familiar dystopian setting.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1620,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Cinematographer Phedon Papamichael shot this early on. He later shot films for Alexander Payne and James Mangold, per Outlaw Vern's review.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://outlawvern.com/?p=68694"
+      }
+    },
+    {
+      "t": 1840,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Rick King also got a story credit on Point Break (1991), the surf-and-heists classic that came out the year after this skate-and-gangs movie.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0004488"
+    },
+    {
+      "t": 1950,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Rick King came up with Point Break's story and wrote its final scene. He got only a story credit but earned big residuals. Ridley Scott once considered the project.",
+      "icon": "link",
+      "byline": "Rick King — Director",
+      "source": {
+        "type": "web",
+        "url": "https://hidden-films.com/2013/05/28/without-him-thered-be-no-point-break-the-diverse-work-of-filmmaker-rick-king/"
+      }
+    },
+    {
+      "t": 2060,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Writer W. Peter Iliff also wrote Point Break. Reviewer Jason Rugaard of Movie Mavericks called this movie \"Point Break on rollerblades.\"",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviemavericks.com/?p=4162"
+      }
+    },
+    {
+      "t": 2170,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Outlaw Vern wondered whether Point Break director Kathryn Bigelow or producer James Cameron saw this film before making Point Break a year later.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://outlawvern.com/?p=68694"
+      }
+    },
+    {
+      "t": 2280,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Corey Haim and Christopher Collet (Gary Lee) had worked together before, as brothers in the 1984 film Firstborn. Collet later served as a pallbearer at Haim's funeral.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0171754",
+      "image": "https://m.media-amazon.com/images/M/MV5BZDE5MmU0MjctZGE3Yy00NjU4LWI3YzMtNmE0ODc5ZDc3NGQxXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2500,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The gang's \"Day of the Rope\" slogan echoes The Turner Diaries, a white supremacist novel. Outlaw Vern's review points out the link.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://outlawvern.com/?p=68694"
+      }
+    },
+    {
+      "t": 2610,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Aron Eisenberg, the Teen Boy here, later played the Ferengi Nog in all seven seasons of Star Trek: Deep Space Nine. A ship in Star Trek: Discovery was named the USS Nog for him.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Aron_Eisenberg"
+      }
+    },
+    {
+      "t": 2720,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Outlaw Vern suggested that Patricia Arquette's turn here may have helped her land True Romance (1993).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://outlawvern.com/?p=68694"
+      },
+      "person": "nm0000099",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTQ5Njg0NjkxMV5BMl5BanBnXkFtZTcwMzc0NTI5NA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2940,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Corey Haim's father, acting as his manager, turned down Stand by Me and The Mosquito Coast for him in favor of Lucas (1986). River Phoenix got both roles.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000433",
+      "image": "https://m.media-amazon.com/images/M/MV5BNGNjYTk2NDAtYmE0OS00ZGE2LTgxYTctYWU3MzljNTdkODZmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3050,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Mark Pellegrino, who plays Rollerboys lieutenant Bango, later played Jacob on Lost and Lucifer on Supernatural. Outlaw Vern also spots him in The Big Lebowski.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://outlawvern.com/?p=68694"
+      }
+    },
+    {
+      "t": 3160,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Patricia Arquette made her film debut in A Nightmare on Elm Street 3: Dream Warriors (1987). She won the Best Supporting Actress Oscar for Boyhood (2014).",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0000099",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTQ5Njg0NjkxMV5BMl5BanBnXkFtZTcwMzc0NTI5NA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3380,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Julius Harris, who plays Speedbagger, was Tee Hee, the villain with the metal claw, in the James Bond film Live and Let Die (1973).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0364918",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjE5NDUwODE2NF5BMl5BanBnXkFtZTcwNTYwOTA0NA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Julius Harris did his Live and Let Die train fight himself with no stunt double. He also served as a U.S. Army medic in World War II.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0364918",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjE5NDUwODE2NF5BMl5BanBnXkFtZTcwNTYwOTA0NA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3710,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jason Rugaard of Movie Mavericks calls this a depressing watch given Corey Haim's later drug struggles. He sees it as one of the last times Haim looks healthy on screen.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviemavericks.com/?p=4162"
+      }
+    },
+    {
+      "t": 3820,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Pinky's Pizza van also appears in the opening scene of Kuffs (1992), starring Christian Slater.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4040,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The film earned two Saturn Award nominations: Best Science Fiction Film and Best Performance by a Younger Actor.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4260,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Los Angeles Times critic Kenneth Turan said the film echoes the feisty low-budget exploitation movies of Roger Corman and Samuel Z. Arkoff's American International Pictures.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4480,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Kim Newman's Empire review gave it 2 out of 5 stars. He liked the gang's cream duster coats and said it was better than Corey Haim's previous vehicle, Fast Getaway.",
+      "icon": "mic",
+      "byline": "Kim Newman — Empire",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Leonard Maltin gave it 2.5 out of 4 stars. He called it a \"provocative idea weakened by needlessly excessive violence.\"",
+      "icon": "mic",
+      "byline": "Leonard Maltin",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4920,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Rick King's next film after this one was Kickboxer 3: The Art of War (1992).",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://outlawvern.com/tag/rick-king/"
+      },
+      "person": "nm0004488"
+    },
+    {
+      "t": 5150,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Nine Inch Nails' \"Head Like a Hole\" is on the soundtrack, and Mano Negra's \"King Kong Five\" plays at a street party.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5400,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "In the UK this was the first film released theatrically by First Independent, the company formerly known as Vestron UK.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    }
+  ]
+}
