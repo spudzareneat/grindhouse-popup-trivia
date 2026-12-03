@@ -1,0 +1,379 @@
+{
+  "schema": 1,
+  "imdbId": "tt0077247",
+  "title": "Blood Sucking Freaks",
+  "year": 1976,
+  "runtimeSec": 5040,
+  "generatedAt": "2026-12-03T05:22:58.885Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Joel M. Reed shot this under the working title Sardu: Master of the Screaming Virgins. It opened in November 1976 as The Incredible Torture Show.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 250,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Documentary director Jerry Landi says Joel M. Reed lost the film's rights to Troma's Lloyd Kaufman when Reed's partner lost a Super Bowl bet and sold them for $10,000.",
+      "icon": "money",
+      "byline": "Jerry Landi — Reed Unbound director",
+      "source": {
+        "type": "interview",
+        "url": "https://grimoireofhorror.com/the-banshee/an-interview-with-jerry-landi-director-of-reed-unbound-the-joel-m-reed-story"
+      }
+    },
+    {
+      "t": 400,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Joel M. Reed didn't want to make this. He was trying to raise money for a script about a rock star haunted by a teenage groupie, and reportedly wrote this one in a day.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 550,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Joel M. Reed's other 1976 film, the occult anthology Blood Bath, starred Harve Presnell and had a $100,000 budget, according to Wikipedia. Reed also later made Night of the Zombies (1981).",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Joel_M._Reed"
+      }
+    },
+    {
+      "t": 700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Joel M. Reed said the idea came from a real nude S&M ballet company, plus the Nazi-sploitation hit Ilsa: She Wolf of the SS (1975) and its sequel Harem Keeper of the Oil Sheiks (1976).",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 850,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Before directing, Joel M. Reed served in the Army and worked as a Hollywood go-between. Documentarian Jerry Landi says Reed claimed to have escorted Elizabeth Taylor to dinner.",
+      "icon": "star",
+      "byline": "Jerry Landi — Reed Unbound director",
+      "source": {
+        "type": "interview",
+        "url": "https://grimoireofhorror.com/the-banshee/an-interview-with-jerry-landi-director-of-reed-unbound-the-joel-m-reed-story"
+      }
+    },
+    {
+      "t": 1000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Most of this movie was shot at night, from midnight to 6 a.m.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1150,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Oliver Stone was reportedly a fan of director Joel M. Reed and was present at the casting and shooting of this film.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0715485",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTg1NTUwNjcwMV5BMl5BanBnXkFtZTYwOTEzMTcy._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Critic Creasy Silo is a send-up of New York Times theater critic Clive Barnes. Tom Maverick nods to quarterback Joe Namath, and Natasha is modeled on ballet star Natalia Makarova.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1450,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Profits from this film helped Troma, then a tiny outfit, move into a gardener's shack on the roof of the Actors Equity building at 165 West 45th Street, per an essay hosted on DVD Talk.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dvdtalk.com/horror/blog/bloodsucking_freaks_not_about.html"
+      }
+    },
+    {
+      "t": 1600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The brains sucked through a straw in the film's most infamous scene were made of oatmeal.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.nobudgetpodcast.com/writing/blood-sucking-freaks-aka-the-incredible-torture-show-1976"
+      }
+    },
+    {
+      "t": 1750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Reed's film came to Troma short and with a bad reputation. He said graphic footage had been cut, so Troma restored it for a \"Director's Cut\" made under Reed's direction.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dvdtalk.com/horror/blog/bloodsucking_freaks_not_about.html"
+      }
+    },
+    {
+      "t": 1900,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Sardu actor Seamus O'Brien was later stabbed to death by a burglar in his apartment. Natasha actress Viju Krem was reportedly shot on a hunting trip. Both deaths added to the film's notoriety.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Luis De Jesus, who plays Sardu's assistant Ralphus, later played an Ewok in Return of the Jedi (1983), according to Film Threat. He also appeared in Gerard Damiano's Let My Puppets Come (1976).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmthreat.com/uncategorized/cesspool-cinema-an-interview-with-joel-m-reed/"
+      }
+    },
+    {
+      "t": 2350,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria praised Seamus O'Brien (Sardu) as a better actor than Ray Sager, the magician in Herschell Gordon Lewis's The Wizard of Gore. He also singled out Dan Fauci's corrupt cop.",
+      "icon": "star",
+      "byline": "Richard Scheib — Moria",
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/horror/blood-sucking-freaks-1976-the-incredible-torture-show.htm"
+      }
+    },
+    {
+      "t": 2500,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Women Against Pornography repeatedly protested this film during its U.S. theatrical run.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2650,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Moria says the film did little business outside New York City on its original run. Troma picked it up for wider release in 1981.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/horror/blood-sucking-freaks-1976-the-incredible-torture-show.htm"
+      }
+    },
+    {
+      "t": 2800,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Troma boss Lloyd Kaufman says the MPAA approved only 54 minutes of the film. Troma released the full cut anyway with an R label, and the MPAA sued over the unauthorized logo.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jerry Landi, director of the Reed documentary, first saw the film at the 8th Street Playhouse in New York, where it was a late-night staple. He says it was a hit on release.",
+      "icon": "reel",
+      "byline": "Jerry Landi — Reed Unbound director",
+      "source": {
+        "type": "interview",
+        "url": "https://grimoireofhorror.com/the-banshee/an-interview-with-jerry-landi-director-of-reed-unbound-the-joel-m-reed-story"
+      }
+    },
+    {
+      "t": 3100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The R-rating scheme unraveled when a woman complained after taking a very young child to see the supposedly R-rated print. Troma had to issue a public apology in The Hollywood Reporter.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3250,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film screened out of competition at the 1981 Cannes Film Festival, when Troma re-released it as Blood Sucking Freaks.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The R cut runs about 84 minutes and the uncut director's cut about 89. The MPAA has never reviewed the film. Despite the DVD boxes, no 91-minute version ever existed.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3550,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film played the 42nd Street exploitation circuit and did fairly well there, according to an essay hosted on DVD Talk. Troma got it as one of its earliest acquisitions.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dvdtalk.com/horror/blog/bloodsucking_freaks_not_about.html"
+      }
+    },
+    {
+      "t": 3700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Rapper Plug One names Blood Sucking Freaks as his favorite drama movie in the intro to De La Soul's 3 Feet High and Rising. Producer Prince Paul sampled Ralphus' line for his own track.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Wrestler Chris Jericho borrowed the name Ralphus for his bodyguard when he was in World Championship Wrestling.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Co-editor Victor Kaefsky and cannibal actress Arlana Blue both appear in the interviews Eli Roth conducted for Troma's DVD, according to the No Budget Podcast review.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.nobudgetpodcast.com/writing/blood-sucking-freaks-aka-the-incredible-torture-show-1976"
+      }
+    },
+    {
+      "t": 4150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Filmmaker Eli Roth, a fan, called the film a dark parody of the New York theater world in a 2014 interview. He later recorded a commentary for Troma's DVD.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4350,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film's title is also the title of John Szpunar's 2018 book, Blood Sucking Freak!: The Life and Films of the Incredible Joel M. Reed. It runs over 420 pages and is mostly interviews with Reed.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.grindhousedatabase.com/index.php/Bloodsucking_Freaks/Fun_Facts"
+      }
+    },
+    {
+      "t": 4450,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The 2019 documentary Reed Unbound: The Joel M. Reed Story, directed by Jerry Landi and Adrian Esposito, tells the story of this film's director and how it became a cult classic.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://grimoireofhorror.com/the-banshee/an-interview-with-jerry-landi-director-of-reed-unbound-the-joel-m-reed-story"
+      }
+    },
+    {
+      "t": 4600,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Joel M. Reed wrote two pages for a sequel called Sardu Strikes Again, according to writer Bill Landis. It was never made.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Joe Bob Briggs opened the second season of The Last Drive-In on Shudder with this film, paired with Chopping Mall.",
+      "icon": "joebob",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Joel M. Reed died April 13, 2020, aged 86, in a New York City care facility after contracting COVID-19.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Joel_M._Reed"
+      }
+    }
+  ]
+}
