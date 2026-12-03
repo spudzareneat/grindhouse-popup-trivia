@@ -1,0 +1,418 @@
+{
+  "schema": 1,
+  "imdbId": "tt0099313",
+  "title": "Crash and Burn",
+  "year": 1990,
+  "runtimeSec": 5100,
+  "generatedAt": "2026-12-03T05:40:09.810Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "In Europe this was sold as Robot Jox 2: Crash and Burn, even though it has no story link to Charles Band's giant-robot film Robot Jox. Only the artwork and title were reused.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The title comes from a mantra repeated in Robot Jox, Charles Band's 1989 giant-robot film, according to The Schlockpit's write-up.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://theschlockpit.com/2022/06/01/crash-and-burn-1990/"
+      }
+    },
+    {
+      "t": 300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Empire Pictures went bankrupt before giant-robot film Robot Jox was finished. Full Moon's cheap direct-to-video hit Puppet Master reportedly funded its completion and films like Crash and Burn.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.silveremulsion.com/2010/11/09/crash-and-burn-1990/"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Dave Pabian is credited as 'dialogue coach' for contractual reasons: this was one of the rare Full Moon films governed by the Writers' Guild of America.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://theschlockpit.com/2022/06/01/crash-and-burn-1990/"
+      }
+    },
+    {
+      "t": 560,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Charles Band announced this film alongside Shadowzone in January 1989, while Puppet Master was still in editing. It became the fourth release from his new company, Full Moon.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://theschlockpit.com/2022/06/01/crash-and-burn-1990/"
+      }
+    },
+    {
+      "t": 700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Megan Ward (Arren) made her film debut here. She had modeled in Japan from age 12 for six years and speaks Japanese. She later starred in Trancers II and Arcade for Full Moon.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0911725",
+      "image": "https://m.media-amazon.com/images/M/MV5BNjhkZWI2YTgtNzE0Zi00MzJjLTgwMjgtMDZhNmJhMTk4MjIzXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 820,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jack McGee (TV host Winston Wickett) later became Chief Jerry Reilly on FX's firefighter drama Rescue Me, and appeared in Backdraft, Lethal Weapon 2 and 3, and The Fighter.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Jack_McGee_(actor)"
+      }
+    },
+    {
+      "t": 950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Producers David DeCoteau and John Schouweiler cameo as captured hackers in a RoboCop-style news bulletin. They went on to produce Puppet Master II and Trancers II.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://theschlockpit.com/2022/06/01/crash-and-burn-1990/"
+      }
+    },
+    {
+      "t": 1100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Screenwriter J.S. Cardone also wrote Shadowzone for Full Moon, and later wrote the 2009 remake of The Stepfather and the 2008 remake of Prom Night.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/J._S._Cardone"
+      }
+    },
+    {
+      "t": 1250,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Because this film made a profit, Full Moon boss Charles Band made producer David DeCoteau head of the company's production division.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1400,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Cinematographer Mac Ahlberg directed the 1965 Danish erotic hit I, a Woman, which was a big success in the US. He later shot Re-Animator, From Beyond and Beverly Hills Cop III.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Mac_Ahlberg"
+      }
+    },
+    {
+      "t": 1550,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film's budget is listed at around $1 million, and it went straight to video in the US in September 1990 via Paramount.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://theschlockpit.com/2022/06/01/crash-and-burn-1990/"
+      }
+    },
+    {
+      "t": 1700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Composer Richard Band is director Charles Band's brother. He has scored 140+ projects, including Re-Animator, and won Best Original Soundtrack at Sitges for From Beyond.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Richard_Band"
+      }
+    },
+    {
+      "t": 1850,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Charles Band asked for the two hookers to be toned down from an earlier script draft, where they were also drug users. He thought they were too vulgar and over the top.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The desert wasteland exteriors were shot in California's Alabama Hills near Lone Pine, a landscape long popular with Westerns and sci-fi shoots.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://itsblogginevil.com/tag/megan-ward"
+      }
+    },
+    {
+      "t": 2150,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Bill Moseley (Quinn) is best known as Chop Top in The Texas Chainsaw Massacre 2 and Otis in Rob Zombie's House of 1000 Corpses. He once wrote for Omni and National Lampoon.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0608405",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTQ4Nzc0NzQ3Nl5BMl5BanBnXkFtZTYwMDE2NzAz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Will Silver of The Silver Emulsion called it a 'sub-standard Blade Runner / Terminator / Alien mashup' and gave it 1.5 stars, though he admitted the robot looks visually impressive.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.silveremulsion.com/2010/11/09/crash-and-burn-1990/"
+      }
+    },
+    {
+      "t": 2450,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria gave it two stars. He said Bill Moseley overacts as the android, but called Megan Ward's whiz-kid performance lively and intelligent.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/crash-and-burn-1990.htm"
+      }
+    },
+    {
+      "t": 2600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Reviewing the 2025 Blu-ray, Corey Danna of Horror Geek Life called it 'a sci-fi B-movie done right,' comparing it to The Thing with robots instead of aliens and heat instead of cold.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.horrorgeeklife.com/2025/07/03/crash-and-burn-1990-blu-ray-review/"
+      }
+    },
+    {
+      "t": 2750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria points out that a blood-test scene is lifted straight from John Carpenter's 1982 remake of The Thing.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/crash-and-burn-1990.htm"
+      }
+    },
+    {
+      "t": 2900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "On the Blu-ray commentary, Charles Band says modern budgets have shrunk: shoots that once ran 15 to 20 days now often last just 5 or 6.",
+      "icon": "mic",
+      "byline": "Charles Band — Director",
+      "source": {
+        "type": "web",
+        "url": "https://blueprintreview.co.uk/2026/01/crash-and-burn/"
+      }
+    },
+    {
+      "t": 3050,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Star Ralph Waite (Lathan Hooks) was John Walton Sr. on The Waltons. TV Guide ranked that role #3 on its list of the 50 Greatest TV Dads of All Time.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0906627",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTU2NDM5YzgtMTZiNi00MmJhLTgwNGYtM2RkZjc3YTA1ZGM1XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "This obscure Full Moon title got shout-outs in later films, including the 2006 comedy Evil Bong and Michael Bay's Transformers: Dark of the Moon (2011).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3350,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Make-up effects came from Gregg Cannom, and editor Ted Nicolaou later directed Full Moon's Subspecies and TerrorVision. Cinematographer Mac Ahlberg was a frequent Band collaborator.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://theschlockpit.com/2022/06/01/crash-and-burn-1990/"
+      }
+    },
+    {
+      "t": 3500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Steven Lewis of It's Blogginevil said Bill Moseley (Quinn) 'outshines most' of the cast, and noted Megan Ward's debut shows real innocence as a teenager.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://itsblogginevil.com/tag/megan-ward"
+      }
+    },
+    {
+      "t": 3650,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Bill Moseley's android was compared by The Schlockpit to Ash from Alien (1979).",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://theschlockpit.com/2022/06/01/crash-and-burn-1990/"
+      }
+    },
+    {
+      "t": 3800,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "In 2008 James Garner was set to return to acting as Jackson Gibbs on NCIS but had a stroke. Ralph Waite (Lathan Hooks here) got the role instead and played it for years.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0906627",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTU2NDM5YzgtMTZiNi00MmJhLTgwNGYtM2RkZjc3YTA1ZGM1XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3950,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Eva LaRue (Parice) later starred in CSI: Miami as Detective Natalia Boa Vista, and was a longtime star of the soap All My Children.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0130191",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzYyOTEwODUyMV5BMl5BanBnXkFtZTcwMzU3NzQ5NA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Podcaster Matty Budrewicz says Charles Band released eight films in about a year between 1989 and 1990, which helps explain how fast Full Moon was churning out titles.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://blueprintreview.co.uk/2026/01/crash-and-burn/"
+      }
+    },
+    {
+      "t": 4260,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The giant robot puppet was polystyrene and resin plastic, weighed forty pounds and stood only four and a half feet tall. It took six puppeteers to work it.",
+      "icon": "robot",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4450,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria called the giant insectoid robot on the box art false advertising. It appears for only a few minutes, near the end. Stop-motion animator David Allen did the effects.",
+      "icon": "robot",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/crash-and-burn-1990.htm"
+      }
+    },
+    {
+      "t": 4575,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Paul Ganus (courier Tyson Keen) is a hobbyist professional Guts Frisbee player, and his daughter Spencer Lacey Ganus is also an actress.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0304649",
+      "image": "https://m.media-amazon.com/images/M/MV5BY2JmOThhYzAtNTVkMy00MjRlLWE2ZWUtNzM0NzRlM2YwODA1XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The finale was shot at the Kaiser Steel Mill, a location often used in Full Moon films. The DV-8 battle droid was designed by Steve Burg.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://theschlockpit.com/2022/06/01/crash-and-burn-1990/"
+      }
+    },
+    {
+      "t": 4950,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The Evansville Courier & Press called it 'saddled with inane dialogue, wooden acting and a plot that is a textbook cliche.' It reached Blu-ray for the first time on June 10, 2025.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    }
+  ]
+}
