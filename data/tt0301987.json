@@ -1,0 +1,246 @@
+{
+  "schema": 1,
+  "imdbId": "tt0301987",
+  "title": "Virtual Girl 2: Virtual Vegas",
+  "year": 2001,
+  "runtimeSec": 5040,
+  "generatedAt": "2026-12-03T06:01:12.154Z",
+  "facts": [
+    {
+      "t": 120,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Virtual Girl 2: Virtual Vegas continues the series started by director Richard Gabai's 1998 sci-fi erotic thriller Virtual Girl, though the stories are only loosely connected.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 270,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Richard Gabai's 1991 sex comedy Virgin High starred Burt Ward, TV's Robin from the 1966 Batman series, alongside scream queen Linnea Quigley.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Virgin_High"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Richard Gabai wrote the songs heard in the film himself. IMDb credits him on nearly every track, including tunes performed by the band The Checks.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Richard Gabai's 1989 comedy Assault of the Party Nerds cast Michelle Bauer and Linnea Quigley as 'teenagers' in their thirties. One review says Bauer was six months pregnant during filming.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2023/09/11/usa-up-all-night-month-assault-of-the-party-nerds-1989"
+      }
+    },
+    {
+      "t": 780,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria gave the original Virtual Girl one star, calling it 'an oddly schizophrenic film' that's half science fiction and half softcore, so it satisfies as neither.",
+      "icon": "reel",
+      "byline": "Richard Scheib — Moria",
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/virtualgirl.htm"
+      }
+    },
+    {
+      "t": 960,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Richard Gabai, who directed this film, also acts: in Dinosaur Island (1994) he plays John Skeemer. The Roger Corman cavewoman-and-soldiers flick was shot in ten days on a $190,000 budget.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Dinosaur_Island_(1994_film)"
+      }
+    },
+    {
+      "t": 1140,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Sharon is played by Susan Featherly, who was working as a real estate agent in Los Angeles when she took on acting roles.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0269947"
+    },
+    {
+      "t": 1320,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Joe Bob Briggs reviewed director Richard Gabai's earlier sex comedy Virgin High and sarcastically recommended it as a family film, giving it two stars.",
+      "icon": "joebob",
+      "byline": "Joe Bob Briggs",
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Virgin_High"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film was shot on location in Las Vegas, Nevada, the real-life entertainment capital the story is set in.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1680,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Richard Gabai's Assault of the Party Nerds (1989) became a late-night staple on USA Network's 'USA Up All Night', airing repeatedly between 1990 and 1997.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2023/09/11/usa-up-all-night-month-assault-of-the-party-nerds-1989"
+      }
+    },
+    {
+      "t": 1860,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The original Virtual Girl's end credits include the joke line 'Stunt Breasts Provided by Max's Mobile Mammaries,' Moria's Richard Scheib noted.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/virtualgirl.htm"
+      }
+    },
+    {
+      "t": 2300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria said the first Virtual Girl recycled the rogue-AI clichés that followed The Lawnmower Man (1992), though he praised its low-budget CGI as enterprising.",
+      "icon": "robot",
+      "byline": "Richard Scheib — Moria",
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/virtualgirl.htm"
+      }
+    },
+    {
+      "t": 2520,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Gabai now co-hosts the Party Nerds Pop-Cast with Robert Carradine, Lewis Skolnick in Revenge of the Nerds. Guests have included Fred Olen Ray and Veronica Cartwright.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/party-nerds-pop-cast/"
+      }
+    },
+    {
+      "t": 2750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Richard Gabai also acts, mostly in video and cable erotic films, and has appeared in several movies by B-movie veteran Fred Olen Ray.",
+      "icon": "star",
+      "byline": "Richard Gabai — Director",
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/virtualgirl.htm"
+      }
+    },
+    {
+      "t": 3200,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Amber Newman, who plays Molly, graduated from Butler High School in Vandalia, Ohio, in 1994.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0628002"
+    },
+    {
+      "t": 3450,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Gabai's earlier comedy Virgin High was the first film appearance of Leslie Mann, who later became a Hollywood comedy regular and married director Judd Apatow.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Virgin_High"
+      }
+    },
+    {
+      "t": 3700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "This was the final acting credit of Shyra Deland, who plays Leah and had appeared in other late-90s erotic films like Sheer Passion and Andromina: The Pleasure Planet.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0216242"
+    },
+    {
+      "t": 3950,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The first Virtual Girl (1998) was produced by American Film Partners, with visual effects by Richard Helvey. It starred Max Dixon as a programmer tempted by his own sex software.",
+      "icon": "robot",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/virtualgirl.htm"
+      }
+    },
+    {
+      "t": 4300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film got a shout-out years later: it's referenced in the 2015 movie Dinosaur Island.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Richard Gabai also fronts a power-pop band, The Checks. He sang, played guitar and wrote the songs for them in Assault of the Party Nerds, and the band reappears on this film's soundtrack.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://theconstantbleeder.com/bmoviescult/assault-of-the-party-nerds-1989"
+      }
+    }
+  ]
+}
