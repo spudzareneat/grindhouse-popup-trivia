@@ -1,0 +1,348 @@
+{
+  "schema": 1,
+  "imdbId": "tt5304688",
+  "title": "Bad Sister",
+  "year": 2015,
+  "runtimeSec": 5220,
+  "generatedAt": "2026-12-03T06:26:56.516Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "In the opening, Jason plays a song in an online video. Some versions of the film cut the stars' names (Alyshia Ochse, Devon Werkheiser, Ryan Newman, Helen Eigenberg) from these opening credits.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Doug Campbell has made 30+ Lifetime movies since his first, Accused at 17 (2009). Mubi called him the network's most prolific writer-director of modern woman-in-peril films.",
+      "icon": "camera",
+      "byline": "Doug Campbell — Director",
+      "source": {
+        "type": "web",
+        "url": "https://mubi.com/notebook/posts/who-s-afraid-of-a-woman-in-peril-revamping-the-lifetime-movie-with-doug-campbell"
+      },
+      "person": "nm0132414",
+      "image": "https://m.media-amazon.com/images/M/MV5BNGM5YWEzNWItMGRlMy00ZmRjLWEzZGYtNjA5NWE3NTcxNzVjXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Before Lifetime, director Doug Campbell spent about two decades making home-video studio releases, indie erotic thrillers and occasional TV, per Mubi's Notebook.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mubi.com/notebook/posts/who-s-afraid-of-a-woman-in-peril-revamping-the-lifetime-movie-with-doug-campbell"
+      },
+      "person": "nm0132414",
+      "image": "https://m.media-amazon.com/images/M/MV5BNGM5YWEzNWItMGRlMy00ZmRjLWEzZGYtNjA5NWE3NTcxNzVjXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Mubi's Notebook reports Lifetime outsources 100% of its woman-in-peril films to outside production houses like Johnson Production Group, a Vancouver company behind this movie.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mubi.com/notebook/posts/who-s-afraid-of-a-woman-in-peril-revamping-the-lifetime-movie-with-doug-campbell"
+      }
+    },
+    {
+      "t": 900,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Lifetime films like this one are reportedly shot in twelve days or fewer, according to anecdotal reports cited by Mubi's Notebook.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mubi.com/notebook/posts/who-s-afraid-of-a-woman-in-peril-revamping-the-lifetime-movie-with-doug-campbell"
+      }
+    },
+    {
+      "t": 1050,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Lifetime launched Feb 1, 1984, merging Hearst/ABC's Daytime with Viacom's Cable Health Network. It lost money until 1986, long before it became the home of the women-in-peril movie.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Lifetime_(TV_network)"
+      }
+    },
+    {
+      "t": 1200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Devon Werkheiser (Jason) starred as Ned Bigby in Nickelodeon's Ned's Declassified School Survival Guide, which ran 54 episodes over three seasons from 2004 to 2007.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Ned%27s_Declassified_School_Survival_Guide"
+      },
+      "person": "nm0973974",
+      "image": "https://m.media-amazon.com/images/M/MV5BYjFkODkxNzAtZTVlOS00ODI1LWEzYmUtODc2ZDI2OThmMzI4XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Ned's Declassified, Devon Werkheiser's old show, was created by Scott Fellows, head writer of The Fairly OddParents. Its Nickelodeon debut drew about 914,000 tween viewers.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Ned%27s_Declassified_School_Survival_Guide"
+      },
+      "person": "nm0973974",
+      "image": "https://m.media-amazon.com/images/M/MV5BYjFkODkxNzAtZTVlOS00ODI1LWEzYmUtODc2ZDI2OThmMzI4XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1650,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Reviewer Lisa Marie Bowman likened the premise to a King of the Hill episode where Peggy Hill poses as a nun to land a teaching job, calling Bad Sister the sociopath-driven version.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://unobtainium13.com/2016/03/11/cleaning-out-the-dvr-12-bad-sister-dir-by-doug-campbell/"
+      }
+    },
+    {
+      "t": 1800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Bustle noted that Bad Sister, unlike many Lifetime movies, is not based on a true story. It compared it to the network's Dirty Teacher, which has a similar plot with a teacher in place of the nun.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.bustle.com/articles/131881-is-bad-sister-a-true-story-lifetimes-nun-thriller-is-scarier-than-reality"
+      }
+    },
+    {
+      "t": 1950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Naughty-nun movies are a real exploitation subgenre: 'nunsploitation' peaked in 1970s Europe, from Ken Russell's The Devils (1971) to Killer Nun (1978), which, like this film, was set in modern times.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Nunsploitation"
+      }
+    },
+    {
+      "t": 2100,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Ryan Whitney (Zoe Brady), credited as Ryan Newman when this was made, played Ginger on Disney XD's Zeke and Luther and Cindy Collins in the 2006 movie Zoom.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm1707018",
+      "image": "https://m.media-amazon.com/images/M/MV5BZDVlMjBjOTktYThhYy00NWNkLTkzNzMtNjQ2YzQ1YmFmNzQxXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2250,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Japan had its own Catholic-nun exploitation subgenre by the early 1970s. Wikipedia suggests it let filmmakers needle organized religion without attacking society's more sacred beliefs.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Nunsploitation"
+      }
+    },
+    {
+      "t": 2400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Ryan Whitney (Zoe Brady) was only 6 when she was motion-captured for the animated hit Monster House (2006), reportedly the youngest actor ever motion-captured.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm1707018",
+      "image": "https://m.media-amazon.com/images/M/MV5BZDVlMjBjOTktYThhYy00NWNkLTkzNzMtNjQ2YzQ1YmFmNzQxXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2550,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Devon Werkheiser (Jason) was signed to Universal Motown from 2007 to 2011 and released his first single, 'If Eyes Could Speak', in 2010. Not bad prep for playing a singing student.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Devon_Werkheiser"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Robert Leeshock (David) is best known as Liam Kincaid on the sci-fi series Earth: Final Conflict, which grew out of ideas by Star Trek creator Gene Roddenberry.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Earth:_Final_Conflict"
+      },
+      "person": "nm0498763",
+      "image": "https://m.media-amazon.com/images/M/MV5BZTdlNzNiYzUtN2JkNi00ZDMzLThlNzEtMGJiYzI1NWQ5NjMwXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2850,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Ryan Whitney (Zoe Brady) took over the role of Claudia Shepard in Sharknado 3: Oh Hell No! from Aubrey Peeples. She later graduated summa cum laude from UCLA in psychology.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Ryan_Whitney_(actress)"
+      }
+    },
+    {
+      "t": 3000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Alyshia Ochse (Laura) hosts a podcast called That One Audition. She also appeared in HBO's True Detective (2014).",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm1865462",
+      "image": "https://m.media-amazon.com/images/M/MV5BNjZkZmY1NDAtZWFhZi00ZDNjLWFiNjMtMDZhYWJiNmFiMWExXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Robert Leeshock (David) joined Earth: Final Conflict in season 2 as Liam Kincaid, a human/alien hybrid who ages to adulthood fast. The show ran 110 episodes, from 1997 to 2002.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Earth:_Final_Conflict"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Helen Eigenberg (Sister Rebecca) is the sister of actor David Eigenberg. She appeared in Terminator 3: Rise of the Machines (2003).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm1052414",
+      "image": "https://m.media-amazon.com/images/M/MV5BMDVhMzRhZmQtYTU5Ny00ODgyLWE4NzMtNzlmMmRkODlhYTU1XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3450,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Earth: Final Conflict grew from Gene Roddenberry's 1976 concept Battleground: Earth. It was renamed to avoid confusion with L. Ron Hubbard's Battlefield Earth.",
+      "icon": "saucer",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Earth:_Final_Conflict"
+      }
+    },
+    {
+      "t": 3600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The movie's tagline is 'How long has it been since your last confession?', and TMDB files it under the keyword 'erotic thriller'.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 3750,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Alyshia Ochse (Laura) also appeared in HBO's True Detective, which had a reported $4-4.5 million per episode. Lifetime movies like this one are made on a fraction of that, and in around twelve days.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/True_Detective_season_1"
+      }
+    },
+    {
+      "t": 3900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Doug Campbell's early Lifetime films focused on teen girls in danger (Betrayed at 17, Stalked at 17), then moved on to dangerous older women, as in Dirty Teacher and this film.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mubi.com/notebook/posts/who-s-afraid-of-a-woman-in-peril-revamping-the-lifetime-movie-with-doug-campbell"
+      },
+      "person": "nm0132414",
+      "image": "https://m.media-amazon.com/images/M/MV5BNGM5YWEzNWItMGRlMy00ZmRjLWEzZGYtNjA5NWE3NTcxNzVjXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4200,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Helen Eigenberg (Sister Rebecca) was in Terminator 3, which cost about $187.3 million and was the most expensive film ever greenlit at the time. This one was made for a tiny fraction.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Terminator_3:_Rise_of_the_Machines"
+      }
+    },
+    {
+      "t": 4600,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Lifetime's sister channel LMN launched June 29, 1998. Its US reach peaked at about 85 million households in 2013 and was down to roughly 47 million by late 2023.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Lifetime_Movie_Network"
+      }
+    },
+    {
+      "t": 5000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Production company Johnson Production Group was acquired by Newen in 2024 and rebranded in 2025 as Studio TF1 America, a company part-owned by Lifetime's parent A+E.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Johnson_Production_Group"
+      }
+    }
+  ]
+}
