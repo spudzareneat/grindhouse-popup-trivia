@@ -1,0 +1,448 @@
+{
+  "schema": 1,
+  "imdbId": "tt0113142",
+  "title": "Gamera, the Guardian of the Universe",
+  "year": 1995,
+  "runtimeSec": 5760,
+  "generatedAt": "2026-12-03T06:10:33.167Z",
+  "facts": [
+    {
+      "t": 65,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Studio Daiei announced a $10 million budget, but sources quoted in G-Fan magazine #40 put the real figure nearer $4.5 million. Director Shusuke Kaneko said early estimates hit $15 million.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.tohokingdom.com/movies/gamera_guardian_of_the_universe.htm"
+      }
+    },
+    {
+      "t": 110,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The patrol boat Nojima in this opening was a real Japanese vessel. It was later transferred to Malaysia.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://wikizilla.org/wiki/Gamera:_Guardian_of_the_Universe"
+      }
+    },
+    {
+      "t": 240,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The Japanese title, Gamera: Giant Monster Midair Battle, deliberately echoes the title of the 1967 Gamera vs. Gyaos, the first time Gamera fought these bat-like monsters.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://wikizilla.org/wiki/Gamera:_Guardian_of_the_Universe"
+      }
+    },
+    {
+      "t": 380,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Professor Hirata, the missing scientist, is a tribute to actor Akihiko Hirata, who played the tragic Dr. Serizawa in the original 1954 Godzilla.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 480,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Ayako Fujitani, who makes her film debut as Asagi, is the daughter of action star Steven Seagal. She returned as Asagi in both sequels, and later turned to writing and directing.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0297858",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTc3ODQwNTM3Nl5BMl5BanBnXkFtZTgwMDg5MTM0NjE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 601,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Yukijirō Hotaru, who plays police inspector Osako, took the role partly because of a link to the 1967 film Gamera vs. Gyaos, which featured an actor named Yukitarō Hotaru. He returned in both sequels.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0396212"
+    },
+    {
+      "t": 720,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Shinobu Nakayama, who plays ornithologist Mayumi Nagamine, was a teen pop singer before acting. She also appeared in Godzilla vs. Mechagodzilla II (1993) and returned for Gamera 3.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0620429"
+    },
+    {
+      "t": 840,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "This was the first kaiju film ever named to Japan's Kinema Junpo magazine top ten films of the year. The only other giant monster movie to make that list is Shin Godzilla (2016).",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 960,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Shusuke Kaneko admitted he never liked the old Gamera movies as a kid and first thought of making this one a comedy. Writer Kazunori Itô's new origin story for Gamera got the project going.",
+      "icon": "mic",
+      "byline": "Shusuke Kaneko — Director",
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1140,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Screenwriter Kazunori Itô disliked the kid sidekicks of the old Gamera films, but Daiei saw them as key. The compromise: teenage Asagi, who shares a psychic bond with Gamera.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Studio Daiei first planned to revive its giant statue hero Daimajin, then switched to Gamera. A script by longtime Gamera writer Niisan Takahashi was rejected as strictly children's entertainment.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Akira Kubo and Kojiro Hongo, veterans of 1960s-70s Toho and Daiei monster movies, pop up in minor roles as a nod to the classic era.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://wikizilla.org/wiki/Gamera:_Guardian_of_the_Universe"
+      }
+    },
+    {
+      "t": 1700,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "In the English dub, sound editor Paul Killam added shouts like 'Hit the strobes!' to the stadium scene. ADV Films dubbed the film at Industrial Smoke & Mirrors.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://wikizilla.org/wiki/Gamera:_Guardian_of_the_Universe"
+      }
+    },
+    {
+      "t": 1800,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Shusuke Kaneko and writer Kazunori Itô pulled in different directions: Itô pictured a modern King Kong vs. Godzilla, while Kaneko leaned toward the 1966 film The War of the Gargantuas.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Shusuke Kaneko treated Ishirō Honda's Godzilla films as a textbook, constantly asking himself how Honda, the director of the 1954 Godzilla, would stage each scene.",
+      "icon": "reel",
+      "byline": "Shusuke Kaneko — Director",
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Artist Masayuki Fukagawa made concept art for Gamera, Gyaos and Guiron but was never hired. He blames the toy company Takara not sponsoring the film.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://wikizilla.org/wiki/Gamera:_Guardian_of_the_Universe"
+      }
+    },
+    {
+      "t": 2350,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "James P. Hogan's science fiction Giant series, about a lost ancient civilization, deeply affected director Shusuke Kaneko and writer Kazunori Itō, and is thought to have influenced this film.",
+      "icon": "rocket",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2412,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The film calls the slab's writing Etruscan-linked runes, but the symbols are ordinary Elder Futhark runes from Scandinavia, used before and during the Viking Age.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2495,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The comma-shaped amulet is a magatama, a real Japanese ornament used as jewelry and ritual objects. Surviving examples date from roughly 1000 BCE to 500 CE.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The English dub features several voice actors from the anime Neon Genesis Evangelion, including the voices of Asuka, Ritsuko, Gendo and Toji.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Noriaki Yuasa, who directed most of the 1960s-70s Gamera films, disliked the Heisei revival. He felt Gamera was for kids and said the films shouldn't aspire to be art films.",
+      "icon": "mic",
+      "byline": "Noriaki Yuasa — Original Gamera Director",
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3020,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Early scripts planned a cameo by Baubau, the dog mascot of the TV show Susume! Denpa Shonen. It never made the final film.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://wikizilla.org/wiki/Gamera:_Guardian_of_the_Universe"
+      }
+    },
+    {
+      "t": 3142,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Mishima Station in Shizuoka, named in this news bulletin, was a real filming location. Other locations included Fukuoka and the Hakkei-jima Sea Paradise in Yokohama.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Before Kazunori Itô wrote the final script, brothers Chiaki and Kazuya Konaka drafted a version. Their ideas were later recycled in Digimon Tamers (2001), Ultraman Tiga and Gamera the Brave (2006).",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "In Japan the film drew about 900,000 viewers and earned roughly 520 million yen (about $6 million) in distribution income. Toho, Godzilla's studio, distributed this Daiei film.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.tohokingdom.com/movies/gamera_guardian_of_the_universe.htm"
+      }
+    },
+    {
+      "t": 3500,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Roger Ebert gave the film three out of four stars, writing that it is not a good movie but a good moviegoing experience. He found it more fun than the solemn blockbuster Air Force One.",
+      "icon": "star",
+      "byline": "Roger Ebert",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Effects director Shinji Higuchi won Yokohama Film Festival's Best Technical award here. He later co-directed Shin Godzilla, the only other kaiju film on the Kinema Junpo top ten.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://wikizilla.org/wiki/Gamera:_Guardian_of_the_Universe"
+      }
+    },
+    {
+      "t": 3900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The Japanese poster is a near-exact copy of the poster for Gamera vs. Gyaos (1967), the first film where Gamera fought these bat-like monsters.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria gave it three and a half stars, calling the plot a silly affair of kaiju clichés but the film superbly staged. He found the English dub surprisingly good.",
+      "icon": "star",
+      "byline": "Richard Scheib — Moria",
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/?p=2084"
+      }
+    },
+    {
+      "t": 4110,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Effects director Shinji Higuchi cast a woman, Yuhmi Kaneyama, as Super Gyaos for her different body shape. She is described as the first actress to play a kaiju in a film.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://wikizilla.org/wiki/Gamera:_Guardian_of_the_Universe"
+      }
+    },
+    {
+      "t": 4339,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The image of a monster nesting on Tokyo Tower is said to trace back to a 1981 Urusei Yatsura anime episode written by director Shusuke Kaneko himself.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://wikizilla.org/wiki/Gamera:_Guardian_of_the_Universe"
+      }
+    },
+    {
+      "t": 4500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Koichi Kawakita, longtime special effects director of Toho's Godzilla films, called this film enjoyable and said director Shusuke Kaneko's thoughtfulness suggested it could succeed.",
+      "icon": "sunglasses",
+      "byline": "Koichi Kawakita — Godzilla effects director",
+      "source": {
+        "type": "web",
+        "url": "https://wikizilla.org/wiki/Gamera:_Guardian_of_the_Universe"
+      }
+    },
+    {
+      "t": 4700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Shusuke Kaneko said the set was haunted by Godzilla envy. Everyone felt pressure to match Toho's hit series, and crew members kept accidentally calling Gamera Godzilla.",
+      "icon": "mic",
+      "byline": "Shusuke Kaneko — Director",
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "For the 1998 UK release, much of composer Kow Otani's score was replaced with other music. Wikizilla says it was techno; IMDb says heavy metal.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://wikizilla.org/wiki/Gamera:_Guardian_of_the_Universe"
+      }
+    },
+    {
+      "t": 5200,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The 1997 US video release from ADV Films covered Japanese on-screen text with black boxes holding green English text. ADV skipped that trick on the two sequels.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film won four awards at the 17th Yokohama Film Festival and the Seiun Award for Best Dramatic Presentation. Shinobu Nakayama was nominated for a Japan Academy Prize for supporting actress.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://wikizilla.org/wiki/Gamera:_Guardian_of_the_Universe"
+      }
+    },
+    {
+      "t": 5400,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "In 1998, BBC Two used footage of the Gamera vs. Gyaos final battle in Monster Night, an evening of programming devoted to giant-monster movies.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://wikizilla.org/wiki/Gamera:_Guardian_of_the_Universe"
+      }
+    },
+    {
+      "t": 5600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Shusuke Kaneko started at Nikkatsu making Roman Porno pink films. He later directed Godzilla, Mothra and King Ghidorah (2001) and the Death Note movies (2006).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    }
+  ]
+}
