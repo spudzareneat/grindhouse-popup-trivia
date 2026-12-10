@@ -1,0 +1,355 @@
+{
+  "schema": 1,
+  "imdbId": "tt2281215",
+  "title": "Elf-Man",
+  "year": 2011,
+  "runtimeSec": 5160,
+  "generatedAt": "2026-12-10T06:08:33.831Z",
+  "facts": [
+    {
+      "t": 100,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Mackenzie Astin (Eric) is the son of Patty Duke and John Astin, Gomez on TV's The Addams Family. His half-brother is Sean Astin of The Goonies and Lord of the Rings.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0040015",
+      "image": "https://m.media-amazon.com/images/M/MV5BY2YwNjRlY2QtMTM3NS00NWQ1LTg0OTQtNjIzMDM5MzU5OGYzXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 330,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Ethan Wiley began his career sweeping floors at Industrial Light & Magic, then made Ewok feet and wrangled Ewoks on Return of the Jedi.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://trainwreckdsociety.com/2013/05/28/ethan-wiley-interview/"
+      },
+      "person": "nm0928832"
+    },
+    {
+      "t": 510,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The marching band in the Christmas parade is real: the Oakdale High School Marching Band and Color Guard of Jarrettsville, Maryland, filmed in downtown Frederick, Maryland.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 590,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Mirelly Taylor, who plays butcher Amy, spoke only Spanish until she moved to the U.S. at age 11. She later married actor Brian Tee.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0652608",
+      "image": "https://m.media-amazon.com/images/M/MV5BNDhhODZkYWMtNzU2Mi00YWQ5LWFhYjktN2JjMTc4NjU3M2IzXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 707,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Continuity slip: in this butcher shop scene, Mr. Glavenstein the butcher has no gloves, then gloves, then no gloves again.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Frederick News-Post reported the crew shot at three downtown Frederick, Maryland spots, including the shop Dancing Bear Toys and Gifts, with Jackass star Wee Man in town.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.fredericknewspost.com/archive/wee-man-hits-up-local-spots-as-film-shoots-downtown/article_318b306d-feb1-59d7-ae6a-974903323314.html"
+      }
+    },
+    {
+      "t": 900,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Ethan Wiley worked almost two years on Gremlins, from early design through puppeteering. He later wrote an early draft of Spider-Man.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0928832"
+    },
+    {
+      "t": 1040,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The small-town Christmas setting is real: the Film Father blog says co-writer and producer Richard Jefferies' hometown is Frederick, Maryland, where the movie was shot.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmfather.blogspot.com/2012/12/elf-man-2012.html"
+      }
+    },
+    {
+      "t": 1180,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Villain Mickey is played by Jeffrey Combs, famous as mad scientist Herbert West in 1985's Re-Animator. Horror fans call him 'the first Lovecraftian actor.'",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0001062",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjE3Njg1NDEzN15BMl5BanBnXkFtZTcwNTk4Nzg5MQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1280,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Mirelly Taylor, who plays butcher Amy, was mentored in Los Angeles by acting coach Allan Miller, whose students have included Barbra Streisand, Meryl Streep and Al Pacino.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0652608",
+      "image": "https://m.media-amazon.com/images/M/MV5BNDhhODZkYWMtNzU2Mi00YWQ5LWFhYjktN2JjMTc4NjU3M2IzXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1380,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Jeffrey Combs auditioned for Commander Riker on Star Trek: The Next Generation. He lost to Jonathan Frakes, who later cast him on Deep Space Nine, where Combs played Weyoun five times as clones.",
+      "icon": "rocket",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001062",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjE3Njg1NDEzN15BMl5BanBnXkFtZTcwNTk4Nzg5MQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1560,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Elf-Man was designed by Chris Walas, Ethan Wiley's former boss on Gremlins. Walas also built many of the film's creature props.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://trainwreckdsociety.com/2013/05/28/ethan-wiley-interview/"
+      }
+    },
+    {
+      "t": 1620,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Elf-Man star Jason 'Wee Man' Acuña, from Jackass, said this was his first role in a family-friendly movie.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0010338",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTY4NzIyMjQ1Ml5BMl5BanBnXkFtZTcwMzg5MDU3MQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Elf-Man's designer Chris Walas won the Best Makeup Oscar for The Fly, then made his directing debut with The Fly II (1989).",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Chris_Walas"
+      }
+    },
+    {
+      "t": 1850,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "GeekTyrant's Mick Joest called Elf-Man an 'atrocity of a Christmas film' when the trailer hit, but said it 'sounds so bad it might actually be good.'",
+      "icon": "mic",
+      "byline": "Mick Joest — GeekTyrant",
+      "source": {
+        "type": "web",
+        "url": "https://geektyrant.com/news/former-jackass-cast-member-wee-man-has-a-christmas-movie-about-an-elf-superhero-and-its-bad"
+      }
+    },
+    {
+      "t": 2000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Wee Man is also a pro skater. His modified mini skateboard is so short that most skaters who try it lean too far forward and fall off.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0010338",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTY4NzIyMjQ1Ml5BMl5BanBnXkFtZTcwMzg5MDU3MQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2150,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Carly Robell, who plays little Kasey, later turned up in the found-footage horror anthology V/H/S/2 (2013), a long way from Christmas cheer.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm4932807"
+    },
+    {
+      "t": 2330,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The blog Film Father gave Elf-Man 3 stars and praised the heartwarming score by Joseph Bauer, calling the movie 'fun family viewing' and a good alternative to standard Christmas favorites.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmfather.blogspot.com/2012/12/elf-man-2012.html"
+      }
+    },
+    {
+      "t": 2500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Wiley said family films came easily because his horror work already built imaginative, funny fantasy worlds. He called it a welcome break from gore and slashers.",
+      "icon": "mic",
+      "byline": "Ethan Wiley — Director",
+      "source": {
+        "type": "web",
+        "url": "https://trainwreckdsociety.com/2013/05/28/ethan-wiley-interview/"
+      },
+      "person": "nm0928832"
+    },
+    {
+      "t": 2700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Ethan Wiley and star Jeffrey Combs go back: Wiley wrote and produced the horror film Brutal, which also stars Combs and Michael Berryman.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jeffrey Combs voiced the Scarecrow on The New Batman Adventures and the Question on Justice League Unlimited, and Ratchet on Transformers: Prime.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0001062",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjE3Njg1NDEzN15BMl5BanBnXkFtZTcwNTk4Nzg5MQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jason Acuña was Punk'd on the same episode as Jack Osbourne, Ozzy's son. It was Season 1, Episode 5.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0010338",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTY4NzIyMjQ1Ml5BMl5BanBnXkFtZTcwMzg5MDU3MQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Mackenzie Astin, who plays dad Eric Harper, lost the top of his right ear in a car accident.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0040015",
+      "image": "https://m.media-amazon.com/images/M/MV5BY2YwNjRlY2QtMTM3NS00NWQ1LTg0OTQtNjIzMDM5MzU5OGYzXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Common Sense Media's Tracy Moore gave Elf-Man 2 of 5 stars. She called it a 'poor man's Home Alone' and a watered-down version of better adventures.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Chris Walas, who designed Elf-Man, was also behind the scene in Raiders of the Lost Ark where the Nazis' faces melt when the Ark of the Covenant is opened.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Chris_Walas"
+      }
+    },
+    {
+      "t": 4100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Elf-Man went straight to video. Anchor Bay Entertainment released it in the US, UK, Australia and New Zealand on December 4, 2012.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Mackenzie Astin and his half-brother Sean Astin both guest-starred in Season 9 of NCIS, in different episodes: Mackenzie in 'Life Before His Eyes' and Sean in 'The Tell' (2012).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0040015",
+      "image": "https://m.media-amazon.com/images/M/MV5BY2YwNjRlY2QtMTM3NS00NWQ1LTg0OTQtNjIzMDM5MzU5OGYzXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Wiley told an interviewer in 2013 that a sequel, Elf-Man 2, was in preparation.",
+      "icon": "link",
+      "byline": "Ethan Wiley — Director",
+      "source": {
+        "type": "web",
+        "url": "https://trainwreckdsociety.com/2013/05/28/ethan-wiley-interview/"
+      },
+      "person": "nm0928832"
+    }
+  ]
+}
