@@ -1,0 +1,285 @@
+{
+  "schema": 1,
+  "imdbId": "tt0099256",
+  "title": "Chill Factor",
+  "year": 1989,
+  "runtimeSec": 5700,
+  "generatedAt": "2026-12-10T05:14:20.821Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "This 1989 New Zealand-shot thriller was never released in New Zealand. It later reached DVD in 2004 under a different title, The Lost Samurai.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director David McKenzie is married to star Laura McKenzie (Katherine Sanders). Her travel show, Laura McKenzie's Traveler, earned her two Emmy nominations.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0571561",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTk4MTc5Njg2M15BMl5BanBnXkFtZTcwNTYxMDgxNw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Producer Dale Bradley made his big-screen directing debut with the Gallipoli drama Chunuk Bair (1991). He and his brother Grant, an executive producer here, later founded Daybreak Pictures.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.nzonscreen.com/person/dale-bradley/biography"
+      }
+    },
+    {
+      "t": 780,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Laura McKenzie (Katherine Sanders) was a real travel TV host. Her show Traveler has aired in over 180 US markets, and this was her film debut.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.moviemeter.com/movies/action/chill-factor"
+      },
+      "person": "nm0571561",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTk4MTc5Njg2M15BMl5BanBnXkFtZTcwNTYxMDgxNw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1100,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Paul Williams (Clifford White) wrote the Carpenters' \"We've Only Just Begun\" and \"Rainy Days and Mondays\", plus the lyrics to The Love Boat theme.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0931437",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTc3NzI3MjM3OV5BMl5BanBnXkFtZTcwMzY3ODQ3MQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Nathaniel Lees, who plays Charles here, later played the orc Uglúk in The Lord of the Rings: The Two Towers (2002) and Captain Mifune in the Matrix sequels.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Nathaniel_Lees"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Paul Williams (Clifford White) won an Oscar for co-writing \"Evergreen\", the Barbra Streisand love theme from A Star Is Born. He also co-wrote \"Rainbow Connection\" for The Muppet Movie.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0931437",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTc3NzI3MjM3OV5BMl5BanBnXkFtZTcwMzY3ODQ3MQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Paul Williams (Clifford White) played the villainous Swan in Brian De Palma's Phantom of the Paradise (1974). He also played Little Enos in Smokey and the Bandit.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0931437",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTc3NzI3MjM3OV5BMl5BanBnXkFtZTcwMzY3ODQ3MQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film's credits are a mess. The NZ video database nzvideos.org lists the director as David L. Stanton and dates the film 1988, not 1989. IMDb credits David McKenzie.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://nzvideos.org/chill.html"
+      }
+    },
+    {
+      "t": 2300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Patrick Macnee (Carl Lawton) played secret agent John Steed in The Avengers. He appeared in all but two of the show's 161 completed episodes.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Patrick_Macnee"
+      },
+      "person": "nm0001495",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTcxOTQ0MzEwNl5BMl5BanBnXkFtZTgwMDk4NDgwNjE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "A year after this film, Patrick Macnee (Carl Lawton) had a UK Top 10 hit. His 1964 Avengers duet \"Kinky Boots\" with Honor Blackman got renewed BBC Radio One play in 1990.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Patrick_Macnee"
+      },
+      "person": "nm0001495",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTcxOTQ0MzEwNl5BMl5BanBnXkFtZTgwMDk4NDgwNjE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Patrick Wayne (Jerry Rivers) played lawman Pat Garrett in Young Guns (1988), a year before this. In 1990 he hosted a revival of the game show Tic-Tac-Dough.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Patrick_Wayne"
+      }
+    },
+    {
+      "t": 3100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Patrick Macnee (Carl Lawton) played Sir Denis Eton-Hogg in This Is Spinal Tap. He was also Dr. George Waggner in The Howling, a name borrowed from the director of The Wolf Man.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Patrick_Macnee"
+      },
+      "person": "nm0001495",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTcxOTQ0MzEwNl5BMl5BanBnXkFtZTgwMDk4NDgwNjE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Before D-Day, Patrick Macnee (Carl Lawton) caught bronchitis while serving on a Royal Navy motor torpedo boat. He was in hospital when his boat and crew were lost in action.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Patrick_Macnee"
+      },
+      "person": "nm0001495",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTcxOTQ0MzEwNl5BMl5BanBnXkFtZTgwMDk4NDgwNjE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The producing Bradley brothers, Dale and Grant, later set up the NZ/UK-based Aristos Films in 2013. Dale went on to direct six more features after Chill Factor and produced dozens more.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.nzonscreen.com/person/dale-bradley/biography"
+      }
+    },
+    {
+      "t": 3900,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Carrie Snodgress (Amy Carlisle) was Oscar-nominated for Best Actress for Diary of a Mad Housewife (1970). It also won her two Golden Globes.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Carrie_Snodgress"
+      },
+      "person": "nm0811202",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTY2NDMwNTgyNl5BMl5BanBnXkFtZTcwOTM4MzcxOA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Neil Young wrote \"Heart of Gold\" and \"A Man Needs a Maid\" about his relationship with Carrie Snodgress (Amy Carlisle). They were together from 1970 to 1975, and the songs are on his album Harvest.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Carrie_Snodgress"
+      },
+      "person": "nm0811202",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTY2NDMwNTgyNl5BMl5BanBnXkFtZTcwOTM4MzcxOA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "A New Zealand video database says no PAL VHS tape of this film is known to exist. The only home copy it lists is a no-extras NTSC DVD sold as The Lost Samurai.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://nzvideos.org/chill.html"
+      }
+    },
+    {
+      "t": 4700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Sylvester Stallone said Carrie Snodgress (Amy Carlisle) was the first actress considered for Adrian in Rocky. She turned it down because the pay was low.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Carrie_Snodgress"
+      },
+      "person": "nm0811202",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTY2NDMwNTgyNl5BMl5BanBnXkFtZTcwOTM4MzcxOA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Patrick Wayne (Jerry Rivers) is John Wayne's son. He first appeared as an uncredited extra in Rio Grande (1950), then played Lt. Greenhill in The Searchers, with his father starring.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Patrick_Wayne"
+      },
+      "person": "nm0915618",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTQ0MzM2Mzc0Ml5BMl5BanBnXkFtZTcwMjY2NDQyOA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Patrick Wayne (Jerry Rivers) played the title hero in Sinbad and the Eye of the Tiger (1977). He also screen-tested for Superman (1978).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Patrick_Wayne"
+      },
+      "person": "nm0915618",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTQ0MzM2Mzc0Ml5BMl5BanBnXkFtZTcwMjY2NDQyOA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    }
+  ]
+}
