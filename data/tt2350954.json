@@ -1,0 +1,479 @@
+{
+  "schema": 1,
+  "imdbId": "tt2350954",
+  "title": "Santa's Summer House",
+  "year": 2013,
+  "runtimeSec": 5400,
+  "generatedAt": "2026-12-10T05:29:09.725Z",
+  "facts": [
+    {
+      "t": 60,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director David DeCoteau started a Roger Corman fan club as a kid. A letter from it led to a meeting with Corman and a 1980 job as a production assistant at Corman's New World Pictures.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/David_DeCoteau"
+      },
+      "person": "nm0213983",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjEyNDUxNjQyMV5BMl5BanBnXkFtZTgwMDczOTM5MTE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 120,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director David DeCoteau, famed for homoerotic horror, made this family film under the name Mary Crawford. He used the same alias for A Talking Cat!?!",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0213983",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjEyNDUxNjQyMV5BMl5BanBnXkFtZTgwMDczOTM5MTE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 210,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director David DeCoteau says he turned down a young Brad Pitt for his film Dr. Alien during the 1987-88 writers' strike, and later regretted it. He also passed on James Franco after three auditions.",
+      "icon": "mic",
+      "byline": "David DeCoteau — Director",
+      "source": {
+        "type": "web",
+        "url": "https://thepinknews.com/2008/05/07/interview-the-master-of-homoerotic-horror"
+      },
+      "person": "nm0213983",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjEyNDUxNjQyMV5BMl5BanBnXkFtZTgwMDczOTM5MTE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The Malibu mansion here is the same house used in DeCoteau's A Talking Cat!?! (2013). Both films were also written by Andrew Helm.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 390,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "David DeCoteau's shoots usually run under a week. He has said the original Voodoo Academy took about four days, and a sequel was reportedly done in a single day.",
+      "icon": "camera",
+      "byline": "The Schlock Pit",
+      "source": {
+        "type": "web",
+        "url": "https://theschlockpit.com/2020/01/12/bones-of-it-skeletons-1997-david-decoteau/"
+      },
+      "person": "nm0213983",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjEyNDUxNjQyMV5BMl5BanBnXkFtZTgwMDczOTM5MTE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 480,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Action stars Cynthia Rothrock, Gary Daniels, Daniel Bernhardt, Kathy Long and Christopher Mitchum are all in this movie, and nobody throws a single martial arts move.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 570,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Wikipedia credits director David DeCoteau with 102 films between 1986 and 2014. Under the alias Mary Crawford he is also credited as this movie's cinematographer.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/David_DeCoteau"
+      }
+    },
+    {
+      "t": 660,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Mike Nelson, Kevin Murphy and Bill Corbett of MST3K fame riffed this film as a RiffTrax. It is one of only two DeCoteau films they have riffed, the other being A Talking Cat!?!",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 840,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Cynthia Rothrock, here playing Mrs. Claus (Nanna), reportedly inspired Mortal Kombat's Sonya Blade. She debuted in the Hong Kong action film Yes, Madam (1985) opposite Michelle Yeoh.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001686",
+      "image": "https://m.media-amazon.com/images/M/MV5BOGYwNzIyNGMtNTBjMy00Zjc2LWE5NzktZjgxYTcwZjdkYTdmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 930,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Jessica Morris, who plays Constance, modeled in Japan when she was 16. She later had soap roles on One Life to Live and Party of Five.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0606637",
+      "image": "https://m.media-amazon.com/images/M/MV5BYjA0MDE1YjUtYmE2MS00YTFhLTliNWQtOGM5MmNmMTFmNTA3XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Rothrock tore the ACL in her right knee between two Hong Kong films, skipped surgery, and kept working. Doctors found her thigh muscles were strong enough to hold the kneecap in place.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001686",
+      "image": "https://m.media-amazon.com/images/M/MV5BOGYwNzIyNGMtNTBjMy00Zjc2LWE5NzktZjgxYTcwZjdkYTdmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1160,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Kathy Long, who plays Sadie, is a five-time world kickboxing champion. She was also Michelle Pfeiffer's fight double as Catwoman in Batman Returns (1992).",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0519054"
+    },
+    {
+      "t": 1320,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Gary Daniels, who plays Dean, earned his first acting credits in the Philippines. He later starred in Fist of the North Star (1995) and appeared in The Expendables (2010).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0199939",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTQ5NTk5ODI4NF5BMl5BanBnXkFtZTgwNjM3OTQwMzE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1480,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Gary Daniels named his third son Kenshiro, after the hero he played in Fist of the North Star (1995).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0199939",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTQ5NTk5ODI4NF5BMl5BanBnXkFtZTgwNjM3OTQwMzE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1640,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Daniel Bernhardt (Bryan) later fought Keanu Reeves in The Matrix Reloaded (2003) and John Wick (2014). He once starred in Bloodsport II: The Next Kumite (1996).",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0076780",
+      "image": "https://m.media-amazon.com/images/M/MV5BNThlZTViNmEtOGQzNS00YzI1LTljOTQtODI3OGY4MmI2ZjU0XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1800,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Before acting, Daniel Bernhardt worked as a model in Paris. He is also reportedly Bob Odenkirk's personal trainer.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0076780",
+      "image": "https://m.media-amazon.com/images/M/MV5BNThlZTViNmEtOGQzNS00YzI1LTljOTQtODI3OGY4MmI2ZjU0XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1960,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Christmas carols were arranged by Harry Manfredini, composer of the Friday the 13th films. They are uncredited smooth-jazz-style takes on Jingle Bells, Silent Night and others.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2120,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "TMDB lists the budget at $1,000,000 and tags the film 'no budget' and 'corgi'.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 2280,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jessica Morris (Constance) later starred in Lifetime's The Wrong Roommate (2016), a movie also directed by David DeCoteau.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0606637",
+      "image": "https://m.media-amazon.com/images/M/MV5BYjA0MDE1YjUtYmE2MS00YTFhLTliNWQtOGM5MmNmMTFmNTA3XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2440,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Christopher Mitchum, who plays Santa, is the son of Robert Mitchum. He made John Wayne films Chisum and Rio Lobo (both 1970). In 2012 he ran for Congress and lost narrowly.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Christopher_Mitchum"
+      }
+    },
+    {
+      "t": 2600,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Nathan Rabin called this film a 'transcendently silly' companion to A Talking Cat!?! He singled out Christopher Mitchum's warm Santa as the best performance.",
+      "icon": "mic",
+      "byline": "Nathan Rabin",
+      "source": {
+        "type": "web",
+        "url": "https://nathanrabin.com/happy-place/2018/11/14/this-looks-terrible-santas-summer-house"
+      }
+    },
+    {
+      "t": 2760,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Nathan Rabin noted the film is set in summer with no snow, reindeer or elves. He found its blend of wholesomeness and incompetence hypnotic.",
+      "icon": "mic",
+      "byline": "Nathan Rabin",
+      "source": {
+        "type": "web",
+        "url": "https://nathanrabin.com/happy-place/2018/11/14/this-looks-terrible-santas-summer-house"
+      }
+    },
+    {
+      "t": 2920,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Writer Nathan Rabin said Cynthia Rothrock struggles with the sassy, maternal warmth of Mrs. Claus and delivers many of her lines in a robotic monotone.",
+      "icon": "mic",
+      "byline": "Nathan Rabin",
+      "source": {
+        "type": "web",
+        "url": "https://nathanrabin.com/happy-place/2018/11/14/this-looks-terrible-santas-summer-house"
+      }
+    },
+    {
+      "t": 3080,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Neon Splatter says DeCoteau's training in cheap, fast adult and Full Moon direct-to-video work made him a go-to director for Hallmark and Lifetime.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.neonsplatter.com/afternoon-delights/the-house-that-decoteau-built-er-rented"
+      }
+    },
+    {
+      "t": 3240,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Neon Splatter found the same sprawling rented Malibu mansion in many DeCoteau films from 2011 to 2014, reportedly including some adult titles by other directors.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.neonsplatter.com/afternoon-delights/the-house-that-decoteau-built-er-rented"
+      }
+    },
+    {
+      "t": 3400,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film shot at 1807 Latigo Canyon Road in Malibu, California.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3560,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Cynthia Rothrock holds black belts in several styles, including a 7th degree in Tang Soo Do. She was a five-time undefeated World Karate Champion in forms and weapons (1981-85).",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001686",
+      "image": "https://m.media-amazon.com/images/M/MV5BOGYwNzIyNGMtNTBjMy00Zjc2LWE5NzktZjgxYTcwZjdkYTdmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3720,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Gary Daniels compiled a kickboxing record of 22-2 in the U.S., with 21 knockouts, before turning to acting.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0199939",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTQ5NTk5ODI4NF5BMl5BanBnXkFtZTgwNjM3OTQwMzE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3880,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film's RiffTrax description says Santa (Christopher Mitchum) tries to fix his guests' relationship problems with an extremely long croquet match.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.rifftrax.com/node/4019651"
+      }
+    },
+    {
+      "t": 4040,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Christopher Mitchum's older brother James began acting at 16 because Elvis Presley could not play Robert Mitchum's kid brother in Thunder Road (1958). Robert Mitchum was their father.",
+      "icon": "star",
+      "byline": "Christopher Mitchum — Santa",
+      "source": {
+        "type": "interview",
+        "url": "https://nanarland.com/interviews/entretiens/en/christopher-mitchum.html"
+      }
+    },
+    {
+      "t": 4200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Santa actor Christopher Mitchum says his Spanish thriller Summertime Killer ran a year in a Madrid cinema. That made him a big star in Asia and led to work in the Philippines and Thailand.",
+      "icon": "mic",
+      "byline": "Christopher Mitchum — Santa",
+      "source": {
+        "type": "interview",
+        "url": "https://nanarland.com/interviews/entretiens/en/christopher-mitchum.html"
+      }
+    },
+    {
+      "t": 4400,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film was later referenced in the RiffTrax special Dancin': It's On! (2021).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4560,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Harry Manfredini, who arranged this film's carols, made Friday the 13th's famous 'ki ki ki, ma ma ma' by whispering 'kill' and 'mommy' syllables into an Echoplex reverb machine.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.mentalfloss.com/article/562144/friday-the-13th-jason-voorhees-whisper-sound-effect-story"
+      }
+    },
+    {
+      "t": 4720,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Kathy Long, who plays Sadie, was training for an MMA comeback at 51 under coach Josh Barnett. She had only one MMA fight and had been sidelined by a torn ACL for nearly six years.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.vice.com/en/article/kathy-long-defying-the-boundaries"
+      },
+      "person": "nm0519054"
+    },
+    {
+      "t": 4880,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "As a Tae Kwon Do fighter in England, Gary Daniels (Dean) was disqualified three times for knocking out his opponents. All three of his losses in that record were disqualifications.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0199939",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTQ5NTk5ODI4NF5BMl5BanBnXkFtZTgwNjM3OTQwMzE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5040,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Daniel Bernhardt (Bryan) played Siro on the TV series Mortal Kombat: Conquest (1998-99). Co-star Cynthia Rothrock is said to have inspired the Mortal Kombat character Sonya Blade.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0076780",
+      "image": "https://m.media-amazon.com/images/M/MV5BNThlZTViNmEtOGQzNS00YzI1LTljOTQtODI3OGY4MmI2ZjU0XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Malibu mansion that DeCoteau reused in many films has odd decor, including a half Volkswagen turned into a loveseat and driftwood holding red polyester boots. Neon Splatter's Rob Dean noted this.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.neonsplatter.com/afternoon-delights/the-house-that-decoteau-built-er-rented"
+      }
+    },
+    {
+      "t": 5340,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "RiffTrax's Santa's Summer House riffs were written by Mike Nelson, Bill Corbett, Conor Lastowka and Sean Thomason, with help from Jason Miller and Zachary Shatzer.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.rifftrax.com/node/4019651"
+      }
+    }
+  ]
+}
