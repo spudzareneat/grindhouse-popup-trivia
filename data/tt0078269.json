@@ -1,0 +1,657 @@
+{
+  "schema": 1,
+  "imdbId": "tt0078269",
+  "title": "The Silent Partner",
+  "year": 1978,
+  "runtimeSec": 6360,
+  "generatedAt": "2026-12-10T06:00:44.268Z",
+  "facts": [
+    {
+      "t": 75,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The mall in the opening shot is Toronto's Eaton Centre, which had opened only months before filming. It stayed open to shoppers throughout the shoot.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "This was the first production from Carolco Pictures. The studio later made Rambo, Total Recall, Terminator 2 and Basic Instinct before bankruptcy in 1995.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 236,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The fish Miles mentions, Holacanthus tricolor, is a saltwater Rock Beauty. IMDb's goofs note the angelfish in his aquarium is a freshwater species.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 330,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film was shot in Toronto in fall 1977 on a $2.5 million budget, with interior sets built at Cinespace Film Studios in Kleinburg, Ontario.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "A Danish novel, an American script and Lebanese and Hungarian-American producers still counted as Canadian for tax purposes, thanks to director Daryl Duke and star Christopher Plummer.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://cinema-scope.com/?p=13643"
+      }
+    },
+    {
+      "t": 520,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Writer Curtis Hanson wrote the script on spec hoping to direct it. The producers wanted a Canadian director, so TV veteran Daryl Duke got the job.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0000436",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTM3MzIzMzExOV5BMl5BanBnXkFtZTcwMTEyNjA1Mw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 665,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Elliott Gould told The New Beverly that Christopher Plummer, the mall Santa, 'gave me a touch of class' and was 'a very very creepy guy in that part.'",
+      "icon": "mic",
+      "byline": "Elliott Gould",
+      "source": {
+        "type": "web",
+        "url": "https://thenewbev.com/blog/2016/12/an-interview-with-elliott-gould/"
+      }
+    },
+    {
+      "t": 760,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jazz pianist Oscar Peterson scored this film, his only dramatic feature score. He also happened to be a schoolmate of star Christopher Plummer.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 860,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Star Elliott Gould held a private screening of the film for Alfred Hitchcock, who apparently loved it.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001285",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjEzNzU0MTA0OV5BMl5BanBnXkFtZTcwODQ2NDM2Mw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 960,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "It's a remake of the 1969 Danish film Tænk på et tal, from Anders Bodelsen's novel 'Think of a Number'. The beheading murder wasn't in the book or the Danish film.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1060,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Elliott Gould called this script 'the best script I've read since The Touch', the 1971 Ingmar Bergman film he'd made.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0001285",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjEzNzU0MTA0OV5BMl5BanBnXkFtZTcwODQ2NDM2Mw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1160,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "When Elliott Gould first met director Daryl Duke, Duke told him, 'I don't want any of you in the picture.' Gould said he was baffled but came to adore Duke.",
+      "icon": "mic",
+      "byline": "Elliott Gould",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1310,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The stolen $48,350 in Canadian dollars is worth about $176,000 Canadian in 2020, or around $138,000 US.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1420,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Christopher Plummer wears fake nails in most scenes. Makeup on his other 1978 film, the sci-fi adventure Starcrash, had ruined his real ones.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001626",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTU5MzQ5MDY3NF5BMl5BanBnXkFtZTcwNzMxOTU5Ng@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1540,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Robert Altman said Elliott Gould hadn't found work for six months before casting him in The Long Goodbye (1973). The film's star went on to host Saturday Night Live six times.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001285",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjEzNzU0MTA0OV5BMl5BanBnXkFtZTcwODQ2NDM2Mw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1650,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Christopher Plummer, playing Santa-suited robber Harry Reikle, won his Oscar for Beginners at 82. That made him the oldest acting winner ever.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001626",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTU5MzQ5MDY3NF5BMl5BanBnXkFtZTcwNzMxOTU5Ng@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1805,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "John Candy, here in an early supporting role as Simonsen, was still two years from his Hollywood breakout. IMDb notes the film is often cited as an early Candy credit.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1865,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The script just called John Candy's bank colleague 'Simonson.' Star Elliott Gould told The New Beverly he privately dubbed him 'Raoul' and couldn't stop smiling whenever he said it.",
+      "icon": "sunglasses",
+      "byline": "Elliott Gould",
+      "source": {
+        "type": "interview",
+        "url": "https://thenewbev.com/blog/2016/12/an-interview-with-elliott-gould/"
+      }
+    },
+    {
+      "t": 1925,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "JoBlo notes that John Candy's pot-smoking scene with Elliott Gould winks at Gould's countercultural fame from M*A*S*H and Bob & Carol & Ted & Alice.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/the-silent-partner-christopher-plummer-santa/"
+      }
+    },
+    {
+      "t": 2050,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "IMDb lists Die Hard (1988) and Die Hard 2 (1990) among the films that reference this one. All three are heist-gone-wrong stories set at Christmas.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2125,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Susannah York (Julie) was Oscar-nominated for They Shoot Horses, Don't They? (1969). She won Best Actress at Cannes in 1972 for Robert Altman's Images.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0948772",
+      "image": "https://m.media-amazon.com/images/M/MV5BZWE0ZjAxMjMtZGVkOS00MmIyLWEzNzItMWE1ZmVkOTJlZDRlXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Curtis Hanson said screenwriter David Koepp was a big fan of this film. Koepp's script for Bad Influence (1990) borrowed from it, and Hanson ended up directing that film.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0000436",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTM3MzIzMzExOV5BMl5BanBnXkFtZTcwMTEyNjA1Mw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2330,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Roger Ebert gave this film 3.5 of 4 stars in 1979. He called it 'worthy of Hitchcock' and praised its 'audaciously clockwork plot.'",
+      "icon": "trophy",
+      "byline": "Roger Ebert",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2460,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Miles hides his bank slip in a copy of 'The Principles of Chess in Theory and Practice' by James Mason, a chess master who died in 1905. It was first published in 1894.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2548,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The pistol Harry Reikle (Christopher Plummer) aims at Miles is a Walther P38, a German pistol designed before WWII to replace the Luger, per BAMF Style's breakdown.",
+      "icon": "crosshair",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bamfstyle.com/2024/12/13/silent-partner-plummer/"
+      }
+    },
+    {
+      "t": 2600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Gene Siskel of the Chicago Tribune also gave it 3.5 stars. He called it 'a very entertaining caper film' with characters 'so joyfully written and played.'",
+      "icon": "trophy",
+      "byline": "Gene Siskel",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2675,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Elliott Gould told The New Beverly he wanted Mick Jagger as the villain Harry Reikle, then admitted: 'Mick, in honesty, is not so creepy.' Christopher Plummer got the part instead.",
+      "icon": "mic",
+      "byline": "Elliott Gould",
+      "source": {
+        "type": "interview",
+        "url": "https://thenewbev.com/blog/2016/12/an-interview-with-elliott-gould/"
+      }
+    },
+    {
+      "t": 2750,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Reikle's hangout in the film is the Silver Dollar Room, a real and well-known live music venue in downtown Toronto.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2825,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Elliott Gould says that when he looked up at the Toronto sky with cinematographer Billy Williams, he knew 'we had a picture.' Williams later won the Oscar for Gandhi (1982).",
+      "icon": "camera",
+      "byline": "Elliott Gould",
+      "source": {
+        "type": "interview",
+        "url": "https://thenewbev.com/blog/2016/12/an-interview-with-elliott-gould/"
+      }
+    },
+    {
+      "t": 2900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Janet Maslin of the New York Times praised Daryl Duke's direction as 'dense, quirky, uncommonly interesting' with a high quotient of suspense. She compared it to his earlier film Payday.",
+      "icon": "trophy",
+      "byline": "Janet Maslin",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3050,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The color palette shifts from light to dark in the second half. Cinematographer Billy Williams did it on purpose to match the film's growing menace.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3180,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Elliott Gould said he and writer Curtis Hanson 'barely talked' on the shoot and mostly played liar's poker together.",
+      "icon": "mic",
+      "byline": "Elliott Gould",
+      "source": {
+        "type": "web",
+        "url": "https://thenewbev.com/blog/2016/12/an-interview-with-elliott-gould/"
+      }
+    },
+    {
+      "t": 3280,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Céline Lomez (Elaine) was reportedly a Charlie's Angels finalist. Tanya Roberts got the part after the network decided Lomez was too sexy for prime time.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0518548",
+      "image": "https://m.media-amazon.com/images/M/MV5BZGRiYTlmM2UtNDI1Ny00ZGQyLWE0Y2QtN2FjZTZiY2E5MjQ5XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3340,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Miles Cullen drives a 1970 Triumph TR6 in the film.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3480,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Susannah York (Julie) played Superman's mother, Lara, in Superman (1978) and Superman II. Here Miles hides his stolen cash in a Superman lunch box.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0948772",
+      "image": "https://m.media-amazon.com/images/M/MV5BZWE0ZjAxMjMtZGVkOS00MmIyLWEzNzItMWE1ZmVkOTJlZDRlXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3620,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "JoBlo reports that Canada's Showcase channel aired this film every Christmas Eve for years, making it a holiday tradition there.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/the-silent-partner-christopher-plummer-santa/"
+      }
+    },
+    {
+      "t": 3740,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Historian Nathaniel Thompson explains the film's modest US push on the Kino Lorber commentary. Under Canada's tax-shelter rules, investors profited whether or not it was shown.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://trailersfromhell.com/the-silent-partner-2/"
+      }
+    },
+    {
+      "t": 3865,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Céline Lomez said she asked why she had to be nude while Elliott Gould stayed half-clothed. Director Daryl Duke told her she was prettier than Gould.",
+      "icon": "mic",
+      "byline": "Céline Lomez",
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0518548",
+      "image": "https://m.media-amazon.com/images/M/MV5BZGRiYTlmM2UtNDI1Ny00ZGQyLWE0Y2QtN2FjZTZiY2E5MjQ5XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3990,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Mario Kassar, co-founder of Carolco, invested half a million dollars in this, his first film. He later said he wanted to remake it, but Curtis Hanson couldn't do it.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4120,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Curtis Hanson later wrote White Dog (1982) for Paramount. Samuel Fuller directed it, and the film was shelved for decades until Criterion released it in 2008.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000436",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTM3MzIzMzExOV5BMl5BanBnXkFtZTcwMTEyNjA1Mw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4260,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Gayle Macdonald of The Globe and Mail called it 'one of the few truly good films to come out of the tax-shelter heyday of the 1970s.'",
+      "icon": "trophy",
+      "byline": "Gayle Macdonald",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4330,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Oscar Peterson's separate Silent Partner jazz album was recorded March 14, 1979. Producer Norman Granz's Pablo label brought in Zoot Sims, Benny Carter, Clark Terry and Milt Jackson.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/The_Silent_Partner_(soundtrack)"
+      }
+    },
+    {
+      "t": 4400,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The score heard in the film was recorded in London under Kenneth Wannberg, not by Oscar Peterson. Peterson's jazz album for Pablo Records is a separate release.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4530,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Goof: the locksmith pulls out a corded drill and uses it without plugging it in. He also seems to drill the wrong box.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4650,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film won six Canadian Film Awards, including Best Feature Film, Best Director for Daryl Duke and Best Musical Score for Oscar Peterson.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4780,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "In the UK, the film came out on VHS under the alternate title Double Deadly.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Gary Arnold of the Washington Post wrote that the film is gripping 'before it takes an appalling turn for the vicious.'",
+      "icon": "censor",
+      "byline": "Gary Arnold",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5020,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Carolco's next production, The Kidnapping of the President (1980), shot at one of the same Toronto locations as this film.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://cinema-scope.com/?p=13643"
+      }
+    },
+    {
+      "t": 5130,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Gould says producers added this beheading scene, which wasn't in the script. Daryl Duke refused to shoot it and was removed, so Curtis Hanson filmed it.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0000436",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTM3MzIzMzExOV5BMl5BanBnXkFtZTcwMTEyNjA1Mw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5230,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "This broken-aquarium murder is said to be one of the most graphically violent scenes in Canadian film. It contributed to 18+ ratings in several countries.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5330,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film opened in the UK in September 1978 and in Canada that November. It didn't reach US theaters until March 1979, so it's listed as both a 1978 and a 1979 movie.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.moviefanfare.com/?p=13357"
+      }
+    },
+    {
+      "t": 5730,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Michael Kirby, who plays pompous bank manager Charles Packard, was a Canadian figure skating champion before he became an actor.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0456194",
+      "image": "https://m.media-amazon.com/images/M/MV5BMWIxY2VhNTItMTdmYy00ODA5LTg0YTgtNDc2YzBiYTEzNjQ4XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5852,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "As the guard unlocks the bank doors, watch the waiting extras. Tony Rosato is among them, grinning at the camera.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5905,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Cinema Scope's Adam Nayman called the film 'a rare case of true alchemy wrought out of banal formula.' That's even with Christopher Plummer's Reikle in a ladies' Chanel suit and pumps.",
+      "icon": "sunglasses",
+      "byline": "Adam Nayman — Cinema Scope",
+      "source": {
+        "type": "web",
+        "url": "https://cinema-scope.com/features/exchange-rate-the-silent-partner-at-40/page/2/"
+      }
+    },
+    {
+      "t": 6150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jay Scott of The Globe and Mail praised the suspense as 'first class' but griped that writer Curtis Hanson's dialogue 'clunks when it should canter.'",
+      "icon": "reel",
+      "byline": "Jay Scott — The Globe and Mail",
+      "source": {
+        "type": "wikipedia"
+      }
+    }
+  ]
+}
