@@ -1,0 +1,418 @@
+{
+  "schema": 1,
+  "imdbId": "tt0117481",
+  "title": "Riot",
+  "year": 1996,
+  "runtimeSec": 5640,
+  "generatedAt": "2026-12-10T06:21:45.999Z",
+  "facts": [
+    {
+      "t": 120,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Joseph Merhi owned several pizzerias around Las Vegas before he started directing and producing in 1986. He later co-founded PM Entertainment, the studio behind this movie.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0580726"
+    },
+    {
+      "t": 250,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Star Gary Daniels reportedly wanted a Christmas-set action movie in the Die Hard mold, and wanted to play a Brit. Director Joseph Merhi agreed, per Blueprint Review.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://blueprintreview.co.uk/2025/07/riot-fokus-media/"
+      },
+      "person": "nm0199939",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTQ5NTk5ODI4NF5BMl5BanBnXkFtZTgwNjM3OTQwMzE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 380,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Star Gary Daniels was a real kickboxer: 22 wins and 2 losses in the US, with 21 knockouts, before he ever headlined an action movie.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0199939",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTQ5NTk5ODI4NF5BMl5BanBnXkFtZTgwNjM3OTQwMzE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 515,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Reviewer David Brook says the film blends second-unit action with what looks like stock news footage of the real 1992 L.A. riots, to make the city look like a war zone.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://blueprintreview.co.uk/2025/07/riot-fokus-media/"
+      }
+    },
+    {
+      "t": 650,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Riot is one of three R-titled Gary Daniels films for PM Entertainment, alongside Rage and Recoil. Flickering Myth calls it perhaps his best work for the company.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.flickeringmyth.com/2014/07/dusty-vhs-corner-pm-entertainment"
+      }
+    },
+    {
+      "t": 785,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Gary Daniels says PM Entertainment films cost roughly $3-5 million and sold well overseas. Korea and Germany paid substantial sums. He said the company 'really knew what their market was.'",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "interview",
+        "url": "https://www.flickeringmyth.com/conversation-with-action-star-gary/"
+      },
+      "person": "nm0199939",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTQ5NTk5ODI4NF5BMl5BanBnXkFtZTgwNjM3OTQwMzE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 920,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Sugar Ray Leonard (Major Williams) was the first boxer to earn over $100 million in purses, and the only one of boxing's 'Four Kings' to beat all three of the others.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0005145",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTI4NDM5MDAwM15BMl5BanBnXkFtZTYwNjY0NzQ0._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1055,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "VideoHound's Golden Movie Retriever dismissed Riot as a 'dumb actioner' set on Christmas Eve 1999, which was still the future when the film came out in 1996. It also noted the many explosions.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.encyclopedia.com/arts/culture-magazines/riot-1996"
+      }
+    },
+    {
+      "t": 1190,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Flickering Myth describes Riot as a retread of Escape from New York: a hero sent into a walled-off, lawless city to rescue a VIP, fighting gangs, bikers and roller-hockey punks.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.flickeringmyth.com/2014/07/dusty-vhs-corner-pm-entertainment"
+      }
+    },
+    {
+      "t": 1325,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Sugar Ray Leonard made Riot in the middle of a comeback. In October 1996 he announced a fight with Hector Camacho. On March 1, 1997 he was stopped in round 5, the only knockout loss of his career.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Sugar_Ray_Leonard"
+      },
+      "person": "nm0005145",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTI4NDM5MDAwM15BMl5BanBnXkFtZTYwNjY0NzQ0._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1460,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Gary Daniels was disqualified three times in English Tae Kwon Do tournaments for knocking out his opponents. All three of his losses there came that way.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0199939",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTQ5NTk5ODI4NF5BMl5BanBnXkFtZTgwNjM3OTQwMzE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1595,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Sugar Ray Leonard had acted on PM Entertainment's own TV series L.A. Heat before this movie. He also guested on Married... with Children and Tales From the Crypt.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Sugar_Ray_Leonard"
+      },
+      "person": "nm0005145",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTI4NDM5MDAwM15BMl5BanBnXkFtZTYwNjY0NzQ0._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1730,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film's stunt coordinator was Spiro Razatos, a stunt specialist PM Entertainment used often. The PM Entertainment Podcast calls the movie's stunt work 'carnage'.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://aftermoviediner.com/the-pm-entertainment-podcast/2025/12/23/episode-19-riot"
+      }
+    },
+    {
+      "t": 1865,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Stunt coordinator Spiro Razatos went on to big-budget work. Flickering Myth's Tom Jolliffe notes his later credits include Fast Five and Bad Boys II.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.flickeringmyth.com/dusty-vhs-corner-pm-entertainment/"
+      }
+    },
+    {
+      "t": 2000,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Charles Napier (Agent Devaney) once played Tucker McElroy, the country singer in The Blues Brothers. A fan later asked him for McElroy's autograph in real life, and he signed it.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0621008",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTMyODc4NjY0OF5BMl5BanBnXkFtZTcwNzk1NTg4Ng@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2135,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Reviewer David Brook says Dex Elliott Sanders and his street gang make better villains than Patrick Kilpatrick's IRA squad. He says Kilpatrick's Irish accent undercuts his menace.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://blueprintreview.co.uk/2025/07/riot-fokus-media/"
+      }
+    },
+    {
+      "t": 2270,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Charles Napier made The Silence of the Lambs and Philadelphia with director Jonathan Demme. He also made four films with Russ Meyer, starting with Cherry, Harry & Raquel!",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0621008",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTMyODc4NjY0OF5BMl5BanBnXkFtZTcwNzk1NTg4Ng@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2405,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Villain Patrick Kilpatrick says director Nicolas Roeg cast him as Marilyn Monroe's chauffeur in Insignificance without an audition, after Roeg admired his writing.",
+      "icon": "mic",
+      "byline": "Patrick Kilpatrick",
+      "source": {
+        "type": "interview",
+        "url": "https://www.eyeforfilm.co.uk/feature/2019-01-11-interview-with-patrick-kilpatrick-about-catalyst-nicolas-roeg-sean-connery-steven-spielberg-guy-hamilton-and-his-career-as-a-villain-feature-story-by-jennie-kermode"
+      },
+      "person": "nm0453304",
+      "image": "https://m.media-amazon.com/images/M/MV5BMmE5MzdhNWItOWYzYS00NDQ1LTg3YmYtODE4ZDQ3NTgwZGU0XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2540,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Patrick Kilpatrick (villain Bryan O'Flaherty) was a bodyguard in 1970s New York for Jimi Hendrix, Pink Floyd, the Grateful Dead and the Beach Boys. He also wrote for Rolling Stone and Time.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0453304",
+      "image": "https://m.media-amazon.com/images/M/MV5BMmE5MzdhNWItOWYzYS00NDQ1LTg3YmYtODE4ZDQ3NTgwZGU0XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2675,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Patrick Kilpatrick says he was typecast as a villain early: he played the bad guy in his school's production of The Pied Piper of Hamelin. He later became Hollywood's go-to heavy.",
+      "icon": "star",
+      "byline": "Patrick Kilpatrick",
+      "source": {
+        "type": "interview",
+        "url": "https://www.eyeforfilm.co.uk/feature/2019-01-11-interview-with-patrick-kilpatrick-about-catalyst-nicolas-roeg-sean-connery-steven-spielberg-guy-hamilton-and-his-career-as-a-villain-feature-story-by-jennie-kermode"
+      },
+      "person": "nm0453304",
+      "image": "https://m.media-amazon.com/images/M/MV5BMmE5MzdhNWItOWYzYS00NDQ1LTg3YmYtODE4ZDQ3NTgwZGU0XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2810,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Gary Daniels got his first acting credits from Philippine production companies. He later starred in Fist of the North Star and City Hunter, opposite Jackie Chan.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0199939",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTQ5NTk5ODI4NF5BMl5BanBnXkFtZTgwNjM3OTQwMzE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2945,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Riot was released in Germany by Fokus Media as 'Nacht des Terrors' ('Night of Terror'). Reviewer David Brook gave the film 3.5 stars and called it a 'solid, action-packed romp.'",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://blueprintreview.co.uk/2025/07/riot-fokus-media/"
+      }
+    },
+    {
+      "t": 3080,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Charles Napier growled for the Hulk on the 1977 TV series The Incredible Hulk. He also played a space hippie in the Star Trek episode 'The Way to Eden'.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0621008",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTMyODc4NjY0OF5BMl5BanBnXkFtZTcwNzk1NTg4Ng@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3215,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Flickering Myth's Tom Jolliffe gave Riot a rating of one beer, which in his system means a movie you can enjoy sober. He still called it perhaps the best example of the PM Entertainment ethos.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.flickeringmyth.com/dusty-vhs-corner-pm-entertainment/"
+      }
+    },
+    {
+      "t": 3350,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Los Angeles riot zone was filmed partly on the New York backlot street at Paramount Studios, which is a listed shooting location. The PM Entertainment Podcast jokes about it.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://aftermoviediner.com/the-pm-entertainment-podcast/2025/12/23/episode-19-riot"
+      }
+    },
+    {
+      "t": 3620,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Paige Rowland (Anna Lisa Gray) moved to daytime TV. She played Kit Montgomery on All My Children in 1998-99 and won a Soap Opera Weekly 'Performer of the Week' award.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0746734",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTEyYjE4MTUtZDEzMy00NmE3LWFmODItYzY4ZjVmYTE5YzRlXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3890,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Gary Daniels named his third son Kenshiro, after the hero he played in Fist of the North Star (1995).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0199939",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTQ5NTk5ODI4NF5BMl5BanBnXkFtZTgwNjM3OTQwMzE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4160,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Reviewing Riot for Far East Films, Phil Mills gave it 3 out of 5. He said Gary Daniels and Sugar Ray Leonard have decent chemistry and some amusing banter.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.fareastfilms.com/?p=4362"
+      }
+    },
+    {
+      "t": 4430,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Joseph Merhi and Richard Pepin sold PM Entertainment in 2000 to Harvey Entertainment for $6.5 million in cash plus $1.45 million in stock. Their low-budget action library lives on.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/PM_Entertainment"
+      },
+      "person": "nm0580726"
+    },
+    {
+      "t": 4700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "PM Entertainment's best budgets came from about 1994 to 1997, so Riot was made at the peak of the company's run. It made mostly straight-to-video action in Los Angeles.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.flickeringmyth.com/2014/07/dusty-vhs-corner-pm-entertainment"
+      }
+    },
+    {
+      "t": 5000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Sugar Ray Leonard won a light welterweight gold medal at the 1976 Olympics. He later won world titles in five weight classes, then took a movie role in this PM Entertainment action film.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0005145",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTI4NDM5MDAwM15BMl5BanBnXkFtZTYwNjY0NzQ0._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Kenneth Tigar plays reporter Harry Johansen here. He was also the put-upon police chief in PM Entertainment's own L.A. Heat series.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://aftermoviediner.com/the-pm-entertainment-podcast/2025/12/23/episode-19-riot"
+      }
+    }
+  ]
+}
