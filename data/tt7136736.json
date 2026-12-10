@@ -1,0 +1,333 @@
+{
+  "schema": 1,
+  "imdbId": "tt7136736",
+  "title": "The Elf",
+  "year": 2016,
+  "runtimeSec": 5400,
+  "generatedAt": "2026-12-10T05:26:04.129Z",
+  "facts": [
+    {
+      "t": 150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Dread Central's Foywonder called The Elf a \"good premise done in by simply lousy execution\" and suggested viewers watch the 1990 horror film Elves instead.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/reviews/255026/elf-review-leave-elf-shelf"
+      }
+    },
+    {
+      "t": 300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The shoot was in Texas in the middle of summer. Filmmaker Justin Price said the crew had to fly in snow and use baking powder to cover the ground.",
+      "icon": "camera",
+      "byline": "Justin Price — Producer/Director",
+      "source": {
+        "type": "interview",
+        "url": "https://indieactivity.com/justin-price-on-the-journey-to-making-his-movie-the-elf"
+      }
+    },
+    {
+      "t": 450,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The killer elf is partly computer-generated. Dread Central's Foywonder found its movement creepier than its pale, Keebler-style look.",
+      "icon": "robot",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/reviews/255026/elf-review-leave-elf-shelf"
+      }
+    },
+    {
+      "t": 600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Justin Price says he likes to let actors ad-lib and give scenes room to breathe. He also said practical scares in an old-school style are rare these days.",
+      "icon": "mic",
+      "byline": "Justin Price — Producer/Director",
+      "source": {
+        "type": "interview",
+        "url": "https://indieactivity.com/justin-price-on-the-journey-to-making-his-movie-the-elf"
+      }
+    },
+    {
+      "t": 750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Movie Waffler's Sue Finn called the CGI elf the film's strongest element, then signed off with: \"Do not unwrap this present - it's a lump of coal.\"",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.themoviewaffler.com/2017/10/new-release-review-vod-elf.html"
+      }
+    },
+    {
+      "t": 900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Gabriel Miller, who plays Nick, holds a Grade 5 in classical ballet from London's Royal Academy of Dance. He passed after 3 years of training while filming in Norway.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm2372117"
+    },
+    {
+      "t": 1050,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Not every review was a lump of coal: Horror Society's Michael DeFellipo gave The Elf 7/10, calling it Elves meets Puppet Master and a wintertime cousin of Leprechaun.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.horrorsociety.com/2017/10/04/review-justin-prices-elf/"
+      }
+    },
+    {
+      "t": 1250,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Natassia Halabi, who plays Victoria, was once described by her Lesly Kahn classmates with the logline \"a young, Middle-Eastern Angelina Jolie.\"",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm6216310",
+      "image": "https://m.media-amazon.com/images/M/MV5BNmFiY2E1MDYtMDZhYy00NDUyLTg0ZjAtMzk5OTQwMjUwNGQwXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1350,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Filmmaker Justin Price wrote, directed and produced The Elf. His regular collaborator Khu was producer, cinematographer and editor, so one person shot and cut the whole thing.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.horrorsociety.com/2017/10/04/review-justin-prices-elf/"
+      }
+    },
+    {
+      "t": 1440,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Continuity goof: as Victoria accuses Nick of moving the elf, her jacket jumps from over her shoulder to off her shoulder between shots.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1620,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Culture Crypt's Ian Sedensky compared The Elf to the \"throwaway cash grab\" releases of recent Full Moon Features titles, not that company's charming 1980s and 90s output.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://culturecrypt.com/movie-reviews/the-elf-2017"
+      }
+    },
+    {
+      "t": 1800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film was followed by a sequel, Elves (2018). Lisa May, who plays Tiffany in this film, is also in the sequel.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm5925891"
+    },
+    {
+      "t": 1950,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Culture Crypt spotted credit slips: the character credited as Robert Conway is called \"John Conroy\" in the film, and \"Marcus\" is actually called \"Jeremiah.\"",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://culturecrypt.com/movie-reviews/the-elf-2017"
+      }
+    },
+    {
+      "t": 2200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The sequel Elves was directed by Jamaal Burden, not Justin Price, who produced it. It came out on VOD and DVD on December 4, 2018, through Uncork'd Entertainment.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/?p=271727"
+      }
+    },
+    {
+      "t": 2450,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Movie Sleuth's Scott Lambert said The Elf \"feels more like a film school project\" and thought about 30 minutes could have been trimmed from its roughly 90-minute runtime.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.spoilerfreemoviesleuth.com/2017/11/new-horror-releases-elf-2017-reviewed.html"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Justin Price pitched the sequel as a \"wild hunt\" of several elves, each based on one of the seven deadly sins, with the three wise men bringing seven gifts.",
+      "icon": "link",
+      "byline": "Justin Price — Producer",
+      "source": {
+        "type": "web",
+        "url": "https://horrorfuel.com/?p=50313"
+      }
+    },
+    {
+      "t": 2900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Uncork'd Entertainment put The Elf on VOD on November 7, 2017. The poster and trailer arrived in early October, per Flickering Myth.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.flickeringmyth.com/festive-horror-the-elf-gets-a-poster-and-trailer/"
+      }
+    },
+    {
+      "t": 3100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Justin Price said his company Pikchure Zero Entertainment only takes projects it is willing to spend up to half a year on. He called the making of this film an \"amazing journey.\"",
+      "icon": "mic",
+      "byline": "Justin Price — Producer/Director",
+      "source": {
+        "type": "interview",
+        "url": "https://indieactivity.com/justin-price-on-the-journey-to-making-his-movie-the-elf"
+      }
+    },
+    {
+      "t": 3350,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Justin Price said four films he made came out in a roughly three-month span in 2017, including The Elf, Alien: Reign of Man, The 13th Friday and Forsaken.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://horrorfuel.com/?p=50313"
+      }
+    },
+    {
+      "t": 3600,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Gabriel Miller, who plays Nick, speaks English, Norwegian and French fluently. He worked in Norway before moving to Hollywood.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm2372117"
+    },
+    {
+      "t": 3850,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Justin Price told HorrorFuel he put his own money into his earlier film Dawnseeker, which ran over budget. He said indie filmmakers' funds go to \"food,\" not luxuries.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://horrorfuel.com/?p=50313"
+      }
+    },
+    {
+      "t": 4100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The poster tagline is \"Stay off the Naughty List.\" TMDB tags the film as a killer-doll Christmas horror, so it's a slasher in the Santa-hat tradition.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 4350,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Film Threat's Bobby LePire gave the sequel Elves 1 lump of coal out of 10, calling it \"so much worse than its predecessor\" and one of 2018's worst films.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmthreat.com/reviews/elves/"
+      }
+    },
+    {
+      "t": 4600,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Lassiter Holmes, who plays John, later appeared in the big-budget sci-fi film Alita: Battle Angel (2019), a long way from a Texas Christmas horror.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm4665416"
+    },
+    {
+      "t": 4850,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The Movie Sleuth's Scott Lambert knew director Justin Price from his earlier sci-fi film Alien: Reign of Man, which Uncork'd Entertainment also released in 2017.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.spoilerfreemoviesleuth.com/2017/11/new-horror-releases-elf-2017-reviewed.html"
+      }
+    },
+    {
+      "t": 5100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Some listings credit the director as Tristan Price and others as Justin Price. Justin Price is the filmmaker behind Dark Moon Rising, and he produced the sequel.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/?p=271727"
+      }
+    },
+    {
+      "t": 5300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Morbidly Beautiful's reviewer said the ads promised a holiday horror mystery, but only the film's opening minutes felt like a Christmas horror movie.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://morbidlybeautiful.com/reel-review-elf-2017/"
+      }
+    }
+  ]
+}
