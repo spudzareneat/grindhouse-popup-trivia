@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "imdbId": "tt0116371",
+  "title": "Frostbiter: Wrath of the Wendigo",
+  "year": 1995,
+  "runtimeSec": 5040,
+  "generatedAt": "2026-12-10T05:37:40.809Z",
+  "facts": [
+    {
+      "t": 75,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The story is set on Manitou Island. There are two real ones, North and South Manitou, in northern Lake Michigan, and neither has an airport. The film never says which one.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Tom Chaney was 25 when he wrote, directed and produced this film, then called Wendigo. He sank $17,500 of his own money into it.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 330,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "To save money, Tom Chaney stored the undeveloped film in his home freezer. Kodak later agreed to develop it on a pay-as-you-go plan.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 480,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Tom Chaney shot this on 16mm film. Vinegar Syndrome later found the original negative and rescanned it in 2K, revealing far more color than the muddy old Troma VHS tapes ever showed.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.spoilerfreemoviesleuth.com/2023/10/VinegarSyndromeFrostbiter1995Reviewed.html"
+      }
+    },
+    {
+      "t": 600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film was shot around 1988 but sat on the shelf until Troma Entertainment released it in 1995. Troma also gave it the new title Frostbiter.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 866,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The newscast names Tecumseh, Michigan, and the film really was shot there. Other locations included Dearborn, Dexter, Livonia and Houghton Lake.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Before Troma swallowed it into its catalog, this Michigan-made Evil Dead-style horror comedy was barely seen outside of local screenings in Ann Arbor, Michigan.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.spoilerfreemoviesleuth.com/2023/10/VinegarSyndromeFrostbiter1995Reviewed.html"
+      }
+    },
+    {
+      "t": 1100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film's end credits give 'special thanks' to Bruce Campbell, star of the Evil Dead movies.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1320,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The hunting cabin was a set built inside an old schoolhouse in Tecumseh, Michigan.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1450,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The soundtrack has Elvis Hitler's 'I'm a Hellbilly', plus a chili-monster theme by Randall and Allan Lynch, among about 20 local Michigan songs.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1550,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Ron Asheton, the Stooges guitarist who plays Gary, doesn't just act here. He also performs on the soundtrack song 'Bitchin' Babes', alongside Jim Leedy.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0038916",
+      "image": "https://m.media-amazon.com/images/M/MV5BZjI3MGY0MDEtM2UyYi00YTcyLWI2MWYtNDUxYmY3NjRhMzI1XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1650,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Ron Asheton, who plays Gary, was the guitarist for proto-punk legends The Stooges, with Iggy Pop. The band was inducted into the Rock and Roll Hall of Fame in 2010.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0038916",
+      "image": "https://m.media-amazon.com/images/M/MV5BZjI3MGY0MDEtM2UyYi00YTcyLWI2MWYtNDUxYmY3NjRhMzI1XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film openly borrows from Sam Raimi's Evil Dead series. It even shows a torn Evil Dead II poster, the way The Evil Dead showed a torn The Hills Have Eyes poster.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2050,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Annie Choi of Bleeding Skull! called the film 'an ambitious, goopy, life-affirming joyride with impressive special effects.'",
+      "icon": "mic",
+      "byline": "Annie Choi — Bleeding Skull!",
+      "source": {
+        "type": "web",
+        "url": "https://www.americangenrefilm.com/?p=5934"
+      }
+    },
+    {
+      "t": 2200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Special effects came from Gary Jones, who also did effects work on the 1989 sci-fi film Moontrap. Chaney and Jones later talked about this film on the Talkin' Troma podcast.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2420,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The town name Bedford Falls is a nod to Frank Capra's It's a Wonderful Life (1946). The film also uses footage from that Christmas classic.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2650,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Tom Chaney wrote, directed, photographed and co-edited the film. The blog A Wasted Life guesses the budget was only about $25,000.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesandmania.com/2022/01/18/wendigo-frostbiter-wrath-of-the-wendigo-comedy-horror-1995-overview-review-reviews"
+      }
+    },
+    {
+      "t": 2850,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The chili monsters' theme, Just Chili by Dave & The One Ways, insists on 'no beans'. When the monsters blow up into chili, it's full of beans.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2900,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The killer-chili monsters are stop-motion puppets. A review at Spoiler Free Movie Sleuth says the stop-motion was inspired by effects legend Ray Harryhausen.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.spoilerfreemoviesleuth.com/2023/10/VinegarSyndromeFrostbiter1995Reviewed.html"
+      }
+    },
+    {
+      "t": 3030,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Critic Justin Decloux says this deserves a spot in the 'winter season rotation' for horror fans, citing its 'lots of farting puppets and rainbow coloured gel lighting.'",
+      "icon": "mic",
+      "byline": "Justin Decloux",
+      "source": {
+        "type": "web",
+        "url": "https://moviesandmania.com/2022/01/18/wendigo-frostbiter-wrath-of-the-wendigo-comedy-horror-1995-overview-review-reviews"
+      }
+    },
+    {
+      "t": 3170,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Scott Asheton, drummer of The Stooges and brother of guitarist Ron Asheton, has a small role in the film as a 'Tavern Person'.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesandmania.com/2022/01/18/wendigo-frostbiter-wrath-of-the-wendigo-comedy-horror-1995-overview-review-reviews"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Tom Chaney was also cinematographer on the 1995 films Mosquito and Legion of the Night (aka Dead City), the same year Troma put out this one.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesandmania.com/2022/01/18/wendigo-frostbiter-wrath-of-the-wendigo-comedy-horror-1995-overview-review-reviews"
+      }
+    },
+    {
+      "t": 3400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Ron Asheton's other horror gigs: a forest ranger in Mosquito, a scientist on crutches in Legion of the Night, and a nearly unrecognizable monstrous nun in Hellmaster.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://pulp.aadl.org/node/395603"
+      },
+      "person": "nm0038916",
+      "image": "https://m.media-amazon.com/images/M/MV5BZjI3MGY0MDEtM2UyYi00YTcyLWI2MWYtNDUxYmY3NjRhMzI1XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "In Japan the video was retitled Shiryonoharawata Sai Tsui Sho. That echoes the Japanese title of Evil Dead, and the box showed a skull-headed creature like the Evil Dead II poster.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3650,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Reviewer D Edward called this a good companion piece to the nonsense that is Winterbeast, another cult snowbound monster movie, and praised its eclectic soundtrack.",
+      "icon": "link",
+      "byline": "D Edward",
+      "source": {
+        "type": "web",
+        "url": "https://moviesandmania.com/2022/01/18/wendigo-frostbiter-wrath-of-the-wendigo-comedy-horror-1995-overview-review-reviews"
+      }
+    },
+    {
+      "t": 3750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "VideoHound's Golden Movie Retriever called it a 'disappointing Troma entry' that takes itself too seriously. It said the killer chili is a nice touch and the quirky soundtrack is the saving grace.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.encyclopedia.com/arts/culture-magazines/frostbiter-wrath-wendigo"
+      }
+    },
+    {
+      "t": 3900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Mike 'McBeardo' McFadden of Heavy Metal Movies called the film a blatant Evil Dead knockoff, redeemed mainly by its zero-budget effects.",
+      "icon": "mic",
+      "byline": "Mike McFadden",
+      "source": {
+        "type": "web",
+        "url": "https://moviesandmania.com/2022/01/18/wendigo-frostbiter-wrath-of-the-wendigo-comedy-horror-1995-overview-review-reviews"
+      }
+    },
+    {
+      "t": 4000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Troma, founded in 1974 by Lloyd Kaufman and Michael Herz, is best known for The Toxic Avenger (1984) and has released over 1,000 films.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4150,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Not everyone is charmed: the site Film Nerd says the movie is 'padded out with tons of filler' that drags its pacing.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesandmania.com/2022/01/18/wendigo-frostbiter-wrath-of-the-wendigo-comedy-horror-1995-overview-review-reviews"
+      }
+    },
+    {
+      "t": 4300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Tom Chaney returned to the woods with the Bigfoot movie Squatch. It had a sold-out world premiere at the Bigfoot Days Festival in Estes Park, Colorado.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://hollywoodentertainmentnews.com/horror/exclusive-go-behind-the-monster-of-tom-chaneys-new-bigfoot-nightmare-squatch-hnn/"
+      }
+    },
+    {
+      "t": 4450,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Nearly every song on the soundtrack was published by Mountain Dog Music, a local Michigan outfit. Jerry Hager, credited as Gerald R. Hager, is credited on six tracks.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    }
+  ]
+}
