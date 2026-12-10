@@ -1,0 +1,418 @@
+{
+  "schema": 1,
+  "imdbId": "tt2325993",
+  "title": "The 12 Disasters of Christmas",
+  "year": 2012,
+  "runtimeSec": 5340,
+  "generatedAt": "2026-12-10T05:05:43.236Z",
+  "facts": [
+    {
+      "t": 75,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "This cliffside climb was shot around Squamish, British Columbia, the mountain-climbing capital of Canada, standing in for the fictional Christmas town of Calvary.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Almost the whole family is named from the Nativity: Joseph (Ed Quinn), Mary (Holly Elissa), Jude and more. Jacey's name sounds like \"J.C.,\" and the town is called Calvary.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.avclub.com/12-disasters-of-christmas-1798175225"
+      }
+    },
+    {
+      "t": 311,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Holly Elissa, who plays Mary (Jacey's mother), was born in 1979. Magda Apanowicz, who plays her daughter Jacey, was born in 1985, only six years later.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Syfy announced the film in December 2011 with a very different pitch: a dark star appears on Christmas Eve, a spin on the Star of Bethlehem. The Mayan 2012 angle came later.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dreadcentral.com/news/29283/the-12-disasters-of-christmas-count-down-to-a-2012-yulepocalyse"
+      }
+    },
+    {
+      "t": 510,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Andrew Airlie (Jude) has guest-starred on The X-Files, Stargate SG-1 and Smallville, the three longest-running North American sci-fi series. He's often cast as a doctor or scientist.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0014803",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTUzNTk1MzI4MV5BMl5BanBnXkFtZTgwNjg5NjQzNzE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 581,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Roark Critchlow, who plays villain Kane, was best known as Dr. Mike Horton on the soap Days of Our Lives from 1994 to 1999. He was named after the hero of The Fountainhead.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Steven R. Monroe made the 2010 remake of the notorious I Spit on Your Grave, then a sequel in 2013. His Christmas apocalypse is a big tonal swerve from that.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 850,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film was written by Sydney Roper and Rudy Thauberger. Thauberger also wrote the Syfy disaster movie Snowmageddon, which came from the same company, CineTel Films.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2024/12/02/25-days-of-christmas-challenge-the-12-disasters-of-christmas-2012"
+      }
+    },
+    {
+      "t": 910,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Donnelly Rhodes, who plays doomsday prophet Grant, was Doc Cottle on the rebooted Battlestar Galactica and Dutch Leitner on the sitcom Soap. He died in January 2018 at age 80.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Donnelly_Rhodes"
+      }
+    },
+    {
+      "t": 1000,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Steven R. Monroe's last name may come from an orphanage. IMDb says his father was left on a doorstep as a newborn, and the nuns who raised him, the Monroe sisters, gave him their name.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1100,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Biblical casting: star Ed Quinn, who plays Joseph, has a real-life sister named Mary and a brother named Joseph.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0703831",
+      "image": "https://m.media-amazon.com/images/M/MV5BMmFiOTRhNTUtZDJmNC00MmEyLWIxMTctNmJmZGZiYjBiYjg3XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Star Ed Quinn (Joseph) headlined Syfy's series Eureka from 2006 to 2010. He's also a guitarist who played in the LA bands Mad Theory and Scattergood.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Maya scholar Ricardo Agurcia told National Geographic only one Maya monument mentions 2012, and the end of a cycle meant rebirth: \"It's about rebirth, not death.\"",
+      "icon": "mic",
+      "byline": "Ricardo Agurcia — Maya scholar",
+      "source": {
+        "type": "web",
+        "url": "https://www.nationalgeographic.com/culture/article/121207-maya-truly-did-not-predict-doomsday-apocalypse"
+      }
+    },
+    {
+      "t": 1400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Magda Apanowicz, who plays Jacey, was a Syfy regular before this. She played Lacy Rand on the series Caprica and Andy Jensen on Kyle XY.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1565,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Grant says the Maya invented \"The 12 Days of Christmas\" as a coded song. In reality it is an English carol from an older French one, with no known Mayan or Spanish link.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1680,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Grant claims a thousand years of European intermarriage with the Maya. Europeans only reached the Maya in the early 1500s, so five hundred years is the most it could be.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Steven R. Monroe made an earlier Syfy weather-disaster movie, Ice Twisters (2009), with Kaj-Erik Eriksen in the cast. Eriksen is also in this film.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Ice_Twisters"
+      }
+    },
+    {
+      "t": 1950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The A.V. Club's Phil Dyess-Nugent said Donnelly Rhodes, as Grant, seems to be doing an impression of Paul Ryan explaining his budget plan.",
+      "icon": "sunglasses",
+      "byline": "Phil Dyess-Nugent — The A.V. Club",
+      "source": {
+        "type": "web",
+        "url": "https://www.avclub.com/12-disasters-of-christmas-1798175225"
+      }
+    },
+    {
+      "t": 2080,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Donnelly Rhodes, who plays Grant, also played Macon, the card player who threatens the Kid in the opening scene of Butch Cassidy and the Sundance Kid (1969).",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Donnelly_Rhodes"
+      }
+    },
+    {
+      "t": 2200,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Kaj-Erik Eriksen is a holiday-movie regular. He's been in Signed, Sealed, Delivered for Christmas (2014) and A Christmas Detour (2015). He'd worked with Andrew Airlie on The 4400.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2350,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Magda Apanowicz plays Jacey, a descendant of the Maya, but she is actually of Polish descent. She is also a swimmer and a Vancouver Film School graduate.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm1538095",
+      "image": "https://m.media-amazon.com/images/M/MV5BNGVkYjIxNDktMjMyNC00MTdiLWE0ODAtOWY3MmNlMmFjMDViXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Holly Elissa (Mary) founded the Canadian charity Caleb's Hope. She's also a motorcycle rider and a trained classical flautist.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2650,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Before acting, Ed Quinn (Joseph) modeled in Paris, Barcelona and Milan. He also studied guitar with rock virtuoso Joe Satriani.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Ed_Quinn"
+      },
+      "person": "nm0703831",
+      "image": "https://m.media-amazon.com/images/M/MV5BMmFiOTRhNTUtZDJmNC00MmEyLWIxMTctNmJmZGZiYjBiYjg3XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2800,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Holly Elissa (Mary) and Magda Apanowicz (Jacey) are both graduates of the Vancouver Film School. Holly Elissa graduated from its acting program in 1999.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "DVD Talk's Olie Coen called the film bad but fun because it knows it's silly. He said the effects looked better funded than expected and compared it to Dante's Peak.",
+      "icon": "reel",
+      "byline": "Olie Coen — DVD Talk",
+      "source": {
+        "type": "web",
+        "url": "https://www.dvdtalk.com/reviews/review/62765"
+      }
+    },
+    {
+      "t": 3070,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Continuity slip: Joseph and Jude arrive at the mine on two quad bikes. When Kane and Jude later come out, only one quad is parked in the background.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3290,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Production company CineTel Films began in 1980 as Chicago Teleproductions. It later made 976-EVIL (1988) and Poison Ivy: The New Seduction (1997), then Syfy disaster movies like this one.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/CineTel_Films"
+      }
+    },
+    {
+      "t": 3500,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The premiere on December 8, 2012 drew about 2.1 million viewers. That made it Syfy's most-watched Saturday original movie since February of that year.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.broadwayworld.com/bwwtv/article/Over-2-Million-Viewers-Tune-in-for-Syfys-12-DISASTERS-OF-CHRISTMAS-20121211"
+      }
+    },
+    {
+      "t": 3700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "On premiere night, December 8, 2012, the film drew about 586,000 adults 18-49 and 759,000 adults 25-54, with a 1.5 household rating across its 9-11 PM slot.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://scifistorm.org/2012/12/11/syfys-12-disasters-of-christmas-destroys-the-world-to-be-most-watched-original-movie-in-almost-a-year/"
+      }
+    },
+    {
+      "t": 3900,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The New York Times gave it an \"F\" for dialogue and coherence, but an \"A+\" as a counterweight to syrupy holiday TV: \"this ridiculous mess earns an A+.\"",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4050,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Critic Ed Bark gave it a C+, calling it \"loopily entertaining and biblically proportioned.\" He liked it as relief from cloying holiday movies and suggested watching with a drink in hand.",
+      "icon": "mic",
+      "byline": "Ed Bark — Uncle Barky",
+      "source": {
+        "type": "web",
+        "url": "https://unclebarky.com/reviews_files/f164c401e8c993dff32034b5f7c452b0-1465.html"
+      }
+    },
+    {
+      "t": 4200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The A.V. Club gave it a D, but said it comes closer to \"so-bad-it's-good territory than any SyFy Original Movie in recent memory.\"",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The New York Daily News gave it one star out of five. It said some bad movies bore you, while others create a \"perverse fascination\" that keeps you watching.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4800,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Critic Ed Bark of Uncle Barky said Ed Quinn, who plays Joseph, looks like a young James Brolin. He also enjoyed the film's Santa-and-sleigh tornado and an electrocution by outdoor Christmas lights.",
+      "icon": "sunglasses",
+      "byline": "Ed Bark — Uncle Barky",
+      "source": {
+        "type": "web",
+        "url": "https://unclebarky.com/reviews_files/f164c401e8c993dff32034b5f7c452b0-1465.html"
+      }
+    },
+    {
+      "t": 5095,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Continuity slip: Kane shoots Joseph in the right shoulder. In one later closeup the bullet hole has moved to his left shoulder, then goes back to the right.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    }
+  ]
+}
