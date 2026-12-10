@@ -1,0 +1,481 @@
+{
+  "schema": 1,
+  "imdbId": "tt0088827",
+  "title": "Blood Tracks",
+  "year": 1985,
+  "runtimeSec": 5340,
+  "generatedAt": "2026-12-10T05:11:40.695Z",
+  "facts": [
+    {
+      "t": 100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Blood Tracks was produced by London-based Smart Egg Pictures, the same company behind Wes Craven's A Nightmare on Elm Street (1984).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 160,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "DVD Compare lists the credited director of Blood Tracks under the alias \"Mike Jackson\": it's really Swedish filmmaker Mats Helge Olsson, with Derek Ford as associate director.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mail.dvdcompare.net/comparisons/film.php?fid=71472"
+      }
+    },
+    {
+      "t": 275,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The title song \"Blood Tracks\" by Easy Action never appeared on any of the band's albums. The only known copy is in this movie, often with characters talking over it.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 404,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The story is set in the Colorado Rockies, but it was shot around Funäsdalen in Härjedalen, Sweden. Hysteria Lives notes it's a Swedish film trying hard to pass as American.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.hysteria-lives.co.uk/hysterialives/Hysteria/blood_tracks.html"
+      }
+    },
+    {
+      "t": 449,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Jeff Harding, who plays mountain guide John, later became a famous audiobook narrator. He reads Dan Brown's The Da Vinci Code and many Jack Reacher novels.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0362327",
+      "image": "https://m.media-amazon.com/images/M/MV5BODVlNWQ4NzAtZTM5MC00OGU2LTg4MGMtNGM3N2Q1YTRhYzhhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 520,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Mats Helge Olsson began in the 1970s with Swedish westerns the press nicknamed \"lingonwesterns\", a riff on spaghetti westerns.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0375093",
+      "image": "https://m.media-amazon.com/images/M/MV5BZGJkMDE5YTUtZDk3Yy00ZDMxLWE3M2UtYTRkNWI2ZDljNGVhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 600,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Blood Tracks has gone by other names. VHS art used \"Heavy Metal Blood Tracks\", and it's also known as \"Shocking Heavy Metal\".",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesandmania.com/2018/08/25/blood-tracks-reviews-movie-film-horror-1985-swedish-overview-cast-plot/"
+      }
+    },
+    {
+      "t": 700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Co-director Derek Ford was best known for British sexploitation like The Wife Swappers (1970), Commuter Husbands (1972) and What's Up Nurse! (1977). A long way from avalanches.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0285610"
+    },
+    {
+      "t": 774,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Look at the license plates: the film is set in the US, but the cars all carry Swedish number plates.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 860,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Mats Helge Olsson's biggest hit was The Ninja Mission (1984). He says the royalties never reached him or his company, and he stopped making films in the mid-90s.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0375093",
+      "image": "https://m.media-amazon.com/images/M/MV5BZGJkMDE5YTUtZDk3Yy00ZDMxLWE3M2UtYTRkNWI2ZDljNGVhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 921,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Several of the women in the cast were British \"Page 3\" pin-up models, according to Mondo Digital's review of the film.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/bloodtracks.html"
+      }
+    },
+    {
+      "t": 992,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Mondo Digital's write-up says Naomi Kaneda, who plays Suzie, remembers the shoot feeling much lighter than the grim tone of the finished film.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/bloodtracks.html"
+      },
+      "person": "nm0437479"
+    },
+    {
+      "t": 1050,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The rock band on screen is the real Swedish band Easy Action, who had never acted. Director Mats Helge Olsson reportedly fed them beer to beat stage fright, and several crew drank too.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1160,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Hallowed.se says Derek Ford is credited as associate director but actually directed uncredited. Moviesandmania says he also has a brief cameo.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://hallowed.se/english/music/reviews/2012/blood_tracks.html"
+      },
+      "person": "nm0285610"
+    },
+    {
+      "t": 1240,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "In the shots of the factory, the sky flips from summer blue to winter gray. That's a sign stock footage was cut in.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1400,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Mats Helge Olsson is hearing impaired and has trouble breathing after years of the smoky explosions in his films.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0375093",
+      "image": "https://m.media-amazon.com/images/M/MV5BZGJkMDE5YTUtZDk3Yy00ZDMxLWE3M2UtYTRkNWI2ZDljNGVhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1475,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Mondo Digital says Blood Tracks was clearly inspired by Wes Craven's The Hills Have Eyes, with a dash of The Texas Chainsaw Massacre. Here the feral family lives in a snowy factory, not the desert.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/bloodtracks.html"
+      }
+    },
+    {
+      "t": 1550,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Mats Helge Olsson is one of Sweden's most prolific independent directors, with almost 100 titles. They include The Ninja Mission and films with David Carradine.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0375093",
+      "image": "https://m.media-amazon.com/images/M/MV5BZGJkMDE5YTUtZDk3Yy00ZDMxLWE3M2UtYTRkNWI2ZDljNGVhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Easy Action signed to Sire Records in 1983. Wikipedia says that made them the first Swedish band with a worldwide record deal.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Easy_Action_(band)"
+      }
+    },
+    {
+      "t": 1795,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Rock! Shock! Pop! called Blood Tracks \"stupid, gory, and hilarious\" and praised its soundtrack and a memorable axe kill, per a review roundup on Movies & Mania.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesandmania.com/2018/08/25/blood-tracks-reviews-movie-film-horror-1985-swedish-overview-cast-plot/"
+      }
+    },
+    {
+      "t": 1884,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Easy Action's \"We Go Rocking\" has a chorus similar to Poison's hit \"I Want Action\". The band members sued and accepted a financial settlement, per Wikipedia.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Easy_Action_(band)"
+      }
+    },
+    {
+      "t": 2100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "John Elliot's Elliot's Guide to Films on Video called Blood Tracks \"a worthy addition to any collection of all-time worst movies.\"",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesandmania.com/2018/08/25/blood-tracks-reviews-movie-film-horror-1985-swedish-overview-cast-plot/"
+      }
+    },
+    {
+      "t": 2300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Easy Action singer Zin Zan left the band the year this film came out. Tommy Nilsson replaced him.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2410,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Bands About Movies put Blood Tracks on a \"Heavy Metal Horror Night\" bill with Rocktober Blood, Hard Rock Zombies, Terror on Tour and Monster Dog, all of them 80s metal-band slashers.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2019/10/31/blood-tracks-1985/"
+      }
+    },
+    {
+      "t": 2520,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Easy Action guitarist Kee Marcello is in the cast. In 1986 he left the band to join Europe, the Swedish group behind \"The Final Countdown\".",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Easy_Action_(band)"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Mondo Digital says many VHS releases, including the US Vista tape, trimmed the gore. The film's reputation for being choppy and murky partly comes from those cuts.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/bloodtracks.html"
+      }
+    },
+    {
+      "t": 2900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Swedish site Ninja Dixon calls Blood Tracks cheesy and cheap but a genuinely bloody slasher. It ranks it as Mats Helge Olsson's best film alongside The Ninja Mission.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesandmania.com/2018/08/25/blood-tracks-reviews-movie-film-horror-1985-swedish-overview-cast-plot/"
+      }
+    },
+    {
+      "t": 3100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "In the UK the film came out on video from Avatar Video. Hysteria Lives gave it 2 stars, enjoying the trash appeal but complaining about the dark print and lazy plotting.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.hysteria-lives.co.uk/hysterialives/Hysteria/blood_tracks.html"
+      }
+    },
+    {
+      "t": 3190,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Richard Charles Stevens of Rivers of Grue singled out this steel-wire trap that slices a victim in two as the standout kill. He counts eighteen bodies in the whole film.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://riversofgrue.com/2016/07/17/blood-tracks-1985/"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jeff Harding (John) later played Fr Buzz Cagney on Father Ted and had a long UK TV career, including The Fast Show. He also has a part in Spies Like Us (1985).",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0362327",
+      "image": "https://m.media-amazon.com/images/M/MV5BODVlNWQ4NzAtZTM5MC00OGU2LTg4MGMtNGM3N2Q1YTRhYzhhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Anders Nilsson, who later directed Zero Tolerance, was one of the people who worked in Mats Helge Olsson's film studio.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0375093",
+      "image": "https://m.media-amazon.com/images/M/MV5BZGJkMDE5YTUtZDk3Yy00ZDMxLWE3M2UtYTRkNWI2ZDljNGVhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Old PAL DVDs of Blood Tracks run about 84 minutes because they're sped up. Mondo Digital says Vinegar Syndrome's Blu-ray runs at the correct speed.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/bloodtracks.html"
+      }
+    },
+    {
+      "t": 3900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Vinegar Syndrome's Blu-ray uses a 4K scan of the original 35mm camera negative. Mondo Digital says it shows the film in its original widescreen for the first time.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/bloodtracks.html"
+      }
+    },
+    {
+      "t": 4100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Swedish TV channel SVT aired a 2013 documentary, \"Regissören som försvann\" (The Director Who Disappeared), about Mats Helge Olsson and The Ninja Mission.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Mats_Helge"
+      },
+      "person": "nm0375093",
+      "image": "https://m.media-amazon.com/images/M/MV5BZGJkMDE5YTUtZDk3Yy00ZDMxLWE3M2UtYTRkNWI2ZDljNGVhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4250,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Easy Action later agreed it was a mistake not to play fictional versions of themselves under their real names in the film.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4350,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Four decades on, Blood Tracks turns up in the 2026 video game High on Life 2, as part of an in-game TV broadcast or theatre showing.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Mondo Digital says the original stereo mix was sloppy, with phasing between channels. Older DVDs used a mono track instead, and Vinegar Syndrome's Blu-ray restores the stereo.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/bloodtracks.html"
+      }
+    },
+    {
+      "t": 4800,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Brian Orndorf reviewed the Blu-ray and called the film \"not inspired work\" and \"too routine and bland to make an impression.\" He also called it a riff on The Hills Have Eyes.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://brianorndorf.com/2025/08/03/blu-ray-review-blood-tracks/"
+      }
+    },
+    {
+      "t": 5050,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Richard Charles Stevens of Rivers of Grue gave Blood Tracks 6/10. He said it \"makes up for any lack of quality with sheer enthusiasm\" and blamed woeful lighting for hiding much of the action.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://riversofgrue.com/2016/07/17/blood-tracks-1985/"
+      }
+    }
+  ]
+}
