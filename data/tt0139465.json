@@ -1,0 +1,429 @@
+{
+  "schema": 1,
+  "imdbId": "tt0139465",
+  "title": "The Minion",
+  "year": 1998,
+  "runtimeSec": 5700,
+  "generatedAt": "2026-12-10T05:34:53.934Z",
+  "facts": [
+    {
+      "t": 70,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The film is set in New York in December 1999, but it was actually shot in Montréal during the summer of 1997.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 115,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Goof alert: in the opening scene set in 999 AD, tire tracks are visible in the desert sand. The Templars also weren't founded until roughly 200 years after that.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Jean-Marc Piché caught Salmonella while making this movie.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Italian horror director Michele Soavi (Cemetery Man) and producer Avi Nesher were both once attached to direct The Minion before Jean-Marc Piché got the job.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 450,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Françoise Robertson (archaeologist Karen Goodleaf) is known for playing D'orothea Wilson in the Tales of the City miniseries sequels, and she was also in Jesus of Montreal.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0731842",
+      "image": "https://m.media-amazon.com/images/M/MV5BYjY4MWZhYmYtMDE4Ni00M2I3LWI3MWMtYmQyNDNhNGI3YzU4XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 500,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The windigo comes from Algonquian folklore (Cree, Ojibwe and others): a cannibal spirit tied to cold and famine. Algernon Blackwood's 1910 novella The Wendigo popularized it in horror.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Wendigo"
+      }
+    },
+    {
+      "t": 600,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The Minion was the feature directing debut of Jean-Marc Piché, who got the job after bigger names were attached.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dvdtalk.com/reviews/review/73678"
+      }
+    },
+    {
+      "t": 700,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Templar historian Michael Haag noted in his book Templars: History and Myth that the film cost $12 million, quipping that they didn't spend a cent on research. One reference was 600 years out.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 980,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Dolph Lundgren (Lukas Sadorov) holds a master's degree in chemical engineering and was offered a Fulbright scholarship to study at MIT before he became an action star.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000185",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTUyMzEyNzU4NV5BMl5BanBnXkFtZTgwNDg2MzM3MDE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Minion premiered at the Cannes Film Festival on May 21, 1998 (the market), before landing mostly on TV and video worldwide.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://militarygogglebox.com/2021/11/17/the-minion-1998"
+      }
+    },
+    {
+      "t": 1250,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film also went by other titles: Fallen Knight in Canada and Knight of the Apocalypse elsewhere. Moria's review lists both.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/horror/minion-fallenknight.htm"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The Minion's end-of-the-world story came about a year before Arnold Schwarzenegger's End of Days (1999). Morbidly Beautiful's review calls it a rare horror role for Dolph Lundgren.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://morbidlybeautiful.com/tubi-tuesday-minion-1998/"
+      }
+    },
+    {
+      "t": 1700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "IMDb's connections list The Minion as referencing Red Scorpion (1988), another Dolph Lundgren action film.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1915,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "David Nerman, who plays Lieutenant Roseberry, is best known in Canada as \"Albert\" in the Kraft Philadelphia Cream Cheese TV commercials.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0626247",
+      "image": "https://m.media-amazon.com/images/M/MV5BNTk3NjY1MDQzNl5BMl5BanBnXkFtZTcwNTgxMTQzMQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria called the movie \"no more than an occult variation on the body-hopping alien film The Hidden\" with a millennium theme added.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/horror/minion-fallenknight.htm"
+      }
+    },
+    {
+      "t": 2350,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "TV Guide's Robert Pardi gave it a positive review, saying the film's makers had studied the scripture of how to craft rock 'em, sock 'em action sequences.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2510,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Roc Lafortune, who plays Professor David Schulman, later appeared in Immortals (2011) and Todd Haynes' I'm Not There (2007).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0481024",
+      "image": "https://m.media-amazon.com/images/M/MV5BM2U1ZWVkZDctYTdiMy00ZTM1LWIwZTktNWVmYWYxYzc3OGQ1XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2680,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Real history: France's Philip IV had the Templars arrested on Friday, October 13, 1307, reportedly owing them huge debts. Pope Clement V dissolved the order in 1312. The film's Templars date to Jesus.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Knights_Templar"
+      }
+    },
+    {
+      "t": 2900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Kushner-Locke, the company behind this film, also made The Brave Little Toaster, But I'm a Cheerleader and Freeway.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3143,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The amygdala is real and tied to fear and aggression, but it sits in the limbic system in the temporal lobes. It isn't the rear-brain 'reptile' spot the film's doctor pins the monster on.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Amygdala"
+      }
+    },
+    {
+      "t": 3205,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Dolph Lundgren plays an ex-Soviet Spetsnaz soldier here, just as he played Soviet boxer Ivan Drago in Rocky IV (1985).",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0000185",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTUyMzEyNzU4NV5BMl5BanBnXkFtZTgwNDg2MzM3MDE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3350,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Before acting, Dolph Lundgren was European Heavyweight Karate Champion in 1980-81, served in the Swedish Marine Corps and worked as a bodyguard for Grace Jones.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000185",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTUyMzEyNzU4NV5BMl5BanBnXkFtZTgwNDg2MzM3MDE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Dolph Lundgren is also in Minions: The Rise of Gru (2022), almost 25 years later. That film, Minions (2015) and this one are the only features on IMDb with 'minion' in the title.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000185",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTUyMzEyNzU4NV5BMl5BanBnXkFtZTgwNDg2MzM3MDE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3720,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Dolph Lundgren said on his own website that a Mohawk stunt performer on this shoot took him to an Indian reservation to surf, dive and play with pet wolves.",
+      "icon": "mic",
+      "byline": "Dolph Lundgren",
+      "source": {
+        "type": "interview",
+        "url": "https://dolphlundgren.com/filmography/film_theMinion.html"
+      },
+      "person": "nm0000185",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTUyMzEyNzU4NV5BMl5BanBnXkFtZTgwNDg2MzM3MDE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3785,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Don Francks (Chief Michael Bear) was also a jazz singer and musician. He called his role as Woody in Finian's Rainbow (1968), opposite Fred Astaire, his best-known movie role.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Don_Francks"
+      }
+    },
+    {
+      "t": 3850,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Dolph Lundgren said he researched Maltese Greek Orthodox priests so he could blend an action hero with a priest. He describes the film as \"a bit of a horror movie.\"",
+      "icon": "mic",
+      "byline": "Dolph Lundgren",
+      "source": {
+        "type": "interview",
+        "url": "https://dolphlundgren.com/filmography/film_theMinion.html"
+      },
+      "person": "nm0000185",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTUyMzEyNzU4NV5BMl5BanBnXkFtZTgwNDg2MzM3MDE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3920,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Michael Greyeyes (Gray Eagle) trained with the National Ballet of Canada. He later played Sitting Bull in Woman Walks Ahead and won a Canadian Screen Award for the zombie film Blood Quantum.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Michael_Greyeyes"
+      }
+    },
+    {
+      "t": 4040,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria gave the film two stars and called director Jean-Marc Piché 'not much of an action director.'",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/horror/minion-fallenknight.htm"
+      }
+    },
+    {
+      "t": 4200,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "TheActionElite.com gave it 2 out of 5, saying the slow pace and lack of action make it a chore, and told viewers to watch End of Days again instead.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4495,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Goof alert: Montreal's airport was called Dorval when this was made, not \"Montreal International.\" Ottawa's airport would also be closer to the Cornwall border crossing.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4600,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Bud Fugate of Morbidly Beautiful gave it 2 of 5 butterflies. He called it \"slightly confusing, yet enjoyable\" and said the first act is the strongest.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://morbidlybeautiful.com/tubi-tuesday-minion-1998/"
+      }
+    },
+    {
+      "t": 4800,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "DVD Talk's Ian Jane called the film flawed, with hokey dialogue and clichés, but entertaining. He recommended it mainly to Dolph Lundgren fans and B-movie action fans.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dvdtalk.com/reviews/review/73678"
+      }
+    },
+    {
+      "t": 5000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The Minion got theatrical releases in South Korea, South Africa, Indonesia and Syria, even though it was mostly a direct-to-video title elsewhere.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5200,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria suggested a bigger budget might have made this a better film, but liked the script's research into Biblical mythology and Native American belief in the windigo.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/horror/minion-fallenknight.htm"
+      }
+    },
+    {
+      "t": 5400,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film's tagline, 'When the Millenium ends... Armageddon begins!', spelled 'millennium' wrong.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    }
+  ]
+}
