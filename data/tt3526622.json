@@ -1,0 +1,382 @@
+{
+  "schema": 1,
+  "imdbId": "tt3526622",
+  "title": "Slay Belles",
+  "year": 2018,
+  "runtimeSec": 4620,
+  "generatedAt": "2026-12-10T05:43:46.200Z",
+  "facts": [
+    {
+      "t": 120,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Dan Walker, nicknamed 'Spooky Dan,' spent years in digital effects, then wrote for horror site Bloody Disgusting for seven or eight years. Slay Belles is his debut feature.",
+      "icon": "camera",
+      "byline": "Dan Walker — Director",
+      "source": {
+        "type": "web",
+        "url": "https://dreadcentral.com/news/286030/writer-director-star-of-slay-belles-talk-working-with-rocky-horror-picture-shows-barry-bostwick"
+      },
+      "person": "nm0907655"
+    },
+    {
+      "t": 300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Slay Belles was shot in 2015. Its teaser and crowdfunding drive ran in May 2015, but the film didn't reach VOD and Blu-ray until December 4, 2018.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://halloweendailynews.com/2015/05/kristina-klebe-stars-in-christmas-horror-slay-belles"
+      }
+    },
+    {
+      "t": 480,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Dan Walker asked Indiegogo backers for at least $30,000 toward the $75,000 he said he needed to finish. Principal photography was already done, so the money went to post-production.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/102573/christmas-horror-film-krampus-gets-a-trailer-and-fundraiser"
+      }
+    },
+    {
+      "t": 700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "A week after the agent turned it down, Barry Bostwick (Santa) phoned director Dan Walker himself. He had read the script, loved it, and wanted in.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000960",
+      "image": "https://m.media-amazon.com/images/M/MV5BODdmMDIzYjAtMDVkMi00M2RhLTk1MTQtZWZhMDVhZDgyYjg3XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Darren Lynn Bousman, who directed Saw II, III and IV, executive-produced Slay Belles. Moria also spots him in a cameo as a tow truck driver.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/horror/slay-belles-2018.htm"
+      }
+    },
+    {
+      "t": 1000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Richard Moll, who plays a cop here, stood 6 feet 8 inches. He was best known as bailiff Bull Shannon on NBC's Night Court (1984-1992) and voiced Two-Face in Batman: The Animated Series.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.nbcnewyork.com/entertainment/entertainment-news/richard-moll-who-played-bull-the-bailiff-on-the-sitcom-night-court-dies-at-80/4808184/"
+      }
+    },
+    {
+      "t": 1150,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Diane Louise Salinger (Cherry) was in Pee-wee's Big Adventure and Batman Returns, both directed by Tim Burton.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0758405",
+      "image": "https://m.media-amazon.com/images/M/MV5BNTBmNDAzNDAtNGRkOC00NWE5LThkMGYtYjY1ZjI5YjM3OTcxXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Susan Slaughter, who plays Dahlia, is a real paranormal investigator. She speaks at conventions and has appeared on Coast to Coast with George Noory.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm3668157",
+      "image": "https://m.media-amazon.com/images/M/MV5BMDRmMTQwMTEtNWJlYy00MTlhLWEwNzAtYTkwZWM4MjZkMjkxXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1450,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Santa's Village in Skyforest opened in 1955, about six weeks before Disneyland. It has since reopened as SkyPark after owners Michelle Johnson and her husband bought the 230 acres in 2014.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.pastemagazine.com/travel/christmas/1950s-christmas-park-reopens"
+      }
+    },
+    {
+      "t": 1750,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Barry Bostwick won the 1977 Tony Award for Best Actor in a Musical for The Robber Bridegroom. He played Mayor Randall Winston on Spin City for six seasons.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000960",
+      "image": "https://m.media-amazon.com/images/M/MV5BODdmMDIzYjAtMDVkMi00M2RhLTk1MTQtZWZhMDVhZDgyYjg3XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Effects artist Vincent Guastini said the Krampus head was partly inspired by Rob Bottin's werewolves in The Howling. It has animatronics and a slime-drooling snarl, sculpted by Mikey Rotella.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dreadcentral.com/news/287034/dread-central-presents-exclusive-fx-guru-vincent-guastini-on-creating-krampus-for-slay-belles"
+      }
+    },
+    {
+      "t": 2050,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The Krampus suit isn't a rubber body cast. Effects artist Vincent Guastini said it's made of stocking-like material so the performer could breathe. Only the head, hands and chest were sculpted.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dreadcentral.com/news/287034/dread-central-presents-exclusive-fx-guru-vincent-guastini-on-creating-krampus-for-slay-belles"
+      }
+    },
+    {
+      "t": 2200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Slay Belles was designed before Universal's 2015 Krampus came out, according to effects artist Vincent Guastini, who built this film's Krampus monster.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dreadcentral.com/news/287034/dread-central-presents-exclusive-fx-guru-vincent-guastini-on-creating-krampus-for-slay-belles"
+      }
+    },
+    {
+      "t": 2300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Joel Hebner, who plays Krampus, wore stilts under the suit to reach the creature's towering height. That made running through the woods hard. He also plays Officer Anderson in the film.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dreadcentral.com/news/287034/dread-central-presents-exclusive-fx-guru-vincent-guastini-on-creating-krampus-for-slay-belles"
+      }
+    },
+    {
+      "t": 2400,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Richard Moll's role in Slay Belles was his final film before his death in October 2023.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2500,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The budget was raised through crowdfunding on IndieGogo. Backers are thanked in a 'naughty and nice' list in the credits that runs for nearly five minutes, according to Richard Scheib of Moria.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/horror/slay-belles-2018.htm"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Effects artist Vincent Guastini said the Krampus design also drew on the demon from Curse of the Demon (1957). Josh Wasylink designed the suit, and sculptor Mikey Rotella made the head.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dreadcentral.com/news/287034/dread-central-presents-exclusive-fx-guru-vincent-guastini-on-creating-krampus-for-slay-belles"
+      }
+    },
+    {
+      "t": 2800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Effects artist Vincent Guastini said Universal's Krampus (2015) kept its monster mostly in shadow. In Slay Belles, he said, 'you actually get to see our monster,' in daylight and close-up.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dreadcentral.com/news/287034/dread-central-presents-exclusive-fx-guru-vincent-guastini-on-creating-krampus-for-slay-belles"
+      }
+    },
+    {
+      "t": 2900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Dan Walker's background is effects work, and his wife is a digital effects supervisor. He said digital effects were a great way to learn the post-production side of filmmaking.",
+      "icon": "camera",
+      "byline": "Dan Walker — Director",
+      "source": {
+        "type": "web",
+        "url": "https://dreadcentral.com/news/286030/writer-director-star-of-slay-belles-talk-working-with-rocky-horror-picture-shows-barry-bostwick"
+      },
+      "person": "nm0907655"
+    },
+    {
+      "t": 3000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Kristina Klebe (Alexi) broke out as Lynda Van Der Klok in Rob Zombie's Halloween (2007). She later played Leni Riefenstahl in Neil Marshall's Hellboy (2019).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dreadcentral.com/news/286097/writer-director-star-of-slay-belles-talk-christmas-horror-indie-vs-big-budget-filmmaking-hellboy-2019"
+      },
+      "person": "nm1640351",
+      "image": "https://m.media-amazon.com/images/M/MV5BZDRhNWVhOTEtN2I0ZS00MDUwLTg4MjUtY2RhNWRjMDkzOTE0XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Walker says low budget shaped his casting. He wanted to 'cast who we want as opposed to who some sales agent wants us to cast.' Kristina Klebe says Bostwick was 'so dedicated to the role.'",
+      "icon": "mic",
+      "byline": "Dan Walker — Director",
+      "source": {
+        "type": "web",
+        "url": "https://dreadcentral.com/news/286030/writer-director-star-of-slay-belles-talk-working-with-rocky-horror-picture-shows-barry-bostwick"
+      }
+    },
+    {
+      "t": 3250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Kristina Klebe (Alexi) played Leni Riefenstahl in only one scene of Hellboy (2019) but spent a week on set. She also went to Dartmouth with Hellboy star David Harbour.",
+      "icon": "star",
+      "byline": "Kristina Klebe",
+      "source": {
+        "type": "web",
+        "url": "https://dreadcentral.com/news/286097/writer-director-star-of-slay-belles-talk-christmas-horror-indie-vs-big-budget-filmmaking-hellboy-2019"
+      },
+      "person": "nm1640351",
+      "image": "https://m.media-amazon.com/images/M/MV5BZDRhNWVhOTEtN2I0ZS00MDUwLTg4MjUtY2RhNWRjMDkzOTE0XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria gave it 2.5 stars. He called it 'fairly scrappy' but good-natured. He praised Barry Bostwick's grizzled-biker Santa and said the Krampus costume is impressive for the budget.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/horror/slay-belles-2018.htm"
+      }
+    },
+    {
+      "t": 3650,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Film Threat's Norman Gidney gave it 5 out of 10. He called Kristina Klebe magnetic and said Barry Bostwick is the most game and irreverent member of the cast.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmthreat.com/reviews/slay-belles/"
+      }
+    },
+    {
+      "t": 3800,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Flickering Myth's Matt Donato rated it two stars. He called Barry Bostwick's 'superpowered hamminess' the highlight and said the Krampus suit beats most seen in Krampus movies.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.flickeringmyth.com/2018/12/movie-review-slay-belles-2018"
+      }
+    },
+    {
+      "t": 3900,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Dan Walker and Kristina Klebe have talked about a sequel, 'Adventure Girls,' following the trio. Klebe said she'd return, though she'd have to dye her hair purple again.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/286070/writer-director-star-of-slay-belles-describe-real-life-missing-cast-member-mystery"
+      }
+    },
+    {
+      "t": 4050,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Dan Walker said the film's ending 're-writes the entire mythology of Christmas.' He treats Santa and Krampus as two halves of one being rather than simple enemies.",
+      "icon": "reel",
+      "byline": "Dan Walker — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/286070/writer-director-star-of-slay-belles-describe-real-life-missing-cast-member-mystery"
+      },
+      "person": "nm0907655"
+    },
+    {
+      "t": 4200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Dread Central's Josh Millican found this Krampus more primal and animalistic than the one in Michael Dougherty's Krampus (2015). He noted the film is R-rated with bloody violence.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dreadcentral.com/news/286649/top-5-reasons-to-watch-slay-belles-this-christmas"
+      }
+    },
+    {
+      "t": 4350,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Kristina Klebe worked with director Neil Marshall twice. He directed her in 'Bad Seed,' a segment of the anthology Tales of Halloween, before casting her in Hellboy (2019).",
+      "icon": "link",
+      "byline": "Kristina Klebe",
+      "source": {
+        "type": "web",
+        "url": "https://dreadcentral.com/news/286097/writer-director-star-of-slay-belles-talk-christmas-horror-indie-vs-big-budget-filmmaking-hellboy-2019"
+      },
+      "person": "nm1640351",
+      "image": "https://m.media-amazon.com/images/M/MV5BZDRhNWVhOTEtN2I0ZS00MDUwLTg4MjUtY2RhNWRjMDkzOTE0XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4450,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Dread Central says Hannah Wagner (Sadie), known online as YouTuber Hannah Minx, had over 600,000 followers. Walker and Kristina Klebe both say no one in the cast knows what happened to her.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/286070/writer-director-star-of-slay-belles-describe-real-life-missing-cast-member-mystery"
+      }
+    }
+  ]
+}
