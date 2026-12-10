@@ -1,0 +1,322 @@
+{
+  "schema": 1,
+  "imdbId": "tt0103818",
+  "title": "A Passion for Murder",
+  "year": 1992,
+  "runtimeSec": 5700,
+  "generatedAt": "2026-12-10T05:46:09.794Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "This movie has two titles: it's Black Ice in North America, but A Passion for Murder in the UK. Its working title during the Winnipeg shoot was The Fare.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Neill Fearnley shot this in Winnipeg, Manitoba, from November 22 to December 12, 1991. That's about three weeks of Canadian winter.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Neill Fearnley was born in Liverpool, studied at Toronto's Ryerson University, and started out directing commercials and working as a second unit director before making features.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://encyclopedia.com/education/news-wires-white-papers-and-books/fearnley-neill-neil-fearnley"
+      }
+    },
+    {
+      "t": 800,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The budget was estimated at about CAD$1.2 million. That's small for a chase thriller with a cast of recognizable faces.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Neill Fearnley went on to direct TV biopics like Daydream Believers: The Monkees Story (2000) and Inside the Osmonds (2001), plus Behind the Camera: The Unauthorized Story of Mork & Mindy.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://encyclopedia.com/education/news-wires-white-papers-and-books/fearnley-neill-neil-fearnley"
+      }
+    },
+    {
+      "t": 1150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Despite the title, one reviewer at Unobtainium13 pointed out that the snowy, icy film never actually features any black ice.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://unobtainium13.com/tag/black-ice"
+      }
+    },
+    {
+      "t": 1300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Neill Fearnley also did sci-fi TV: episodes of The Outer Limits, Earth: Final Conflict, Stargate: Atlantis, Flash Gordon, and the late-80s Friday the 13th and War of the Worlds series.",
+      "icon": "saucer",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://encyclopedia.com/education/news-wires-white-papers-and-books/fearnley-neill-neil-fearnley"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Michael Ironside (Quinn) broke out as the head-exploding Darryl Revok in David Cronenberg's Scanners (1981). He went on to play villains in Total Recall and Starship Troopers.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0000461",
+      "image": "https://m.media-amazon.com/images/M/MV5BYWI1YzNmOTQtM2M1Yi00M2E1LWIyZTItY2FjODZlZDAzN2NkXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1750,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Star Joanna Pacula (Vanessa) was in Paris in 1981 when Poland declared martial law. She never went home and moved to the U.S. in 1982, after getting noticed as a Vogue model.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Joanna_Pacu%C5%82a"
+      }
+    },
+    {
+      "t": 1950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Joanna Pacula (Vanessa) earned a Golden Globe nomination for Best Supporting Actress for Gorky Park (1983), where Roman Polanski recommended her for the part opposite William Hurt.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Joanna_Pacu%C5%82a"
+      }
+    },
+    {
+      "t": 2100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Joanna Pacula (Vanessa) also played a Jamaican voodoo expert in Steven Seagal's Marked for Death (1990), Doc Holliday's lover Kate in Tombstone (1993), and a Russian scientist in Virus (1999).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Joanna_Pacu%C5%82a"
+      }
+    },
+    {
+      "t": 2300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Michael Ironside is best known to many people today as the voice of Sam Fisher in the Splinter Cell video games. He also voiced Darkseid in the DC animated universe.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0000461",
+      "image": "https://m.media-amazon.com/images/M/MV5BYWI1YzNmOTQtM2M1Yi00M2E1LWIyZTItY2FjODZlZDAzN2NkXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2500,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Michael Nouri, the cab driver Ben Shorr here, was Nick Hurley in Flashdance (1983), one of the year's top-grossing films, which won the Oscar for Best Original Song.",
+      "icon": "disco",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Michael_Nouri"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Mickey Jones (Lloyd Carter) was a drummer before he was an actor. He toured with Bob Dylan in 1966, the famous electric tour, and played with Trini Lopez and Johnny Rivers.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0428856",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTIxNzE2NjM0NV5BMl5BanBnXkFtZTcwNDc2NTcyMQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Before this, Michael Nouri (cabbie Ben Shorr) played mobster Lucky Luciano in the miniseries The Gangster Chronicles, which was also cut into a theatrical feature called Gangster Wars.",
+      "icon": "crosshair",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Michael_Nouri"
+      }
+    },
+    {
+      "t": 3100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Mickey Jones (Lloyd Carter) was a founding member of Kenny Rogers' band The First Edition. He played on 17 gold records.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0428856",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTIxNzE2NjM0NV5BMl5BanBnXkFtZTcwNDc2NTcyMQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Michael Nouri (cabbie Ben Shorr) won Best Actor at the 1987 Sitges Film Festival for the sci-fi cop thriller The Hidden, co-starring Kyle MacLachlan.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Michael_Nouri"
+      }
+    },
+    {
+      "t": 3500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Mickey Jones signed autographs \"All of it, boy.\" That's his famous line from National Lampoon's Vacation (1983).",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0428856",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTIxNzE2NjM0NV5BMl5BanBnXkFtZTcwNDc2NTcyMQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The soundtrack features two songs by Canadian band Joel Feeney and Western Front: Long Road Back and If Anything Could Be. Both are on their BEI/MCA album.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The story's back-roads trip from Detroit to Seattle was shot entirely in Canada, according to Bands About Movies. Winnipeg's huge snow piles are visible throughout.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2025/09/16/usa-up-all-night-black-ice-1992"
+      }
+    },
+    {
+      "t": 4300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Co-writer John Alan Schwartz also wrote as Alan Black. That name is credited on the notorious shockumentary Faces of Death (1978), according to Bands About Movies.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2025/09/16/usa-up-all-night-black-ice-1992"
+      }
+    },
+    {
+      "t": 4500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Lisa Marie Bowman of Through the Shattered Lens called Black Ice forgettable but undemanding, and a good pick for insomniacs. She singled out Joanna Pacula and Michael Ironside for good performances.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://unobtainium13.com/tag/black-ice"
+      }
+    },
+    {
+      "t": 4700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Arne Olsen is credited as co-writer of this film and also plays the married politician, Eric Weaver. Both credits appear in the film's listings.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2025/09/16/usa-up-all-night-black-ice-1992"
+      }
+    },
+    {
+      "t": 4850,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Bands About Movies wrote that Michael Nouri's long hair as taxi driver Ben Shorr looked like \"they threw yarn at him.\" The reviewer still watched mainly for Michael Ironside.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2024/10/10/unsung-horrors-horror-gives-back-2024-black-ice-1992/"
+      }
+    },
+    {
+      "t": 5000,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The film aired on cable's USA Up All Night late-night movie block on July 21, 1995, according to Bands About Movies.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2025/09/16/usa-up-all-night-black-ice-1992"
+      }
+    },
+    {
+      "t": 5350,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film reached U.S. home video on December 2, 1992, from Prism Entertainment through Turner Home Entertainment. An unrated cut runs about 2 minutes longer than the R-rated version.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    }
+  ]
+}
