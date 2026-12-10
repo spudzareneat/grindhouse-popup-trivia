@@ -1,0 +1,538 @@
+{
+  "schema": 1,
+  "imdbId": "tt0082247",
+  "title": "Death Hunt",
+  "year": 1981,
+  "runtimeSec": 5820,
+  "generatedAt": "2026-12-10T06:04:35.733Z",
+  "facts": [
+    {
+      "t": 100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Death Hunt began ten weeks of shooting on March 3, 1980 in Banff, Alberta, on a reported $10 million budget. It had been announced a year earlier under the title Arctic Rampage.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 215,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Ed Lauter (Hazel, the dog-fight owner) made four films with Charles Bronson, and Alfred Hitchcock cast him in Family Plot (1976). Hitchcock planned him for his unmade The Short Night too.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0491590",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTMzNDgyODI1Nl5BMl5BanBnXkFtZTcwOTg3MTMwNw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 330,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Robert Aldrich, who directed Bronson and Lee Marvin in The Dirty Dozen, was first announced to direct Death Hunt. He quit over a budget dispute, and Bond veteran Peter R. Hunt took over.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 503,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The real Constable Edgar Millen was a young man who Albert Johnson shot dead on January 30, 1932. Here, Lee Marvin plays Sergeant Edgar Millen as a hard-drinking, middle-aged veteran.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Albert_Johnson_(criminal)"
+      }
+    },
+    {
+      "t": 560,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Andrew Stevens (Constable Alvin Adams) once auditioned for Luke Skywalker in Star Wars. He's also the son of actress Stella Stevens, who was 16 when he was born.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0002989",
+      "image": "https://m.media-amazon.com/images/M/MV5BOWM0ZmQ1YjUtM2E4Yi00ZTE3LWEyNzctMTkzM2M2ZmFhYTBkXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 703,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Constable Alvin Adams signs off his radio with the call sign W6MQ, which is a US amateur radio call sign, not a Canadian police one.",
+      "icon": "robot",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 800,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Gene Hackman was originally cast as Sergeant Millen but left shortly before filming after creative differences with Peter R. Hunt. Peter Falk and Telly Savalas were also once slated for the part.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Peter R. Hunt got the job partly because of his snow-bound Bond film On Her Majesty's Secret Service (1969). He had also pioneered a fast 'crash cutting' editing style on Dr. No.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0402597",
+      "image": "https://m.media-amazon.com/images/M/MV5BZjNkYTM3YjYtMTFiNC00M2E0LWIzOTMtMTIxODc0NTUyMTgwXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Hong Kong's Golden Harvest, home of Bruce Lee, financed Death Hunt as part of a $60 million slate that included The Cannonball Run. The film was then sold to 20th Century Fox.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1146,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "August Schellenberg (trapper Deak De Bleargue) said of the movie, 'Being Canadian, I've given up on historical fact.' He added that Death Hunt was fun and that Lee Marvin treated him no differently.",
+      "icon": "mic",
+      "byline": "August Schellenberg",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1198,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Carl Weathers (tracker Sundog) played linebacker for the Canadian Football League's B.C. Lions from 1971 to 1973, so a Canadian winter location was familiar ground before he became Apollo Creed.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001835",
+      "image": "https://m.media-amazon.com/images/M/MV5BNTE5ODkzODgtZGE0My00Nzg0LWJlYTAtYjNkNmQ1Mzk1ZGM5XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Lee Marvin was Steven Spielberg's first choice to play Quint in Jaws (1975). He won his Best Actor Oscar for the comedy Western Cat Ballou (1965).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001511",
+      "image": "https://m.media-amazon.com/images/M/MV5BOTc1YzU5ZjAtNWRiNC00ZGRlLWE1MDktNTJmMGZkOTE1NzFmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1350,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Charles Bronson went into Pennsylvania coal mines at 16 and later flew 25 missions as a B-29 tail gunner in WWII. He was already 53 when Death Wish premiered.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000314",
+      "image": "https://m.media-amazon.com/images/M/MV5BYWVjNDExMTgtMGE2OS00ZWNiLWIwNjYtMmI1ZDYwMTg1OWE2XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1410,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Listen to the New Year's Eve 1932 scene: crickets chirp in the background, though it would have been around -40 degrees at the Arctic Circle.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1590,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Bronson and Lee Marvin were friends from their early days. They appeared together in You're in the Navy Now (1951) and The Dirty Dozen (1967) before Death Hunt.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1650,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Angie Dickinson took the small role of Vanessa McBride because she wanted to work with Bronson and Lee Marvin and 'wanted to see Banff.' She admitted the part was so small it looked 'almost cut out.'",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0000314",
+      "image": "https://m.media-amazon.com/images/M/MV5BYWVjNDExMTgtMGE2OS00ZWNiLWIwNjYtMmI1ZDYwMTg1OWE2XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Angie Dickinson and Lee Marvin made this their third film together, after The Killers (1964) and Point Blank (1967).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Halliwell's Film Guide described Death Hunt as 'an arctic cross between Straw Dogs and Death Wish.'",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2000,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Lee Marvin on the film's accuracy: 'The closest it gets is the snow. But it's not a documentary.' He added, 'I loved the movie. I've never seen so many rotten people in one film.'",
+      "icon": "mic",
+      "byline": "Lee Marvin",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The New York Times' Vincent Canby wrote that 'nothing in Death Hunt makes a great deal of sense.' He said Bronson and Marvin are old hands who 'create a character with ease, out of thin, cold air.'",
+      "icon": "reel",
+      "byline": "Vincent Canby",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2265,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Producer Murray Shostak noted that Carl Weathers' character Sundog wears no Mountie stripe on his pants: 'He's a sidekick.' Weathers played a Black tracker working for the Mounties.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2380,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Charles Bronson said he believed the real Albert Johnson was innocent. 'We decided to show him as a man who was a victim of someone else's need to perform violence.'",
+      "icon": "mic",
+      "byline": "Charles Bronson",
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Death Hunt was the third screen telling of the Mad Trapper story, after the British TV film The Mad Trapper (1972) and Challenge to Be Free (1975).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2900,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "In the real January 1932 siege, Johnson held off police for about 15 hours at around -40°C. Dynamite blew off part of his roof, though an RCMP report says it barely damaged the cabin.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Albert_Johnson_(criminal)"
+      }
+    },
+    {
+      "t": 3000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Death Hunt was the first big-budget movie to use Canmore and the nearby Spray Lakes in Alberta as its main locations. Many Canmore locals were hired as extras.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://thecanadianrockies.com/?p=7239"
+      }
+    },
+    {
+      "t": 3100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Producer Murray Shostak on the history: 'We're not making a documentary.' Canadian historians criticized the film for getting many facts and characterizations wrong.",
+      "icon": "mic",
+      "byline": "Murray Shostak",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3250,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Peter R. Hunt turned down Never Say Never Again, the 1983 Bond remake of Thunderball. He feared Bond producer Albert R. Broccoli would see him as a traitor.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0402597",
+      "image": "https://m.media-amazon.com/images/M/MV5BZjNkYTM3YjYtMTFiNC00M2E0LWIzOTMtMTIxODc0NTUyMTgwXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3365,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Lee Marvin on working again with old friend Charles Bronson: 'Here we are, still at it, and we've held up well.' He said it was rare to feel that way about an old mate, without guilt over success.",
+      "icon": "mic",
+      "byline": "Lee Marvin",
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0001511",
+      "image": "https://m.media-amazon.com/images/M/MV5BOTc1YzU5ZjAtNWRiNC00ZGRlLWE1MDktNTJmMGZkOTE1NzFmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3480,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The production used fifty native Yukon Siberian sled dogs and authentic 1930s dog sleds for the chase scenes.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3600,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Death Hunt was the first produced screenplay of writers Mark Victor and Michael Grais.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Bronson and Lee Marvin did a joint 1981 interview with Fort Worth critic Bobbie Wygant while promoting Death Hunt. They talk about their early films and co-stars like Gary Cooper and Spencer Tracy.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://unobtainium13.com/tag/death-hunt"
+      }
+    },
+    {
+      "t": 3850,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Death Hunt came out between Charles Bronson's Borderline (1980) and Death Wish II (1982). He made seven films with 'Death' in the title.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4090,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Pilot Vern Ohmert built a working Bristol biplane replica for the film. He measured two original planes at London's Imperial War Museum to get the specifications exact.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4160,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The pilot character is based on real bush pilot Wop May. He found Johnson's tracks on Feb 14, 1932, and flew wounded Constable Alfred King out. He is credited with saving King's life.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Albert_Johnson_(criminal)"
+      }
+    },
+    {
+      "t": 4250,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Producer Al Ruddy on making the airplane the movie's villain: 'There was no heavy so we elected to make it the airplane. It represents the twentieth century.'",
+      "icon": "mic",
+      "byline": "Al Ruddy",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4400,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The real Albert Johnson's identity is still unconfirmed. In 2021, Othram traced his DNA ancestry to Sweden after his body was exhumed in 2007.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Albert_Johnson_(criminal)"
+      }
+    },
+    {
+      "t": 4565,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The real Johnson did evade police by walking in caribou tracks on a frozen river, hiding his footprints. He also crossed the Richardson Mountains, which was thought impossible.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Albert_Johnson_(criminal)"
+      }
+    },
+    {
+      "t": 4700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Wikipedia describes Death Hunt's box office as 'lethargic.' It cost about $10 million, and sources disagree on its gross.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4820,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Bronson's previous film, Borderline, had a hero based on border patrolman Ab 'Albert' Taylor. Here Bronson played another Albert, trapper Albert Johnson.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4910,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Charles Bronson on his trapper: many men go to Canada to be alone, even to escape their wives. 'The more I read about Albert Johnson the more I felt he should be made sympathetic.'",
+      "icon": "mic",
+      "byline": "Charles Bronson",
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0000314",
+      "image": "https://m.media-amazon.com/images/M/MV5BYWVjNDExMTgtMGE2OS00ZWNiLWIwNjYtMmI1ZDYwMTg1OWE2XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The Mad Trapper inspired songs like Wilf Carter's 'The Capture of Albert Johnson' and Stanley G. Triggs's 'The Mad Trapper of Rat River' (1961).",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Albert_Johnson_(criminal)"
+      }
+    },
+    {
+      "t": 5150,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Lee Marvin made The Dirty Dozen mainly for the money and said it was nothing like real war. He preferred Hell in the Pacific and The Big Red One.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001511",
+      "image": "https://m.media-amazon.com/images/M/MV5BOTc1YzU5ZjAtNWRiNC00ZGRlLWE1MDktNTJmMGZkOTE1NzFmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5275,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Derek Winnert gave Death Hunt three stars out of five. He called it 'nothing out of the ordinary' but praised its scenery and action, and said Bronson and Lee Marvin were 'on strong form.'",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.derekwinnert.com/death-hunt-1981-charles-bronson-lee-marvin-angie-dickinson-andrew-stevens-ed-lauter-carl-weathers-classic-movie-review-8947/"
+      }
+    },
+    {
+      "t": 5400,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Death Hunt was the last Western for both Charles Bronson and Lee Marvin. In West Germany it was released as Yukon.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Bill Murray said he based his character in Lost in Translation (2003) on Charles Bronson, the Death Hunt star who was already 58 when he made this movie.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000314",
+      "image": "https://m.media-amazon.com/images/M/MV5BYWVjNDExMTgtMGE2OS00ZWNiLWIwNjYtMmI1ZDYwMTg1OWE2XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    }
+  ]
+}
