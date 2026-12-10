@@ -1,0 +1,297 @@
+{
+  "schema": 1,
+  "imdbId": "tt0389292",
+  "title": "Psycho Santa",
+  "year": 2003,
+  "runtimeSec": 4320,
+  "generatedAt": "2026-12-10T05:40:20.759Z",
+  "facts": [
+    {
+      "t": 120,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Psycho Santa was shot on video, and MJ Simpson's film blog said it looks surprisingly good for a shot-on-video feature.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mjsimpson-films.blogspot.com/2013/12/psycho-santa.html"
+      }
+    },
+    {
+      "t": 270,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Film Threat's Doug Brunell reviewed the DVD on Christmas Day 2005. He said some moments were \"almost, and this is a huge compliment, Argento-like.\"",
+      "icon": "reel",
+      "byline": "Doug Brunell — Film Threat",
+      "source": {
+        "type": "web",
+        "url": "https://filmthreat.com/uncategorized/psycho-santa-dvd/"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director and writer Peter Keir also made the werewolf movie Wolfika (2006) and Chubby Killer (2009). He also directed this film's long-delayed sequel, Psycho Santa 2.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm1802198"
+    },
+    {
+      "t": 570,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Film Threat's Doug Brunell went further, writing that Psycho Santa \"beats almost anything Hollywood has done the past decade.\" The rest of the internet mostly disagrees.",
+      "icon": "sunglasses",
+      "byline": "Doug Brunell — Film Threat",
+      "source": {
+        "type": "web",
+        "url": "https://filmthreat.com/uncategorized/psycho-santa-dvd/"
+      }
+    },
+    {
+      "t": 720,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Psycho Santa was sold on a budget double-feature DVD with another Christmas slasher, Satan Claus.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dennisschwartzreviews.com/?p=31272"
+      }
+    },
+    {
+      "t": 870,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Film Threat's review of the double-feature DVD split the pair. Psycho Santa was a passable slasher, while its disc-mate Satan Claus was \"nothing but a bloody mess.\"",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmthreat.com/uncategorized/psycho-santa-dvd/"
+      }
+    },
+    {
+      "t": 1020,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The sequel, Psycho Santa 2, was reportedly made in 2011 by Lucien Eisenach, who is in the first film's cast. It sat unreleased until December 2021.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesandmania.com/2017/12/22/psycho-santa-reviews-horror-film-movie-2003-cast-plot-overview/"
+      }
+    },
+    {
+      "t": 1170,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Carl Fisher, editor of Grave Noise, gave Psycho Santa 1 out of 10 in December 2018. He called it \"an absolute shocker of horror movie that feels like one big joke.\"",
+      "icon": "skull",
+      "byline": "Carl Fisher — Grave Noise",
+      "source": {
+        "type": "web",
+        "url": "https://www.gravenoisemedia.com/?p=73684"
+      }
+    },
+    {
+      "t": 1320,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Critic Dennis Schwartz gave Psycho Santa a C. He compared it to Silent Night, Deadly Night and wrote, \"If the film's aim was to be revolting, then it succeeded.\"",
+      "icon": "skull",
+      "byline": "Dennis Schwartz",
+      "source": {
+        "type": "web",
+        "url": "https://dennisschwartzreviews.com/?p=31272"
+      }
+    },
+    {
+      "t": 1470,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Movies and Mania filed Psycho Santa under \"worst\" and included it in its list of the ten worst Christmas horror films.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesandmania.com/2017/12/22/psycho-santa-reviews-horror-film-movie-2003-cast-plot-overview/"
+      }
+    },
+    {
+      "t": 1620,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The synth score is by Steve Sessions, who also scored the low-budget horror films Zombie Pirates, Torment and Cremains.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesandmania.com/2017/12/22/psycho-santa-reviews-horror-film-movie-2003-cast-plot-overview/"
+      }
+    },
+    {
+      "t": 1770,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Lucien Eisenach plays one of the burglars. He also wrote, directed and starred in another micro-budget film, Fetalboy Goes to Hell, per MJ Simpson's film blog. He later directed Psycho Santa 2.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mjsimpson-films.blogspot.com/2013/12/psycho-santa.html"
+      }
+    },
+    {
+      "t": 1920,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jeff Samford (Ron) and Michelle Samford (Jess) share a surname. Both also appear in Peter Keir's cast pairings from Dead Clowns (2004) and Cadaver Bay (2003).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2070,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Star Krystal Havens (Alice) is credited under different surnames across the web. Reviews list her as Krystal Stevenson, Slashfilm lists Krystal Akin, and IMDb has Krystal Havens.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.slashfilm.com/christmas-horror-movies-ranked/4/"
+      },
+      "person": "nm1516549"
+    },
+    {
+      "t": 2220,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Eric Spudic, who plays Josh, was also the film's associate producer. In 2005 he took Psycho Santa to Cinespace in Los Angeles in a double bill with his own film, Killers by Nature.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmthreat.com/uncategorized/santa-goes-ape-shit-at-cinespace/"
+      }
+    },
+    {
+      "t": 2370,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "MJ Simpson's film blog notes that no crew is credited for camerawork, editing or effects. The reviewer still called the gore effects \"not bad at all.\"",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mjsimpson-films.blogspot.com/2013/12/psycho-santa.html"
+      }
+    },
+    {
+      "t": 2520,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Horror Talk praised the anthology format for keeping each tale brief. It faulted the padding, such as long shower scenes and bumbling burglars.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesandmania.com/2017/12/22/psycho-santa-reviews-horror-film-movie-2003-cast-plot-overview/"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Digital Retribution called Psycho Santa mostly dialogue-free and dull, with lots of people just walking around. It also noted the very short end credits.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesandmania.com/2017/12/22/psycho-santa-reviews-horror-film-movie-2003-cast-plot-overview/"
+      }
+    },
+    {
+      "t": 2880,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Slashfilm ranked Psycho Santa 78th of 82 Christmas horror movies. It called the film a voyeuristic perv-out masquerading as a holiday slasher.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.slashfilm.com/christmas-horror-movies-ranked/"
+      }
+    },
+    {
+      "t": 3100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film was covered by Phelous and the Movies, the web review series. Its episode is listed as season 5, episode 21, and has the cast driving to a party telling tales of Santa's deeds.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://thetvdb.com/series/phelous-and-the-movies/episodes/5918879"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Joe Bob Briggs named a live holiday show Joe Bob's Psycho Santa Hullabaloo. It ran December 6, 2024 at Houston's River Oaks Theatre, with Silent Night, Deadly Night and Black Christmas.",
+      "icon": "joebob",
+      "byline": "Joe Bob Briggs",
+      "source": {
+        "type": "web",
+        "url": "https://joebobbriggs.com/joe-bobs-psycho-santa-hullabaloo-silent-night-deadly-night-and-black-christmas"
+      }
+    },
+    {
+      "t": 3500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Grave Noise's Carl Fisher found the film's three tales so thin that he summed it up in one word, \"Utterly tedious.\" He noted one story ends with a victim's fate revealed only back in the car.",
+      "icon": "reel",
+      "byline": "Carl Fisher — Grave Noise",
+      "source": {
+        "type": "web",
+        "url": "https://www.gravenoisemedia.com/?p=73684"
+      }
+    },
+    {
+      "t": 3700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Psycho Santa is referenced in A Very Joe Bob Christmas: Phantasm (2018), Joe Bob Briggs' Shudder holiday marathon of the Phantasm series.",
+      "icon": "joebob",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Rotten Tomatoes lists Psycho Santa at a 72-minute runtime with a 0% Tomatometer from 3 reviews. Some sites list it at about 81 minutes.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://static.rottentomatoes.com/m/psycho-santa"
+      }
+    }
+  ]
+}
