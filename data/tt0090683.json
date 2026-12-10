@@ -1,0 +1,447 @@
+{
+  "schema": 1,
+  "imdbId": "tt0090683",
+  "title": "Babes in Toyland",
+  "year": 1986,
+  "runtimeSec": 5760,
+  "generatedAt": "2026-12-10T05:56:22.816Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Drew Barrymore was 11 during filming, the same age as her character Lisa Piper. Co-star Keanu Reeves was 22.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.mentalfloss.com/holidays/christmas/babes-in-toyland-keanu-reeves-christmas-movie"
+      },
+      "person": "nm0000106",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjEyOTMzODIxM15BMl5BanBnXkFtZTcwODM2NTY5Mg@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 150,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "NBC aired this on December 19, 1986, opposite an NFL game and Dallas. It was meant to rival CBS's annual broadcast of The Wizard of Oz.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.mentalfloss.com/holidays/christmas/babes-in-toyland-keanu-reeves-christmas-movie"
+      }
+    },
+    {
+      "t": 230,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Drew Barrymore's singing was dubbed by singer Linda Harmon. Barrymore couldn't carry the tunes herself.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000106",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjEyOTMzODIxM15BMl5BanBnXkFtZTcwODM2NTY5Mg@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 330,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "This TV movie was shot on location in Munich, West Germany, in summer 1986, including at Bavaria Studios in Geiselgasteig.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Clive Donner was a British New Wave filmmaker. He also made the 1965 swinging-London comedy What's New Pussycat?",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0232795"
+    },
+    {
+      "t": 520,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Victor Herbert's 1903 operetta Babes in Toyland followed the huge success of the stage musical The Wizard of Oz. It was meant to be a similar family hit.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 640,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The Cincinnati song was written by Leslie Bricusse, who also wrote Willy Wonka's 'The Candy Man' and 'Pure Imagination' and won an Oscar for Doctor Dolittle's 'Talk to the Animals'.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Leslie_Bricusse"
+      }
+    },
+    {
+      "t": 700,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Only a few of Victor Herbert's original songs survive here. Leslie Bricusse wrote most of this film's score fresh.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 760,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Keanu Reeves and Jill Schoelen (Mary Piper) reportedly dated after working together on this film.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0774337",
+      "image": "https://m.media-amazon.com/images/M/MV5BZWRlZDg2MjItMjEyZi00YTEyLWIxZjQtZGEzYjNkZjI1YTliXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 866,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The stuffed animals in Toyland were made by German toy company Sigikid.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1000,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "While shooting in Munich, Keanu Reeves asked a local woman with an Enduro motorcycle to teach him to ride. He bought his first bike back in the US and has loved motorcycles since.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000206",
+      "image": "https://m.media-amazon.com/images/M/MV5BNDEzOTdhNDUtY2EyMy00YTNmLWE5MjItZmRjMmQzYTRlMGRkXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1130,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The nursery rhyme the band plays before the wedding is 'Boys and Girls Come Out to Play.'",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Richard Mulligan, who plays Barnaby, won two Emmys for the sitcom Soap and Empty Nest. In 1980 he skipped the ceremony because of the actors' strike, and finally accepted an Emmy in 1989.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0612321",
+      "image": "https://m.media-amazon.com/images/M/MV5BNGRlZGQxZWUtOGVhOS00MzNmLWI4Y2UtM2NhNTAzYTA2ZGQ0XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Richard Mulligan's older brother, Robert Mulligan, was a film director. He directed Richard in Love with the Proper Stranger (1963).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0612321",
+      "image": "https://m.media-amazon.com/images/M/MV5BNGRlZGQxZWUtOGVhOS00MzNmLWI4Y2UtM2NhNTAzYTA2ZGQ0XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1550,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Eileen Brennan (Mrs. Piper) earned an Oscar nomination for Private Benjamin and an Emmy for the TV spin-off. She was also in the cult comedy Clue (1985).",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0107281",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjE1NjA5OTM5MV5BMl5BanBnXkFtZTcwMzIwNjY5OQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1720,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "This NBC Christmas musical was shot in Munich by Orion Television and Bavaria Atelier, with a reported budget of $5 million.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Babes_in_Toyland_(1986_film)"
+      }
+    },
+    {
+      "t": 1900,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The original NBC broadcast ran about 140 minutes. The shortened 94-minute European theatrical cut became the home-video version, and many deleted scenes were songs.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Cut musical numbers include 'We'll Think of Something' and 'It's the Feeling.' Fans have kept the full-length version alive via VHS recordings posted on YouTube.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2290,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Pat Morita (the Toymaster) was Oscar-nominated for The Karate Kid (1984). He had also played Arnold on Happy Days and returned as Mr. Miyagi in The Karate Kid Part II in 1986.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Pat_Morita"
+      }
+    },
+    {
+      "t": 2400,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Two years before playing Jack, Keanu Reeves appeared on Canadian TV (CBC, 1984) interviewing attendees at the Canadian International Teddy Bear Exposition. Toys were a theme early on.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.mentalfloss.com/article/653058/babes-toyland-movie-keanu-reeves-would-rather-you-forget"
+      },
+      "person": "nm0000206",
+      "image": "https://m.media-amazon.com/images/M/MV5BNDEzOTdhNDUtY2EyMy00YTNmLWE5MjItZmRjMmQzYTRlMGRkXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Pat Morita beat out Toshiro Mifune's casting as Mr. Miyagi. Mifune was the first choice but didn't speak English. Morita auditioned five times.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Pat_Morita"
+      }
+    },
+    {
+      "t": 2600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "In Victor Herbert's 1903 operetta, the young lovers were named Alan and Jane. Mary Contrary and Jack-be-Nimble are swaps made for this adaptation.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.mentalfloss.com/article/653058/babes-toyland-movie-keanu-reeves-would-rather-you-forget"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Walter Buschhoff, who plays Justice Grimm, is German but performed in English. His voice was dubbed into German for the German release.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Cinematographer Arthur Ibbetson shot this as his last film. He was also behind the camera for Willy Wonka & the Chocolate Factory (1971).",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The NY Times said Keanu Reeves 'looks understandably embarrassed' whenever he has to join in a dreary song.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.mentalfloss.com/holidays/christmas/babes-in-toyland-keanu-reeves-christmas-movie"
+      },
+      "person": "nm0000206",
+      "image": "https://m.media-amazon.com/images/M/MV5BNDEzOTdhNDUtY2EyMy00YTNmLWE5MjItZmRjMmQzYTRlMGRkXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Evening Sun critic Michael Hill called this film 'outdated,' and Gannett's Mike Hughes called it a 'crummy piece of filmmaking.'",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.mentalfloss.com/holidays/christmas/babes-in-toyland-keanu-reeves-christmas-movie"
+      }
+    },
+    {
+      "t": 3400,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Richard Mulligan (Barnaby) sings his own villain number, 'Monsterpiece', written by Leslie Bricusse. Linda Harmon dubbed Drew Barrymore's songs, but Mulligan's voice is his own.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The podcast How Did This Get Made covered this film in a live episode (No. 283), recorded at The Largo in Los Angeles.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://thetvdb.com/series/how-did-this-get-made/episodes/10667727"
+      }
+    },
+    {
+      "t": 3700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Drew Barrymore at 11 was already a veteran. She'd been in E.T. (1982), Firestarter (1984) and Irreconcilable Differences (1984). She later emancipated herself at 15.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0000106",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjEyOTMzODIxM15BMl5BanBnXkFtZTcwODM2NTY5Mg@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jill Schoelen (Mary Piper) became a horror 'scream queen' in The Stepfather (1987), Cutting Class (1989) and The Phantom of the Opera (1989).",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0774337",
+      "image": "https://m.media-amazon.com/images/M/MV5BZWRlZDg2MjItMjEyZi00YTEyLWIxZjQtZGEzYjNkZjI1YTliXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4029,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Watch the rope swing here: Keanu Reeves swaps with a stunt double, who has a slightly different hairstyle.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Keanu Reeves' mother, Patric Reeves, was a costume designer. She made the bunny costume for Dolly Parton's 1978 Playboy cover.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000206",
+      "image": "https://m.media-amazon.com/images/M/MV5BNDEzOTdhNDUtY2EyMy00YTNmLWE5MjItZmRjMmQzYTRlMGRkXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Keanu Reeves went from this TV film to Bill & Ted's Excellent Adventure (1989) and then The Matrix (1999). This film is sometimes referenced alongside them.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000206",
+      "image": "https://m.media-amazon.com/images/M/MV5BNDEzOTdhNDUtY2EyMy00YTNmLWE5MjItZmRjMmQzYTRlMGRkXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Richard Mulligan, Eileen Brennan and Pat Morita had all guest-starred on The Love Boat before this film.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4850,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Eileen Brennan and Keanu Reeves each later co-starred with Sandra Bullock: Brennan in Miss Congeniality 2, Reeves in Speed and The Lake House.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0107281",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjE1NjA5OTM5MV5BMl5BanBnXkFtZTcwMzIwNjY5OQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5050,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jill Schoelen, who plays Drew Barrymore's big sister Mary, said Barrymore seemed like a child of 'maybe even nine or 10' despite her fame, and she didn't know about Barrymore's early struggles.",
+      "icon": "mic",
+      "byline": "Jill Schoelen",
+      "source": {
+        "type": "web",
+        "url": "https://www.foxnews.com/entertainment/babes-toyland-actress-jill-schoelen-explains-why-she-left-hollywood-29-years"
+      }
+    }
+  ]
+}
