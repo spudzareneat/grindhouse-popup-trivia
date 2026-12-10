@@ -1,0 +1,382 @@
+{
+  "schema": 1,
+  "imdbId": "tt3801438",
+  "title": "Grumpy Cat's Worst Christmas Ever",
+  "year": 2014,
+  "runtimeSec": 5220,
+  "generatedAt": "2026-12-10T05:02:06.984Z",
+  "facts": [
+    {
+      "t": 75,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The explosion in the opening montage is lifted straight from the 1984 Eddie Murphy hit Beverly Hills Cop.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 125,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The black-and-white cat graphic in the opening credits is Pokey, the real-life brother of Grumpy Cat (whose real name is Tardar Sauce).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 170,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Grumpy Cat's frown wasn't a mood. It came from an underbite and feline dwarfism. Her owners said she was actually a friendly cat, and her brother Pokey was the grumpy one.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 240,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Jim Henson's Creature Shop built puppet Grumpy Cats for the film, in three versions: two rodded puppets and a stunt double for wide shots. Each had foam latex skin over a fiberglass skull.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.etonline.com/news/153729_grumpy_cat_makes_her_movie_debut_gets_a_stunt_double"
+      }
+    },
+    {
+      "t": 345,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Gill Brockman, the mall rep, was played by Tyler Johnston. The movie was shot at Coquitlam Centre mall in British Columbia, in summer, so the trees outside are still leafy.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film was shot first. Aubrey Plaza recorded Grumpy Cat's voice afterward and rewrote about 90% of her dialogue, because the cat's mouth wouldn't move.",
+      "icon": "mic",
+      "byline": "Aubrey Plaza — Voice of Grumpy Cat",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 570,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Aubrey Plaza said the movie has a Mystery Science Theater 3000 vibe, with Grumpy commenting on everything while also starring in it. That is why the cat keeps talking over the film.",
+      "icon": "mic",
+      "byline": "Aubrey Plaza",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 660,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Chrystal's name nods to Chrystal Bundesen, daughter of the real Grumpy Cat's owners. Megan Charpentier plays her.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm2743784",
+      "image": "https://m.media-amazon.com/images/M/MV5BZDBhMzk5ZTAtYTU0OC00YjVhLTk0MzUtZjdlNGQ0NDliZDJhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 770,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Daniel Roebuck, who plays mall guard George, was the FBI agent's partner Deputy Marshal Biggs in The Fugitive (1993). He also appears in Rob Zombie's Halloween and The Devil's Rejects.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0736263",
+      "image": "https://m.media-amazon.com/images/M/MV5BOWFlYzA2Y2QtZmUxOC00ZjA4LWJkYzUtNzAzMDVmNDQyOWU4XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 900,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Tim Hill co-created SpongeBob SquarePants and directed Garfield: A Tail of Two Kitties. Grumpy Cat gave him another famous cat to direct.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0384722",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjA5OTEyODQ2OF5BMl5BanBnXkFtZTcwNjg4NjI4NA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1075,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Santa is played by Russell Peters. In 2013 Forbes ranked him the third highest-paid comedian in the world, and he was the first comedian with a Netflix stand-up special.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0992289",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTI4MzkzMDY4MV5BMl5BanBnXkFtZTcwNjU4NjIzMQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1250,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "By the end of 2013, the company managing Grumpy Cat's image was valued at about $1 million. Its manager, Ben Lashes, is an executive producer on this film.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1380,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Lifetime exec Arturo Interian pitched the movie at a holiday brainstorm after his daughters showed him the meme. He saw the cat as a Grinch-like figure, and her manager agreed.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.cynopsis.com/cyncity/lifetime-grumpy-cat/"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Co-star Evan Todd said a cat double stood in when the cameras weren't on her. Grumpy Cat then retired to the biggest trailer on set, which held her security, management and doctor.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.bustle.com/articles/51245-is-grumpy-cat-really-grumpy-grumpy-cats-worst-christmas-ever-star-evan-todd-dishes-on-working"
+      }
+    },
+    {
+      "t": 1650,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Jane Lynch was offered the voice of Grumpy Cat first and turned it down after serious talks. Aubrey Plaza got the job, reportedly for a rather significant paycheck.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.slashfilm.com/533902/aubrey-plaza-grumpy-cat/"
+      }
+    },
+    {
+      "t": 1760,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The Paul Blart: Mall Cop (2009) shout-out fits a film shot largely in a working shopping mall, Coquitlam Centre in British Columbia.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "On Jimmy Kimmel Live, Aubrey Plaza said Grumpy Cat had a bigger entourage and more rules than she did. The cat's agent rejected her litter-box photoshoot idea.",
+      "icon": "mic",
+      "byline": "Aubrey Plaza",
+      "source": {
+        "type": "web",
+        "url": "https://www.tubefilter.com/2014/11/12/aubrey-plaza-calls-lifetimes-grumpy-cat-christmas-movie-insane/"
+      }
+    },
+    {
+      "t": 2200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Evan Todd says he saw hundreds of mall visitors asking for selfies with Grumpy Cat during filming. He had never seen a celebrity draw so much attention in a mall.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.bustle.com/articles/51245-is-grumpy-cat-really-grumpy-grumpy-cats-worst-christmas-ever-star-evan-todd-dishes-on-working"
+      }
+    },
+    {
+      "t": 2400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "For the puppet Grumpy Cats, Jim Henson's Creature Shop measured the real cat and photographed her eyes, paws and claws. The synthetic fur was dyed to match her exact coat shade.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.etonline.com/node/45234"
+      }
+    },
+    {
+      "t": 2575,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The paintball scene has a goof: Chrystal fires the marker with no pressurized gas tank attached. The paintballs in the hopper never go down, either.",
+      "icon": "crosshair",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The 'Terrible Movie, She Wrote' chapter title spoofs Angela Lansbury's 1984 TV mystery series Murder, She Wrote.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Aubrey Plaza told Jimmy Kimmel the film did not make sense to her. She joked that viewers should drink wine, and called it the most insane thing she had ever seen.",
+      "icon": "mic",
+      "byline": "Aubrey Plaza",
+      "source": {
+        "type": "web",
+        "url": "https://www.tubefilter.com/2014/11/12/aubrey-plaza-calls-lifetimes-grumpy-cat-christmas-movie-insane/"
+      }
+    },
+    {
+      "t": 3200,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Grumpy Cat won the 2013 People's Choice Golden Kitty Award at the Internet Cat Video Festival in Minnesota, for the most popular cat.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3550,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "On premiere night, Hallmark's Christmas Under Wraps drew about 5.8 million viewers to Grumpy Cat's 1.8 million. But the AV Club said Grumpy Cat was the most tweeted Saturday show of a holiday weekend.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.avclub.com/grumpy-cat-s-worst-christmas-ever-got-terrible-ratings-1798274548"
+      }
+    },
+    {
+      "t": 3750,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "TheWrap's Mekeisha Madden Toby called it a bland, B-level, basic-cable special that can't overcome its low-budget action. She still found it easy to watch and less bad than Sharknado.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://thewrap.com/grumpy-cats-worst-christmas-ever-review-lifetime-movie-is-a-holiday-trifle"
+      }
+    },
+    {
+      "t": 3900,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Plaza was not the first meme star on film. Safety Not Guaranteed (2012), also starring Aubrey Plaza, was built on a meme, so she is the voice of two meme movies.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Lifetime premiere on November 29, 2014 drew 1.7 million viewers. #WorstChristmasEver trended on Twitter during the first half of the movie.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4500,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The movie jokes about the budget being too small for a crash through glass. A later line says there was enough for a different piece of scenery.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The A.V. Club called it the largest turd in Lifetime's crap crown of original programming. The Hollywood Reporter said its Christmas miracle is that it isn't the worst Christmas movie ever.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4850,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The movie holds a 27% Rotten Tomatoes rating from 11 reviews. Den of Geek's Craig Lines called it a hot mess and 'uniquely terrible', but praised it for never being boring.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.denofgeek.com/movies/less-known-christmas-movies-grumpy-cats-worst-christmas-ever"
+      }
+    },
+    {
+      "t": 5050,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The movie's many jokes about a sequel never paid off. Grumpy Cat (Tardar Sauce) died on May 14, 2019, at age 7.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5130,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Den of Geek noted that the DVD of this Lifetime movie turned up cheap in UK pound shops. It is a long fall for a cat who once graced the cover of New York Magazine.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.denofgeek.com/movies/less-known-christmas-movies-grumpy-cats-worst-christmas-ever"
+      }
+    }
+  ]
+}
