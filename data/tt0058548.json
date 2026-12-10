@@ -1,0 +1,661 @@
+{
+  "schema": 1,
+  "imdbId": "tt0058548",
+  "title": "Santa Claus Conquers the Martians",
+  "year": 1964,
+  "runtimeSec": 4860,
+  "generatedAt": "2026-12-10T05:53:09.452Z",
+  "facts": [
+    {
+      "t": 70,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Check the opening credits: the costume designer's title is misspelled \"Custume Designer.\" The title card also reads \"Santa Clause Conquers the Martians.\"",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 115,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The opening titles give a credit for \"Martian Furniture\" to Fritz Hansen, a real Danish furniture maker. The company still sells furniture today.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.denofgeek.com/?p=127772"
+      }
+    },
+    {
+      "t": 170,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "This was shot at Michael Myerberg Studios, a converted aircraft hangar at Roosevelt Field on Long Island. The site is now a shopping mall. Filming ran about two weeks in July-August 1964.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 230,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Producer Paul L. Jacobson was a former unit manager on the kids' TV show Howdy Doody. He formed Jalor Productions and made this film from his own original story.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.tcm.com/articles/353634/santa-claus-conquers-the-martians"
+      }
+    },
+    {
+      "t": 275,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Doris Rich, as Mrs. Claus, makes what's billed as the first film appearance of Santa's wife.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 322,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The KID-TV anchor introduces reporter Andy Henderson, but Santa Claus (John Call) keeps calling him \"Mr. Anderson.\" Nobody reshot it.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 375,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Bill McCutcheon, who plays Dropo, won the 1988 Tony Award for Best Featured Actor in a Musical, playing gangster Moonface Martin in a revival of Anything Goes.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0567343",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjIyMjIwNzkyNl5BMl5BanBnXkFtZTcwMTgzMDAxMw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 430,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The whole film cost about $200,000, raised mostly from private investors. Producer Paul L. Jacobson shot in color to get the most out of the Martian and North Pole sets.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.tcm.com/articles/353634/santa-claus-conquers-the-martians"
+      }
+    },
+    {
+      "t": 480,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Pia Zadora, as Martian girl Girmar, makes her screen debut. She later won a Golden Globe for Butterfly (1982) and had a hit duet with Jermaine Jackson, \"When the Rain Begins to Fall.\"",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.denofgeek.com/?p=127772"
+      }
+    },
+    {
+      "t": 540,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Producer Paul Jacobson said he made this because \"Except for the Disney's, there's very little in film houses that children recognize as their own.\"",
+      "icon": "mic",
+      "byline": "Paul Jacobson — Producer",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 595,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Vincent Beck, who plays the sour Martian Voldar, went on to guest-star on Get Smart, The Monkees, The Man from U.N.C.L.E., The Time Tunnel and Lost in Space.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0065301",
+      "image": "https://m.media-amazon.com/images/M/MV5BZmJlZDExZmQtZDcwZi00MzU2LWIxMWQtYjAwMzExNjIwYWIzXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 660,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Much of the cast came from Broadway. John Call (Santa) and Victor Stiles (Billy) were in Oliver!, and Donna Conforti was in Here's Love, while shooting this movie.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 720,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Distributor Joseph E. Levine said in 1966 that he'd made 15 \"family type pictures\" in 18 months. \"Don't let it get around,\" he added, because families don't go see them. TV sales kept him profitable.",
+      "icon": "money",
+      "byline": "Joseph E. Levine — Distributor",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 790,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "John Call, who plays Santa Claus, came from the original Broadway cast of Oliver!, as Doctor Grimwig. He racked up 19 Broadway productions over a 30-year stage career.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0130095",
+      "image": "https://m.media-amazon.com/images/M/MV5BNDhlMzg3YzgtOTA2Ny00MWFmLTk5YWUtMjhmNWQ3YWNhZTAwXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 860,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Nicholas Webster began as a film cutter at MGM and shot footage for the U.S. Army in WWII. He later directed episodes of Get Smart.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0916977"
+    },
+    {
+      "t": 930,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Before this, director Nicholas Webster earned an Emmy nomination for the ABC documentary Walk in My Shoes, according to Inverse's Jon O'Brien.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://inverse.com/entertainment/santa-claus-conquers-the-martians-60-year-anniversary"
+      },
+      "person": "nm0916977"
+    },
+    {
+      "t": 1015,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria gave it two stars. He called John Call a surprisingly convincing Santa and argued the corny jokes suggest the film was made tongue-in-cheek.",
+      "icon": "reel",
+      "byline": "Richard Scheib — Moria",
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/santa-claus-conquers-the-martians-1964.htm"
+      }
+    },
+    {
+      "t": 1100,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The military bulletin footage includes stock shots also used in Stanley Kubrick's Dr. Strangelove, which came out the same year.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.denofgeek.com/?p=127772"
+      }
+    },
+    {
+      "t": 1170,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The tubing on the adult Martians' helmets is ordinary natural gas line, the kind used to hook up a water heater or furnace.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1240,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Dropo actor Bill McCutcheon appeared as Adolf Hitler on the back cover of Mad magazine twice: issue 125 (1969) and issue 172 (1975).",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0567343",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjIyMjIwNzkyNl5BMl5BanBnXkFtZTcwMTgzMDAxMw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1320,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "A control panel prop in this film was previously used in the Cold War thriller Fail Safe (1964).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Kino Lorber's 2012 Blu-ray was pressed from a truncated master running only 69 minutes. The discs were recalled and a complete version followed in December 2012.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Later bad-movie legends reference this film: Troll 2, The Room, Birdemic, Manos: The Hands of Fate and The Star Wars Holiday Special all nod to it.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1610,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Billy mentions \"the whole US Space Force.\" The U.S. Space Force wasn't created until 2019, so this 1964 movie gets credit for predicting it.",
+      "icon": "rocket",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1690,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Nicholas Webster's only earlier feature was Gone Are the Days! (1963), a stage-bound record of a play. TCM notes this was his second feature, a big jump to Martians.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.tcm.com/articles/353634/santa-claus-conquers-the-martians"
+      }
+    },
+    {
+      "t": 1765,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Torg, the Martians' robot, is a man in a homemade suit. Den of Geek's Ryan Lambie described it as made of cereal boxes.",
+      "icon": "robot",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.denofgeek.com/?p=127772"
+      }
+    },
+    {
+      "t": 1840,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Everyone can tell the polar bear is a man in a suit. Director Nicholas Webster defended it: \"We weren't about to get a real bear.\"",
+      "icon": "mic",
+      "byline": "Nicholas Webster — Director",
+      "source": {
+        "type": "web",
+        "url": "https://inverse.com/entertainment/santa-claus-conquers-the-martians-60-year-anniversary"
+      },
+      "person": "nm0916977"
+    },
+    {
+      "t": 1910,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The trade paper Boxoffice called the film \"overly saccharine and nonsensical\" and suggested a lobby sign reading \"No One Admitted OVER 16.\"",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.tcm.com/articles/353634/santa-claus-conquers-the-martians"
+      }
+    },
+    {
+      "t": 1980,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The New York Times' Howard Thompson said the film was aimed at \"the very small fry.\" He compared it to a children's TV show blown up for theaters.",
+      "icon": "reel",
+      "byline": "Howard Thompson — New York Times",
+      "source": {
+        "type": "web",
+        "url": "https://www.tcm.com/articles/353634/santa-claus-conquers-the-martians"
+      }
+    },
+    {
+      "t": 2040,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The man inside the polar bear suit, Gene Lindsey, later played Alfred D. Baldwin, the Watergate witness, in All the President's Men (1976).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.mentalfloss.com/article/80246/10-festive-facts-about-santa-claus-conquers-martians"
+      }
+    },
+    {
+      "t": 2100,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The Martians' freeze guns are painted Whammo Air Blasters, a popular toy of the day. TCM's article says the Wham-O toys were used.",
+      "icon": "crosshair",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2155,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The Long Island hangar-turned-studio where this was shot once housed Charles Lindbergh's Spirit of St. Louis before his transatlantic flight, per Mental Floss.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.mentalfloss.com/article/80246/10-festive-facts-about-santa-claus-conquers-martians"
+      }
+    },
+    {
+      "t": 2210,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Den of Geek's Ryan Lambie noted that this film and The Nightmare Before Christmas both involve kidnapping Santa Claus to bring cheer to a distant land.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.denofgeek.com/?p=127772"
+      }
+    },
+    {
+      "t": 2320,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The film found a new audience when Mystery Science Theater 3000 riffed it. That episode first aired on Comedy Central on December 21, 1991.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2370,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Star John Call (Santa) later appeared in The Anderson Tapes (1971), the heist thriller starring Sean Connery.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.denofgeek.com/movies/10-remarkable-things-santa-claus-conquers-the-martians/"
+      },
+      "person": "nm0130095",
+      "image": "https://m.media-amazon.com/images/M/MV5BNDhlMzg3YzgtOTA2Ny00MWFmLTk5YWUtMjhmNWQ3YWNhZTAwXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2420,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film is in John Wilson's Official Razzie Movie Guide list of the 100 most amusingly bad movies. It's also in Harry Medved and Randy Lowell's book The Fifty Worst Films of All Time.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2475,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Den of Geek's article suggests the cereal-box robot's name, Torg, may be an anagram of Gort, the robot from The Day the Earth Stood Still (1951).",
+      "icon": "robot",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.denofgeek.com/movies/10-remarkable-things-santa-claus-conquers-the-martians/"
+      }
+    },
+    {
+      "t": 2530,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film is in the public domain in the U.S., so it has been released on countless bargain-bin labels, such as Mill Creek's Holiday Family Collection.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2585,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "MST3K wasn't first to mock it: the short-lived CBS series The Canned Film Festival, with Laraine Newman, riffed on this movie in 1986, five years before MST3K.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.mentalfloss.com/article/80246/10-festive-facts-about-santa-claus-conquers-martians"
+      }
+    },
+    {
+      "t": 2640,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Inverse's Jon O'Brien calls the film \"objectively terrible\" but \"strangely endearing\" as a homemade holiday movie.",
+      "icon": "mic",
+      "byline": "Jon O'Brien — Inverse",
+      "source": {
+        "type": "web",
+        "url": "https://inverse.com/entertainment/santa-claus-conquers-the-martians-60-year-anniversary"
+      }
+    },
+    {
+      "t": 2760,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "When Santa starts making toys, a Martian marvels at \"a coiled spring that walks down stairs.\" That's a Slinky, which had a comeback in the early 1960s.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2880,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film became a stage show: Santa Claus Conquers the Martians: The Musical premiered in 1993 at Chicago's Factory Theatre, adapted and directed by Sean Abley.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2990,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "A stage version at the Maverick Theater in Fullerton, California has played every holiday season since 2006, making it a local tradition.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The theme song came out on record in November 1964 by \"Milton Delugg and the Little Eskimos.\" Trumpeter Al Hirt also cut a single of it, with \"White Christmas\" on the flip side.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3160,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Composer Milton Delugg, who wrote the score and theme, later became a longtime music director of the Macy's Thanksgiving Day Parade and a Tonight Show bandleader.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.mentalfloss.com/article/80246/10-festive-facts-about-santa-claus-conquers-martians"
+      }
+    },
+    {
+      "t": 3210,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Indiana punk band Sloppy Seconds covered the film's theme song in 1992.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3310,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Dell Comics published a comic book adaptation and read-along of the film in March 1966.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3410,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "A 2005 Penguin novelization by Lou Harry retells the story from an adult Girmar's view. She now rules Mars and narrates in valley-girl slang.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3640,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Stobo, Voldar's henchman, was played by Al Nesor. People often mistake him for Jamie Farr of M*A*S*H.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3730,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "On Rotten Tomatoes the film holds a 25% score from 24 reviews. Its consensus calls it \"so naughty it's nice\" for fans of sub-competent sci-fi holiday adventures.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Other riffers took it on too: Cinematic Titanic on DVD in 2008, Elvira's Movie Macabre in 2010, and a live RiffTrax theater event on December 5, 2013.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3880,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The 2026 horror film Backrooms features a scene of its main character watching this movie on his television.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3985,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "This movie was the final film shown on the series finale of The Last Drive-In with Joe Bob Briggs in 2026.",
+      "icon": "joebob",
+      "byline": "Joe Bob Briggs",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4060,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The New York Times reported in February 1965 that the film \"reaped a box office bonanza\" in a regular multi-theatre booking.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4230,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Pia Zadora (Girmar) later turned up in John Waters' Hairspray and Naked Gun 33 1/3, and won a much-debated Golden Globe for Butterfly.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.mentalfloss.com/article/80246/10-festive-facts-about-santa-claus-conquers-martians"
+      }
+    },
+    {
+      "t": 4420,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The final Last Drive-In special was titled Joe Bob Conquers Christmas. Joe Bob Briggs told Fangoria he picked two Christmas \"standards,\" one from the '60s and one from the '80s.",
+      "icon": "joebob",
+      "byline": "Joe Bob Briggs",
+      "source": {
+        "type": "web",
+        "url": "https://www.fangoria.com/the-last-drive-in-with-joe-bob-briggs-christmas-farewell-interview/"
+      }
+    }
+  ]
+}
