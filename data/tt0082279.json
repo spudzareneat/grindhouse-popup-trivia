@@ -1,0 +1,481 @@
+{
+  "schema": 1,
+  "imdbId": "tt0082279",
+  "title": "The Dorm That Dripped Blood",
+  "year": 1982,
+  "runtimeSec": 5280,
+  "generatedAt": "2026-12-10T05:16:57.600Z",
+  "facts": [
+    {
+      "t": 75,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "FilmFreak Central suspects this unexplained opening murder is a leftover from the preview reel makeup artist Matthew Mungle first shot to attract investors.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmfreakcentral.net/2012/10/the-dorm-that-dripped-blood/"
+      }
+    },
+    {
+      "t": 120,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Directors Stephen Carpenter and Jeffrey Obrow were UCLA film students who shot this slasher on campus, using the university's own equipment, to launch their careers.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "To raise money, directors Jeffrey Obrow and Stephen Carpenter shot a promo trailer first and used it to pitch investors on the film.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 270,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "In June 1981 directors Jeffrey Obrow and Stephen Carpenter took out a full-page Variety ad and sent prints to major studios. None bit, so New Image Releasing took it regional in 1982.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.hysteria-lives.co.uk/The-Dorm-That-Dripped-Blood.html"
+      }
+    },
+    {
+      "t": 330,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film's original title was \"The Third Night.\" It was later called Death Dorm, then released as Pranks in 1982, and only became The Dorm That Dripped Blood in 1983.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 395,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Makeup artist Matthew Mungle recalls the film's gore effects budget as about $1,800. He later won an Oscar for Bram Stoker's Dracula.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmfreakcentral.net/2012/10/the-dorm-that-dripped-blood/"
+      }
+    },
+    {
+      "t": 450,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The title riffs on the 1971 British anthology horror film The House That Dripped Blood.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 520,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The idea came from the filmmakers' own experience of staying on the UCLA campus over a holiday break, when the emptied-out building felt eerie. Some scenes were shot on Christmas Day.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.hysteria-lives.co.uk/The-Dorm-That-Dripped-Blood.html"
+      }
+    },
+    {
+      "t": 570,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The credited casting director, \"Wesley Lou David,\" doesn't exist. It's a blend of the directors' and producers' middle names, because they couldn't afford a casting director.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 640,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The filmmakers added nudity to make the film more marketable, casting topless performer Chandre, according to the Hysteria Lives profile of the film.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.hysteria-lives.co.uk/The-Dorm-That-Dripped-Blood.html"
+      }
+    },
+    {
+      "t": 700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "This was Daphne Zuniga's feature debut. She later starred in The Sure Thing (1985) and Spaceballs (1987), and in TV's Melrose Place.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/dormdripped.html"
+      }
+    },
+    {
+      "t": 780,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Per FilmFreak Central's account of the directors' commentary, the fight scenes were staged on hard concrete floors, with no stunt doubles and no padding.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmfreakcentral.net/2012/10/the-dorm-that-dripped-blood/"
+      }
+    },
+    {
+      "t": 850,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The budget was only about $90,000, and the shoot ran on a student-film schedule: roughly three weeks over Christmas vacation 1980, with more photography over the next six months.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 960,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Debbie's father (Richard Cowgill) is killed with a spiked baseball bat. To dodge an X rating, the scene was trimmed to show only one or two blows.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1030,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Co-director Stephen Carpenter is no relation to Halloween's John Carpenter, though both slasher fans may have wished otherwise. He later co-wrote The Kindred and Blue Streak.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmfreakcentral.net/2012/10/the-dorm-that-dripped-blood/"
+      }
+    },
+    {
+      "t": 1100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film was shot on handheld Eclair cameras in 16mm, then blown up to 35mm for theaters. That's why it looks gritty, like a documentary.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1250,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Composer Christopher Young scored his first feature here. He later wrote the music for Hellraiser, Species, Urban Legend, The Grudge and Drag Me to Hell.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/dormdripped.html"
+      }
+    },
+    {
+      "t": 1325,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "FilmFreak Central notes the film's stairwell attacks echo the famous Arbogast stairway murder in Alfred Hitchcock's Psycho, and composer Christopher Young's score nods to Bernard Herrmann.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmfreakcentral.net/2012/10/the-dorm-that-dripped-blood/"
+      }
+    },
+    {
+      "t": 1400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Christopher Young has said he composed this score without seeing footage, working only from timing notes, according to Fangoria's review of the Synapse release.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.fangoria.com/original/the-dorm-that-dripped-blood-dvd-review/"
+      }
+    },
+    {
+      "t": 1550,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Makeup effects artist Matthew Mungle did the gore here and later earned multiple Oscar nominations (and a win) for his makeup work. He was disappointed when his effects were trimmed.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.fangoria.com/original/the-dorm-that-dripped-blood-dvd-review/"
+      }
+    },
+    {
+      "t": 1700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "On the commentary, directors Jeffrey Obrow and Stephen Carpenter say they set out to copy Halloween and Friday the 13th. Obrow even missed filming a key scene because of a final exam.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.fangoria.com/original/the-dorm-that-dripped-blood-dvd-review/"
+      }
+    },
+    {
+      "t": 1850,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Darren Star, later the creator of Melrose Place and Sex and the City, is thought to be the Darren Star credited on the production staff, according to Fangoria's review.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.fangoria.com/original/the-dorm-that-dripped-blood-dvd-review/"
+      }
+    },
+    {
+      "t": 2000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Bill Edgar's drill death (actor Jake Jones) was cut entirely for the US R rating. The UK video release was still cut by about 10 seconds in 1992.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2150,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Sold in the UK as Pranks, it landed on the infamous \"video nasty\" list. The directors guess it was the drill murder and the cover art showing the spiked bat.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "UK censorship was so heavy that British fans reportedly joked that any badly butchered film had been \"pranked.\"",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2450,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Co-star Stephen Sachs (Craig) went on to co-found Los Angeles' Fountain Theatre in 1990 and was its artistic director until 2024.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2600,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Co-writer Stephen Carpenter, who was a UCLA film student at the time, also wrote early drafts of the first Ocean's Eleven script, per IMDb trivia.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The 'old' condemned dorm was actually UCLA's Hardman-Hansen Hall, built in 1972, even though a character calls the building 75 years old.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2900,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Gene Siskel and Roger Ebert named it one of their \"Dogs of the Week\" on TV's Sneak Previews in 1982.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3050,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "It holds a 0% Rotten Tomatoes rating from five reviews. Fort Lauderdale News critic Candice Russell called it \"hopelessly sloppy amateurism.\"",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Directors Stephen Carpenter and Jeffrey Obrow later reunited on the horror films The Power (1984) and The Kindred (1987).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/dormdripped.html"
+      }
+    },
+    {
+      "t": 3350,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Co-director Jeffrey Obrow became a USC film professor and produced many music videos with Propaganda Films.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Its 1983 re-release as The Dorm That Dripped Blood grossed $215,000 in the fall run across about 40 theaters.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3650,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Scream 2 (1997) and Urban Legend (1998) both reference this film. Urban Legend's score was by Christopher Young, who started with this movie.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Synapse Films found a surviving 35mm answer print titled Death Dorm. Its 88-minute uncensored cut is gorier than the 84-minute theatrical version.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/dormdripped.html"
+      }
+    },
+    {
+      "t": 3950,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Mondo Digital reports that this film's final act reportedly inspired the later, gorier slasher Intruder.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/dormdripped.html"
+      }
+    },
+    {
+      "t": 4200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Miami Herald critic Bill Cosford mocked the film in his review. The filmmakers later lifted one of his quotes for a poster anyway.",
+      "icon": "mic",
+      "byline": "Bill Cosford — Miami Herald",
+      "source": {
+        "type": "web",
+        "url": "https://www.hysteria-lives.co.uk/The-Dorm-That-Dripped-Blood.html"
+      }
+    },
+    {
+      "t": 4500,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Author John Kenneth Muir praised the film's downbeat ending in Horror Films of the 1980s: \"invention ought to be championed rather than attacked.\"",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4650,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "In the UK, Canon released it on video in June 1982 as Pranks. It was caught in the video nasties panic, but on the lesser Section 2 list rather than the 39 prosecuted Section 1 titles.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.hysteria-lives.co.uk/The-Dorm-That-Dripped-Blood.html"
+      }
+    },
+    {
+      "t": 4800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Bloody Disgusting's Paul Lê called its ending \"brilliantly bleak,\" saying it deserves more recognition among grim Christmas horror.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5050,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Three poster variants were made for the film, including one of a woman escaping a boiling pot and another showing a nail-studded baseball bat. Test screenings were held in Arkansas.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.hysteria-lives.co.uk/The-Dorm-That-Dripped-Blood.html"
+      }
+    }
+  ]
+}
