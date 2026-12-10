@@ -1,0 +1,363 @@
+{
+  "schema": 1,
+  "imdbId": "tt25993936",
+  "title": "Slay Ride: The Movie",
+  "year": 2024,
+  "runtimeSec": 5100,
+  "generatedAt": "2026-12-10T06:11:59.418Z",
+  "facts": [
+    {
+      "t": 300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Olivia Dunkley, who plays Holly Woods, also directed, wrote and produced Slay Ride: The Movie. She's the star and the one running the whole show.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.thefilmcatalogue.com/films/slay-ride"
+      },
+      "person": "nm1251243",
+      "image": "https://m.media-amazon.com/images/M/MV5BNjZmMGQ4MjctOTc0YS00Y2JkLWFkMjUtNTk3MzVlOTIzNzBiXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 420,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Holly Woods is played by Olivia Dunkley, who also starred in the holiday romance A Holiday Boyfriend (2019). This time she swaps the romance for a Santa-suited slasher.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm1251243",
+      "image": "https://m.media-amazon.com/images/M/MV5BNjZmMGQ4MjctOTc0YS00Y2JkLWFkMjUtNTk3MzVlOTIzNzBiXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 470,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Mike Guerra, who plays Holly's husband Barry, was also in Steven Soderbergh's pandemic thriller Contagion (2011).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm3545229"
+    },
+    {
+      "t": 515,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Scrooged (1988) is name-dropped in this film. Bill Murray was paid $6 million to star in it, and the Christmas comedy went on to gross about $100 million worldwide on a $32 million budget.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Scrooged"
+      }
+    },
+    {
+      "t": 600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Slay Ride's tagline: \"He knows where you are sleeping.\" A twist on the Santa Claus song's \"he knows when you're sleeping.\"",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 647,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The Kris Kringle Killer is played by Mitchel Gene Shira, who also appeared in the 2023 thriller April is Missing.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Twelve Days of Christmas first appeared in print around 1780 in a London children's book, Mirth Without Mischief. It may have begun as a memory and forfeits game for kids.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/The_Twelve_Days_of_Christmas_(song)"
+      }
+    },
+    {
+      "t": 750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Nightmare Before Christmas began as a three-page poem Tim Burton wrote in 1982. Disney released it under its adult-leaning Touchstone label because execs feared it was too dark for kids.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/The_Nightmare_Before_Christmas"
+      }
+    },
+    {
+      "t": 808,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Detective Donner is played by Brian Krause, best known as Leo Wyatt on the WB series Charmed, which ran 1998 to 2006.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0470182",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTVhNzc5NDktMWViOS00NzY2LWFkOWItOWYzZTEzOTkzMTM5XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 900,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The film is credited to two writers and producers on Studio Dome: Olivia Dunkley and Scott Rhodes. It was released in 2024 with a TV-MA rating.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://studiodome.com/titles/Slay-Ride-The-Movie"
+      }
+    },
+    {
+      "t": 1000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Rotten Tomatoes lists the production company for Slay Ride as High Fliers Films Ltd., with Olivia Dunkley as director and Scott Rhodes as co-writer.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.rottentomatoes.com/m/slay_ride_2024"
+      }
+    },
+    {
+      "t": 1100,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Despite the name, Brian Krause (Detective Donner) is no relation to actor Peter Krause, star of Six Feet Under.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0470182",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTVhNzc5NDktMWViOS00NzY2LWFkOWItOWYzZTEzOTkzMTM5XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1145,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Young Beau is played by Zachary Bird, who also appeared in the 2024 title Snow Valley.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm14492791"
+    },
+    {
+      "t": 1200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Brian Krause, who plays Detective Donner, led the 1992 horror film Sleepwalkers as Charles Brady, a shape-shifting creature that feeds on young women.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0470182",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTVhNzc5NDktMWViOS00NzY2LWFkOWItOWYzZTEzOTkzMTM5XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1350,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The Santa-slasher Silent Night, Deadly Night (1984) cost about $750,000. TV ads for it set off nationwide protests, and Siskel and Ebert called its receipts \"blood money.\" TriStar yanked the ads.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Silent_Night,_Deadly_Night"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Brian Krause (Detective Donner) once wanted to study medicine. He also lettered in soccer at Orange Coast College in 1987.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0470182",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTVhNzc5NDktMWViOS00NzY2LWFkOWItOWYzZTEzOTkzMTM5XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1560,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Haven Gillespie reportedly wrote the lyrics to \"Santa Claus Is Comin' to Town\" on a subway. After Eddie Cantor sang it on radio in 1934, it reportedly sold 500,000 copies of sheet music in a day.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://history.ky.gov/stories-and-blogs/covington-songwriter-crafted-the-holiday-classic-santa-claus-is-coming-to-town"
+      }
+    },
+    {
+      "t": 1650,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director-star Olivia Dunkley pulled Slay Ride out of SAG, the actors' union, because it wanted too much of her small budget held in reserve for payments.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "interview",
+        "url": "https://shoutoutla.com/?p=541531"
+      }
+    },
+    {
+      "t": 1800,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Brian Krause played a supernatural being who gives up immortality to marry a mortal woman in both Charmed and the 2010 movie You're So Cupid!",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0470182",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTVhNzc5NDktMWViOS00NzY2LWFkOWItOWYzZTEzOTkzMTM5XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2000,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Slay Ride shot in the home of director Olivia Dunkley's brother. The fake blood stained furniture and carpets, so she paid for a professional cleaning afterward.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "interview",
+        "url": "https://shoutoutla.com/?p=541531"
+      }
+    },
+    {
+      "t": 2150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Slay Ride's shoot had trouble early. Director Olivia Dunkley's assistant director caught COVID in the first week, and three crew members quit.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "interview",
+        "url": "https://shoutoutla.com/?p=541531"
+      }
+    },
+    {
+      "t": 2250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Proto-slasher Black Christmas (1974) cost about $686,000 and shot in Toronto. Warner Bros. first released it in the US as Silent Night, Evil Night, fearing the real title sounded like blaxploitation.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Black_Christmas_(1974_film)"
+      }
+    },
+    {
+      "t": 2400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Slay Ride was shot in Utah, standing in for a snowy Christmas Eve suburb.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Snowfall during the Slay Ride shoot was inconsistent, according to director-star Olivia Dunkley. At times it made it hard for the crew to even reach locations.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "interview",
+        "url": "https://shoutoutla.com/?p=541531"
+      }
+    },
+    {
+      "t": 2895,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The poem \"A Visit from St. Nicholas\" ran anonymously in the Troy Sentinel on December 23, 1823. Clement Clarke Moore only claimed it in 1844, and Henry Livingston's family still disputes that.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/A_Visit_from_St._Nicholas"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film's distributor is Glass House Distribution, a company that handles indie horror and genre releases.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.thefilmcatalogue.com/films/slay-ride"
+      }
+    },
+    {
+      "t": 3600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director-star Olivia Dunkley says she began making films because she wasn't getting the lead acting roles she wanted. Slay Ride is her second feature, after A Holiday Boyfriend.",
+      "icon": "mic",
+      "byline": "Olivia Dunkley — Director",
+      "source": {
+        "type": "interview",
+        "url": "https://shoutoutla.com/?p=541531"
+      }
+    },
+    {
+      "t": 3950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Olivia Dunkley says her first film kept earning money for years. She decided filmmaking paid better than acting and quit acting to focus on making movies.",
+      "icon": "money",
+      "byline": "Olivia Dunkley — Director",
+      "source": {
+        "type": "interview",
+        "url": "https://shoutoutla.com/?p=541531"
+      }
+    },
+    {
+      "t": 4558,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Miracle on 34th Street (1947) won three Oscars, including Best Supporting Actor for Edmund Gwenn. Its studio released it in May and hid the Christmas setting from the trailer.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Miracle_on_34th_Street_(1947_film)"
+      }
+    }
+  ]
+}
