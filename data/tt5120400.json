@@ -1,0 +1,474 @@
+{
+  "schema": 1,
+  "imdbId": "tt5120400",
+  "title": "Red Christmas",
+  "year": 2016,
+  "runtimeSec": 4920,
+  "generatedAt": "2026-12-10T06:18:16.448Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Craig Anderson shot this Australian horror film in just 15 days. IF Magazine reported an official budget of roughly $1 million, mostly private money, much of it Anderson's own.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://if.com.au/?p=20987"
+      }
+    },
+    {
+      "t": 200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Before landing Dee Wallace (E.T.'s mom), director Craig Anderson says he first approached Jamie Lee Curtis and Sean Young for the lead.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://if.com.au/?p=20987"
+      },
+      "person": "nm0908914",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzUxMzhiMmYtN2U3OC00YmM5LWJkMTAtZDRlZDlmNzgxMThjXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 265,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Craig Anderson says he wanted to give a 1970s or 80s scream queen a heroic comeback role. That's why Dee Wallace, of The Howling and Cujo, got to be the lead.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://haddonfieldhorror.com/2016/07/27/interview-with-red-christmas-director-craig-anderson/"
+      }
+    },
+    {
+      "t": 330,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Dee Wallace got the script through Australian writer Lee Gambin. After a Skype chat with director Craig Anderson, she also signed on as a producer.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://haddonfieldhorror.com/2016/07/27/interview-with-red-christmas-director-craig-anderson/"
+      },
+      "person": "nm0908914",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzUxMzhiMmYtN2U3OC00YmM5LWJkMTAtZDRlZDlmNzgxMThjXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 390,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Craig Anderson calls Black Christmas (1974) the best Christmas horror film and says he wrote Red Christmas as a kind of spiritual sequel to it.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://pophorror.com/?p=25437"
+      }
+    },
+    {
+      "t": 450,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Craig Anderson owns about 10,000 VHS tapes. He started collecting for cheap Woody Allen films, then rescued tapes video stores were dumping.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://haddonfieldhorror.com/2016/07/27/interview-with-red-christmas-director-craig-anderson/"
+      },
+      "person": "nm1084328",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTM1NzA1NzU1MV5BMl5BanBnXkFtZTcwOTYzNTYxNw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 510,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Craig Anderson hesitated over a Santa-suited killer. He chose a cloaked villain because he felt it said 'badness' more clearly. A Santa costume appears only briefly.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://rue-morgue.com/?p=1072"
+      }
+    },
+    {
+      "t": 570,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Craig Anderson says the script took two years to write. He wanted a deliberately 'stupid' film, because louder ideas get noticed in a crowded field.",
+      "icon": "mic",
+      "byline": "Craig Anderson — Director",
+      "source": {
+        "type": "web",
+        "url": "https://haddonfieldhorror.com/2016/07/27/interview-with-red-christmas-director-craig-anderson/"
+      }
+    },
+    {
+      "t": 690,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "To pitch the film, director Craig Anderson cut a pre-production trailer from other movies' clips. During the shoot, he swapped those clips out for his own footage.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://theoverlooktheatre.blogspot.com/2016/06/digging-up-dirt-with-killdozer-and_5.html"
+      }
+    },
+    {
+      "t": 810,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Craig Anderson cites Die Hard and The Family Stone as favourite Christmas films. Neither is horror, but both trap people in awkward holiday situations.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://thebrag.com/five-minutes-craig-anderson-writerdirector-red-christmas"
+      }
+    },
+    {
+      "t": 870,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Two practical-effects artists from the Aussie zombie film Wyrmwood were hired for the gore. Director Craig Anderson says he loves practical effects and uses editing for some kills.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://theoverlooktheatre.blogspot.com/2016/06/digging-up-dirt-with-killdozer-and_5.html"
+      }
+    },
+    {
+      "t": 930,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Anderson cites Tony Kaye's abortion documentary Lake of Fire as an influence. He says he consulted a midwife and met many women while researching the script.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://haddonfieldhorror.com/2016/07/27/interview-with-red-christmas-director-craig-anderson/"
+      }
+    },
+    {
+      "t": 1050,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The cast and crew held a contest to see who could swat the most flies in the farmhouse. Dee Wallace says she won.",
+      "icon": "star",
+      "byline": "Dee Wallace",
+      "source": {
+        "type": "web",
+        "url": "https://rue-morgue.com/exclusive-interview-dee-wallace-on-celebrating-red-christmas/"
+      },
+      "person": "nm0908914",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzUxMzhiMmYtN2U3OC00YmM5LWJkMTAtZDRlZDlmNzgxMThjXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1170,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Dee Wallace, who is claustrophobic, got stuck in her camper's bathroom when the handle fell off. She screamed for 15 minutes, and Craig Anderson's father outside thought she was rehearsing.",
+      "icon": "mic",
+      "byline": "Dee Wallace",
+      "source": {
+        "type": "web",
+        "url": "https://rue-morgue.com/exclusive-interview-dee-wallace-on-celebrating-red-christmas/"
+      },
+      "person": "nm0908914",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzUxMzhiMmYtN2U3OC00YmM5LWJkMTAtZDRlZDlmNzgxMThjXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1290,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Dee Wallace was 67 and preferred only one or two takes. With no money for a stand-in, the cinematographer had to nail focus first time, so a few shots drift in and out of focus.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://if.com.au/?p=20987"
+      }
+    },
+    {
+      "t": 1350,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Gerard Odwyer, who plays Jerry, has Down syndrome. Director Craig Anderson knew him from clown workshops for people with intellectual disabilities and wrote the role for him.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://rue-morgue.com/?p=1072"
+      }
+    },
+    {
+      "t": 1410,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "About thirty TV professionals Craig Anderson had worked with became shareholders in the film by contributing their time instead of a fee.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://if.com.au/?p=20987"
+      }
+    },
+    {
+      "t": 1530,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Most of the cast worked for free, and it took three months to find the farmhouse used as the main location.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1590,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Dee Wallace stayed in a tiny country cabin during the shoot, a sign of the low budget, according to director Craig Anderson.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://theoverlooktheatre.blogspot.com/2016/06/digging-up-dirt-with-killdozer-and_5.html"
+      }
+    },
+    {
+      "t": 1650,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The sheriff is played by director Craig Anderson's real father. The photo of Diane's late husband is co-producer Bryan Moses' father.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1710,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Craig Anderson says he admired Dee Wallace's performance in Cujo (1983) and wanted to give her a similarly grueling role here.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://theoverlooktheatre.blogspot.com/2016/06/digging-up-dirt-with-killdozer-and_5.html"
+      }
+    },
+    {
+      "t": 1770,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The making of this film was documented in Horror Movie: A Low Budget Nightmare (2017), which shows director Craig Anderson putting his savings on the line. It opened London FrightFest Halloween 2017.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://johnnyalucard.com/2017/10/28/frightfest-halloween-review-horror-movie-a-low-budget-nightmare/amp/"
+      }
+    },
+    {
+      "t": 1900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Villain Cletus was named Jacob in an earlier draft. He's played by Sam Campbell, who later won the top prize at the 2022 Edinburgh Comedy Festival.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm5669325",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzAyYTRmNmUtNTFmMi00ZTM5LWEwZWUtMjlhOTAwYWI2NWVmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1975,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Craig Anderson cited The Elephant Man (1980) as a starting point for the look and feel of the film's cloaked visitor, Cletus.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmint.nu/acceptable-anderson-christmas/"
+      }
+    },
+    {
+      "t": 2050,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The scene of the family chatting around the Christmas tree took two full days to shoot.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Dee Wallace stars here as the mother in a Christmas horror film. She also played the mom in E.T. (1982), and she called E.T. her generation's The Wizard of Oz.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0908914",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzUxMzhiMmYtN2U3OC00YmM5LWJkMTAtZDRlZDlmNzgxMThjXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2400,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Only one line in the whole film is improvised, and it was spoken by Gerard Odwyer, who plays Jerry.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "David Collins (Peter) is one half of the comedy duo The Umbilical Brothers, who have toured together since 1990 with his acting-school friend Shane Dundas.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0172259",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjdkMzgzODgtNzY1NC00YTFjLWFhN2QtOWFiNDQ0ZDk1OWQ2XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Sarah Bishop (Suzy) is a prominent environmentalist. She walked from Brisbane to Sydney for climate awareness and was trained by Al Gore as a Climate Project Messenger.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm3832349",
+      "image": "https://m.media-amazon.com/images/M/MV5BYWFkNjAzODItZTM3NS00MmQ5LWE1YTktYmEzMzVkNjg0OGVmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3000,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Variety's Eddie Cockrell called it 'an energetic, candy-colored romp through genre tropes.' Rotten Tomatoes sits at 47%, and Metacritic gives it 52 out of 100.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3100,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The US theatrical run was tiny. Artsploitation opened it in one theater on August 25, 2017 for a $280 weekend, and The Numbers lists a $2,250 total gross.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.the-numbers.com/movie/Red-Christmas-(Australia)"
+      }
+    },
+    {
+      "t": 3200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Los Angeles Times' Noel Murray said the film has no specific political point of view and is 'a tightly constructed, unapologetically nasty little thriller.'",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Dee Wallace was also in The Howling (1981), Cujo (1983), Critters (1986) and The Frighteners (1996). She is often called a scream queen.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0908914",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzUxMzhiMmYtN2U3OC00YmM5LWJkMTAtZDRlZDlmNzgxMThjXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Craig Anderson was best known as a comic actor in the Australian series Double the Fist and Review with Myles Barlow. This was his debut as a feature director.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://thebrag.com/five-minutes-craig-anderson-writerdirector-red-christmas"
+      },
+      "person": "nm1084328",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTM1NzA1NzU1MV5BMl5BanBnXkFtZTcwOTYzNTYxNw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Joe Bob Briggs' 2018 special A Very Joe Bob Christmas aired Phantasm and referenced this film.",
+      "icon": "joebob",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Craig Anderson says his favorite kill in the film is the umbrella one, and that it still gets a big audience reaction.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://pophorror.com/?p=25437"
+      }
+    },
+    {
+      "t": 4500,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Goof watchers say the hanging figure in this stunt is obviously a dummy. It comes to rest noticeably higher than the legs in the next shot, which almost touch the grass.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4700,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The placenta shown near the end of the movie is real.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    }
+  ]
+}
