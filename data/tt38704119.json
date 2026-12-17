@@ -1,0 +1,304 @@
+{
+  "schema": 1,
+  "imdbId": "tt38704119",
+  "title": "Do You Fear What I Fear",
+  "year": 2025,
+  "runtimeSec": 5280,
+  "generatedAt": "2026-12-17T06:09:54.475Z",
+  "facts": [
+    {
+      "t": 75,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Star Ciara Hanna (Claire) was a Power Ranger: she played Gia Moran, the Yellow Ranger, in Power Rangers Megaforce. She also starred in the creature feature Blood Lake: Attack of the Killer Lampreys.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm3752578",
+      "image": "https://m.media-amazon.com/images/M/MV5BNTMwMTJiYTEtNWE0ZC00NWY5LTgzNTUtZmRkZGI3NTE0MTZlXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 130,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Michael Silberblatt, who plays Claire's hometown ex Jesse, has a theatre degree from Northwestern. His last name means \"silver leaf\" in German.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm4568815",
+      "image": "https://m.media-amazon.com/images/M/MV5BMWQ3YTVjM2UtOWYyMS00OTdmLWI2MzktYjk0MzhmZjkzNDFhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 250,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The title riffs on the carol \"Do You Hear What I Hear?\", written in October 1962 by Noël Regney and Gloria Shayne as a plea for peace during the Cuban Missile Crisis.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.smithsonianmag.com/smart-news/do-you-hear-what-i-hear-conjures-images-of-peace-everywhereand-nuclear-annihilation-180979292/"
+      }
+    },
+    {
+      "t": 330,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The story is set in New York City, but it was filmed in Birmingham, Alabama, according to local outlet BhamNow.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bhamnow.com/2025/12/04/movie-filmed-in-birmingham-to-debut-on-lifetime-tonight/"
+      }
+    },
+    {
+      "t": 478,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Justin Cole, who plays helpful neighbor Miles, also appeared in the 2024 film Alien Weekend.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm15271113",
+      "image": "https://m.media-amazon.com/images/M/MV5BMDgwZWE5MzctYjBkZi00ZjUzLTgwOWEtZjQwZTg4YTYwMjdkXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 660,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Peter Sullivan went to NYU's Tisch School of the Arts. He has directed over 40 films and has more than 150 producing credits, mostly for TV.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Peter_Sullivan_(screenwriter)"
+      },
+      "person": "nm0838289",
+      "image": "https://m.media-amazon.com/images/M/MV5BNmM4MWYyNmYtOGU1Zi00N2ZmLTgyZmMtYWJjNzAzOGI4NjNhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 870,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Josh Henderson (Steve) played John Ross Ewing III in TNT's Dallas revival (2012-2014). He was also Austin McCann on Desperate Housewives.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm1259068",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjAxOTkzODkwM15BMl5BanBnXkFtZTgwMzQyODA1NzM@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 985,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Star Ciara Hanna (Claire) played Heather Locklear in the 2015 TV movie The Unauthorized Melrose Place Story.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Ciara_Hanna"
+      },
+      "person": "nm3752578",
+      "image": "https://m.media-amazon.com/images/M/MV5BNTMwMTJiYTEtNWE0ZC00NWY5LTgzNTUtZmRkZGI3NTE0MTZlXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Peter Sullivan's Hallmark movie Christmas Under Wraps (2014) became the highest-rated telecast in Hallmark Channel history.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Peter_Sullivan_(screenwriter)"
+      },
+      "person": "nm0838289",
+      "image": "https://m.media-amazon.com/images/M/MV5BNmM4MWYyNmYtOGU1Zi00N2ZmLTgyZmMtYWJjNzAzOGI4NjNhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Josh Henderson has one blue eye and one green eye, a condition called heterochromia.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm1259068",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjAxOTkzODkwM15BMl5BanBnXkFtZTgwMzQyODA1NzM@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1703,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Terrace Court, Claire's apartment building, is a real Birmingham, Alabama location: BhamNow lists Terrace Court Apartments among the local landmarks in the movie.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bhamnow.com/2025/12/04/movie-filmed-in-birmingham-to-debut-on-lifetime-tonight/"
+      }
+    },
+    {
+      "t": 1900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The carol this movie's title riffs on sold 250,000 copies in a week for the Harry Simeone Chorale in 1962. Bing Crosby's 1963 version sold over a million copies in its first year.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.smithsonianmag.com/smart-news/do-you-hear-what-i-hear-conjures-images-of-peace-everywhereand-nuclear-annihilation-180979292/"
+      }
+    },
+    {
+      "t": 2100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Josh Henderson first became known on The WB's Popstars 2, where he won a spot in the pop group Scene 23.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm1259068",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjAxOTkzODkwM15BMl5BanBnXkFtZTgwMzQyODA1NzM@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "\"Do You Hear What I Hear?\" is a Christmas song with a dark side: Noël Regney's daughter Gabrielle said the star in its lyrics \"was meant to be a bomb,\" a nod to the Cuban Missile Crisis.",
+      "icon": "radioactive",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.smithsonianmag.com/smart-news/do-you-hear-what-i-hear-conjures-images-of-peace-everywhereand-nuclear-annihilation-180979292/"
+      }
+    },
+    {
+      "t": 2500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Other Birmingham spots seen in the film, per BhamNow, include Dave's Pub and Filter Coffee Parlor.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bhamnow.com/2025/12/04/movie-filmed-in-birmingham-to-debut-on-lifetime-tonight/"
+      }
+    },
+    {
+      "t": 2900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Peter Sullivan also made the Netflix thriller Secret Obsession (2019). He followed it with another Netflix thriller, Fatal Affair, in 2020, which he co-wrote.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Peter_Sullivan_(screenwriter)"
+      },
+      "person": "nm0838289",
+      "image": "https://m.media-amazon.com/images/M/MV5BNmM4MWYyNmYtOGU1Zi00N2ZmLTgyZmMtYWJjNzAzOGI4NjNhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Ciara Hanna (Claire) was once cast in Power Rangers HyperForce as the Black Ranger but had to turn it down because she was filming in Kentucky. Cristina Vee took the part.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://comicbook.com/powerrangers/news/ciara-hanna-original-power-rangers-hyperforce-cast"
+      },
+      "person": "nm3752578",
+      "image": "https://m.media-amazon.com/images/M/MV5BNTMwMTJiYTEtNWE0ZC00NWY5LTgzNTUtZmRkZGI3NTE0MTZlXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The screenplay is credited to director Peter Sullivan, Adam Rockoff and Jeffrey Schenck. Schenck runs ARO Entertainment, where Sullivan became vice-president in 2008.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://lifetimeuncorked.com/2025/12/03/do-you-fear-what-i-fear-lifetime-movie-2025"
+      }
+    },
+    {
+      "t": 3500,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Co-writer Adam Rockoff is also the author of Going to Pieces: The Rise and Fall of the Slasher Film (2002), a book that became a 2006 documentary with John Carpenter and Wes Craven.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mcfarlandbooks.com/?p=14415"
+      }
+    },
+    {
+      "t": 3700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Josh Henderson landed his lead in the 2003 film Leeches! when director David DeCoteau offered him the part the same day he auditioned.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm1259068",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjAxOTkzODkwM15BMl5BanBnXkFtZTgwMzQyODA1NzM@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4100,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The film premiered on Lifetime Movie Network on December 4, 2025, as part of the channel's holiday movie lineup.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bhamnow.com/2025/12/04/movie-filmed-in-birmingham-to-debut-on-lifetime-tonight/"
+      }
+    },
+    {
+      "t": 4300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Lifetime's 2025 \"It's a Wonderful Lifetime\" slate had 13 new Christmas films by one count. This thriller aired on sister channel LMN.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.aol.com/articles/watch-lifetimes-2025-christmas-movie-170000097.html"
+      }
+    },
+    {
+      "t": 4500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Michael Silberblatt (Jesse) has also appeared in Marvel's Hawkeye series (2021).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm4568815",
+      "image": "https://m.media-amazon.com/images/M/MV5BMWQ3YTVjM2UtOWYyMS00OTdmLWI2MzktYjk0MzhmZjkzNDFhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    }
+  ]
+}
