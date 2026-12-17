@@ -1,0 +1,516 @@
+{
+  "schema": 1,
+  "imdbId": "tt0116671",
+  "title": "Jack Frost",
+  "year": 1997,
+  "runtimeSec": 5340,
+  "generatedAt": "2026-12-17T05:39:05.033Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The storyteller 'Uncle Henry' is voiced by writer-director Michael Cooney himself. Marsha Clark, the actress playing the dispatcher, voiced the little girl.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 150,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The titles appear on Christmas ornaments because the budget collapsed and the filmmakers couldn't afford a regular title sequence.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 240,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Scott MacDonald, who plays Jack Frost, also appeared in Star Trek: The Next Generation, Deep Space Nine, Voyager and eight episodes of Enterprise.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0531924",
+      "image": "https://m.media-amazon.com/images/M/MV5BMDgwMGMzYjEtYTYxZS00NDcxLTlkYzUtYjRiZjFiYjBmNzMxXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The script was written as a $35 million theatrical horror film. When Prism Entertainment offered $500,000 for a direct-to-video version, the effects had to go and the film became a comedy.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Renny Harlin was once attached to a big-budget version. His then-wife Geena Davis called it the worst script she'd ever read and chose Cutthroat Island instead.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 600,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Christopher Allport, who plays Sheriff Sam Tyler, died in 2008 when an avalanche hit the Mountain High ski resort near Los Angeles. He was an avid backcountry skier.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0021597",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTU1MTY3NjM1NV5BMl5BanBnXkFtZTcwNDQ5Njc3MQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Shot in 18 days in January 1994, the film sat on a shelf until 1997. A-Pix Entertainment bought it for $50,000 after a marketing employee pitched a lenticular VHS box.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 820,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The film was shot in Big Bear Lake during a drought winter with no snow. Temperatures reached 70 degrees, per actor Scott MacDonald, so crews used foam and cotton. The cotton got dirtier each day.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 880,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Shannon Elizabeth, who plays Jill Metzner, made her film acting debut here. She filmed it years before American Pie made her famous.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 970,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "F. William Parker, who plays hardware-store owner Paul Davrow, also appeared in Terms of Endearment, Revenge of the Nerds and Lost Highway.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0662238"
+    },
+    {
+      "t": 1040,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "After the big-budget version collapsed, writer Michael Cooney told Fangoria 'No one else would direct that, so I said, Oh, I'll do it!' He calls Jack Frost 'the most fun I have ever had.'",
+      "icon": "mic",
+      "byline": "Michael Cooney — Director",
+      "source": {
+        "type": "interview",
+        "url": "https://www.fangoria.com/original/michael-cooney-6-souls-interview/"
+      }
+    },
+    {
+      "t": 1100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film was shot on 'short ends', the leftover 100 to 300 foot scraps of film rolls that bigger productions discard. They're cheap, but buyers can't know the stock's quality.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1205,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Stephen Mendel, who plays FBI Agent Manners, is best known as Detective Freddie Carson on the Canadian crime series Night Heat.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0578833",
+      "image": "https://m.media-amazon.com/images/M/MV5BNWNhM2M4ZDAtZmExYS00OWFmLTk2MzktODkyMjE5MGQ0ZjExXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1350,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Michael Cooney got the idea in 1989 at a Big Bear cabin. His group built a spooky snowman that kept a friend awake, since it stood outside her window all night.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The crew paid an effects company $50,000 for several scary snowmen. Some money vanished, and they got one immobile 8-foot foam snowman and a head with a Kermit-like mouth.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1620,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Michael Cooney's inspirations were The Abyss, with its water creature, and Shocker, in which an executed serial killer returns in another form for revenge.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Writer-director Michael Cooney drew storyboards for the entire film himself.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1810,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Eileen Seeley, who plays the sheriff's wife Anne, also appeared in Batman Forever and starred in the TV series Down and Out in Beverly Hills.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0781560",
+      "image": "https://m.media-amazon.com/images/M/MV5BYzE1MDIyNmEtZjI2OC00MTk3LTg0N2EtNTUwN2MyYmM1ZjIxXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "One actor who auditioned for the role of Jack Frost pulled a knife during his audition.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1995,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Scott MacDonald played only a few moments as human Jack but also voiced the snowman. On the Vinegar Syndrome Blu-ray he says you 'have to overplay your hand' for a movie like this to work.",
+      "icon": "mic",
+      "byline": "Scott MacDonald",
+      "source": {
+        "type": "web",
+        "url": "https://dailydead.com/?p=294699"
+      },
+      "person": "nm0531924",
+      "image": "https://m.media-amazon.com/images/M/MV5BMDgwMGMzYjEtYTYxZS00NDcxLTlkYzUtYjRiZjFiYjBmNzMxXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2105,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Watch the axe in the dead man's mouth: the handle is so long it would have come out the back of his head if it were really where it appears to be.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The first financier went bankrupt weeks before filming. The bank that took over only wanted a 90-minute video, so Michael Cooney had total creative freedom.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2320,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Writer-director Michael Cooney later wrote the hit thriller Identity (2003), directed by James Mangold. Cooney told Fangoria it was bought in November and shot by April.",
+      "icon": "star",
+      "byline": "Michael Cooney — Director",
+      "source": {
+        "type": "interview",
+        "url": "https://www.fangoria.com/original/michael-cooney-6-souls-interview/"
+      },
+      "person": "nm0177769"
+    },
+    {
+      "t": 2450,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Critics weren't kind: Rotten Tomatoes lists Jack Frost at 16% from 19 reviews. It has still become a cult Christmas favorite.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2600,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Video store clerks swapped this killer snowman tape into the boxes of Michael Keaton's family film Jack Frost. Confused parents complained that it was inappropriate and scary.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Mondo Digital's review calls the film 'knowingly ridiculous' and says it became a popular Christmas party movie. It singles out Scott MacDonald's 'fiercely committed performance'.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.mondo-digital.com/jackfrost.html"
+      }
+    },
+    {
+      "t": 2830,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "RiffTrax (Mike Nelson, Kevin Murphy, Bill Corbett) riffed this film in December 2017. Murphy said mocking winter movies with nothing but fake snow is their 'sacred duty.'",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dreadcentral.com/news/261949/interview-bill-corbett-mike-nelson-kevin-murphy-rifftrax-talk-jack-frost"
+      }
+    },
+    {
+      "t": 2955,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Look closely at the map the sheriff and the federal agent are studying: 'cemetery' is misspelled on it.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Michael Cooney, son of British playwright Ray Cooney, directed his own script because the production couldn't afford another director.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3180,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Author Steven Hutchison rated it 4 out of 8. He said the low budget keeps it from the polish of the Child's Play movies, which it resembles.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "German TV channel Tele5 featured it in 2016 in SchleFaZ, a series whose title abbreviates 'the worst films ever'. Two hosts watch and mock the film.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3380,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Mondo Digital says this direct-to-video obscurity got a Simitar VHS plus a simultaneous laserdisc from Image Entertainment, then slowly built a rowdy fan base as a Christmas-party movie.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.mondo-digital.com/jackfrost.html"
+      }
+    },
+    {
+      "t": 3510,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The bathtub scene took a full day on a soundstage. Shannon Elizabeth and the stunt coordinator in the snowman suit were strapped to a scissor lift 12 feet up. The carrot nose poked her eye.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Joe Bob Briggs screened this on Shudder's The Last Drive-In in the 2019 episode 'Joe Bob's Red Christmas: Jack Frost'. Other horror hosts were supposedly joining him but all sent regrets.",
+      "icon": "joebob",
+      "byline": "Joe Bob Briggs",
+      "source": {
+        "type": "web",
+        "url": "https://thetvdb.com/series/the-last-drive-in-just-joe-bob/episodes/8464801"
+      }
+    },
+    {
+      "t": 3900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jack Frost is referenced in The Cabin in the Woods (2011), Krampus (2015) and even The Naked Gun (2025).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4090,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "For the shot of the snowman burning, the crew had one 'grubby' snowman left. They doused it in gasoline and lit it, since they'd never need it again.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4155,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Jack's 'Look, ma, I'm a Picasso!' scene was shot in time lapse. It's the only time Jack is seen moving, because the stuntman could barely move in the heavy suit.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "After the $30 million version fell through, one of its original producers went on to work on Michael Keaton's family movie Jack Frost (1998).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4400,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The killer-snowman setup openly spoofs Child's Play, the 1988 film where a killer's spirit lives on in a doll.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Michael Cooney said he started a third film, 'Jackzilla', with a giant snowman attacking a skyscraper. He has about 20 pages. Christopher Allport's death in 2008 makes it unlikely.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/killer-snowman-jack-frost-could-return-as-jackzilla-242/"
+      }
+    },
+    {
+      "t": 4830,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "In sequel Jack Frost 2, director Michael Cooney cast his own father, playwright Ray Cooney, as Colonel Hickering. It shot in four weeks on a Southern California island, mostly with CGI effects.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Jack_Frost_2:_Revenge_of_the_Mutant_Killer_Snowman"
+      }
+    },
+    {
+      "t": 5070,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The stunt of Sam and Jack Frost crashing out of a window into a pickup truck was done in a single take.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5150,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The bubbling container hints at a sequel, and Jack Frost 2: Revenge of the Mutant Killer Snowman followed in 2000, again with Scott MacDonald and Michael Cooney.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.mondo-digital.com/jackfrost.html"
+      }
+    },
+    {
+      "t": 5250,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The credits are full of gags. 'Special thanks' go to an Act of Nature: flash flood, no snow, high winds. The credit cards were 'provided by the director'.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    }
+  ]
+}
