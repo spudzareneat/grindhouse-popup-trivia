@@ -1,0 +1,492 @@
+{
+  "schema": 1,
+  "imdbId": "tt2347497",
+  "title": "Silent Night",
+  "year": 2012,
+  "runtimeSec": 5640,
+  "generatedAt": "2026-12-17T05:28:28.177Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The remake idea began in 2006, when Silent Night, Deadly Night co-creator Scott Schneid pitched it to development exec Ryan Heppe after a screening of the 1984 original.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 270,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Screenwriter Jayson Rothwell had never seen the 1984 original. He built this script around the 2008 Covina Christmas Eve massacre, where a man in a Santa suit attacked his ex-wife's party.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 450,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Steven C. Miller had just 17 days to shoot the whole movie.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dailydead.com/?p=42655"
+      }
+    },
+    {
+      "t": 545,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Steven C. Miller promised the gore would be 100 percent practical, with no CG. He said on-set effects are more exciting than digital ones.",
+      "icon": "explosion",
+      "byline": "Steven C. Miller — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/33139/exclusive-filming-begins-on-silent-night-director-steven-c-miller-speaks"
+      },
+      "person": "nm1921345",
+      "image": "https://m.media-amazon.com/images/M/MV5BZTY4NzQ4ZDgtM2FkOC00ZDJjLTlhN2ItYWQ1YTg4NWQ1MDA4XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 640,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Steven C. Miller grew up renting the original Silent Night, Deadly Night and watching it at Christmas with his brothers and friends. He said it \"really resonated\" with him.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dailydead.com/?p=42655"
+      }
+    },
+    {
+      "t": 735,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Steven C. Miller's previous film, The Aggression Scale, was shot in just twelve days. He called that extremely fast for an action movie, which prepared him for this tight shoot.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/33139/exclusive-filming-begins-on-silent-night-director-steven-c-miller-speaks"
+      },
+      "person": "nm1921345",
+      "image": "https://m.media-amazon.com/images/M/MV5BZTY4NzQ4ZDgtM2FkOC00ZDJjLTlhN2ItYWQ1YTg4NWQ1MDA4XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 830,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Producer Richard Saperstein first tried a remake about three years earlier while at The Weinstein Company, but it collapsed. He took the project with him when he left and called Steven C. Miller.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dailydead.com/?p=42655"
+      }
+    },
+    {
+      "t": 1020,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Malcolm McDowell was already in Winnipeg shooting something else when director Steven C. Miller met him for breakfast. After an hour of talk, McDowell signed on as Sheriff Cooper.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dailydead.com/?p=42655"
+      }
+    },
+    {
+      "t": 1115,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Jaime King (Deputy Aubrey Bradimore) rejoined The Genre Company, the producers of her 2012 film Mother's Day. Miller said she joined partly because she was friends with the producers.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dailydead.com/jaime-king-joins-silent-night-deadly-night-remake/"
+      },
+      "person": "nm0454809",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTU1M2JkMjEtZDZmYS00MjZjLTkxMjAtODZhM2U3YTk0MDhmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1210,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Malcolm McDowell told Dread Central he arrived on set only a few hours before he began shooting. He kept the sheriff's hat and added the beard himself, figuring a small-town sheriff would have one.",
+      "icon": "mic",
+      "byline": "Malcolm McDowell",
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/39896/exclusive-malcolm-mcdowell-talks-silent-night-a-clockwork-orange-and-more"
+      },
+      "person": "nm0000532",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTcxMjQxNzczM15BMl5BanBnXkFtZTcwMTg3MTMwNw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1305,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The 1984 original was pulled from theaters within two weeks after parent protests. Director Steven C. Miller didn't expect the same backlash, saying \"the world has changed quite a bit since then.\"",
+      "icon": "censor",
+      "byline": "Steven C. Miller — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/33139/exclusive-filming-begins-on-silent-night-director-steven-c-miller-speaks"
+      }
+    },
+    {
+      "t": 1400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Malcolm McDowell said he played Sheriff Cooper as a fool but tried not to \"eat too much scenery.\" He added: \"The horror movie and a smart cop are not synonymous, are they?\"",
+      "icon": "mic",
+      "byline": "Malcolm McDowell",
+      "source": {
+        "type": "web",
+        "url": "https://movieweb.com/exclusive-malcolm-mcdowell-talks-killing-santa-claus-in-silent-night/"
+      },
+      "person": "nm0000532",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTcxMjQxNzczM15BMl5BanBnXkFtZTcwMTg3MTMwNw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1495,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Steven C. Miller called his film dark and gory, with some dark humor but played straight. He summed it up as \"a 'Santa with an Axe' film.\"",
+      "icon": "mic",
+      "byline": "Steven C. Miller — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/33139/exclusive-filming-begins-on-silent-night-director-steven-c-miller-speaks"
+      },
+      "person": "nm1921345",
+      "image": "https://m.media-amazon.com/images/M/MV5BZTY4NzQ4ZDgtM2FkOC00ZDJjLTlhN2ItYWQ1YTg4NWQ1MDA4XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1590,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Malcolm McDowell told MovieWeb he has \"always been a bit suspicious\" of Santa. He also said he was up for a sequel because he enjoyed playing a \"bumbling idiot.\"",
+      "icon": "mic",
+      "byline": "Malcolm McDowell",
+      "source": {
+        "type": "web",
+        "url": "https://movieweb.com/exclusive-malcolm-mcdowell-talks-killing-santa-claus-in-silent-night/"
+      },
+      "person": "nm0000532",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTcxMjQxNzczM15BMl5BanBnXkFtZTcwMTg3MTMwNw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1780,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Malcolm McDowell is best known as Alex in Stanley Kubrick's A Clockwork Orange (1971). He also played Dr. Loomis in Rob Zombie's 2007 Halloween remake.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0000532",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTcxMjQxNzczM15BMl5BanBnXkFtZTcwMTg3MTMwNw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1970,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Steven C. Miller felt the original script barely resembled Silent Night, Deadly Night. He added homages to the 1984 film and its sequels and kept some of its \"mean spiritedness.\"",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dailydead.com/?p=42655"
+      }
+    },
+    {
+      "t": 2065,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Composer Kevin Riepl skipped the synth sound of the 1984 original's score. He went orchestral, and director Steven C. Miller asked for a twisted, minor-key \"Silent Night\" melody with eerie bell tones.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://musiquefantastique.com/further-examinations/cabin-fever-the-music-gets-under-your-skin/"
+      }
+    },
+    {
+      "t": 2160,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The film's \"garbage day\" line quotes Silent Night, Deadly Night Part 2 (1987), where killer Ricky's shouted \"Garbage day!\" became one of the most memed lines in bad-movie history.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2350,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Death by mounted deer antlers is a direct homage to the 1984 original, where scream queen Linnea Quigley was killed the same way.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2540,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Several characters share names with 1970s Leeds United footballers: Cooper, Giles, Madeley, Revie, Jones and Jordan. The script even mentions a Bremner Street and Reaney's Diner.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2730,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Brendan Fehr plays Deputy Jordan. He previously starred in CSI: Miami (2005-2008), which Sheriff Cooper (Malcolm McDowell) name-drops in the film.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2920,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Wisconsin setting nods to the 1984 original. Its protests against a killer Santa were centered in Milwaukee. The town of Cryer is fictional, and it was shot in Selkirk, Manitoba.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3110,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Kevin Greutert, who is known for the Saw sequels, was originally considered to direct this remake before Steven C. Miller got the job.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Miller said the studio resisted the film's child-death scene from the start. He agreed to tone down what was shown, though he admitted he lingered too long on one kill.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dailydead.com/?p=42655"
+      }
+    },
+    {
+      "t": 3395,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Makeup effects artist Vincent Guastini built a head-splitting rig run by up to seven people. It was designed for twenty or more takes, but they got it in one, and it was the last shot of the night.",
+      "icon": "skull",
+      "byline": "Vincent Guastini — Makeup effects",
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/34251/exclusive-steven-c-miller-and-vincent-guastini-talk-silent-night-new-photos"
+      }
+    },
+    {
+      "t": 3490,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The shower-curtain choking is an homage to Black Christmas (1974), where a character is strangled with a laundry bag.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3680,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Ellen Wong (Brenda) played Knives Chau in Scott Pilgrim vs. the World (2010). She later played Jenny \"Mouse\" Chey in Netflix's GLOW.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm2771798",
+      "image": "https://m.media-amazon.com/images/M/MV5BMDYxOGMzMmEtM2ZjMS00YzcxLTlkOGItOTlhMDA1ZjVjNmI4XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3870,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Donal Logue (Santa Jim) won Sundance's Special Jury Prize for The Tao of Steve (2000). He later played Detective Harvey Bullock in the TV series Gotham.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0006610",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTA0MjQ1Njc2NDdeQTJeQWpwZ15BbWU3MDM0OTU2Mzk@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4060,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jaime King (Deputy Aubrey Bradimore) was a Vogue cover model at 14 and later appeared in Sin City (2005) and My Bloody Valentine 3D (2009). She also starred in TV's Hart of Dixie.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0454809",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTU1M2JkMjEtZDZmYS00MjZjLTkxMjAtODZhM2U3YTk0MDhmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4155,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Composer Kevin Riepl first wanted to avoid sleigh bells. Then he put them over scary horror music, aiming for holiday comfort before \"pulling the rug out from under you.\"",
+      "icon": "boombox",
+      "byline": "Kevin Riepl — Composer",
+      "source": {
+        "type": "web",
+        "url": "https://dreadcentral.com/news/39552/exclusive-composer-kevin-riepl-talks-silent-night"
+      }
+    },
+    {
+      "t": 4250,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Silent Night, Deadly Night was pulled from theaters in November 1984 after protests over its killer Santa. This remake opened on 11 screens and grossed $14,567 in the US.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4440,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The film's budget was about $5 million. Its worldwide gross was only $130,781, with most of it coming from overseas.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 4620,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Variety called it \"a singularly glum and dumb enterprise.\" The Hollywood Reporter called it a \"cinematic lump of coal.\" Bloody Disgusting gave it 3.5 out of 5 for its \"spectacular kills.\"",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4710,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria gave it two stars and called it \"a fairly ordinary slasher film.\" He said Miller's \"balls to the wall\" promotion had audiences expecting more gore.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/horror/silent-night-2012.htm"
+      }
+    },
+    {
+      "t": 4800,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The soundtrack includes a track titled \"Silent Night, Deadly Night\" by a band called The White Coffin Terror.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4890,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film was co-financed by Media House Capital, which backed it against foreign sales. Producers included The Genre Company and Winnipeg's Buffalo Gal Pictures.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dailydead.com/jaime-king-joins-silent-night-deadly-night-remake/"
+      }
+    },
+    {
+      "t": 4980,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film was produced with Winnipeg's Buffalo Gal Pictures, the company behind Guy Maddin's The Saddest Music in the World (2004).",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5150,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Director Steven C. Miller had only about five hours to shoot the film's finale. It involved big stunts, glass and rain.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dailydead.com/?p=42655"
+      }
+    },
+    {
+      "t": 5330,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "In Germany, distributor Pierrot Le Fou cut 38 seconds of gore to get a \"Not under 18\" rating. The uncut version was approved on Blu-ray.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5520,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Steven C. Miller wanted a sequel with more elaborate kills and bigger chases, but none was made. The series stayed dormant until another remake in 2025.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    }
+  ]
+}
