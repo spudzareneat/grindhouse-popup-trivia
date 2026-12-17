@@ -1,0 +1,485 @@
+{
+  "schema": 1,
+  "imdbId": "tt0073836",
+  "title": "Last Stop on the Night Train",
+  "year": 1975,
+  "runtimeSec": 5640,
+  "generatedAt": "2026-12-17T05:46:25.536Z",
+  "facts": [
+    {
+      "t": 75,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The opening song, \"A Flower's All You Need,\" is sung by Demis Roussos. It plays over these titles and comes back over the freeze frame at the end, bookending the film.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "http://www.dvdbeaver.com/film5/blu-ray_reviews_66/night_train_murders_blu-ray.htm"
+      }
+    },
+    {
+      "t": 190,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Demis Roussos' opening song was originally written by Ennio Morricone for the animated film Peynet's Lovers Around the World. Director Aldo Lado reportedly blames Morricone for it being used here.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/nighttrain"
+      }
+    },
+    {
+      "t": 265,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "This is the film debut of Irene Miracle, who plays Margaret Hoffenbach. It also includes her first nude scene.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0480575",
+      "image": "https://m.media-amazon.com/images/M/MV5BN2UyODVhYzctNzJlMS00NjFkLWEyMTctNGU4MDNkNjY0Y2NiXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 310,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Marina Berti (Laura Stradi) was heavily publicized for Ben-Hur (1959) as a Roman lady tempting Charlton Heston. Her scene was cut down to a few wordless seconds in a crowd.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0078055",
+      "image": "https://m.media-amazon.com/images/M/MV5BODFiOWQyYjYtODZmOS00NWE1LWFlOTctYzFlZGRkYzJhMGU0XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 386,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Surgeon Giulio Stradi is played by Enrico Maria Salerno, who was the Italian voice of Clint Eastwood in Sergio Leone's Dollars Trilogy.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0758066",
+      "image": "https://m.media-amazon.com/images/M/MV5BOWFiYzJjY2YtYjVhOC00ZDVjLWJiNjEtY2E4NTdjMTVlYWYyXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 520,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The multinational cast shot without sound, and the film was dubbed for both the Italian and English markets. Mondo Digital notes the lips don't match the dialogue in either version.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/nighttrain"
+      }
+    },
+    {
+      "t": 670,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Flavio Bucci, who plays the thug Blackie, is also known for Dario Argento's Suspiria (1977). His later credits include Cruising (1980) and Ligabue (1977).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0117885",
+      "image": "https://m.media-amazon.com/images/M/MV5BMzU0MTE3Njg4OF5BMl5BanBnXkFtZTcwOTc3NzA0Mg@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 805,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Macha Méril, who plays the Lady on the Train, is really Princess Maria-Magdalena Gagarina. She also appeared in Buñuel-era classic Belle de Jour (1967) and Dario Argento's Deep Red (1975).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0617736",
+      "image": "https://m.media-amazon.com/images/M/MV5BZjM1ZDEyMmYtZDdkZC00OGZjLTk1ODgtODVhOTgwY2JhYTJhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 868,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Gianfranco De Grassi, who plays thug Curly, recalls on the Severin extras some stunts staged in public without permits, according to Mondo Digital's review.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/nighttrain"
+      },
+      "person": "nm0208656"
+    },
+    {
+      "t": 960,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Ennio Morricone's score leans on Curly's harmonica theme. Reviewers have compared it to the harmonica in Morricone's Once Upon a Time in the West.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "http://www.dvdbeaver.com/film5/blu-ray_reviews_66/night_train_murders_blu-ray.htm"
+      }
+    },
+    {
+      "t": 1140,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Continuity slip: Margaret tells Lisa to lean on the wall to feel the train vibrate, but the previous shot already showed both girls leaning against it.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1385,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Making the Lady on the Train (Macha Méril) the instigator was the film's big change from Last House on the Left. The A.V. Club's Scott Tobias called it \"by far the film's strongest element.\"",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.avclub.com/night-train-murders-1798171266"
+      }
+    },
+    {
+      "t": 1550,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Irene Miracle (Margaret) taught ballet before acting. After this debut she won a Golden Globe as New Star of the Year for Midnight Express (1978), then starred in Dario Argento's Inferno (1980).",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Irene_Miracle"
+      }
+    },
+    {
+      "t": 1704,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The film shot in Innsbruck (Austria), Munich's Hauptbahnhof and Verona, following the real Munich-to-Italy route the story takes.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1900,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Aldo Lado insists he never saw Wes Craven's The Last House on the Left before making this film. He says so in a 15-minute interview on the Blue Underground release.",
+      "icon": "mic",
+      "byline": "Aldo Lado — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.avclub.com/night-train-murders-1798171266"
+      },
+      "person": "nm0480575",
+      "image": "https://m.media-amazon.com/images/M/MV5BN2UyODVhYzctNzJlMS00NjFkLWEyMTctNGU4MDNkNjY0Y2NiXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film is based on the plots of Ingmar Bergman's The Virgin Spring (1960) and Wes Craven's The Last House on the Left (1972), moved onto a Christmas Eve train.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Critic David A. Szulkin, quoted by Film Freak Central, dismissed the film's \"rancid philosophizing.\" Director Aldo Lado calls the film a deterrent to violence.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmfreakcentral.net/2012/02/night-train-murders/"
+      }
+    },
+    {
+      "t": 2400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Before directing, Aldo Lado was an assistant director, notably to Bernardo Bertolucci on The Conformist (1970).",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Aldo_Lado"
+      },
+      "person": "nm0480575",
+      "image": "https://m.media-amazon.com/images/M/MV5BN2UyODVhYzctNzJlMS00NjFkLWEyMTctNGU4MDNkNjY0Y2NiXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2600,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Aldo Lado got to direct his first film, the giallo Short Night of Glass Dolls (1971), only after two other directors, Maurizio Lucidi and Antonio Margheriti, fell through.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Aldo_Lado"
+      },
+      "person": "nm0480575",
+      "image": "https://m.media-amazon.com/images/M/MV5BN2UyODVhYzctNzJlMS00NjFkLWEyMTctNGU4MDNkNjY0Y2NiXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2780,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Director Aldo Lado defends the film's social politics. The dinner-party talk about violence and society is part of that, and it's missing from Wes Craven's Last House on the Left.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.avclub.com/night-train-murders-1798171266"
+      },
+      "person": "nm0480575",
+      "image": "https://m.media-amazon.com/images/M/MV5BN2UyODVhYzctNzJlMS00NjFkLWEyMTctNGU4MDNkNjY0Y2NiXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2990,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Bryant Frazer of Film Freak Central praised Aldo Lado's stylish use of blue light and Ennio Morricone's score. He said the artifice distances viewers from the depravity.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmfreakcentral.net/2012/02/night-train-murders/"
+      }
+    },
+    {
+      "t": 3200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "On the 88 Films Blu-ray, Irene Miracle says nudity \"wasn't such a big deal\" to her. Being spared the film's rape sequence made partial nudity feel like a fair trade.",
+      "icon": "mic",
+      "byline": "Irene Miracle — Margaret",
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3350,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "DVD Talk's Adam Tyner found the film's uncomfortable moments make its Last House on the Left comparisons seem deserved. He still faulted its pacing and weak overdubbed dialogue.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Macha Méril's production company Machafilm co-produced Robert Bresson's Four Nights of a Dreamer and Pier Paolo Pasolini's Porcile.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0617736",
+      "image": "https://m.media-amazon.com/images/M/MV5BZjM1ZDEyMmYtZDdkZC00OGZjLTk1ODgtODVhOTgwY2JhYTJhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3735,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Watch the leap: in close-up Margaret is wearing no pants. The body tumbling down the hill (clearly a mannequin) is wearing pants.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film's tagline: \"Most movies last less than two hours! This is one of everlasting torment!\"",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 4075,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Aldo Lado often zooms in on trivial background details, such as an extra feeding ducks. The A.V. Club's Scott Tobias found some of these choices puzzling.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.avclub.com/night-train-murders-1798171266"
+      }
+    },
+    {
+      "t": 4200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Aldo Lado says Italian censors first told him to burn the film. He resubmitted it as a \"new\" film, chose the review panel himself, and cut only part of what they demanded.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://movieplayer.it/articoli/aldo-lado-intervista-monica-vitti-censura-ennio-morricone_20793/"
+      },
+      "person": "nm0480575",
+      "image": "https://m.media-amazon.com/images/M/MV5BN2UyODVhYzctNzJlMS00NjFkLWEyMTctNGU4MDNkNjY0Y2NiXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4450,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Italy's culture ministry rejected an early submission titled \"Violenza sull'ultimo treno della notte\" on 18 March 1975. It then approved the film on 27 March with a VM18 rating, barring under-18s.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4575,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "In the US the film was distributed in 1978 as The New House on the Left, a title that sold it as a follow-up to Wes Craven's The Last House on the Left.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmfreakcentral.net/2012/02/night-train-murders/"
+      }
+    },
+    {
+      "t": 4700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "In Hong Kong, the film was the third highest-grossing foreign production up to 1975. Only The Towering Inferno (1974) and Earthquake (1974) beat it.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4850,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Ennio Morricone scored nine of Aldo Lado's films. Lado says the two fell out when Lado offered a later TV project to composer Pino Donaggio after Morricone hesitated.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://movieplayer.it/articoli/aldo-lado-intervista-monica-vitti-censura-ennio-morricone_20793/"
+      },
+      "person": "nm0480575",
+      "image": "https://m.media-amazon.com/images/M/MV5BN2UyODVhYzctNzJlMS00NjFkLWEyMTctNGU4MDNkNjY0Y2NiXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5000,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The BBFC rejected the film for UK cinemas on 26 July 1976, when it was submitted as \"Late Night Trains.\" It stayed effectively banned for decades.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5100,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The film was banned as a UK video nasty in 1983 and acquitted and removed from the list in 1984. It got a full, uncut UK release only in 2008, from Shameless Screen Entertainment.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "UK pre-cert VHS came in two versions. \"Night Train Murders\" (1981) was uncut. \"Late Night Trains\" lost about a minute of violence and nearly two minutes of non-violent material.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film has circulated as Night Train Murders, Late Night Trains, X-Mas Massacre, New House on the Left, and Don't Ride on Late Night Trains. The last is likely a nod to the \"Don't\" horror titles.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "http://www.dvdbeaver.com/film5/blu-ray_reviews_66/night_train_murders_blu-ray.htm"
+      }
+    },
+    {
+      "t": 5400,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The film is referenced in Cannibal Holocaust (1980), Death Wish II (1982) and Wes Anderson's The French Dispatch (2021).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5480,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film was remade as Dark Friday (1993).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5560,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Aldo Lado later directed The Humanoid (1979), a Star Wars cash-in, under the pseudonym George B. Lewis.",
+      "icon": "saucer",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Aldo_Lado"
+      },
+      "person": "nm0480575",
+      "image": "https://m.media-amazon.com/images/M/MV5BN2UyODVhYzctNzJlMS00NjFkLWEyMTctNGU4MDNkNjY0Y2NiXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    }
+  ]
+}
