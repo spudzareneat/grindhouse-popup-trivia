@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "fetchedAt": "2026-12-16T17:00:00.547Z",
+  "fetchedAt": "2026-12-17T05:00:03.964Z",
   "postId": "t3_1ym4yd9",
   "title": "Weekend Grindhouse Schedule - Fri 12/18 - Sun 12/20",
   "publishedAt": "2026-12-16T08:47:35+00:00",
@@ -427,92 +427,6 @@
           "slug": "friday-night-freak-show",
           "items": [
             {
-              "title": "All Through the House",
-              "year": "2015",
-              "display": "All Through the House (2015)",
-              "akas": [],
-              "imdbId": "tt4278962",
-              "imdbRating": 4.4,
-              "imdbVotes": 2712,
-              "info": {
-                "imdbId": "tt4278962",
-                "cleanTitle": "All Through the House",
-                "cleanYear": 2015,
-                "rating": 4.5,
-                "runtime": 80,
-                "genres": [
-                  "Horror"
-                ],
-                "poster": "https://image.tmdb.org/t/p/w342/f6SDQW6fH5jojqXkN3fQwPgUWNJ.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/eG5ybEjFQDlLIZUsSvMvH7LTbZ2.jpg",
-                "overview": "A deranged masked Santa-Slayer comes to town for some yuletide-terror. He leaves behind a bloody trail of mutilated bodies as he hunts his way to the front steps of the town's most feared and notorious home.",
-                "certificate": "TV-MA",
-                "parentalGuide": [
-                  {
-                    "category": "Sex & Nudity",
-                    "severity": "Severe"
-                  },
-                  {
-                    "category": "Violence & Gore",
-                    "severity": "Severe"
-                  },
-                  {
-                    "category": "Profanity",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Alcohol, Drugs & Smoking",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Frightening & Intense Scenes",
-                    "severity": "Moderate"
-                  }
-                ],
-                "cast": [
-                  {
-                    "name": "Ashley Mary Nunes",
-                    "nconst": "nm5066609",
-                    "character": "Rachel Kimmel",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BYjRhNWM2OTEtN2RjNS00ZjBhLThjODctNGZmMzJlOTEwNDRlXkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Robot Combat League",
-                      "year": 2013,
-                      "tconst": "tt2555256"
-                    }
-                  },
-                  {
-                    "name": "Jessica Cameron",
-                    "nconst": "nm2781723",
-                    "character": "Sheila",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMjMzMGM2MjctZTI3My00OTA1LWFhMTQtZmY2MmFkMmY4YTM2XkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Camel Spiders",
-                      "year": 2011,
-                      "tconst": "tt1618372"
-                    }
-                  },
-                  {
-                    "name": "Melynda Kiring",
-                    "nconst": "nm5210434",
-                    "character": "Mrs. Garrett",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BOTI1ZmUwZTEtOTNjNC00MDA2LWJkZjEtYzIyN2U0ZjZkOGQwXkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Here Comes Santa",
-                      "year": 2011,
-                      "tconst": "tt2333366"
-                    }
-                  }
-                ],
-                "killCount": null,
-                "links": {
-                  "imdb": "https://www.imdb.com/title/tt4278962/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt4278962",
-                  "wiki": "https://en.wikipedia.org/wiki/All_Through_the_House"
-                }
-              }
-            },
-            {
               "title": "Santa Claws",
               "year": "1996",
               "display": "Santa Claws (1996)",
@@ -595,6 +509,92 @@
                   "imdb": "https://www.imdb.com/title/tt0117549/",
                   "letterboxd": "https://letterboxd.com/imdb/tt0117549",
                   "wiki": "https://en.wikipedia.org/wiki/Santa_Claws_(1996_film)"
+                }
+              }
+            },
+            {
+              "title": "All Through the House",
+              "year": "2015",
+              "display": "All Through the House (2015)",
+              "akas": [],
+              "imdbId": "tt4278962",
+              "imdbRating": 4.4,
+              "imdbVotes": 2712,
+              "info": {
+                "imdbId": "tt4278962",
+                "cleanTitle": "All Through the House",
+                "cleanYear": 2015,
+                "rating": 4.5,
+                "runtime": 80,
+                "genres": [
+                  "Horror"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/f6SDQW6fH5jojqXkN3fQwPgUWNJ.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/eG5ybEjFQDlLIZUsSvMvH7LTbZ2.jpg",
+                "overview": "A deranged masked Santa-Slayer comes to town for some yuletide-terror. He leaves behind a bloody trail of mutilated bodies as he hunts his way to the front steps of the town's most feared and notorious home.",
+                "certificate": "TV-MA",
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "Severe"
+                  },
+                  {
+                    "category": "Violence & Gore",
+                    "severity": "Severe"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Moderate"
+                  }
+                ],
+                "cast": [
+                  {
+                    "name": "Ashley Mary Nunes",
+                    "nconst": "nm5066609",
+                    "character": "Rachel Kimmel",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BYjRhNWM2OTEtN2RjNS00ZjBhLThjODctNGZmMzJlOTEwNDRlXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Robot Combat League",
+                      "year": 2013,
+                      "tconst": "tt2555256"
+                    }
+                  },
+                  {
+                    "name": "Jessica Cameron",
+                    "nconst": "nm2781723",
+                    "character": "Sheila",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMjMzMGM2MjctZTI3My00OTA1LWFhMTQtZmY2MmFkMmY4YTM2XkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Camel Spiders",
+                      "year": 2011,
+                      "tconst": "tt1618372"
+                    }
+                  },
+                  {
+                    "name": "Melynda Kiring",
+                    "nconst": "nm5210434",
+                    "character": "Mrs. Garrett",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BOTI1ZmUwZTEtOTNjNC00MDA2LWJkZjEtYzIyN2U0ZjZkOGQwXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Here Comes Santa",
+                      "year": 2011,
+                      "tconst": "tt2333366"
+                    }
+                  }
+                ],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt4278962/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt4278962",
+                  "wiki": "https://en.wikipedia.org/wiki/All_Through_the_House"
                 }
               }
             },
