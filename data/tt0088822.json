@@ -1,0 +1,420 @@
+{
+  "schema": 1,
+  "imdbId": "tt0088822",
+  "title": "Blood Beat",
+  "year": 1983,
+  "runtimeSec": 5220,
+  "generatedAt": "2026-12-17T05:18:29.358Z",
+  "facts": [
+    {
+      "t": 100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Though it reached UK video in 1983, Blood Beat carries a 1982 copyright, according to Rue Morgue's review of the Vinegar Syndrome Blu-ray.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://rue-morgue.com/?p=2821"
+      }
+    },
+    {
+      "t": 200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The film's budget was about $150,000, and it was shot in a rented Wisconsin farmhouse in Spring Green where the cast and crew also lived.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 300,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The deer in this scene was bought from a farm. Director Fabrice-Ange Zaphiratos admitted he was no horror fan: before this he had seen only one slasher film, Friday the 13th (1980).",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 480,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The samurai idea came when director Fabrice-Ange Zaphiratos passed a Chicago antiques shop with samurai armor in the window. They bought the armor, and it's the one in the film.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 525,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The paintings in Cathy's house were made by Helen Benton, who plays Cathy. Their art helped inspire the script, and Benton's farmhouse was where the director was living when they wrote it.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0072929",
+      "image": "https://m.media-amazon.com/images/M/MV5BOGFmYmRhMzctNDMwYi00OGI0LWFkN2EtNGY3NmZjNjRlYzFjXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Cinematographer Wladimir Maule thought they were shooting a TV movie, so he framed it in fullscreen. Director Fabrice-Ange Zaphiratos didn't find out until fifteen days into filming.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Terry Brown (Gary) and Helen Benton (Cathy) were a real-life couple whose relationship inspired much of the script's family dynamics. Neither was a trained actor.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0114771",
+      "image": "https://m.media-amazon.com/images/M/MV5BYWFlOTZjNDAtM2Y4MS00ZWE5LTgzMjgtMDEwMzVkNzBhMGNjXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1100,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Fabrice-Ange Zaphiratos said he wrote the script on 'mind-altering' drugs. The title Bloodbeat refers to the racing heartbeat you get when high.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0953230",
+      "image": "https://m.media-amazon.com/images/M/MV5BODVkYzRhMWMtY2FjOS00MjJmLWI5ZDQtMzkwZWQ5MjJlYzNhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Zaphiratos said he wrote while smoking pot because the owners of the Wisconsin farmhouse where he lived grew cannabis in a field. He also admitted he mostly improvised as director.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Zaphiratos chose a Christmas setting because he loved Wisconsin winters, with 3 to 4 feet of snow. But the film was shot in March, so there's hardly any snow on screen.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Rue Morgue's Michael Gingold noticed shots and sound design in Blood Beat that recall Sam Raimi's The Evil Dead, another low-budget horror film from the same era.",
+      "icon": "link",
+      "byline": "Michael Gingold — Rue Morgue",
+      "source": {
+        "type": "web",
+        "url": "https://rue-morgue.com/?p=2821"
+      }
+    },
+    {
+      "t": 1930,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Sarah finds the samurai gear in a trunk. Zaphiratos bought the real armor, and he also played the samurai himself, doing his own stunts.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2050,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Brian M. Sammons of The Horror Review wrote that director Fabrice-Ange Zaphiratos himself admitted the plot 'doesn't make a whole lot of sense.' Sammons still enjoyed it as so-bad-it's-good.",
+      "icon": "mic",
+      "byline": "Brian M. Sammons — The Horror Review",
+      "source": {
+        "type": "web",
+        "url": "https://www.horrorreview.com/?p=11931"
+      }
+    },
+    {
+      "t": 2200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Blood Beat was mostly cast with non-actors, since there was no budget for pros. For most of the cast it was their first role, and for many their only one.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2350,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Mondo Digital's reviewer compared Blood Beat to the art-house erotica of Polish director Walerian Borowczyk, 'but with 5% of the sex.'",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/bloodbeat.html"
+      }
+    },
+    {
+      "t": 2500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Peter Spelson (Uncle Pete), who brought the director into Chicago film circles, also showed up in the regional oddity The Psychotronic Man. Zaphiratos met Spelson through his own father, Henri.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://outlawvern.com/2020/12/15/blood-beat/"
+      }
+    },
+    {
+      "t": 2650,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Fabrice-Ange Zaphiratos, whose only film this is, told Morbidly Beautiful's reviewer Stephanie Malone it's 'a weird film…even for me.'",
+      "icon": "mic",
+      "byline": "Fabrice-Ange Zaphiratos — Director",
+      "source": {
+        "type": "web",
+        "url": "https://morbidlybeautiful.com/blood-beat-blu-review/"
+      }
+    },
+    {
+      "t": 2800,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The hardest casting job: finding a woman willing to do nudity. Claudia Peyton (Sarah) agreed only if it was tasteful, so Zaphiratos shot it in low light with a dark blue filter.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0679034",
+      "image": "https://m.media-amazon.com/images/M/MV5BM2E2ZGMwYTMtNzE1My00MjllLTkwNzAtZmFlNzNjM2Q5YTg4XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2950,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Cinematographer Wladimir Maule got his first feature job on Blood Beat in his mid-20s, and shot the film on 35mm.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/bloodbeat.html"
+      }
+    },
+    {
+      "t": 3000,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Wires behind a telephone caught fire while the crew filmed the poltergeist chaos inside the farmhouse.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3125,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Outlaw Vern, reviewing Blood Beat after streaming it on Shudder in 2020, said its amateurish moments give it the charm of regional horror, and that its low-budget stunts feel impressive.",
+      "icon": "star",
+      "byline": "Vern — Outlaw Vern",
+      "source": {
+        "type": "web",
+        "url": "https://outlawvern.com/tag/wisconsin"
+      }
+    },
+    {
+      "t": 3250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Look closely at the effects: the flying objects include real Pepsi and Tab cans and a Nestle Quik container, according to reviewer Outlaw Vern, who also noted the glowing optical effects.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://outlawvern.com/2020/12/15/blood-beat/"
+      }
+    },
+    {
+      "t": 3500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Rue Morgue's Michael Gingold called it 'essentially an 86-minute non sequitur' but admitted it keeps you watching to see what nuttiness Zaphiratos pulls out next.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3625,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Wisconsin Frights' Charlie Hintz reviewed Blood Beat as a homegrown Wisconsin horror film. He found its confusion never resolves, but still called it worth watching.",
+      "icon": "camera",
+      "byline": "Charlie Hintz — Wisconsin Frights",
+      "source": {
+        "type": "web",
+        "url": "https://wisconsinfrights.substack.com/p/the-christmas-samurai-slasher-flick"
+      }
+    },
+    {
+      "t": 3750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Bloody Disgusting's Zachary Paul called the plot 'esoteric at best' but said it cast a spell on him anyway, like a fluffy blanket on a chilly winter night.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Editing was done in Paris. The film was a US-France co-production, with Zaphiratos' father Henri, a French filmmaker, as co-producer.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "UK video label VPD released it on VHS in 1983, long before a US release. Trans World Entertainment followed in 1985. Vinegar Syndrome restored it in 4K in 2017 from a moldy 35mm print.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Vinegar Syndrome timed its 2017 Blood Beat Blu-ray to the arrival of The Disaster Artist, the film about the making of cult classic The Room, according to Rue Morgue.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://rue-morgue.com/?p=2821"
+      }
+    },
+    {
+      "t": 4400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jay Bauman of RedLetterMedia has joked about remaking Blood Beat, and Panos Cosmatos (Mandy) has been mentioned as a possible director. Neither is a concrete plan.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Per The Horror Review, director Fabrice-Ange Zaphiratos said several endings were shot or considered, and 'we chose the one that was the most coherent.'",
+      "icon": "mic",
+      "byline": "Fabrice-Ange Zaphiratos — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.horrorreview.com/?p=11931"
+      }
+    },
+    {
+      "t": 4600,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Zaphiratos leapt through a real glass window himself. No sugar glass was available from California, so it shattered for real and nearly caused serious injury.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4800,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The film uses Carl Orff's Carmina Burana (O Fortuna) uncredited, the same piece that's become a trailer staple. Reviewers called out its dramatic use in the finale.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.hysteria-lives.co.uk/hysterialives/Hysteria/blood_beat.htm"
+      }
+    },
+    {
+      "t": 4900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Blood Beat is referenced in Rewind This!, the 2013 documentary about the VHS era, which suits a film that mostly survived on tape.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Terry Brown (Gary) is the only cast member known to have kept acting, with bit parts in The Princess Diaries, Copycat and My Samurai.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://outlawvern.com/2020/12/15/blood-beat/"
+      },
+      "person": "nm0114771",
+      "image": "https://m.media-amazon.com/images/M/MV5BYWFlOTZjNDAtM2Y4MS00ZWE5LTgzMjgtMDEwMzVkNzBhMGNjXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The original negative was so mold-damaged that Vinegar Syndrome's disc opens with a disclaimer. The end titles were missing entirely and came from a standard-definition video copy.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/bloodbeat.html"
+      }
+    }
+  ]
+}
