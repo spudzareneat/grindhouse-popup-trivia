@@ -1,0 +1,521 @@
+{
+  "schema": 1,
+  "imdbId": "tt4278962",
+  "title": "All Through the House",
+  "year": 2015,
+  "runtimeSec": 5280,
+  "generatedAt": "2026-12-17T05:25:15.341Z",
+  "facts": [
+    {
+      "t": 120,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Writer-director Todd Nunes scoured LA flea markets and garage sales for the Christmas decorations on screen. Locals reportedly nicknamed him \"Mr. Christmas.\"",
+      "icon": "camera",
+      "byline": "Todd Nunes — Director",
+      "source": {
+        "type": "web",
+        "url": "https://pophorror.com/?p=10899"
+      }
+    },
+    {
+      "t": 240,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Todd Nunes on the Santa killer: \"I've always thought that Santa had too many creepy qualities to be ignored.\"",
+      "icon": "mic",
+      "byline": "Todd Nunes — Director",
+      "source": {
+        "type": "web",
+        "url": "https://pophorror.com/?p=10899"
+      }
+    },
+    {
+      "t": 360,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Todd Nunes loved the Silent Night, Deadly Night poster as a kid, but his mom wouldn't take him. Unable to see the pulled film, he imagined it for years, then made his own demented Santa.",
+      "icon": "link",
+      "byline": "Todd Nunes — Director",
+      "source": {
+        "type": "web",
+        "url": "https://pophorror.com/?p=10899"
+      }
+    },
+    {
+      "t": 480,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Most of the film was shot in about seven days. Director Todd Nunes called it \"extremely exhausting\": \"time is money and our budget was really low.\"",
+      "icon": "money",
+      "byline": "Todd Nunes — Director",
+      "source": {
+        "type": "web",
+        "url": "https://halloweenlove.com/interview-with-all-through-the-house-director-todd-nunes/"
+      }
+    },
+    {
+      "t": 600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The title nods to the 1972 anthology Tales from the Crypt, whose segment \"...And All Through the House\" is often called the first psycho-Santa movie, per Moria's review.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/horror/all-through-the-house-2015.htm"
+      }
+    },
+    {
+      "t": 720,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film grew from director Todd Nunes' 2011 short Here Comes Santa, which also featured Ashley Mary Nunes and Melynda Kiring.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 840,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Todd Nunes cast his real-life sister Ashley Mary Nunes as Rachel Kimmel, because the role demanded stunts, chases and physical action and he thought she could handle it.",
+      "icon": "star",
+      "byline": "Todd Nunes — Director",
+      "source": {
+        "type": "web",
+        "url": "https://pophorror.com/?p=10899"
+      },
+      "person": "nm5066609",
+      "image": "https://m.media-amazon.com/images/M/MV5BYjRhNWM2OTEtN2RjNS00ZjBhLThjODctNGZmMzJlOTEwNDRlXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 960,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Producer Stephen J. Readmond funded this film after being impressed by director Todd Nunes' earlier slasher Scary Larry (2014), according to Moria's review.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/horror/all-through-the-house-2015.htm"
+      }
+    },
+    {
+      "t": 1080,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Todd Nunes cast for vulnerability: he wanted natural actors with no inhibitions who looked like they came from an ordinary neighborhood, not like tough-guy horror types.",
+      "icon": "star",
+      "byline": "Todd Nunes — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.geekchicelite.com/interview-todd-and-ashley-nunes-make-horror-movie-all-through-the-house/"
+      }
+    },
+    {
+      "t": 1200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Todd Nunes' mother handled craft services on the shoot, feeding the cast and crew.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1320,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Moria's review says the film's Psycho-style gender confusion and overbearing-mother themes come straight from Alfred Hitchcock's 1960 classic.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/horror/all-through-the-house-2015.htm"
+      }
+    },
+    {
+      "t": 1440,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Ashley Mary Nunes (Rachel Kimmel) shot with a severe cold. She ran outside to cough between takes, lost her voice, and used the pain to fuel her most intense scenes.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm5066609",
+      "image": "https://m.media-amazon.com/images/M/MV5BYjRhNWM2OTEtN2RjNS00ZjBhLThjODctNGZmMzJlOTEwNDRlXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1560,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film's glowing purple bedroom is a real room. Actress Jennifer Wenger's lingerie matching it was an accident, but the bed was built for the movie.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://halloweenlove.com/interview-with-all-through-the-house-director-todd-nunes/"
+      }
+    },
+    {
+      "t": 1680,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "All makeup effects in the film were done practically, with no digital gore.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1740,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The practical gore effects were handled by makeup artists Josh McCarron and Tommy Pietch, according to Reel Reviews' Blu-ray review.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.reelreviews.com/home-video/badsass-sinema-unearthed/all-through-the-house-blu-ray-review"
+      }
+    },
+    {
+      "t": 1800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Todd Nunes cut a kill scene that didn't work and backstory scenes from the final script. He also left out a shot of the killer's face at the end.",
+      "icon": "camera",
+      "byline": "Todd Nunes — Director",
+      "source": {
+        "type": "web",
+        "url": "https://halloweenlove.com/interview-with-all-through-the-house-director-todd-nunes/"
+      }
+    },
+    {
+      "t": 1920,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The role of Mrs. Garrett was written specifically for actress Melynda Kiring, who won Best Supporting Actress at the 2016 Genre Blast Film Festival for it.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm5210434",
+      "image": "https://m.media-amazon.com/images/M/MV5BOTI1ZmUwZTEtOTNjNC00MDA2LWJkZjEtYzIyN2U0ZjZkOGQwXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2040,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film was shot around Los Angeles, San Francisco and Lake Arrowhead, California. Wikipedia says the shoot spanned 21 days, though the director says most of it took about seven.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2160,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Lito Velasco, who plays the Santa killer, had to lose weight for the role. He also appears in the documentaries Never Sleep Again: The Elm Street Legacy and Leviathan: The Story of Hellraiser.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm3187470",
+      "image": "https://m.media-amazon.com/images/M/MV5BMWNkNDU5ODMtYjQwYi00NmMyLTgzMTUtNGM2ZTI1MmQxN2JhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2280,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The film premiered on Halloween night 2015 at the RIP Film Festival in Hollywood. It won Best Slasher, Best Editing and the Audience Choice Award.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2340,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The shoot was in summer, when it didn't get dark until about 9 p.m. Most of the film is set at night, so the crew often raced to finish shots before the morning sun came up.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.geekchicelite.com/interview-todd-and-ashley-nunes-make-horror-movie-all-through-the-house/"
+      }
+    },
+    {
+      "t": 2400,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Moria's review notes that a scene of a killer stabbing up through a bed mattress references the 1982 slasher Alone in the Dark.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/horror/all-through-the-house-2015.htm"
+      }
+    },
+    {
+      "t": 2520,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jessica Cameron (Sheila) is a Canadian horror actress, director and producer. She worked as a waitress through university, and later played one in the horror film Resurrection.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm2781723",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjMzMGM2MjctZTI3My00OTA1LWFhMTQtZmY2MmFkMmY4YTM2XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2640,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jessica Cameron has been afraid of spiders her whole life. She faced that fear in the Sci-Fi channel creature feature Camel Spiders (2011).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm2781723",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjMzMGM2MjctZTI3My00OTA1LWFhMTQtZmY2MmFkMmY4YTM2XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2760,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jessica Cameron (Sheila) won Best Actress at Chicago's 2016 Hardcore Horror Fest. Todd Nunes won Best Director there the same year.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm2781723",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjMzMGM2MjctZTI3My00OTA1LWFhMTQtZmY2MmFkMmY4YTM2XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2880,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Moria's review gave the film 3 out of 5. It praised Todd Nunes' \"strong and instinctive hand\" with the gore and said the film is well steeped in slasher conventions.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/horror/all-through-the-house-2015.htm"
+      }
+    },
+    {
+      "t": 3000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Michael Therkelsen of Horror Society called the film \"the perfect stocking stuffer... an unpredictable gorefest filled with holiday cheer and unadulterated horror.\"",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3120,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Shock Chamber wrote that if the film had been made 30 years earlier, it would be mentioned alongside Black Christmas and Silent Night, Deadly Night.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3240,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Todd Nunes praised Susan Tyrrell in Night Warning (1981), calling her \"the female Jack Nicholson of that time.\" A copy of its alternate-title novelization is seen in the film.",
+      "icon": "link",
+      "byline": "Todd Nunes — Director",
+      "source": {
+        "type": "web",
+        "url": "https://halloweenlove.com/interview-with-all-through-the-house-director-todd-nunes/"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Todd Nunes named Halloween, Friday the 13th, Prom Night, Psycho, Black Christmas, Maniac, Gremlins and Deadly Blessing as the movies that influenced this one.",
+      "icon": "link",
+      "byline": "Todd Nunes — Director",
+      "source": {
+        "type": "web",
+        "url": "https://halloweenlove.com/interview-with-all-through-the-house-director-todd-nunes/"
+      }
+    },
+    {
+      "t": 3360,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Aeon the Cat gets a crazy-credit billing as \"Himself\" in the film.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3480,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "As a teen, Todd Nunes staged Friday the 13th and Halloween on stage at his high school. He then wrote an original play with a deranged killer Santa, and cheering crowds packed the after-school shows.",
+      "icon": "camera",
+      "byline": "Todd Nunes — Director",
+      "source": {
+        "type": "web",
+        "url": "https://pophorror.com/?p=10899"
+      }
+    },
+    {
+      "t": 3600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Todd Nunes says he has an outline for two more films, and he'd only make another Christmas horror film as a sequel.",
+      "icon": "link",
+      "byline": "Todd Nunes — Director",
+      "source": {
+        "type": "web",
+        "url": "https://halloweenlove.com/interview-with-all-through-the-house-director-todd-nunes/"
+      }
+    },
+    {
+      "t": 3660,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Culture Crypt's Ian Sedensky gave the film a 30 and called it a \"micro-budget fright flick.\" He was suspicious that 383 of 936 IMDb voters had given it a perfect 10.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://culturecrypt.com/movie-reviews/all-through-the-house-2015"
+      }
+    },
+    {
+      "t": 3720,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Todd Nunes also writes novels. His Slasher Universe book series includes Death Ward 13, Catholic Schoolgirls vs. Inbreeds and The Duke.",
+      "icon": "reel",
+      "byline": "Todd Nunes — Director",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3840,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Joe Bob Briggs' Shudder special A Very Joe Bob Christmas (2018) references this film. The horror host's holiday marathons helped make Christmas slashers a recognized subgenre.",
+      "icon": "joebob",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3960,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film's wins also include Best Local Feature at San Francisco's Another Hole in the Head festival, and Best Artwork & Design at the Action on Film festival in Los Angeles.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4200,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The soundtrack leans on public-domain carols, including Deck the Halls and It Came Upon a Midnight Clear performed by Kevin MacLeod, a royalty-free composer.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4350,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "In the UK, the film was released on DVD as A Nightmare Christmas by 101 Films on November 21, 2016.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesandmania.com/2016/06/22/all-through-the-house-reviews-movie-film-slasher-horror-2015-overview-cast-plot/"
+      }
+    },
+    {
+      "t": 4500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film arrived on iTunes and other video-on-demand platforms on October 4, 2016, via Gravitas Ventures.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4650,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Todd Nunes says the film's twist owes more to Wes Craven's Deadly Blessing than to Sleepaway Camp. He admitted he's not a big fan of Sleepaway Camp.",
+      "icon": "link",
+      "byline": "Todd Nunes — Director",
+      "source": {
+        "type": "web",
+        "url": "https://halloweenlove.com/interview-with-all-through-the-house-director-todd-nunes/"
+      }
+    },
+    {
+      "t": 4900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film never played theaters. FilmRise put it out on Blu-ray on October 4, 2016, with a director's commentary that Reel Reviews' Loron Hays found more engaging than the movie.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.reelreviews.com/home-video/badsass-sinema-unearthed/all-through-the-house-blu-ray-review"
+      }
+    },
+    {
+      "t": 5100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Todd Nunes says his earlier slasher Scary Larry will likely never be released. It still helped land him the job of directing All Through the House.",
+      "icon": "camera",
+      "byline": "Todd Nunes — Director",
+      "source": {
+        "type": "web",
+        "url": "https://halloweenlove.com/interview-with-all-through-the-house-director-todd-nunes/"
+      }
+    }
+  ]
+}
