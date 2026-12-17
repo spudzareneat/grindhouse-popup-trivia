@@ -1,0 +1,530 @@
+{
+  "schema": 1,
+  "imdbId": "tt0088117",
+  "title": "Silent Night, Deadly Night",
+  "year": 1984,
+  "runtimeSec": 4740,
+  "generatedAt": "2026-12-17T05:42:53.160Z",
+  "facts": [
+    {
+      "t": 100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "This killer-Santa slasher cost only about $750,000 to make and grossed roughly $2.5 million, even though it was yanked from theaters after about two weeks.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 165,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Charles E. Sellier Jr. (Grizzly Adams creator) was no horror fan. Per Dread Central, he took the job as a personal favor to Tri-Star executive Jeff Sagansky.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/82656/30th-anniversary-silent-night-deadly-night-retrospective-part-1/2"
+      }
+    },
+    {
+      "t": 230,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film was shot under the title \"Slayride.\" Distributor Tri-Star switched it to Silent Night, Deadly Night at the last minute.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 295,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Editor and second-unit director Michael Spence strapped a camera to an arrow for an Evil Dead-style tracking shot in a bow kill. Director Charles E. Sellier Jr. called it over the top and cut it.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/82656/30th-anniversary-silent-night-deadly-night-retrospective-part-1/2"
+      }
+    },
+    {
+      "t": 360,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Sellier once claimed the film came from a book called \"Slayride.\" No such book exists. It grew from a Harvard student's class screenplay, Paul Caimi's \"He Sees You When You're Sleeping.\"",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/retrospectives/82656/30th-anniversary-silent-night-deadly-night-retrospective-part-1/"
+      }
+    },
+    {
+      "t": 480,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "This convenience store is supposed to be 1971, but the Visa and MasterCard stickers are 1980s logos, and a Pepsi 6-pack is priced at $1.99, more than three times the 1971 price.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 620,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Executive producer Scott Schneid optioned Paul Caimi's script, then admitted that apart from the killer-Santa idea, \"there was nothing in Paul's script that I wanted to use.\"",
+      "icon": "mic",
+      "byline": "Scott Schneid — Executive Producer",
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/retrospectives/82656/30th-anniversary-silent-night-deadly-night-retrospective-part-1/"
+      }
+    },
+    {
+      "t": 685,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "At the Directors Guild premiere, star Robert Brian Wilson sat in a silent audience while his father asked what he'd done. Wilson later told reporters the producers may have \"went too far.\"",
+      "icon": "mic",
+      "byline": "Robert Brian Wilson",
+      "source": {
+        "type": "web",
+        "url": "https://melmagazine.com/en-us/story/i-was-the-first-killer-santa"
+      },
+      "person": "nm0934042",
+      "image": "https://m.media-amazon.com/images/M/MV5BZjUzZmY4YjYtZDFmMy00OWQ0LWJjNTItYzc5MzQ4ZmI5YzA1XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Screenwriter Michael Hickey, a recent NYU film grad, said Stanley Kubrick's The Shining inspired his script. Producers raised $30,000 to pay him the Writers Guild minimum.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 880,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Before Charles E. Sellier Jr. got the job, the producers considered Albert Magnoli, Stuart Margolin and Ken Kwapis to direct.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1010,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Charles E. Sellier Jr. created TV's family-friendly The Life and Times of Grizzly Adams, and had been a marketing executive at Sunn Classic Pictures, which made family films.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0783398"
+    },
+    {
+      "t": 1140,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Robert Brian Wilson, who plays adult Billy, was a first-time actor. Lilyan Chauvin (Mother Superior) rehearsed scenes with him one-on-one.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0934042",
+      "image": "https://m.media-amazon.com/images/M/MV5BZjUzZmY4YjYtZDFmMy00OWQ0LWJjNTItYzc5MzQ4ZmI5YzA1XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1270,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Lilyan Chauvin (Mother Superior), born in Paris, was also a dialogue coach. She taught French to Richard Gere for American Gigolo (1980).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0154412",
+      "image": "https://m.media-amazon.com/images/M/MV5BNGU2ZGQyOTMtN2ZhNy00YmZhLWJmODgtNWE2NWRlMzJiMmUxXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1400,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Britt Leach, who plays toy-store boss Mr. Sims, once shared an apartment with Ray Manzarek and Jim Morrison of The Doors.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0494815",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTZlZjQ0NzItMzY2My00MmU5LWEyMTktMjlkNWYwYmYxMGY5XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1530,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Gilmer McCormick (Sister Margaret) is best known for the stage and film versions of the musical Godspell in the early 1970s.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0566525"
+    },
+    {
+      "t": 1595,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Joe Bob Briggs hosted a December 2024 screening of a restored version at Houston's River Oaks Theatre, billing it as the slasher that sparked a nationwide moral panic.",
+      "icon": "joebob",
+      "byline": "Joe Bob Briggs",
+      "source": {
+        "type": "web",
+        "url": "https://joebobbriggs.com/joe-bobs-psycho-santa-hullabaloo-silent-night-deadly-night-and-black-christmas"
+      }
+    },
+    {
+      "t": 1660,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria gave it three stars out of five, calling it \"above average\" for a slasher and crediting its \"darkly acerbic anti-Christmas spirit.\"",
+      "icon": "reel",
+      "byline": "Richard Scheib — Moria",
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/horror/silent-night-deadly-night-1984.htm"
+      }
+    },
+    {
+      "t": 1790,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "It was shot in Utah in late spring, so there was little real snow. The crew dropped fake plastic snowflakes from the roof of the toy store, a former hardware store that is now a gym.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1855,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film's hospital was two Utah locations stitched together: the driveway of the Homestead Resort in Midway and a Westminster College science building in Salt Lake City, about 40 miles away.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.set-jetter.com/ontheset/silentnightdeadlynight"
+      }
+    },
+    {
+      "t": 1920,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film's orphanage was an abandoned schoolhouse that the crew renovated. It was demolished soon after filming ended.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2050,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Composer Perry Botkin Jr. improvised most of the score while watching a workprint on Betamax. He then replayed the tape and layered on more melody.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2180,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Charles E. Sellier Jr. reportedly wasn't comfortable shooting the gore, so editor Michael Spence directed many of the kill scenes.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2245,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Tri-Star gave producer Ira Barmak a two-picture deal. This was the first, and the other was a comedy. Barmak recalled that nobody at the studio seemed to scrutinize the script.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.mentalfloss.com/holidays/christmas/silent-night-deadly-night-christmas-horror-movie-controversy"
+      }
+    },
+    {
+      "t": 2310,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Linnea Quigley (Denise) filmed her scenes in two nights. For the antler gag, the antlers were glued to her stomach and she balanced in midair while a stuntman posed as Billy.",
+      "icon": "skull",
+      "byline": "Linnea Quigley",
+      "source": {
+        "type": "web",
+        "url": "https://www.fangoria.com/original/when-linnea-was-hung-on-the-antlers-with-care/"
+      }
+    },
+    {
+      "t": 2440,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "When the uproar began, Linnea Quigley was in Mexico filming another movie. Casting director Stanzi Stokes later recalled this role when casting her as Trash in Return of the Living Dead.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.fangoria.com/original/when-linnea-was-hung-on-the-antlers-with-care/"
+      }
+    },
+    {
+      "t": 2570,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Tri-Star submitted the film to the MPAA three times and got three X ratings. Only after heavy cuts for gore did it get an R.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "About six minutes of footage was cut to avoid an X rating. When the Blu-ray team found it in a Tri-Star vault, it was too decayed to restore properly.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2830,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The TV spot of an axe-wielding Santa aired in daytime and during a Green Bay Packers game. The ad agency said men 18 to 34 are the target audience, so football was the obvious buy.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2895,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Protesters outside theaters carried signs reading \"Santa ain't no hitman.\" A psychologist warned that kids who saw the TV ad might regress in toilet training.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.mentalfloss.com/holidays/christmas/silent-night-deadly-night-christmas-horror-movie-controversy"
+      }
+    },
+    {
+      "t": 2960,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The protest group Citizens Against Movie Madness was founded by Kathleen Eberhardt, a Milwaukee housewife who had seen the TV ad.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3090,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "On At the Movies, critic Gene Siskel read out the names of Tri-Star's corporate owners and said, \"Shame on you.\" He ranked the film with I Spit on Your Grave as the most contemptible he'd seen.",
+      "icon": "censor",
+      "byline": "Gene Siskel",
+      "source": {
+        "type": "web",
+        "url": "https://www.mentalfloss.com/holidays/christmas/silent-night-deadly-night-christmas-horror-movie-controversy"
+      }
+    },
+    {
+      "t": 3220,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Phil Donahue gave the controversy a full hour on his talk show. Executive producer Scott Schneid was invited with an anti-film group but turned it down.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3350,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "An Asbury Park Press headline warned of \"Irreparable Harm,\" and a psychologist suggested that kids who saw it might regress in toilet training.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.mentalfloss.com/holidays/christmas/silent-night-deadly-night-christmas-horror-movie-controversy"
+      }
+    },
+    {
+      "t": 3480,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Executive producer Dennis Whitehead suspected the film was pulled because Tri-Star's parent company was Coca-Cola, which didn't want its Christmas ad season tied to a killer Santa.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3610,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Leonard Maltin called it a \"worthless splatter film\" and asked, \"What's next, the Easter Bunny as a child molester?\"",
+      "icon": "censor",
+      "byline": "Leonard Maltin",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3740,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Stephen Hunter of the Baltimore Sun found the child-jeopardy angle \"reprehensible,\" but said the film was \"almost a Marxist critique of the High Orgy of Conspicuous Consumption.\"",
+      "icon": "reel",
+      "byline": "Stephen Hunter — Baltimore Sun",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3870,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Writer Michael Hickey loved the uproar and took every interview, including Entertainment Tonight. A film that could have sunk quietly was suddenly leading the CBS Evening News with Dan Rather.",
+      "icon": "mic",
+      "byline": "Michael Hickey — Writer",
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3990,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Mickey Rooney spoke out against the film in 1984, then starred in the fifth series entry, Silent Night, Deadly Night 5: The Toy Maker (1991), playing a toy-store owner.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4110,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The producers expected controversy over the portrayal of the Catholic Church, not Santa. They opened it first in the heavily Catholic Midwest and Northeast.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4170,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film's final domestic gross was $2,491,460, about $8.4 million in today's money, per The Numbers. Its $1.43 million opening weekend came from 398 theaters.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.the-numbers.com/movie/Silent-Night-Deadly-Night"
+      }
+    },
+    {
+      "t": 4230,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Metalcore band Ice Nine Kills wrote \"Merry Axe-Mas\" about the film for their 2018 album The Silver Scream.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4350,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The 2022 film Christmas Bloody Christmas began as a pitch for a Silent Night, Deadly Night remake. It was rejected for straying too far from the original, so it became its own movie.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4470,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film's final shot, a young Ricky muttering \"naughty,\" was shot only to set up a sequel following Billy's younger brother as a potential killer.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4590,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Boston audiences kept it running four straight weeks in 1984. A new Silent Night, Deadly Night reboot, directed by Mike P. Nelson, hit theaters on December 12, 2025.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4690,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Four actors from this film (Nancy Borgenicht, Don Shanks, Max Robinson, Leo Geter) later appeared in Halloween sequels shot in Utah.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    }
+  ]
+}
