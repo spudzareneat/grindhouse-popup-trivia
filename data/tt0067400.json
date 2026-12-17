@@ -1,0 +1,323 @@
+{
+  "schema": 1,
+  "imdbId": "tt0067400",
+  "title": "The Christmas Martian",
+  "year": 1971,
+  "runtimeSec": 3900,
+  "generatedAt": "2026-12-17T05:59:19.185Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "This was the first children's film made in Canada by a commercial studio, independent of both the National Film Board and the CBC.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 185,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Film Threat's Phil Hall noted the alien's outfit: a fur coat and green fishnet pants. He compared star Marcel Sabourin's antics to Robin Williams' Mork, for kids.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmthreat.com/uncategorized/the-christmas-martian-dvd/"
+      }
+    },
+    {
+      "t": 230,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Star Marcel Sabourin later played Professor Mandibule in the kids' TV shows Les Croquignoles and La ribouldingue. He's best known for Jean Pierre Lefebvre's Abel Gagné trilogy.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Producer Rock Demers launched the Tales for All kids' series in the 1980s. This 1971 film was retroactively folded into it as an early ancestor.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "François Gosselin, who plays the boy Frankie, is the son of director Bernard Gosselin. The director cast his own kid as the Martian's buddy.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.spoilerfreemoviesleuth.com/2023/12/CanadianInternationalPicturesTheChristmasMartian1971Reviewed.html"
+      }
+    },
+    {
+      "t": 540,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Cinematographer Alain Dostie shot this snowy kids' romp, then won Genie Awards for Thirty-Two Short Films About Glenn Gould (1993) and The Red Violin (1998).",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Alain_Dostie"
+      }
+    },
+    {
+      "t": 650,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Reviewing the DVD, Film Threat's Phil Hall guessed the budget at \"roughly $50\" because of the visible wires in the flying effects. It's a joke, but the wires are real.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmthreat.com/uncategorized/the-christmas-martian-dvd/"
+      }
+    },
+    {
+      "t": 845,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Phil Hall of Film Threat called the adults-chasing-a-pie-tin-saucer sequences \"genuinely charming\" and enjoyed the Ed Wood-style effects.",
+      "icon": "saucer",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmthreat.com/uncategorized/the-christmas-martian-dvd/"
+      }
+    },
+    {
+      "t": 1000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Vinegar Syndrome's label roundup of December 2024 releases referenced this film, a sign of the film's cult afterlife.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Moria's review spotted the cheap tricks: the saucer's antenna becomes a crane's cable, and flying characters are never shown in full-body shots.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/christmas-martian-1971-le-martien-de-noel.htm"
+      }
+    },
+    {
+      "t": 1200,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Marcel Sabourin, who plays the Martian, also wrote songs for Quebec star Robert Charlebois. He's the father of actors Gabriel and Jérôme Sabourin.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1350,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film was shot in French. A review of the Canadian International Pictures disc notes the English-language version dubs the townsfolk.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.spoilerfreemoviesleuth.com/2023/12/CanadianInternationalPicturesTheChristmasMartian1971Reviewed.html"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Canuxploitation called it \"easily the most insane example of Canadian children's cinema ever conceived\" and \"embarrassingly low-budget.\" Their verdict: \"In other words, it's great!\"",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1650,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Producer Rock Demers co-founded the Cinémathèque québécoise in 1963 and ran the Montreal World Film Festival from 1962 to 1967, years before he made this kids' film.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Rock_Demers"
+      }
+    },
+    {
+      "t": 1800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Moria's review gave it one star and called it \"a work of truly astounding banality.\" It still found the overacting by Marcel Sabourin and Roland Chenail strangely compelling.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/christmas-martian-1971-le-martien-de-noel.htm"
+      }
+    },
+    {
+      "t": 1950,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Screenwriter Roch Carrier later wrote The Hockey Sweater (1979). A line from it appears on Canada's 2001 five-dollar bill, making him the first author quoted on Canadian currency.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/The_Hockey_Sweater"
+      }
+    },
+    {
+      "t": 2100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Bernard Gosselin was mainly a cinematographer and National Film Board documentarian, an early adopter of the direct cinema style. This kids' sci-fi comedy was a big swerve.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2250,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Moria lists the production companies as Faroun and Les Cinéastes Associés. Faroun Films was producer Rock Demers' company, founded in 1965.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/christmas-martian-1971-le-martien-de-noel.htm"
+      }
+    },
+    {
+      "t": 2400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "RiffTrax released its mocking commentary version of the film on December 15, 2023, joining its long list of holiday riffs.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2550,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Screenwriter Roch Carrier's Hockey Sweater became a 1980 NFB animated short, The Sweater, that won the 1981 BAFTA for Best Animated Film.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/The_Hockey_Sweater"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Guy L'Écuyer, who plays Laframboise, earned a Genie nomination for Au clair de la lune. After his 1985 death, a Quebec award for best acting was named in his honor.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2820,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Moria singled out Roland Chenail's overacting as the police chief, a character who spends the whole film popping peanuts.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/christmas-martian-1971-le-martien-de-noel.htm"
+      }
+    },
+    {
+      "t": 3000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Moria's review suggested the film suits fans of cult TV like Mystery Science Theater 3000. In 2023, MST3K alums Kevin Murphy, Mike Nelson and Bill Corbett riffed it for RiffTrax.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/christmas-martian-1971-le-martien-de-noel.htm"
+      }
+    },
+    {
+      "t": 3158,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Moria likened the film's chase scenes to Keystone Kops comedy filtered through a hallucinogenic haze.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/christmas-martian-1971-le-martien-de-noel.htm"
+      }
+    },
+    {
+      "t": 3350,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film is often rebroadcast at Christmas, most commonly on science fiction channels.",
+      "icon": "saucer",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3600,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The snowy exteriors were filmed in Sainte-Mélanie, Québec.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Vinegar Syndrome's label Canadian International Pictures gave the film a new 2K restoration from the original 35mm camera negative.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.spoilerfreemoviesleuth.com/2023/12/CanadianInternationalPicturesTheChristmasMartian1971Reviewed.html"
+      }
+    }
+  ]
+}
