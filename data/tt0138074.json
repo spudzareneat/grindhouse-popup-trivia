@@ -1,0 +1,414 @@
+{
+  "schema": 1,
+  "imdbId": "tt0138074",
+  "title": "Santa and the Ice Cream Bunny",
+  "year": 1972,
+  "runtimeSec": 5760,
+  "generatedAt": "2026-12-17T06:03:18.457Z",
+  "facts": [
+    {
+      "t": 65,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The opening narration is by Dorothy Brown Green, credited as the narrator. Santa on screen is Jay Ripley, billed in the credits as Jay Clark.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Santa_and_the_Ice_Cream_Bunny"
+      }
+    },
+    {
+      "t": 130,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Santa's stranded sleigh sits on a real Florida beach: per Wikipedia, the framing story was shot at Dania Beach, near the Pirates World park.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Santa_and_the_Ice_Cream_Bunny"
+      }
+    },
+    {
+      "t": 300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Richard Winer didn't just direct the Santa scenes. Per Wikipedia, he also wrote, composed, shot and edited them to wrap around producer Barry Mahon's older kids' movies.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Santa_and_the_Ice_Cream_Bunny"
+      }
+    },
+    {
+      "t": 355,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The beach kids rushing to help Santa are credited as 'Kids' from Ruth Foreman's Pied Piper Playhouse, a children's performing group. Winer's new footage lists almost no other crew.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.alternateending.com/2015/04/santa-on-the-beach.html/amp"
+      }
+    },
+    {
+      "t": 483,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Tom Sawyer and Huck Finn show up because producer Barry Mahon once started a Tom Sawyer movie, then quit after one day of filming. The footage was likely used to pad this film.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 640,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Per The Solute, a kazoo cover of Paul Robeson's 'Old Man River' introduces the Tom Sawyer and Huck Finn cameo. Their footage reportedly came from an abandoned Tom Sawyer movie by producer Barry Mahon.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.the-solute.com/?p=69727"
+      }
+    },
+    {
+      "t": 700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Pirates World, the Dania, Florida park seen here, hosted Led Zeppelin in 1969, the Grateful Dead in 1970, Black Sabbath in 1971 and David Bowie in 1972.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Pirates_World"
+      }
+    },
+    {
+      "t": 900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Barry Mahon, who produced the movie inside this one, escaped Stalag Luft III in WWII. He was recaptured, escaped again, and was freed by Patton's 3rd Army in 1945.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2021/03/23/repost-santa-and-the-ice-cream-bunny-1972"
+      }
+    },
+    {
+      "t": 1050,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Goof: the sleigh is only a few centimeters deep in the sand, so it looks like it should come free with one easy pull.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1250,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Santa actor Jay Ripley, billed here as Jay Clark, also has credits on the John Wayne western True Grit (1969) and TV's The Dukes of Hazzard.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0728009",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzk2NjE1MDAtOTc2Mi00ZTFlLTkwZmYtMWEwNzZkYjdkYzg4XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1350,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Pirates World had real rock history. Part of Johnny Winter's album Live Johnny Winter And was recorded there in 1970. A March 1971 Grand Funk Railroad show ended in a police clash and 11 arrests.",
+      "icon": "disco",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Pirates_World"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "After WWII, Barry Mahon became actor Errol Flynn's personal pilot and later his manager. He also produced Flynn's unfinished The Story of William Tell.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Barry_Mahon"
+      }
+    },
+    {
+      "t": 1650,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Mitchell Poulos plays Jack in the Jack and the Beanstalk version of the film. Other prints swap in Mahon's Thumbelina with Shay Garner instead.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Santa_and_the_Ice_Cream_Bunny"
+      }
+    },
+    {
+      "t": 1800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "A reviewer at Fantastic Movie Musings estimates the new Santa footage runs about twenty minutes at the start and ten at the end. That's roughly a third of the film, and the rest is recycled.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://fantasticmoviemusings.com/2021/02/21/santa-and-the-ice-cream-bunny-1972/"
+      }
+    },
+    {
+      "t": 2040,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The Solute blog notes that the giant in the Jack and the Beanstalk footage is dubbed with an operatic baritone that doesn't match his lip movements.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.the-solute.com/?p=69727"
+      }
+    },
+    {
+      "t": 2100,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "It was shot at Pirates World, which opened in 1967. Disney World's 1971 opening hurt attendance, and the park closed in 1973 (some sources say 1975). IMDb says this was the last film shot there.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Pirates_World"
+      }
+    },
+    {
+      "t": 2400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Barry Mahon made 1960s adult films like The Love Cult and The Warm, Warm Bed, plus kids' fairy tales like The Wonderful Land of Oz (1969). Same filmmaker, very different audiences.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Barry_Mahon"
+      }
+    },
+    {
+      "t": 2550,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "IndieWire featured the film as a 'weirdest Christmas midnight movie,' according to Wikipedia. It has a cult following despite, or because of, its poor acting and production values.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Santa_and_the_Ice_Cream_Bunny"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film is credited with two sets of opening credits and end tags: one for the Santa frame and another for the fairy tale inside it.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "RiffTrax's 2015 live show didn't run this film alone. It opened with three Christmas shorts: Santa Claus's Story, The Tales of Custard the Dragon and Santa's Enchanted Village.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.standard.net/entertainment/movies-tv/2015/dec/10/santa-and-the-ice-cream-bunny-strange-holiday-entertainment-from-the-s/"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "RiffTrax released its comedy commentary on this film on December 17, 2010. They riffed it live in US theaters on December 3, 2015, using the Jack and the Beanstalk print.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Santa_and_the_Ice_Cream_Bunny"
+      }
+    },
+    {
+      "t": 3450,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Wikipedia says R & S Film Enterprises distributed the film and released it in December 1972, timed for the holidays. It lists the running time as 96 minutes.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Santa_and_the_Ice_Cream_Bunny"
+      }
+    },
+    {
+      "t": 3600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Writer-director Richard Winer later became an author of books on alleged mysteries and the paranormal. He also made Bermuda Triangle films such as The Devil's Triangle (1971).",
+      "icon": "saucer",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Much of Pirates World was secondhand. The Crow's Nest tower and the log flume came from the 1964 New York World's Fair, and the shooting gallery came from Freedomland U.S.A.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Pirates_World"
+      }
+    },
+    {
+      "t": 3870,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Goof: the person pushing the antique fire truck can be seen in the shot.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3975,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The Ice Cream Bunny has nothing to do with ice cream. Fans have noted that he never scoops, sells or mentions it.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film is so well known among riffers that clips from it appear in RiffTrax: The Game, according to Wikipedia.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Santa_and_the_Ice_Cream_Bunny"
+      }
+    },
+    {
+      "t": 4300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Thumbelina star Shay Garner later appeared in Star Trek: The Next Generation and Baywatch Nights.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0307104",
+      "image": "https://m.media-amazon.com/images/M/MV5BOGIzYjA0OTQtZTM0Ny00OGEyLThhOWYtODk1ZTM0OTJkMGQ5XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Writer-director Richard Winer's TV documentary on the Bermuda Triangle was narrated by Vincent Price and released in 1974. He later wrote ghost books such as Haunted Houses (1979).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Richard_Winer"
+      },
+      "person": "nm0934868"
+    },
+    {
+      "t": 4700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "RiffTrax's team has riffed this film more than once. It's name-dropped in many of their later releases, including Santa's Summer House and Father Frost.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Bob O'Connell, who plays Mr. Digger in the Thumbelina version, also appeared in the movie Bananas (1971) and the gothic TV soap Dark Shadows.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0187673",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjEzMTUzMzU2M15BMl5BanBnXkFtZTgwOTQyMzU2MjE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Barry Mahon died December 4, 1999, in Las Vegas at 78. His daughter Doris Keating became a Columbia/CBS producer.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Barry_Mahon"
+      }
+    },
+    {
+      "t": 5280,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "After Pirates World closed, a 1978 plan for a biblical theme park on the site fell through. The land was rezoned as residential, and condominiums now stand where the park was.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Pirates_World"
+      }
+    },
+    {
+      "t": 5450,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The Santa-heavy VHS release moves Thumbelina to after the Santa footage. Santa fades to black as he begins the story, then fades right back in.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    }
+  ]
+}
