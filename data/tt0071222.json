@@ -1,0 +1,641 @@
+{
+  "schema": 1,
+  "imdbId": "tt0071222",
+  "title": "Black Christmas",
+  "year": 1974,
+  "runtimeSec": 5880,
+  "generatedAt": "2026-12-17T05:15:48.300Z",
+  "facts": [
+    {
+      "t": 65,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Writer Roy Moore's script was called \"Stop Me.\" Director Bob Clark invented the title Black Christmas because he liked the irony of something dark happening at a festive time.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 110,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Shot in Toronto in about seven weeks for roughly $686,000, with $200,000 from the Canadian Film Development Corporation. It grossed around $4 million.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 160,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The 20-room sorority house is a real home at 6 Clarendon Crescent in Toronto. Director Bob Clark found it while scouting and its owners leased it to the production.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 235,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Margot Kidder (Barb) reportedly insisted on drinking real alcohol for her drunk scenes, according to director Bob Clark.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0452288",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjQ5OTQ5NDg5OV5BMl5BanBnXkFtZTgwMDYwMjE1NTM@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 280,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Margot Kidder said filming was fun and that she bonded with co-star Andrea Martin (Phyl). She found Olivia Hussey a bit odd, since Hussey kept raving about her love for Paul McCartney.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 345,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Phyl was first offered to Gilda Radner. She dropped out a month before shooting because of Saturday Night Live, and Second City colleague Andrea Martin took the part.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The obscene caller's voices blend several performers. Actor Nick Mancuso reportedly stood on his head while recording to squeeze his throat into a more demented sound.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.mentalfloss.com/article/568067/black-christmas-horror-movie-facts"
+      }
+    },
+    {
+      "t": 485,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Britain's censors cut every use of the C-word from these calls in the UK cinema release. The 2003 Tartan DVD restored it all.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 605,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Housemother Mrs. Mac, played by Marian Waldman, was based on director Bob Clark's aunt, who hid liquor bottles around her house. Clark also added the film's drunk-humor angle.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 690,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Lynne Griffin (Clare) says her shock as the killer lunges was real, since she didn't know when to expect him. In the later plastic-bag shots she used her swimmer's breath control.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 770,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The sorority party was largely unscripted, says Lynne Griffin (Clare). She told the Toronto Star it played out like a real sorority-house Christmas bash.",
+      "icon": "camera",
+      "byline": "Lynne Griffin — Clare",
+      "source": {
+        "type": "web",
+        "url": "https://www.pressreader.com/canada/toronto-star/20170819/281960312867468"
+      }
+    },
+    {
+      "t": 870,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "2001: A Space Odyssey star Keir Dullea (Peter) worked only about a week and never met most of the cast. Clever editing makes him seem present throughout.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001158",
+      "image": "https://m.media-amazon.com/images/M/MV5BMzFjZmUwNTgtYWQwYy00ZTUzLWE4MTEtZTQ1ZDVmZDNhZmFkXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 930,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "To build suspicion around Peter, Nick Mancuso, the voice of the killer Billy, dubbed over six lines of Keir Dullea's dialogue.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Malcolm McDowell was offered the role of Peter and turned it down. He reportedly regretted it after the film's cult success.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1085,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The story began as a spec script called The Babysitter, by CBS staffers Roy Moore and Timothy Bond, based on the \"man upstairs\" urban legend. Bond moved it to a university.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.tcm.com/articles/international/410638/black-christmas-1974"
+      }
+    },
+    {
+      "t": 1170,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Mrs. Mac was offered to Bette Davis, who declined. Co-star Olivia Hussey later worked with Davis on Death on the Nile (1978), where they reportedly did not get along.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1270,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Bob Clark went on to make A Christmas Story (1983) and Porky's (1981). He met frequent screenwriting partner Alan Ormsby at the University of Miami.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1380,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Critics called Jess's choice to have an abortion feminist, but director Bob Clark and star Olivia Hussey said it was just something for the characters to talk about between murders.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001377",
+      "image": "https://m.media-amazon.com/images/M/MV5BZTk5NTc1Y2QtNzc1NS00ODJhLTk0MGYtZmU2Mzk3NjIwYTMwXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1500,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Olivia Hussey took the lead after a psychic told her she would make a film in Canada that earned a great deal of money.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0001377",
+      "image": "https://m.media-amazon.com/images/M/MV5BZTk5NTc1Y2QtNzc1NS00ODJhLTk0MGYtZmU2Mzk3NjIwYTMwXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1585,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Lt. Fuller was first cast with Edmond O'Brien, whose failing health made it impossible. John Saxon flew in from New York and had two days to reach Toronto.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0768334",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTk2NjE1NTk3Ml5BMl5BanBnXkFtZTcwOTAzMjg0NA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1690,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Barb's \"Fellatio 20880\" exchange is fake. Real 1970s numbers began with two letters, and this one was most likely BJ2-0880.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1745,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The hockey scene was shot at a real Toronto university. Art Hindle (Chris) already played hockey, and the extras were the school's team.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1980,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Barb's turtle rant is exaggerated. Sea turtles mate for hours, not three days. Director Bob Clark added the drunken humor to Roy Moore's script.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Olivia Hussey later played Norman Bates's mother in Psycho IV: The Beginning and starred in Stephen King's It (both 1990).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0001377",
+      "image": "https://m.media-amazon.com/images/M/MV5BZTk5NTc1Y2QtNzc1NS00ODJhLTk0MGYtZmU2Mzk3NjIwYTMwXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2220,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The park search was shot at about 10 degrees Fahrenheit (-12 C), so the cold on screen is real.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2340,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Snow was scarce, so the local fire department sprayed foam on the lawn. According to cinematographer Albert J. Dunk, the grass grew greener than ever that spring.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2440,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "A cat ran across the attic set during shooting, so director Bob Clark added the shot of it licking the bag. He threw the cat onto Lynne Griffin, whose face was sprayed with catnip.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2495,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Camera operator Bert Dunk played the killer in the POV shots. He wore a camera rig on his body so his hands were free to climb the trellis and attic ladder.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.mentalfloss.com/article/568067/black-christmas-horror-movie-facts"
+      }
+    },
+    {
+      "t": 2590,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Composer Carl Zittrer made the eerie score by tying forks, combs and knives to piano strings, then slowing the recordings by pressing on the tape reels.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2655,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Billy's phone voices were Nick Mancuso, an unnamed actress and director Bob Clark himself. Mancuso spent only three days recording and improvised heavily.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2740,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Marian Waldman (Mrs. Mac) wore a harness for the hanging-hook scenes. Costume designer Debi Weldon had to test it on the first crew member she saw.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2870,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Black Christmas cost $686,000. John Carpenter's Halloween, the film it influenced, reportedly cost only about $325,000.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.thelastdrivein.com/?p=78450"
+      }
+    },
+    {
+      "t": 3010,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "John Saxon (Lt. Fuller) also co-starred with Bruce Lee in Enter the Dragon (1973) and later played Nancy's father in A Nightmare on Elm Street (1984).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0768334",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTk2NjE1NTk3Ml5BMl5BanBnXkFtZTcwOTAzMjg0NA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3085,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "During filming, star John Saxon and director Bob Clark disagreed on how to pronounce \"fellatio\" for the phone-exchange joke. Saxon went with a long \"e\"; Clark wanted a hard \"a.\"",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/lists/442036/5-surprising-facts-you-didnt-know-about-black-christmas/"
+      }
+    },
+    {
+      "t": 3230,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The \"calls from inside the house\" idea came from the babysitter-and-the-man-upstairs urban legend, which inspired at least six 1970s films. Black Christmas is the one that stuck.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Los Angeles Times' Kevin Thomas called it \"a smart, stylish Canadian-made little horror picture\" but faulted its \"gratuitously evasive ending.\"",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Four years after this, Margot Kidder (Barb) played Lois Lane in Superman (1978), winning a Saturn Award, and then starred in The Amityville Horror (1979).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0452288",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjQ5OTQ5NDg5OV5BMl5BanBnXkFtZTgwMDYwMjE1NTM@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3680,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Margot Kidder won a Canadian Film Award for Best Leading Actress for playing Barb, despite having less screen time than Olivia Hussey.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0452288",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjQ5OTQ5NDg5OV5BMl5BanBnXkFtZTgwMDYwMjE1NTM@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3770,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Crew cameos: co-producer Gerry Arbeid is the taxi driver, costume designer Debi Weldon is a sorority sister, and property master John \"Frenchie\" Berger plays a snowmobiler.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mentalfloss.com/article/568067/black-christmas-horror-movie-facts"
+      }
+    },
+    {
+      "t": 3860,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The early script had more graphic murders. Director Bob Clark toned them down and kept them subtle, which is why many viewers remember the film as bloodier than it is.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.tcm.com/articles/international/410638/black-christmas-1974"
+      }
+    },
+    {
+      "t": 4000,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "John Carpenter asked director Bob Clark about a Black Christmas sequel. Clark said it would have been about a killer escaping an institution, and he'd have called it Halloween.",
+      "icon": "link",
+      "byline": "Bob Clark — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.slashfilm.com/710523/how-halloween-became-the-unofficial-sequel-to-black-christmas"
+      }
+    },
+    {
+      "t": 4150,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Warner Bros. advertised a number that played a sinister message. It drew over 10,000 calls in New York in 24 hours, and the phone company made them pull the ads.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4225,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Bob Clark wanted to ditch 1960s beach-party clichés and cast actors near their characters' ages. He said, \"One of my main objectives was to show how sexual the girls are.\"",
+      "icon": "mic",
+      "byline": "Bob Clark — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.slashfilm.com/1115334/bob-clark-used-1974s-black-christmas-to-redefine-how-young-adults-were-portrayed-on-film"
+      }
+    },
+    {
+      "t": 4300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Olivia Hussey met Steve Martin while casting Roxanne (1987). Martin told her this was one of his all-time favorite films and said he'd watched it about 27 times.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0001377",
+      "image": "https://m.media-amazon.com/images/M/MV5BZTk5NTc1Y2QtNzc1NS00ODJhLTk0MGYtZmU2Mzk3NjIwYTMwXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4450,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Variety wrote it off at release as \"a bloody, senseless kill-for-kicks feature.\" Today it holds 73% on Rotten Tomatoes.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4560,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "NBC's 1978 TV premiere, as Stranger in the House, was met with pressure after the Florida State sorority murders by Ted Bundy. Some Southern affiliates got Doc Savage instead.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4675,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Lynne Griffin (Clare) says she got the part by claiming she was a strong swimmer who could hold her breath. Co-star Art Hindle reminds her it was his first screen kiss with her.",
+      "icon": "star",
+      "byline": "Lynne Griffin — Clare",
+      "source": {
+        "type": "web",
+        "url": "https://cinemaretro.com/index.php/archives/12933-REMEMBERING-BLACK-CHRISTMAS-A-50TH-ANNIVERSARY-INTERVIEW-WITH-LYNNE-GRIFFIN.html"
+      }
+    },
+    {
+      "t": 4790,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Kirk Douglas's Mousey (1974) used a near-identical trace twist, with police telling a woman the calls came from upstairs. Black Christmas made the trope famous.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4945,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "In fall 1974 the film was a Canadian hit, helped by macabre countdown ads. Warner Bros.' US retitle, Silent Night, Evil Night, flopped.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mentalfloss.com/article/568067/black-christmas-horror-movie-facts"
+      }
+    },
+    {
+      "t": 5100,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Warner Bros. asked director Bob Clark for a different final scene and extra footage. He refused and kept the ambiguous ending.",
+      "icon": "censor",
+      "byline": "Bob Clark — Director",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Paste magazine named Jess Bradford, played by Olivia Hussey, the best Final Girl in horror history in 2018. It also ranked the film the third-best slasher of all time.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0001377",
+      "image": "https://m.media-amazon.com/images/M/MV5BZTk5NTc1Y2QtNzc1NS00ODJhLTk0MGYtZmU2Mzk3NjIwYTMwXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5400,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Carl Zittrer's score was long considered lost. Waxwork Records spent a year searching with Zittrer for the original masters before the first-ever vinyl release.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/?p=300015"
+      }
+    },
+    {
+      "t": 5500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Bob Clark died in a 2007 head-on crash with his son Ariel, and a sequel was in development. Olivia Hussey had finally attended an annual screening with him just months before.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0163706",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjA3Njg5Mzc0NF5BMl5BanBnXkFtZTcwMDQxNDgwMw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5760,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "A telephone rings continuously through the end credits.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    }
+  ]
+}
