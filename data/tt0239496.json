@@ -1,0 +1,440 @@
+{
+  "schema": 1,
+  "imdbId": "tt0239496",
+  "title": "Jack Frost 2: Revenge of the Mutant Killer Snowman",
+  "year": 2000,
+  "runtimeSec": 5580,
+  "generatedAt": "2026-12-17T06:17:44.295Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The subtitle was added so nobody would mistake this for a sequel to the family film Jack Frost (1998) starring Michael Keaton. People still mix them up.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Ian Abercrombie, who plays Dr. Morton here, was Elaine's boss Mr. Pitt on Seinfeld and later voiced Chancellor Palpatine in Star Wars: The Clone Wars.",
+      "icon": "star",
+      "byline": "Ian Abercrombie",
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Ian_Abercrombie"
+      }
+    },
+    {
+      "t": 330,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "It rained almost the whole four-week shoot of this 'tropical island' movie. Writer-director Michael Cooney's crew was also struggling with shooting in digital widescreen.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 465,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Doug Jones (credited as Dave) was years away from fame as Abe Sapien in Hellboy and the Faun and Pale Man in Pan's Labyrinth.",
+      "icon": "star",
+      "byline": "Doug Jones",
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Doug_Jones_(actor)"
+      }
+    },
+    {
+      "t": 600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film was finished in 1998 but didn't get released until 2000, two years after the crew wrapped.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 735,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Vanessa Marshall plays a bit part here as 'Bloody Girl.' She later voiced Hera Syndulla on Star Wars Rebels and Black Widow in The Avengers: Earth's Mightiest Heroes.",
+      "icon": "star",
+      "byline": "Vanessa Marshall",
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Vanessa_Marshall"
+      }
+    },
+    {
+      "t": 870,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Michael Cooney said the 'money people' kept leaning on the crew, so he had less creative freedom than on the first Jack Frost.",
+      "icon": "money",
+      "byline": "Michael Cooney — Director",
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0177769"
+    },
+    {
+      "t": 1005,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Scott MacDonald only voices Jack Frost in this sequel. The snowman suit itself was worn by performer Matt Falletta, credited as Matthew Falletta.",
+      "icon": "camera",
+      "byline": "Scott MacDonald",
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Jack_Frost_2:_Revenge_of_the_Mutant_Killer_Snowman"
+      }
+    },
+    {
+      "t": 1140,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Colonel Hickering, the eccentric resort owner, is played by Ray Cooney, a famed British playwright and actor. He's also director Michael Cooney's father.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1275,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The movie was nominated for Trashiest Trailer at the 2001 Golden Trailer Awards, the second year of the ceremony.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Jack_Frost_2:_Revenge_of_the_Mutant_Killer_Snowman"
+      }
+    },
+    {
+      "t": 1410,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Asahi Breweries sponsored the film, so Asahi beer products appear as set decoration all over the resort. JoBlo's Awfully Good column called out the 'blatant product placement.'",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/awfully-good-jack-frost-2/"
+      }
+    },
+    {
+      "t": 1545,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Writer-director Michael Cooney on the first Jack Frost: with so little money, a scary film wouldn't work, so they embraced camp. His take: 'That snowman isn't scary.'",
+      "icon": "mic",
+      "byline": "Michael Cooney — Director",
+      "source": {
+        "type": "interview",
+        "url": "https://www.fangoria.com/original/michael-cooney-6-souls-interview/"
+      }
+    },
+    {
+      "t": 1680,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Michael Cooney thought the snowman looked 'almost too improved.' You can see the suit walk and the mouth move, which he said 'gives the game away' compared with the first film.",
+      "icon": "camera",
+      "byline": "Michael Cooney — Director",
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0177769"
+    },
+    {
+      "t": 1815,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Michael Cooney called star Christopher Allport's sheriff the one well-formed character in the Jack Frost films, then surrounded him with 'a bunch of loonies.'",
+      "icon": "mic",
+      "byline": "Michael Cooney — Director",
+      "source": {
+        "type": "interview",
+        "url": "https://www.fangoria.com/original/michael-cooney-6-souls-interview/"
+      }
+    },
+    {
+      "t": 1950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Much of the snowman work here is CGI, not practical effects. Director Michael Cooney told JoBlo he was disappointed with how the digital effects turned out.",
+      "icon": "robot",
+      "byline": "Michael Cooney — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/killer-snowman-jack-frost-could-return-as-jackzilla-242/"
+      },
+      "person": "nm0177769"
+    },
+    {
+      "t": 2085,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The first Jack Frost (1997) cost about $500,000 and was the film debut of Shannon Elizabeth, who played Jill Metzner.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Jack_Frost_(1997_film)"
+      }
+    },
+    {
+      "t": 2220,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Star Scott MacDonald (Jack Frost) later played Commander Dolim on Star Trek: Enterprise. He appeared in all of the first four live-action Trek spin-offs.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0531924",
+      "image": "https://m.media-amazon.com/images/M/MV5BMDgwMGMzYjEtYTYxZS00NDcxLTlkYzUtYjRiZjFiYjBmNzMxXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2355,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria gave this film two stars. He compared the cartoonish kills to a Road Runner cartoon and called Scott MacDonald's snowman voice a poor parody of a comic with a sore throat.",
+      "icon": "skull",
+      "byline": "Richard Scheib — Moria",
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/?p=139967"
+      }
+    },
+    {
+      "t": 2490,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Star Christopher Allport (Sam Tiler) also guest-starred on China Beach and Quantum Leap. Each show had a regular character named Sam Beckett.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0021597",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTU1MTY3NjM1NV5BMl5BanBnXkFtZTcwNDQ5Njc3MQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2625,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Eileen Seeley (Anne Tiler) played Jenny on TV's Down and Out in Beverly Hills and also appeared in Batman Forever (1995).",
+      "icon": "star",
+      "byline": "Eileen Seeley",
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0781560",
+      "image": "https://m.media-amazon.com/images/M/MV5BYzE1MDIyNmEtZjI2OC00MTk3LTg0N2EtNTUwN2MyYmM1ZjIxXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2760,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Marsha Clark (Marla) drove a horse-drawn carriage in Central Park before acting full time. Her horse was named Kevin. She later played Hillary Bauer on Guiding Light.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0164264"
+    },
+    {
+      "t": 2895,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "JoBlo's Jason Adams called this 'one of the silliest slashers ever forged.' He noted its Looney Tunes-style gags and a parody of A Christmas Story.",
+      "icon": "sunglasses",
+      "byline": "Jason Adams — JoBlo",
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/awfully-good-jack-frost-2/"
+      }
+    },
+    {
+      "t": 3030,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Stephen Mendel played FBI Agent Manners in the first film. David Allen Brooks replaced him for this sequel, while the rest of the main cast returned.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3165,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The movie's TMDB tagline: 'He's icin' & slicin'.'",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Cooney's first Jack Frost began as a big-budget project with a Hollywood director. When that collapsed, he agreed to direct it for about half a million dollars.",
+      "icon": "money",
+      "byline": "Michael Cooney — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.fangoria.com/original/michael-cooney-6-souls-interview/"
+      },
+      "person": "nm0177769"
+    },
+    {
+      "t": 3435,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Marsha Clark (Marla) has voiced characters in Rugrats, Ponyo and Cloudy with a Chance of Meatballs. She also played Tina Lord on One Life to Live.",
+      "icon": "star",
+      "byline": "Marsha Clark",
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0164264"
+    },
+    {
+      "t": 3570,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Michael Cooney later wrote the twisty thriller Identity (2003), starring John Cusack and Ray Liotta. He also wrote The I Inside (2004).",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0177769"
+    },
+    {
+      "t": 3705,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Like the original, this sequel was a direct-to-video release from A-Pix Entertainment, after sitting on the shelf from 1998 to 2000.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Jack_Frost_2:_Revenge_of_the_Mutant_Killer_Snowman"
+      }
+    },
+    {
+      "t": 3840,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Joe Bob's Red Christmas aired a Jack Frost episode in 2019. This sequel has been referenced in many places since, including Leprechaun: Back 2 Tha Hood (2023).",
+      "icon": "joebob",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3975,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria said the last quarter of the film becomes a Gremlins rehash. IMDb also lists Gremlins (1984) as one of the movies this film spoofs.",
+      "icon": "link",
+      "byline": "Richard Scheib — Moria",
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/?p=139967"
+      }
+    },
+    {
+      "t": 4110,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "German TV station Tele5 aired the film in December 2018 in its 'SchleFaZ' series. Two hosts mock a film as one of the 'worst ever' as it plays.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4245,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Star Christopher Allport died in a 2008 avalanche at Mountain High ski resort. His death ended any realistic hope of a Jack Frost 3, which would have starred his character, Sheriff Sam Tiler.",
+      "icon": "tombstone",
+      "byline": "Christopher Allport",
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2018/12/12/jack-frost-2-revenge-of-the-mutant-killer-snowman-2000/"
+      },
+      "person": "nm0021597",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTU1MTY3NjM1NV5BMl5BanBnXkFtZTcwNDQ5Njc3MQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4380,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "A DVD edition from Una-pix/Ardustry restores much more gore, nudity and profanity than the US VHS cut. The VHS also drops several of the deaths.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4515,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Michael Cooney says the Jack Frost films were 'the most fun I have ever had.' He says the first one knew it wasn't trying to be serious.",
+      "icon": "mic",
+      "byline": "Michael Cooney — Director",
+      "source": {
+        "type": "interview",
+        "url": "https://www.fangoria.com/original/michael-cooney-6-souls-interview/"
+      }
+    },
+    {
+      "t": 4650,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Rotten Tomatoes lists the film at 0% from 6 critic reviews. It has still built a cult following, and MVD Rewind put it on Blu-ray in December 2021.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5400,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "A giant Jack Frost, 'Jackzilla', was planned for a third film. Director Michael Cooney said about 20 pages of script exist, with a giant snowman hitting a city.",
+      "icon": "link",
+      "byline": "Michael Cooney — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/killer-snowman-jack-frost-could-return-as-jackzilla-242/"
+      },
+      "person": "nm0177769"
+    }
+  ]
+}
