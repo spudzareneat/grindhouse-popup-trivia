@@ -1,0 +1,458 @@
+{
+  "schema": 1,
+  "imdbId": "tt0053241",
+  "title": "Santa Claus",
+  "year": 1959,
+  "runtimeSec": 5640,
+  "generatedAt": "2026-12-17T05:56:31.558Z",
+  "facts": [
+    {
+      "t": 105,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The English narrator is K. Gordon Murray, the Florida distributor who dubbed the film for US release. He's credited under the pseudonym \"Ken Smith\" and voices most of the adult male characters too.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://366weirdmovies.com/311-santa-claus-1959/"
+      }
+    },
+    {
+      "t": 150,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Santa Claus actor José Elías Moreno made over 180 films, usually playing trigger-happy, macho Mexican patriarchs. Jolly old St. Nick was a big departure for him.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0604032",
+      "image": "https://m.media-amazon.com/images/M/MV5BNWIwOGM1NGQtNDBmNi00MDQ0LWEzMjAtNzM5M2U2ZmZiODEzXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 200,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "In the Mexican original, Santa's space palace is called Juguetilandia (Toyland), and his helpers are children from around the world, not elves, per Mexican outlet El Imparcial.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.elimparcial.com/espectaculos/2025/12/03/santa-claus-1959-el-clasico-navideno-mexicano-que-conquisto-generaciones-y-sigue-vigente/"
+      }
+    },
+    {
+      "t": 297,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Film Threat's Phil Hall noted the kids' songs from each country. He said the Russian children do a modified \"Volga Boatman\" and the Japanese kids sing something like the Mothra theme.",
+      "icon": "boombox",
+      "byline": "Phil Hall — Film Threat",
+      "source": {
+        "type": "web",
+        "url": "https://filmthreat.com/uncategorized/the-bootleg-files-santa-claus/"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The film won the Golden Gate Award for Best International Family Film at the 1959 San Francisco International Film Festival, years before it became a punchline.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 640,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Film Threat's Phil Hall describes Lucifer as a disembodied voice booming over a torch. He's so furious that he interrupts the demons' hokey-pokey dance.",
+      "icon": "skull",
+      "byline": "Phil Hall — Film Threat",
+      "source": {
+        "type": "web",
+        "url": "https://filmthreat.com/uncategorized/the-bootleg-files-santa-claus/"
+      }
+    },
+    {
+      "t": 700,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "In the original Mexican version, the devil billed as \"El Diablo\" is named \"Precio.\" The English dub renamed him Pitch.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 750,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The devil Pitch became a recurring character on Mystery Science Theater 3000, played by MST3K writer Paul Chaplin, who said he made \"quite an attractive demon.\"",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 800,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Billy, the lonely rich boy, was played by Antonio Díaz Conde hijo. The film's ballet and hell music were by composer Antonio Díaz Conde.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 931,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Den of Geek's Jim Knipfel called the film \"a visionary work on a miniscule budget.\" He cites the telescope with a roving eyeball as a prime example.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.denofgeek.com/us/movies/santa-claus/38664/the-strangest-and-most-disturbing-santa-claus-movie-of-them-all"
+      }
+    },
+    {
+      "t": 990,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Goof: through Santa's telescope, the Earth appears to spin in the wrong direction.",
+      "icon": "saucer",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Lupita Quezadas, who plays the doll-loving girl Lupita, was the sister of child actor Cesáreo \"Pulgarcito\" Quezadas, who plays Santa's helper Pedro. Her own film career was brief.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.elimparcial.com/espectaculos/2025/12/03/santa-claus-1959-el-clasico-navideno-mexicano-que-conquisto-generaciones-y-sigue-vigente/"
+      },
+      "person": "nm0703414"
+    },
+    {
+      "t": 1170,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director René Cardona was so prolific that he made six films in 1959 alone, and Santa Claus was one of them, according to The Bedlam Files.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://thebedlamfiles.com/film/santa-claus"
+      },
+      "person": "nm0136579",
+      "image": "https://m.media-amazon.com/images/M/MV5BYjM1ZTJkOWQtN2Y0My00NWJkLWI3ODQtNzk4YTUxMDgwZTVmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Santa Claus was shot at Estudios Churubusco Azteca in Mexico City by the same team that made a run of Mexican horror films there. They went on to make films with pro wrestlers.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1600,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director René Cardona also made the gory Night of the Bloody Apes (1969) and the plane-crash cannibal drama Survive! Den of Geek notes he was better known for exploitation than for children's films.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.denofgeek.com/us/movies/santa-claus/38664/the-strangest-and-most-disturbing-santa-claus-movie-of-them-all"
+      },
+      "person": "nm0136579",
+      "image": "https://m.media-amazon.com/images/M/MV5BYjM1ZTJkOWQtN2Y0My00NWJkLWI3ODQtNzk4YTUxMDgwZTVmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1660,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "In Mexico, Lupita's refrain \"Yo no quiero ser mala, yo quiero ser buena\" (\"I don't want to be bad, I want to be good\") is still widely remembered. Many families watch the film every Christmas.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.elimparcial.com/espectaculos/2025/12/03/santa-claus-1959-el-clasico-navideno-mexicano-que-conquisto-generaciones-y-sigue-vigente/"
+      }
+    },
+    {
+      "t": 1900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "K. Gordon Murray, who handled the US release, was the son of an Irish-American funeral director from Illinois. He was nicknamed the \"King of the Kiddie Matinee.\"",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/K._Gordon_Murray"
+      }
+    },
+    {
+      "t": 2041,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Jim Knipfel of Den of Geek points out the subversive details. A child's letter to Santa asks for a machine gun and an atomic laboratory, and Santa just chuckles.",
+      "icon": "crosshair",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.denofgeek.com/us/movies/santa-claus/38664/the-strangest-and-most-disturbing-santa-claus-movie-of-them-all"
+      }
+    },
+    {
+      "t": 2260,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Den of Geek's Jim Knipfel jokes that Merlin runs a drug lab in Santa's castle. His sleeping powder is made with uranium and plutonium.",
+      "icon": "radioactive",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.denofgeek.com/us/movies/santa-claus/38664/the-strangest-and-most-disturbing-santa-claus-movie-of-them-all"
+      }
+    },
+    {
+      "t": 2430,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Distributor K. Gordon Murray rented neighborhood theaters himself and ran the film as a kiddie weekend matinee in 1960. Film Threat says it did strong business as the only Christmas movie in theaters.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmthreat.com/uncategorized/the-bootleg-files-santa-claus/"
+      }
+    },
+    {
+      "t": 2600,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Murray kept the film profitable for roughly thirty years by limiting it to short holiday runs as a kids' matinee and then selling it to TV stations. Its last theatrical showing was reportedly 1974.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmthreat.com/uncategorized/the-bootleg-files-santa-claus/"
+      }
+    },
+    {
+      "t": 2760,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Michael Weldon, author of The Psychotronic Encyclopedia of Film, called Santa Claus \"holiday exploitation at its finest,\" according to TCM's article on the film.",
+      "icon": "mic",
+      "byline": "Michael Weldon",
+      "source": {
+        "type": "web",
+        "url": "https://www.tcm.com/articles/382644/santa-claus"
+      }
+    },
+    {
+      "t": 2922,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Santa's sleigh is a giant wind-up toy. Den of Geek's Jim Knipfel says the film's look recalls Japanese fantasy films made a decade or more later.",
+      "icon": "robot",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.denofgeek.com/us/movies/santa-claus/38664/the-strangest-and-most-disturbing-santa-claus-movie-of-them-all"
+      }
+    },
+    {
+      "t": 3080,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The original Mexican cut ran about three minutes longer than the English version. Worn prints also lost more footage over the years.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3250,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Film Threat's Phil Hall called Santa Claus \"thoroughly idiotic\" and said José Elías Moreno's Santa is one of the least jolly St. Nicks in screen history. He still recommended it to bad-movie fans.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmthreat.com/uncategorized/the-bootleg-files-santa-claus/"
+      }
+    },
+    {
+      "t": 3360,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Producer Guillermo Calderón and composer Antonio Díaz Conde also worked on The Robot vs. the Aztec Mummy, the Mexican monster movie that MST3K riffed too.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.mst3kinfo.com/?p=1774"
+      }
+    },
+    {
+      "t": 3473,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Goof: as Santa floats down on his magic parasol, the rope lowering him is visible.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "MST3K's Crow T. Robot called an animatronic Santa \"some good old-fashioned nightmare fuel\" in this movie's 1993 episode. The phrase \"nightmare fuel\" reportedly spread from MST3K message boards.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "K. Gordon Murray later made short films for Santa's Village amusement parks, reusing footage from this movie. RiffTrax riffed them on the DVD Santa's Village of Madness.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4200,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Jerry Renshaw of the Austin Chronicle reviewed the film on December 22, 2000. He allowed that Santa might frighten kids but found it mostly \"unbearably hokey and dumb.\"",
+      "icon": "reel",
+      "byline": "Jerry Renshaw — Austin Chronicle",
+      "source": {
+        "type": "web",
+        "url": "https://www.austinchronicle.com/screens/video-reviews-11707667/"
+      }
+    },
+    {
+      "t": 4350,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "A 1989 US video re-edit cut all of Pitch's scenes and trimmed the film to 63 minutes. It was retitled \"Santa Claus: The Motion Picture\" to cash in on the big-budget 1985 Santa Claus film.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Mexican TV has run the film since the 1960s, later on the cable channel De Película. Many Mexican families make watching it on December 24 or 25 a yearly tradition.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.elimparcial.com/espectaculos/2025/12/03/santa-claus-1959-el-clasico-navideno-mexicano-que-conquisto-generaciones-y-sigue-vigente/"
+      }
+    },
+    {
+      "t": 4650,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film's copyright lapsed into the public domain. Cheap, worn prints circulated on VHS and bargain-bin DVDs for years, hence the awkward splices and washed-out color.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "In 2012, Disney's Rise of the Guardians pitted Santa against a boogeyman named Pitch Black, 53 years after this film's Santa fought the devil Pitch.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5025,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "MST3K's 1993 episode featured host segments with a fake band called Santa Klaws, a Nelson family reunion, and the song \"Merry Christmas...If That's Okay.\"",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.mst3kinfo.com/?p=1774"
+      }
+    },
+    {
+      "t": 5150,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Red Letter Media featured the film in a Christmas episode of their series Best of the Worst. German TV channel Tele5 aired it in its SchleFaZ series, whose name abbreviates \"worst films ever.\"",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5400,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Den of Geek's Jim Knipfel argues the film resists the usual \"bad movie\" label. He calls it \"a deeply strange and disturbing work.\"",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.denofgeek.com/us/movies/santa-claus/38664/the-strangest-and-most-disturbing-santa-claus-movie-of-them-all"
+      }
+    },
+    {
+      "t": 5560,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Critic John J. Puccio called it \"the weirdest, wildest, most unsettling children's film in the history of children's films.\"",
+      "icon": "mic",
+      "byline": "John J. Puccio",
+      "source": {
+        "type": "web",
+        "url": "https://366weirdmovies.com/311-santa-claus-1959/"
+      }
+    }
+  ]
+}
