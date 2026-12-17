@@ -1,0 +1,669 @@
+{
+  "schema": 1,
+  "imdbId": "tt0112922",
+  "title": "The Day of the Beast",
+  "year": 1995,
+  "runtimeSec": 5940,
+  "generatedAt": "2026-12-17T06:06:53.236Z",
+  "facts": [
+    {
+      "t": 70,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Álex de la Iglesia's satanic comedy won six Goya Awards, including Best Director. Spain's 1996 Best Film went to a different movie.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.espinof.com/la-2/dia-bestia-comedia-satanica-alex-iglesia-sigue-siendo-autentica-gozada-25-anos-despues-su-estreno/amp"
+      }
+    },
+    {
+      "t": 115,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The Basque church exteriors were shot at the real Aranzazu sanctuary in Euskadi. The interiors were a Madrid school, redecorated by director Álex de la Iglesia's team.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.ecartelera.com/noticias/veinte-anos-el-dia-de-la-bestia-veinte-curiosidades-26462/"
+      }
+    },
+    {
+      "t": 160,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The giant cross that flattens the confessor has been compared to a Buster Keaton stunt gone wrong, by a Slashfilm piece on director Álex de la Iglesia's gleefully slapstick approach to horror.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.slashfilm.com/1081405/alex-de-la-iglesias-the-day-of-the-beast-originally-read-like-a-bad-tobe-hooper-script"
+      }
+    },
+    {
+      "t": 230,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Álex de la Iglesia asked Pedro Almodóvar, who produced his debut, to produce this too. Almodóvar refused: too superstitious about the Devil. He later produced The Devil's Backbone (2001).",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 330,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Álex de la Iglesia says the first screenwriter's draft was played straight and was \"like a bad Tobe Hooper.\" He rewrote it as comedy because he \"can't think in a serious way.\"",
+      "icon": "mic",
+      "byline": "Álex de la Iglesia — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.slashfilm.com/1081405/alex-de-la-iglesias-the-day-of-the-beast-originally-read-like-a-bad-tobe-hooper-script"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "This Spanish-Italian co-production (80% Spanish, 20% Italian) cost 300 million pesetas. It was produced by Andrés Vicente Gómez's company Iberoamericana Films.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 510,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The heavy-metal shop where José María (Santiago Segura) works was a real Madrid landmark, Hard Vinyl, which had three branches. The film used its Gran Vía store.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.ecartelera.com/noticias/veinte-anos-el-dia-de-la-bestia-veinte-curiosidades-26462/"
+      }
+    },
+    {
+      "t": 555,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The priest's list of bands is a joke: \"Napalm Dez\" and \"Hace de Cé\" are his mangled pronunciations of the metal bands Napalm Death and AC/DC.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 605,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The CD in the record-shop scene is 'Live Death', a compilation of live death metal bands. The song you hear actually comes from the Spanish band Ktulu, whose CDs are also on the shop's shelves.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 660,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Javier Bardem and Gabino Diego both turned down the role of metalhead José María. Producer Andrés Vicente Gómez then suggested Santiago Segura, then an unknown, and the role made him a star.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0782213",
+      "image": "https://m.media-amazon.com/images/M/MV5BMmUwZThhMDgtNWZlOS00OGM3LTlhYWMtYzM2ZTk3ODQ3OTZmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 730,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Santiago Segura, who plays hardcore metalhead José María, claims to have no interest in heavy metal at all. He prefers Frank Sinatra.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0782213",
+      "image": "https://m.media-amazon.com/images/M/MV5BMmUwZThhMDgtNWZlOS00OGM3LTlhYWMtYzM2ZTk3ODQ3OTZmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "During the shoot, director Álex de la Iglesia and the crew reportedly received death threats from self-described Satanist groups.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 880,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Álex Angulo, who plays Father Ángel, died in a car crash on 20 July 2014 at age 61, on his way to a film set. He had appeared in over sixty films.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0029962",
+      "image": "https://m.media-amazon.com/images/M/MV5BNGRmYTM0MzYtNTYwMi00OGIyLWFkOWEtN2IzNGE1ZWY2YjdjXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 960,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "In a blink-and-you'll-miss-it shot, Professor Cavan's occult book shows the supposed pact between priest Urbain Grandier and the Devil. That story inspired Ken Russell's film The Devils (1971).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1010,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Álex Angulo's character, Father Ángel Berriartúa, is named after Luciano Berriatúa, a Spanish film historian.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Álex de la Iglesia says the story began with a single image: an apparently harmless man doing horrible things.",
+      "icon": "mic",
+      "byline": "Álex de la Iglesia — Director",
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1180,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Star Álex Angulo also appeared in Guillermo del Toro's Pan's Labyrinth (2006) and Pedro Almodóvar's Live Flesh (1997).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0029962",
+      "image": "https://m.media-amazon.com/images/M/MV5BNGRmYTM0MzYtNTYwMi00OGIyLWFkOWEtN2IzNGE1ZWY2YjdjXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1260,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The boarding house of Terele Pávez's character, Rosario, was filmed on Madrid's calle Desengaño, in a building that was originally a brothel.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.ecartelera.com/noticias/veinte-anos-el-dia-de-la-bestia-veinte-curiosidades-26462/"
+      }
+    },
+    {
+      "t": 1340,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "José Sancho was going to play TV occultist Professor Cavan, but the Italian co-producers demanded an Italian actor. That's how Armando De Razza got the part.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0211089",
+      "image": "https://m.media-amazon.com/images/M/MV5BY2MzYmY1NjktNTY3Zi00ZDNkLTg0NjAtMDRkY2YzNzQ5YTRhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Santiago Segura won the Goya for Best New Actor as José María. He used TV game-show winnings to fund his early short films, and he later directed the Torrente series.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0782213",
+      "image": "https://m.media-amazon.com/images/M/MV5BMmUwZThhMDgtNWZlOS00OGM3LTlhYWMtYzM2ZTk3ODQ3OTZmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1560,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "A photo of Brazilian kids' TV star Xuxa turns up in the possessed-boy sequence, a wink at 1990s Chilean accusations that her songs hid backwards Satanic messages.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.ecartelera.com/noticias/veinte-anos-el-dia-de-la-bestia-veinte-curiosidades-26462/"
+      }
+    },
+    {
+      "t": 1668,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The Limpia Madrid thugs are credited as \"Toyota\" because they drive a Toyota. The script originally called them \"assailants.\"",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1713,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "José María singing Jesus Christ Superstar is a nod to the 1973 film. The movie also spoofs The Exorcist and The Omen.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Álex de la Iglesia argues comedy lets a filmmaker show the monster: \"If you shoot something like this in a comedic way, you can show the monster.\"",
+      "icon": "mic",
+      "byline": "Álex de la Iglesia — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.slashfilm.com/1081405/alex-de-la-iglesias-the-day-of-the-beast-originally-read-like-a-bad-tobe-hooper-script"
+      }
+    },
+    {
+      "t": 1931,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The cop who orders José María's car moved is TV presenter Juan y Medio, in an early film role.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.ecartelera.com/noticias/veinte-anos-el-dia-de-la-bestia-veinte-curiosidades-26462/"
+      }
+    },
+    {
+      "t": 2000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Daily Grindhouse's Johnny Donaldson called it \"a perfect\" Christmas movie \"for those who want to thumb their noses at the 'Christ' part of Christmas.\"",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2230,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Most of the Satanic rituals in the film reportedly come from real ones and were not altered.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2400,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The yellow Renault 12 driven by Santiago Segura's character, José María, was later donated to a modern art museum in New York, where it can reportedly still be seen.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.ecartelera.com/noticias/veinte-anos-el-dia-de-la-bestia-veinte-curiosidades-26462/"
+      }
+    },
+    {
+      "t": 2592,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Father Ángel will commit any sin to reach Satan, yet he never commits a sexual offense. He only wants a virgin's blood.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2680,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Nathalie Seseña, who plays the boarding-house maid Mina, became a TV fixture as Berta Escobar in the long-running comedy La que se avecina.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0785897",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTU4MDA2MDE2MF5BMl5BanBnXkFtZTYwMzc2MjA3._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2850,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Álex Angulo's stunt double was reportedly knocked out cold for five minutes by a real blow in the scene where Terele Pávez's shotgun-wielding Rosario sends the priest down the stairs.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.ecartelera.com/noticias/veinte-anos-el-dia-de-la-bestia-veinte-curiosidades-26462/"
+      }
+    },
+    {
+      "t": 2900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Santiago Segura is also the Spanish-language voice of Sulley (John Goodman) in Monsters, Inc. and of the narrator in Lock, Stock and Two Smoking Barrels.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0782213",
+      "image": "https://m.media-amazon.com/images/M/MV5BMmUwZThhMDgtNWZlOS00OGM3LTlhYWMtYzM2ZTk3ODQ3OTZmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film's soundtrack album mixed Spanish bands such as Def Con Dos with Ministry and Pantera. Spanish punk and metal acts Sociedad Alkoholika and Extremoduro also feature in the film.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.vozpopuli.com/altavoz/cultura/el-dia-de-la-bestia.html"
+      }
+    },
+    {
+      "t": 3200,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "A plagiarism claim said the story was lifted from an unpublished novel sent to Pedro Almodóvar's company. A Spanish court rejected it.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3270,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The death-metal band Satánnica is fictional: it recorded just one song, played by Spanish group Def Con Dos. Metal fans in Spain, Japan and Germany still believed it was a real band.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.ecartelera.com/noticias/veinte-anos-el-dia-de-la-bestia-veinte-curiosidades-26462/"
+      }
+    },
+    {
+      "t": 3345,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "During the pact-with-the-Devil scene, the goat reportedly relieved itself mid-take, so the shot had to be redone several times.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.ecartelera.com/noticias/veinte-anos-el-dia-de-la-bestia-veinte-curiosidades-26462/"
+      }
+    },
+    {
+      "t": 3398,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The film was one of the first Spanish features to use digital effects. Director Álex de la Iglesia called his hallucinatory vision of Madrid \"lysergic.\"",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.vozpopuli.com/altavoz/cultura/el-dia-de-la-bestia.html"
+      }
+    },
+    {
+      "t": 3535,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The scrambled letters of the burned pact spell \"Esto no es un juego\" (This isn't a game). That is also the chorus line of director Álex de la Iglesia's earlier film Mutant Action (1993).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3585,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The giant Schweppes sign above Madrid's Plaza de Callao was recreated at full size in a studio for the climbing sequence.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.vozpopuli.com/altavoz/cultura/el-dia-de-la-bestia.html"
+      }
+    },
+    {
+      "t": 3645,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Italian actor Armando De Razza reportedly suffered a real vertigo attack while shooting the high-altitude scenes. Santiago Segura and director Álex de la Iglesia told the story on Spanish TV.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.vozpopuli.com/altavoz/cultura/el-dia-de-la-bestia.html"
+      },
+      "person": "nm0211089",
+      "image": "https://m.media-amazon.com/images/M/MV5BY2MzYmY1NjktNTY3Zi00ZDNkLTg0NjAtMDRkY2YzNzQ5YTRhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3880,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "On 28 December 2011, Spain's April Fools' equivalent, a fake story claimed Hollywood would remake the film in New York with Paul Giamatti and Jack Black. It was a joke.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.ecartelera.com/noticias/veinte-anos-el-dia-de-la-bestia-veinte-curiosidades-26462/"
+      }
+    },
+    {
+      "t": 4110,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Director Álex de la Iglesia first planned Santiago Segura for this Nostradamus lecturer. He then teased Segura that he'd get the role of the homeless man burned alive.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0782213",
+      "image": "https://m.media-amazon.com/images/M/MV5BMmUwZThhMDgtNWZlOS00OGM3LTlhYWMtYzM2ZTk3ODQ3OTZmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "After the film's success, director Álex de la Iglesia sold the American remake rights and was offered Alien: Resurrection. Neither happened, and he made Perdita Durango in the US.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0407067",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTg2Mzk5NzkzN15BMl5BanBnXkFtZTgwMzAxMjk0MjE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Joe Bob Briggs screened The Day of the Beast on Shudder's The Last Drive-In with Joe Bob Briggs on June 11, 2021.",
+      "icon": "joebob",
+      "byline": "Joe Bob Briggs",
+      "source": {
+        "type": "web",
+        "url": "https://www.tvmaze.com/episodes/2161838/the-last-drive-in-with-joe-bob-briggs-11x18-day-of-the-beast"
+      }
+    },
+    {
+      "t": 4400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Santiago Segura's next big move was directing and starring in Torrente, the Dumb Arm of the Law (1998). It launched Spain's highest-grossing film series.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0782213",
+      "image": "https://m.media-amazon.com/images/M/MV5BMmUwZThhMDgtNWZlOS00OGM3LTlhYWMtYzM2ZTk3ODQ3OTZmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Álex de la Iglesia was also considered for a Doom movie and turned down The Crow: Salvation (2000).",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0407067",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTg2Mzk5NzkzN15BMl5BanBnXkFtZTgwMzAxMjk0MjE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Santiago Segura is close friends with Guillermo del Toro and pops up in cameos in his American films, including Hellboy and Blade II.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0782213",
+      "image": "https://m.media-amazon.com/images/M/MV5BMmUwZThhMDgtNWZlOS00OGM3LTlhYWMtYzM2ZTk3ODQ3OTZmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4800,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "In 1999 Santiago Segura reprised his metalhead José María for a commercial for the Spanish pay-TV channel Canal+.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0782213",
+      "image": "https://m.media-amazon.com/images/M/MV5BMmUwZThhMDgtNWZlOS00OGM3LTlhYWMtYzM2ZTk3ODQ3OTZmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film drew over 1.4 million Spanish viewers and grossed about 4.3 million euros after opening on 20 October 1995.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.espinof.com/la-2/dia-bestia-comedia-satanica-alex-iglesia-sigue-siendo-autentica-gozada-25-anos-despues-su-estreno/amp"
+      }
+    },
+    {
+      "t": 5000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film's cult reach includes a nod in Sam Raimi's Drag Me to Hell (2009).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Heirs of the Beast (2016) is an 80-minute documentary on this film's making. It features Santiago Segura, Terele Pávez and Álex de la Iglesia, and won a prize at Valencia's PAURA horror festival.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Heirs_of_the_Beast"
+      }
+    },
+    {
+      "t": 5260,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The leaning twin towers are Madrid's real Kio Towers, still unfinished when filmed. Construction started in 1989, and they opened in 1996.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5600,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "In the original script, the priest killed the baby Antichrist, who was born to a homeless family. The final film has the fascist gang do it instead.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5800,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The final statue is Madrid's Fuente del Ángel Caído in Retiro Park, said to be the world's only public monument to Satan. It stands 666 meters above sea level.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5880,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "At the 1996 Goyas, director Álex de la Iglesia beat Pedro Almodóvar (The Flower of My Secret) for Best Director. He dedicated the award to his producer.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.vozpopuli.com/altavoz/cultura/el-dia-de-la-bestia.html"
+      },
+      "person": "nm0407067",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTg2Mzk5NzkzN15BMl5BanBnXkFtZTgwMzAxMjk0MjE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    }
+  ]
+}
