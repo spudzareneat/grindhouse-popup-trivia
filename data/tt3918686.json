@@ -1,0 +1,366 @@
+{
+  "schema": 1,
+  "imdbId": "tt3918686",
+  "title": "The Christmas Dragon",
+  "year": 2014,
+  "runtimeSec": 6360,
+  "generatedAt": "2026-12-17T05:32:11.264Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The Christmas Dragon was crowdfunded on Kickstarter, raising a total of $51,205 to bring its medieval orphans-and-dragons Christmas quest to the screen.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://blueprintreview.co.uk/2015/11/the-christmas-dragon/"
+      }
+    },
+    {
+      "t": 190,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Before The Christmas Dragon, Utah studio Arrowstorm Entertainment had run five Kickstarters totaling $139,975. Its next fantasy series, Mythica, set a $75,000 goal.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.pr.com/press-release/557145"
+      }
+    },
+    {
+      "t": 300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "This film was the Season 13 finale of Mystery Science Theater 3000, premiering December 16, 2022 on the Gizmoplex streaming platform.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/mystery-science-theater-3000-joel-returns/"
+      }
+    },
+    {
+      "t": 520,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "For the MST3K riff, original host Joel Hodgson returned alongside Jonah Ray and Emily Marsh. JoBlo reported it as the first time three hosts rode the Satellite of Love together for one movie.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/mystery-science-theater-3000-joel-returns/"
+      }
+    },
+    {
+      "t": 700,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Critic Julian Kennedy of Cinematic Diversions complained that the dragon mostly vanishes after the first ten minutes, leaving a Christmas dragon movie light on both Christmas and dragon.",
+      "icon": "mic",
+      "byline": "Julian Kennedy — Cinematic Diversions",
+      "source": {
+        "type": "web",
+        "url": "https://cinematicdiversions.com/?p=25211"
+      }
+    },
+    {
+      "t": 880,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director John Lyde came up with the story, and Shylah Addante and David Addante wrote the screenplay.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/mystery-science-theater-3000-joel-returns/"
+      },
+      "person": "nm1439346",
+      "image": "https://m.media-amazon.com/images/M/MV5BOGY5YTgwMWMtMzRiYS00NDc2LTkxYTItNGJkOWQ3MDM1ZTJjXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film earned the Dove Foundation's 'Family Approved' For All Ages rating in 2015.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The MST3K version of this movie streamed live on the Gizmoplex at 8pm Eastern on December 16, 2022, with Joel Hodgson, Jonah Ray and Emily Marsh riffing.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/mystery-science-theater-3000-joel-returns/"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film was shot in Utah, including the city of Provo.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1650,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The MST3K episode includes a visit from 'Friar Nolte', who explains what Christmas is really about. MST3K Info's recap also notes the episode ends with new Christmas-themed songs.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.mst3kinfo.com/?p=33717"
+      }
+    },
+    {
+      "t": 1790,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Jacob Buster (Rand) is the younger brother of actor Christopher Buster. He later appeared in the USA Network sci-fi drama Colony, with Josh Holloway and Sarah Wayne Callies.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm5752521",
+      "image": "https://m.media-amazon.com/images/M/MV5BNTAxZGJlMDAtNGU0NS00OGY4LThmMzMtMmYwZjFhYjYwMWFjXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Reviewer Loki Dawson of Blueprint Review called the film an 'absolute marvel' and said it exceeded expectations. They bought the Blu-ray to make it a yearly Christmas tradition.",
+      "icon": "mic",
+      "byline": "Loki Dawson — Blueprint Review",
+      "source": {
+        "type": "web",
+        "url": "https://blueprintreview.co.uk/2015/11/the-christmas-dragon/"
+      }
+    },
+    {
+      "t": 2200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Producer Kynan Griffin said Arrowstorm funds its films itself and treats Kickstarter 'as a pre-sales venue and a networking venue more than a funding source.'",
+      "icon": "mic",
+      "byline": "Kynan Griffin — Producer",
+      "source": {
+        "type": "web",
+        "url": "https://dontforgetatowel.com/christmas-dragon-casey-interviews-kynan-griffin-upcoming-fantasy-film-arrowstorm-entertainment"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "A top-tier Kickstarter backer, Kevin Carvell, was pursuing merchandising deals for the film, possibly toys, according to producer Kynan Griffin in October 2014.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dontforgetatowel.com/christmas-dragon-casey-interviews-kynan-griffin-upcoming-fantasy-film-arrowstorm-entertainment"
+      }
+    },
+    {
+      "t": 2900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Cinematic Diversions' Julian Kennedy rated the film 5/10 but the MST3K version 7/10. He called the movie sincere, though not good.",
+      "icon": "mic",
+      "byline": "Julian Kennedy — Cinematic Diversions",
+      "source": {
+        "type": "web",
+        "url": "https://cinematicdiversions.com/?p=25211"
+      }
+    },
+    {
+      "t": 3150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Fox 13's Good Day Utah pitched the film in 2014 as a mix of Home Alone, How to Train Your Dragon and The Hobbit, with star Bailee Johnson and director John Lyde in the studio.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://fox13now.com/2014/11/06/dan-and-kerri-sit-down-with-the-cast-from-a-new-local-holiday-film-the-christmas-dragon"
+      }
+    },
+    {
+      "t": 3400,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Common Sense Media gave The Christmas Dragon just one star.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3650,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The same studio's Mythica fantasy films featured Kristian Nairn (Hodor on Game of Thrones) and Kevin Sorbo (TV's Hercules), a pair of big names for a Provo, Utah outfit.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.ksl.com/article/40239905/utah-filmmakers-raise-over-100k-for-5th-movie-in-mythica-fantasy-series"
+      }
+    },
+    {
+      "t": 3852,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Melanie Stone, who plays the elf Saerwen, also starred as the escaped-slave-turned-magician Marek in the Mythica fantasy series from the same studio, Arrowstorm Entertainment.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Mythica_(film_series)"
+      }
+    },
+    {
+      "t": 3900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jake Stormoen, who plays the wayward adult Airk, won Best Supporting Actor at the Utah Film Awards the year after the film's release.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4150,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Production designer Lauren Spalding worked on both this film and the Mythica fantasy series. Producer Kynan Griffin promised audiences 'great art, costumes and actors.'",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dontforgetatowel.com/christmas-dragon-casey-interviews-kynan-griffin-upcoming-fantasy-film-arrowstorm-entertainment"
+      }
+    },
+    {
+      "t": 4323,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Common Sense Media's Barbara Shulgasser-Parker headlined her one-star review 'Dreadful holiday-fantasy mix is scary and dumb,' saying the goblin costumes look like a stage musical's.",
+      "icon": "censor",
+      "byline": "Barbara Shulgasser-Parker — Common Sense Media",
+      "source": {
+        "type": "web",
+        "url": "https://www.commonsensemedia.org/movie-reviews/the-christmas-dragon"
+      }
+    },
+    {
+      "t": 4500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Ruby Jones (Hoyt) and Bailee Michelle Johnson (Ayden) both later appeared in the fantasy film Mythica: The Godslayer (2016).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4800,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Producer Kynan Griffin said Arrowstorm's motto is 'let's make the movies we like to watch,' aiming for a realistic world audiences can immerse themselves in.",
+      "icon": "mic",
+      "byline": "Kynan Griffin — Producer",
+      "source": {
+        "type": "web",
+        "url": "https://dontforgetatowel.com/christmas-dragon-casey-interviews-kynan-griffin-upcoming-fantasy-film-arrowstorm-entertainment"
+      }
+    },
+    {
+      "t": 5100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "When the film aired on the Sony Channel, it was split into two hour-long parts.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5450,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "A month after this film opened, Arrowstorm released Mythica: A Quest for Heroes in December 2014. Its Kickstarter raised $94,294 and spawned five more films through 2024.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Mythica_(film_series)"
+      }
+    },
+    {
+      "t": 5650,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "In 2014 Arrowstorm producer Kynan Griffin said the studio's future slate included a pirate movie, a dragon riders movie and one called Bigfoot vs Nazis.",
+      "icon": "mic",
+      "byline": "Kynan Griffin — Producer",
+      "source": {
+        "type": "web",
+        "url": "https://dontforgetatowel.com/christmas-dragon-casey-interviews-kynan-griffin-upcoming-fantasy-film-arrowstorm-entertainment"
+      }
+    },
+    {
+      "t": 5800,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film's tagline was 'Follow the Magic', matching the glowing Waystone crystal the orphans follow north.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 6000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Christmas Dragon opened locally on November 7, 2014, playing Megaplex Theatres in Utah for one week before heading to DVD.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://fox13now.com/2014/11/06/dan-and-kerri-sit-down-with-the-cast-from-a-new-local-holiday-film-the-christmas-dragon"
+      }
+    },
+    {
+      "t": 6150,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "One favorite MST3K riff, per MST3K Info's recap of the Christmas Dragon episode: 'Ooh, right in the orphan maker.' Another joked, 'You're next, Bran Stark.'",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.mst3kinfo.com/?p=33717"
+      }
+    }
+  ]
+}
