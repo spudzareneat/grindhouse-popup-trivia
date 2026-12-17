@@ -1,0 +1,238 @@
+{
+  "schema": 1,
+  "imdbId": "tt27002895",
+  "title": "A Corpse for Christmas",
+  "year": 2023,
+  "runtimeSec": 6180,
+  "generatedAt": "2026-12-17T06:14:32.608Z",
+  "facts": [
+    {
+      "t": 120,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The film's tagline promises a sleazy, sadistic, heavy metal massacre shot on VHS. Its reported budget is just $6,000.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 600,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Brewce Longo co-founded Blood Sick Productions with Michael DiFrancesco. Reviewers compare the micro-budget Philly label to Troma and Visual Vengeance.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.spoilerfreemoviesleuth.com/2026/03/BloodSickProductionsCovenoftheBlackCube2024Reviewed.html"
+      }
+    },
+    {
+      "t": 900,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Brewce Longo's previous feature, Blood Sick Psychosis (2022), cost about $5,000 and was shot on a JVC VHS-C camcorder to get a lo-fi 1990s look, Metro Philadelphia reported.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://metrophiladelphia.com/lights-cameras-action-guts-gore-locally-filmed-horror-flick-hits-philamoca"
+      }
+    },
+    {
+      "t": 1200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Spoiler Free Movie Sleuth says director Brewce Longo's lo-fi VHS look appears authentic, not added in post. It also notes that Longo usually pops up in a cameo in his own films.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.spoilerfreemoviesleuth.com/2026/03/BloodSickProductionsCovenoftheBlackCube2024Reviewed.html"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Brewce Longo taught himself gore effects from YouTube videos and Stan Winston's online tutorials, then practiced on his girlfriend, an artist who also helped design props.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://metrophiladelphia.com/lights-cameras-action-guts-gore-locally-filmed-horror-flick-hits-philamoca"
+      }
+    },
+    {
+      "t": 1800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Blood Sick Productions is known mainly to regulars at the Psychotronic film events at Philadelphia's PhilaMOCA, according to Spoiler Free Movie Sleuth.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.spoilerfreemoviesleuth.com/2026/03/BloodSickProductionsCovenoftheBlackCube2024Reviewed.html"
+      }
+    },
+    {
+      "t": 2100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Before his features, director Brewce Longo spent the COVID lockdown making Claymation music videos and commercials. A VHS mixtape of the work was sold through the Philly shop Video Arena.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://metrophiladelphia.com/lights-cameras-action-guts-gore-locally-filmed-horror-flick-hits-philamoca"
+      }
+    },
+    {
+      "t": 2400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Filmhub lists this film at 103 minutes. That is longer than Brewce Longo's follow-up Coven of the Black Cube (2024), which runs about 97 minutes.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmhub.com/t/wjxq-mef6/a-corpse-for-christmas"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Francis Kano (Damon) also performs on camera as a member of the Philly metal band DevilMaster in director Brewce Longo's earlier film Blood Sick Psychosis.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://metrophiladelphia.com/lights-cameras-action-guts-gore-locally-filmed-horror-flick-hits-philamoca"
+      }
+    },
+    {
+      "t": 3000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Cast members drift between Blood Sick films. Josh Christensen (Wyatt) and Nicholas DeGideo (Dylan) also appear in Coven of the Black Cube and Vick & Tarstar's Scarecrow Factory.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.spoilerfreemoviesleuth.com/2026/03/BloodSickProductionsCovenoftheBlackCube2024Reviewed.html"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Brewce Longo wrote the lead of Blood Sick Psychosis with Josh Christensen in mind. Christensen later plays Wyatt in this film.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://metrophiladelphia.com/lights-cameras-action-guts-gore-locally-filmed-horror-flick-hits-philamoca"
+      },
+      "person": "nm3989055"
+    },
+    {
+      "t": 3600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Joel D. Wynkoop plays Izzy's Daddy here. His own movie, The Craiglon Incident (2021), was directed by Brewce Longo.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmhub.com/t/wjxq-mef6/a-corpse-for-christmas"
+      }
+    },
+    {
+      "t": 3900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Indie-horror regular David \"The Rock\" Nelson appears as himself. For his scenes in Brewce Longo's earlier film, the crew drove through a blizzard to a basement in Des Plaines, Illinois.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://metrophiladelphia.com/lights-cameras-action-guts-gore-locally-filmed-horror-flick-hits-philamoca"
+      }
+    },
+    {
+      "t": 4200,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Zoe Angeli, who plays Anri, was born with BPES, a rare eyelid condition. It's the same one actor Tim McMullan has, and it gives their eyes a narrower look.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm11061659"
+    },
+    {
+      "t": 4500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Brewce Longo names his biggest influences as low-budget films made by people with no studio and no pro crew, shot with friends in backyards and basements. This film fits right in.",
+      "icon": "mic",
+      "byline": "Brewce Longo — Director",
+      "source": {
+        "type": "web",
+        "url": "https://metrophiladelphia.com/lights-cameras-action-guts-gore-locally-filmed-horror-flick-hits-philamoca"
+      }
+    },
+    {
+      "t": 4800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Zoe Angeli later co-wrote Brewce Longo's Coven of the Black Cube (2024) and joined him on its Blu-ray commentary. It's his fourth feature as a producer-director.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2026/03/20/blood-sick-productions-blu-ray-release-coven-of-the-black-cube-2024"
+      }
+    },
+    {
+      "t": 5100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Michael DiFrancesco is both producer and composer here. The Twitch of the Death Nerve podcast lists the Philly duo of DiFrancesco and Brewce Longo among shot-on-video horror makers.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://cinepunx.com/twitch-of-the-death-nerve-episode-46-shot-on-video-with-michael-brewce"
+      }
+    },
+    {
+      "t": 5400,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Before release, the Twitch of the Death Nerve podcast reported that this film was planned for a July 2023 rollout with screenings in Philly, NYC, Pittsburgh, Baltimore, Chicago and New Jersey.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://cinepunx.com/twitch-of-the-death-nerve-episode-46-shot-on-video-with-michael-brewce"
+      }
+    },
+    {
+      "t": 5700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Filmhub's listing credits this film with a Lambertville Halloween Film Fest award and flags it for language, drugs, violence, sex and nudity.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmhub.com/t/wjxq-mef6/a-corpse-for-christmas"
+      }
+    }
+  ]
+}
