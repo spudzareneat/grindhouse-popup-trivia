@@ -1,0 +1,336 @@
+{
+  "schema": 1,
+  "imdbId": "tt0315398",
+  "title": "Christmas Rush",
+  "year": 2002,
+  "runtimeSec": 6000,
+  "generatedAt": "2026-12-17T05:35:35.312Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Star Dean Cain (Lt. Cornelius Morgan) was best known as Superman on TV's Lois & Clark: The New Adventures of Superman. Here he plays a cop who loses his badge instead of wearing a cape.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0001002",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTg5MDEzNDQ4MF5BMl5BanBnXkFtZTcwNzgxODQzMQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 146,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Roman Podhora (Rich Rajinsky, Dean Cain's partner on the force) also appeared in the slasher Jason X (2001), the submarine thriller K-19: The Widowmaker (2002) and the musical Chicago (2002).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0687999",
+      "image": "https://m.media-amazon.com/images/M/MV5BNWNkMTExNzItY2Q1Zi00ODA4LWIxYjUtZjViNWJiNDE3MjA2XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Dean Cain was signed by the Buffalo Bills, but a knee injury ended his football career before he turned to acting.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001002",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTg5MDEzNDQ4MF5BMl5BanBnXkFtZTcwNzgxODQzMQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Charles Robert Carner is a Chicago native, born in 1957. The film's Chicago setting is his hometown, though it was shot largely in Canada.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Charlie_Carner"
+      },
+      "person": "nm0138706",
+      "image": "https://m.media-amazon.com/images/M/MV5BNDY3NDlmYWEtNmE1My00ODAzLWI1NWUtZDM5MGVjY2Q1OTFjXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 410,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Erika Eleniak (Cat Morgan) made her film debut as the girl who meets E.T. in E.T. the Extra-Terrestrial (1982). She later became Shauni on Baywatch and starred opposite Steven Seagal in Under Siege.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0000143",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjAyMTMxNzI5N15BMl5BanBnXkFtZTgwMjI0MDI1MDI@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 646,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Eric Roberts, who plays crime boss Jimmy Scalzetti, was Oscar-nominated for Best Supporting Actor for Runaway Train (1985). Don Ameche won that year for Cocoon.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Eric_Roberts"
+      }
+    },
+    {
+      "t": 695,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Crime boss Jimmy Scalzetti is played by Eric Roberts. The Lawrence Journal-World's Kevin McDonough wrote that Roberts seemed uncomfortable in the role.",
+      "icon": "mic",
+      "byline": "Kevin McDonough",
+      "source": {
+        "type": "web",
+        "url": "https://www2.ljworld.com/news/2002/nov/30/rush_adds_gore/"
+      }
+    },
+    {
+      "t": 740,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Erika Eleniak was Playboy's Playmate of the Month in July 1989. That issue turned up as a prop in the movie Home Alone.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000143",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjAyMTMxNzI5N15BMl5BanBnXkFtZTgwMjI0MDI1MDI@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1000,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "This was a TV movie, not a theatrical release. TV listings show it airing on TBS on a Sunday evening in late 2002, with Dean Cain and Eric Roberts as the leads.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www2.ljworld.com/news/2002/nov/30/rush_adds_gore/"
+      }
+    },
+    {
+      "t": 1150,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Winnipeg's Portage Place, one of this film's listed locations, opened in 1987 with three glass skylight atria. It began a phased closure for redevelopment in 2025.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Portage_Place"
+      }
+    },
+    {
+      "t": 1300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Critic Kevin McDonough of the Lawrence Journal-World objected to mixing holiday cheer with what he called pointless screen mayhem. He noted a bloody shootout and a bombing within the first 15 minutes.",
+      "icon": "explosion",
+      "byline": "Kevin McDonough",
+      "source": {
+        "type": "web",
+        "url": "https://www2.ljworld.com/news/2002/nov/30/rush_adds_gore/"
+      }
+    },
+    {
+      "t": 1550,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The Manitoba Legislative Building in Winnipeg, a location for this film, was built by a contractor accused of stealing materials for his own house. The scandal forced Premier Rodmond Roblin to resign.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Manitoba_Legislative_Building"
+      }
+    },
+    {
+      "t": 1800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Chicago Place is a fictional mall. Filming happened in Canada, including Winnipeg's Portage Place mall, the Manitoba Legislative Building and a research lab at Lac du Bonnet.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/List_of_TV_and_films_shot_in_Winnipeg"
+      }
+    },
+    {
+      "t": 2000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "IMDb's connections list says this holiday shoot-'em-up spoofs Jurassic Park (1993) and references Jet Li's sci-fi action film The One (2001).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2400,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Writer-director Charles Robert Carner co-wrote the 1985 cult kung-fu oddity Gymkata. He also wrote Blind Fury (1989), the Rutger Hauer film about a blind swordsman.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Charlie_Carner"
+      },
+      "person": "nm0138706",
+      "image": "https://m.media-amazon.com/images/M/MV5BNDY3NDlmYWEtNmE1My00ODAzLWI1NWUtZDM5MGVjY2Q1OTFjXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2815,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Bernard Browne, who plays the bomber Wayne, trained at Second City in Toronto, the comedy school behind many famous alumni. His credits include Extreme Measures (1996) and Dick (1999).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0114963"
+    },
+    {
+      "t": 3000,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Richard Yearwood, who plays bomber Kid Blast, is the voice of Donkey Kong in the animated series Donkey Kong Country.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0947073",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTc0MDE1MjIxN15BMl5BanBnXkFtZTcwNjc5MDkyMQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film's Sony Pictures Television credit was brand new in 2002. The company was created on September 16, 2002 by renaming Columbia TriStar Television, which began as Columbia's Screen Gems.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Charles Robert Carner later directed the feature Witless Protection (2008). He spent most of his directing career on TV movies like Who Killed Atlanta's Children? and Red Water.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Charlie_Carner"
+      },
+      "person": "nm0138706",
+      "image": "https://m.media-amazon.com/images/M/MV5BNDY3NDlmYWEtNmE1My00ODAzLWI1NWUtZDM5MGVjY2Q1OTFjXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3550,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Richard Yearwood (bomber Kid Blast) later moved behind the camera. He directed and produced reality TV, including the home-renovation hit Love It or List It.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Richard_Yearwood"
+      },
+      "person": "nm0947073",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTc0MDE1MjIxN15BMl5BanBnXkFtZTcwNjc5MDkyMQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film has an alternate title, Breakaway. It appears under that name on some listings, including Rotten Tomatoes.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.rottentomatoes.com/m/breakaway_2002"
+      }
+    },
+    {
+      "t": 3980,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Before playing crook Jimmy Scalzetti, Eric Roberts starred as the Master in the 1996 Doctor Who TV movie. Wikipedia says he's the only non-British actor to have played that role.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Eric_Roberts"
+      }
+    },
+    {
+      "t": 4200,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "A later spoof, I Can't Believe It's Not Die Hard! (2025), references this film. Christmas Rush is itself a Die Hard-in-a-mall riff.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www2.ljworld.com/news/2002/nov/30/rush_adds_gore/"
+      }
+    },
+    {
+      "t": 4400,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Erika Eleniak's E.T. debut was a classroom kiss from Henry Thomas. He told People he disliked it: \"When I had to kiss the girl, I had to do it two times!\"",
+      "icon": "mic",
+      "byline": "Henry Thomas",
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Erika_Eleniak"
+      },
+      "person": "nm0000143",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjAyMTMxNzI5N15BMl5BanBnXkFtZTgwMjI0MDI1MDI@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4750,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "This ran on TBS, the Atlanta superstation founded by Ted Turner. Turner's empire also launched CNN, Cartoon Network, TCM and the wrestling promotion WCW.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Dean Cain's birth surname is Tanaka. It is tattooed in Japanese on his ankle.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001002",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTg5MDEzNDQ4MF5BMl5BanBnXkFtZTcwNzgxODQzMQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    }
+  ]
+}
