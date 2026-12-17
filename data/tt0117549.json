@@ -1,0 +1,369 @@
+{
+  "schema": 1,
+  "imdbId": "tt0117549",
+  "title": "Santa Claws",
+  "year": 1996,
+  "runtimeSec": 4980,
+  "generatedAt": "2026-12-17T05:22:27.758Z",
+  "facts": [
+    {
+      "t": 120,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director John A. Russo co-wrote the 1968 zombie classic Night of the Living Dead with George Romero. Here he trades flesh-eaters for a Santa-suited stalker.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0751652",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTg0NTkxODQ4OV5BMl5BanBnXkFtZTgwODAwNTgzMzE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Bloody Disgusting reports Santa Claws was made for about $40,000, a tiny budget even for a 1996 direct-to-video slasher.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bloody-disgusting.com/editorials/3744807/santa-claws-a-sleazy-cheesy-holiday-oddity-from-night-of-the-living-dead-co-writer-john-russo/"
+      }
+    },
+    {
+      "t": 300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Santa Claws hit video on October 22, 1996, from American Home Entertainment. Writer-director John A. Russo kept the running time to a lean 83 minutes.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Santa_Claws_(1996_film)"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Brinke Stevens, the real-life scream queen who inspired the character of Raven Quinn, was offered the lead first. She turned it down because she was too busy.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 520,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Cinematographer S. William Hinzman is Bill Hinzman, the cemetery zombie from Night of the Living Dead. He also directed his own flesh-eater movie, FleshEater (1988).",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Bill_Hinzman"
+      },
+      "person": "nm0751652",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTg0NTkxODQ4OV5BMl5BanBnXkFtZTgwODAwNTgzMzE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 650,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film nods to director John A. Russo's own back catalog, referencing Midnight (1982), The Majorettes (1986) and both versions of Night of the Living Dead (1968 and 1990).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0751652",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTg0NTkxODQ4OV5BMl5BanBnXkFtZTgwODAwNTgzMzE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Night of the Living Dead alumni Marilyn Eastman, Karl Hardman and Bill Hinzman (the original graveyard zombie) all turn up in the cast, alongside director John A. Russo himself.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2023/04/22/april-movie-thon-2-santa-claws-1996"
+      }
+    },
+    {
+      "t": 950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Marilyn Eastman (Mrs. Quinn) retired from acting after this film. In 1968 she played Helen Cooper in Night of the Living Dead and helped with its makeup and screenplay.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Marilyn_Eastman"
+      }
+    },
+    {
+      "t": 1200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Star Debbie Rochon nearly lost four fingers on her right hand to a prop machete during production.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2023/04/22/april-movie-thon-2-santa-claws-1996"
+      },
+      "person": "nm0004193",
+      "image": "https://m.media-amazon.com/images/M/MV5BMzIyNDAyMDY2NF5BMl5BanBnXkFtZTcwNTY1MzEzMQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1350,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director John A. Russo was born in Clairton, Pennsylvania, one of the towns where Santa Claws was shot. He made his scream-queen slasher practically in his own backyard.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/John_A._Russo"
+      },
+      "person": "nm0751652",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTg0NTkxODQ4OV5BMl5BanBnXkFtZTgwODAwNTgzMzE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director John A. Russo wrote the 1977 novel Return of the Living Dead. The 1985 zombie comedy of that name is credited to his story, though the film went in a very different direction.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/John_A._Russo"
+      },
+      "person": "nm0751652",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTg0NTkxODQ4OV5BMl5BanBnXkFtZTgwODAwNTgzMzE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director John A. Russo wrote two Christmas songs for his own film: \"Christmas by Myself\" and \"Brand New Christmas.\"",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2023/04/22/april-movie-thon-2-santa-claws-1996"
+      }
+    },
+    {
+      "t": 1750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Brinke Stevens, who inspired Raven Quinn and was offered the part first, had her first major role in The Slumber Party Massacre (1982) as Linda Dawn Grant.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Brinke_Stevens"
+      }
+    },
+    {
+      "t": 2000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Much of the film was shot in Pittsburgh's Market Square. Russo's production company, founded in the 1990s, was even named Market Square Productions.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2023/04/22/april-movie-thon-2-santa-claws-1996"
+      }
+    },
+    {
+      "t": 2150,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Killer-Santa movies have a rowdy history. Silent Night, Deadly Night (1984) was pulled from theaters after protests led by Kathleen Eberhardt's group Citizens Against Movie Madness.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.mentalfloss.com/posts/silent-night-deadly-night-christmas-horror-movie-controversy"
+      }
+    },
+    {
+      "t": 2300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Another killer Santa, Christmas Evil (1980), was shot as You Better Watch Out. Its distributor retitled it. Director Lewis Jackson spent about a decade collecting Santa memorabilia for its sets.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dvdtalk.com/reviews/review/66272"
+      }
+    },
+    {
+      "t": 2400,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Extra footage shot for this movie was recut by John A. Russo into a separate hour-long video, Scream Queens' Naked Christmas, which later became a bonus feature on the Terror Vision Blu-ray.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2023/04/22/april-movie-thon-2-santa-claws-1996"
+      }
+    },
+    {
+      "t": 2650,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Debbie Rochon and Grant Cramer (Wayne) returned in new scenes for Russo's Night of the Living Dead: 30th Anniversary Edition (1999), which also lists Santa Claws co-star Dawn Michelucci.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://thevideovacuum.blogspot.com/2024/10/lets-get-physical-santa-claws-1996.html"
+      }
+    },
+    {
+      "t": 2800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Star Debbie Rochon's first regular writing column appeared in The Joe Bob Report, Joe Bob Briggs' newsletter, before she wrote for many other genre publications.",
+      "icon": "joebob",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0004193",
+      "image": "https://m.media-amazon.com/images/M/MV5BMzIyNDAyMDY2NF5BMl5BanBnXkFtZTcwNTY1MzEzMQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2950,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "John Mowod, who plays Raven's ex-husband Eric Quinn, also appeared in the 1992 drama Lorenzo's Oil and in the zombie film FleshEater (1988).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0610286",
+      "image": "https://m.media-amazon.com/images/M/MV5BYjg2YTNkMzItYzJkMC00ZjI1LWI5MWQtNGM3ODg5N2ZjNDkyXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director John A. Russo also served as publisher and managing editor of the magazine Scream Queens Illustrated, so the film's scream-queen world was his day job.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2023/04/22/april-movie-thon-2-santa-claws-1996"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film's rock song 'Scream Queen' was written by Billy Woo and Dan Golden. Singers Jonathan Meine, Dana Crucier, Becky Woo and Billy Woo all perform it.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Draculina magazine named Debbie Rochon, the star of Santa Claws, its Scream Queen of the Decade for 1990 to 1999.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2023/04/22/april-movie-thon-2-santa-claws-1996"
+      },
+      "person": "nm0004193",
+      "image": "https://m.media-amazon.com/images/M/MV5BMzIyNDAyMDY2NF5BMl5BanBnXkFtZTcwNTY1MzEzMQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "A December 2025 review on Horror Movie Lists titled the film 'A Holiday Horror Made Only for the Pun' and noted its link to Night of the Living Dead co-writer John A. Russo.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.horrormovielists.com/2025/12/santa-claws-review-1996.html"
+      }
+    },
+    {
+      "t": 3850,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film's alternate title is 'Tis the Season. Its poster tagline: \"A Tour de Force of Erotic Horror!\"",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 4000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Reviewing it for Bands About Movies in 2023, the blogger called Santa Claws 'ridiculous' but said they were strangely happy it exists.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2023/04/22/april-movie-thon-2-santa-claws-1996"
+      }
+    },
+    {
+      "t": 4150,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Debbie Rochon was inducted into the B-Movie Hall of Fame in October 2004.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0004193",
+      "image": "https://m.media-amazon.com/images/M/MV5BMzIyNDAyMDY2NF5BMl5BanBnXkFtZTcwNTY1MzEzMQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Morbidly Beautiful placed Santa Claws in the 'Golden Age of VHS', the era of cheap direct-to-video horror made by scrappy, often amateur filmmakers.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://morbidlybeautiful.com/?p=36901"
+      }
+    },
+    {
+      "t": 4500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Joe Bob Briggs' show The Last Drive-In revisited this film's world in the 2018 special A Very Joe Bob Christmas, which references Santa Claws.",
+      "icon": "joebob",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    }
+  ]
+}
