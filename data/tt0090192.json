@@ -1,0 +1,530 @@
+{
+  "schema": 1,
+  "imdbId": "tt0090192",
+  "title": "Trancers",
+  "year": 1984,
+  "runtimeSec": 4560,
+  "generatedAt": "2026-12-17T05:12:14.832Z",
+  "facts": [
+    {
+      "t": 100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The moody synth score is by Phil Davies and Mark Ryder, played on a Fairlight synthesizer. Some listeners hear echoes of Vangelis' Blade Runner theme.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2025/04/03/april-movie-thon-4-two-films/"
+      }
+    },
+    {
+      "t": 150,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "As Jack Deth walks into the diner, he passes Deckard's car from Blade Runner (1982), a nod to the sci-fi classic that shaped the film's look.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 215,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "This diner scene was homaged in The Neighbourhood's 2018 music video \"Scary Love\", with Tommy Wiseau (The Room) in the Jack Deth role.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 270,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "In the diner brawl, the woman Jack fights is doubled by a male stuntman in several shots seen from behind.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 318,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Cinematographer Mac Ahlberg shot Trancers. He was a frequent collaborator of director Charles Band and also worked with Stuart Gordon and John Landis.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://theschlockpit.com/2014/11/27/blu-ray-review-trancers-1985/"
+      }
+    },
+    {
+      "t": 365,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Art LaFleur (Lt. McNulty) later played in two baseball classics, Field of Dreams (1989) and The Sandlot (1993). He made eight films with Tim Thomerson.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 450,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Tim Thomerson (Jack Deth) began as a stand-up comic and got all the way to The Tonight Show with Johnny Carson before becoming B-movie sci-fi's favorite tough guy.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 505,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Richard Scheib of Moria praised the film's ideas, like this sunken Los Angeles after a San Andreas collapse. He also guessed the film is set in 1985 because contemporary shooting was cheaper.",
+      "icon": "reel",
+      "byline": "Richard Scheib — Moria",
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/trancers-1985-futurecop.htm"
+      }
+    },
+    {
+      "t": 560,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The whole film cost just an estimated $400,000. Director Charles Band made it for his company Empire International Pictures.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 620,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Screen legend Bette Davis was considered for the role of Chairman Ashe but was unavailable.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 690,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Michael Stefani, who plays the villain Whistler, had a long TV career (Mission: Impossible, The Red Skelton Hour). Trancers was his last film.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 765,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The film's time travel is unusual: a drug sends a person's mind back down their family line to take over an ancestor's body, as Jack takes over his ancestor Phil Dethton.",
+      "icon": "saucer",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 810,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Telma Hopkins (Engineer Raines) was half of the pop group Tony Orlando and Dawn. She later starred in Family Matters and returned for Trancers II and III.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jack Deth is a Philip Marlowe-style detective. Wikipedia says the film grew from producer Charles Band's admiration for Humphrey Bogart's work.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 965,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The baseball card calls Hap Ashby a '63 Angel, but the card's design is from the 1959 Topps set.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1050,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Jamie Rose was the original runner-up for the role of Leena. Helen Hunt got the part, and she was recommended to the filmmakers by Tim Thomerson himself.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Writers Danny Bilson and Paul DeMeo described Tim Thomerson's hero Jack Deth as \"Bogart from the future.\"",
+      "icon": "mic",
+      "byline": "Danny Bilson and Paul DeMeo — Writers",
+      "source": {
+        "type": "web",
+        "url": "https://theschlockpit.com/2014/11/27/blu-ray-review-trancers-1985/"
+      }
+    },
+    {
+      "t": 1250,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Jack's car is a modified 1955 Mercury Montclair. It was built by Gene Winfield, who also built the spinners and full-sized cars for Blade Runner (1982).",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1320,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The Santa mall scenes were shot at the Panorama Mall in Panorama City, California.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1368,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The kid asks Santa for a Transformers Decepticon. The toy line launched in 1984, the year this film was made, so the gag was brand new.",
+      "icon": "robot",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1450,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Greg Kinnear was a new Empire Pictures marketing assistant, and Trancers was his first film to promote. In 1997 he and Helen Hunt both got Oscar nominations for As Good as It Gets, and Hunt won.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1534,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Look closely at the body bag: it glows red and the body inside vanishes. Nobody on screen seems to notice the bag is empty.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1685,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The tan line and the name Chris Lavery come from Lady in the Lake (1946). Philip Marlowe says the same line, \"I like your tan, it's very Christmasy,\" to a character with that name.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1830,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "In the tanning salon, a boom mic and part of the sound operator can be seen as the camera pans up in two shots.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2000,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The \"long second\" watch is meant to stretch one second into ten. This first use runs about 90 seconds, with a bullet crawling far slower than ten times slow.",
+      "icon": "saucer",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2074,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Leena says she wasn't born in 1963. Helen Hunt was, on June 15, 1963, so she was 21 during filming.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2120,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "On the Cahuenga Blvd drive, the T-Bird looks to be on a trailer, higher than passing vans. Jack's steering also doesn't match the car's movement.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2166,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The TV show with the \"Peter Gunn\" name gag is a real series, the 1958 detective show Peter Gunn. Trancers shares its noir-cop flavor.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2280,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Trancers writers Danny Bilson and Paul DeMeo later wrote The Rocketeer (1991) and created TV's The Flash (1990) and The Sentinel (1996).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/trancers-1985-futurecop.htm"
+      }
+    },
+    {
+      "t": 2400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Tim Thomerson, Art LaFleur and Biff Manard reunited with Charles Band and writer Danny Bilson on Zone Troopers (1985) and The Wrong Guys (1988). All three came back for Trancers II.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2520,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Tim Thomerson played Jack Deth in five and a half more films after this one. He also played a similar future cop in Charles Band's Dollman (1991).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://theschlockpit.com/2014/11/27/blu-ray-review-trancers-1985/"
+      }
+    },
+    {
+      "t": 2650,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Neil Gaiman reviewed Trancers in Imagine magazine and called it \"funny, comic-book, and fun, I enjoyed it immensely.\"",
+      "icon": "mic",
+      "byline": "Neil Gaiman",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2780,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Empire Pictures' first real hit was Ghoulies in early 1985, with $3.4 million by February. Charles Band later bought a 12th-century Italian castle as a base for Empire.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Empire_International_Pictures"
+      }
+    },
+    {
+      "t": 2910,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "This motorcycle ride was the first time Helen Hunt had ever operated a motorcycle.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000166",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTM1OTk1ODIwMV5BMl5BanBnXkFtZTcwMTA0MTIwOQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3050,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Kevin Thomas of the Los Angeles Times called Trancers \"a textbook example of efficient, effective exploitation film making.\"",
+      "icon": "mic",
+      "byline": "Kevin Thomas, Los Angeles Times",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3237,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Biff Manard (Hap Ashby) was actually drunk during filming. Tim Thomerson had to physically steer him around because Manard didn't know where to go.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0859772",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTg5NzEyNzI4MV5BMl5BanBnXkFtZTYwNTY1MDAz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3350,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "James Cameron reportedly enjoyed Trancers. He began recommending its writers, Danny Bilson and Paul DeMeo, for other projects.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Variety compared Trancers to The Terminator (1984) but said it falls short of James Cameron's film.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3600,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria called Trancers one of the more likable Empire films of the mid-1980s. He said it openly borrows from Blade Runner and The Terminator and works as a film noir parody.",
+      "icon": "reel",
+      "byline": "Richard Scheib — Moria",
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/trancers-1985-futurecop.htm"
+      }
+    },
+    {
+      "t": 3700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The pro-ball tooth Hap Ashby spits out was Biff Manard's real tooth. Tim Thomerson paid Manard afterward so he could get it repaired.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3850,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Trancers is the only film in the series rated PG-13. All five sequels were rated R.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Face/Off, Bowfinger, A.I. Artificial Intelligence, Jersey Girl and Resident Evil 7 all reference Trancers, which is a lot of mileage for a $400,000 movie.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Band formed Full Moon after Empire International Pictures shut down in 1988. He had kept the Trancers rights, and a sequel was among its first projects, shot in about three weeks in Los Angeles.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Trancers_II"
+      }
+    },
+    {
+      "t": 4250,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "A 20-minute short, Trancers: City of Lost Angels, was shot between the first two films for the unreleased 1988 anthology Pulse Pounders. It was released on DVD in 2013.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4325,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The short Trancers: City of Lost Angels was shot in just ten days on three sets at Empire's studio in Rome. A copy resurfaced at Chicago Flashback Weekend in August 2013.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Trancers:_City_of_Lost_Angels"
+      }
+    },
+    {
+      "t": 4400,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "A black-and-white version of Trancers was released on February 7, 2025.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    }
+  ]
+}
