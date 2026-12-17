@@ -1,0 +1,336 @@
+{
+  "schema": 1,
+  "imdbId": "tt1146278",
+  "title": "Bikini Bloodbath Christmas",
+  "year": 2009,
+  "runtimeSec": 4260,
+  "generatedAt": "2026-12-17T05:49:48.796Z",
+  "facts": [
+    {
+      "t": 100,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Bikini Bloodbath Christmas cost roughly $12,000 and took 11 days to shoot, according to co-director Thomas Edward Seymour. The first film in the series cost about $8,000.",
+      "icon": "money",
+      "byline": "Thomas Edward Seymour — Co-director",
+      "source": {
+        "type": "interview",
+        "url": "https://deadharvey.blogspot.com/2009/01/interview-with-thomas-seymour-co-writer.html"
+      },
+      "person": "nm0997990",
+      "image": "https://m.media-amazon.com/images/M/MV5BODM5MzU1MjgtYWE1OS00ZWIxLWI3YWUtY2RkNjAwMDNkNGZmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 333,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Scream queen Debbie Rochon (Ms. Johnson) was introduced to the filmmakers by critic Phil Hall, who also acts in this film. She read the script and was enthusiastic about it.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "interview",
+        "url": "https://deadharvey.blogspot.com/2009/01/interview-with-thomas-seymour-co-writer.html"
+      },
+      "person": "nm0004193",
+      "image": "https://m.media-amazon.com/images/M/MV5BMzIyNDAyMDY2NF5BMl5BanBnXkFtZTcwNTY1MzEzMQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 378,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Rachael Robbins, who plays Jenny, has appeared in three Playboy Newsstand Specials and has her own limited-edition Playboy trading card.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0730436",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTY1MjQwMzE1Nl5BMl5BanBnXkFtZTYwNDIzMzcy._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 430,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Gina Davis is played by Phil Hall, a real film critic and author. He ran the New Haven Underground Film Festival in 2008 and later the New England Underground Film Festival in Connecticut.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm1843684"
+    },
+    {
+      "t": 600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Debbie Rochon's first regular column as a writer ran in 'The Joe Bob Report', before she became one of indie horror's best-known scream queens.",
+      "icon": "joebob",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0004193",
+      "image": "https://m.media-amazon.com/images/M/MV5BMzIyNDAyMDY2NF5BMl5BanBnXkFtZTcwNTY1MzEzMQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The first Bikini Bloodbath was shot around Connecticut in 2005 and runs about 72 minutes. Debbie Rochon plays a volleyball coach in all three entries of the series.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Bikini_Bloodbath"
+      }
+    },
+    {
+      "t": 800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Co-director Thomas Edward Seymour says the series was planned as eight films from the very start. This Christmas entry is the third.",
+      "icon": "link",
+      "byline": "Thomas Edward Seymour — Co-director",
+      "source": {
+        "type": "interview",
+        "url": "https://deadharvey.blogspot.com/2009/01/interview-with-thomas-seymour-co-writer.html"
+      },
+      "person": "nm0997990",
+      "image": "https://m.media-amazon.com/images/M/MV5BODM5MzU1MjgtYWE1OS00ZWIxLWI3YWUtY2RkNjAwMDNkNGZmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 972,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Dr. O'Masterblaster is played by Lloyd Kaufman, co-founder of Troma Entertainment and director of The Toxic Avenger (1984) and Tromeo and Juliet (1996).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0442207",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTI5MzgyNjI4MF5BMl5BanBnXkFtZTcwNTQyMDI2Mg@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1017,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Dick Boland's drag turn as Mrs. Johnson gets a nod from JoBlo's 'Awfully Good' column: good lines, though it says the character would work better in smaller doses.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/awfully-good-bikini-bloodbath-christmas/amp/"
+      },
+      "person": "nm1460735"
+    },
+    {
+      "t": 1125,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The previous entry, Bikini Bloodbath Car Wash, was named one of the 'Ridiculous(ly Awesome) Horror Movie Titles' of all time in 2010 by Mark H. Harris of About.com.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Bikini_Bloodbath"
+      }
+    },
+    {
+      "t": 1250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Lloyd Kaufman co-wrote a screenplay with Marvel legend Stan Lee. It was never made into a film.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0442207",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTI5MzgyNjI4MF5BMl5BanBnXkFtZTcwNTQyMDI2Mg@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Directors Jonathan Gorman and Thomas Edward Seymour came up with the title after brainstorming about twenty word combos. Gorman blurted out 'Bikini Bloodbath' and the Seymour brothers agreed.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "interview",
+        "url": "https://deadharvey.blogspot.com/2009/01/interview-with-thomas-seymour-co-writer.html"
+      }
+    },
+    {
+      "t": 1730,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "JoBlo's 'Awfully Good' column said bits like this Santa fight and the musical numbers pad out the roughly 70-minute running time.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/awfully-good-bikini-bloodbath-christmas/amp/"
+      }
+    },
+    {
+      "t": 1827,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "JoBlo's 'Awfully Good' column built a drinking game around this film. One trigger is a Highlander reference, and another is a 'White Liger!' callback. Drink up.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/awfully-good-bikini-bloodbath-christmas/amp/"
+      }
+    },
+    {
+      "t": 2000,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "JoBlo's 'Awfully Good' column spotted footage recycled from the earlier Bikini Bloodbath movies, including a bathroom kill. It still found this entry better than the last two.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/awfully-good-bikini-bloodbath-christmas/amp/"
+      }
+    },
+    {
+      "t": 2160,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Critic Phil Hall (Gina Davis) wrote in Film Threat in 2005 about his first series role. In the original Bikini Bloodbath he played Mr. Robinson, 'the perverted gourmet who lives next door.'",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmthreat.com/uncategorized/phil-hall-acts-again-again/"
+      },
+      "person": "nm1843684"
+    },
+    {
+      "t": 2326,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Seymour says the series' actors audition normally, with no nudity. Only after the team likes a performance do they tell the actor about the three or four nude scenes.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "interview",
+        "url": "https://deadharvey.blogspot.com/2009/01/interview-with-thomas-seymour-co-writer.html"
+      }
+    },
+    {
+      "t": 2500,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Slashfilm's ranking of Christmas horror movies put Bikini Bloodbath Christmas 80th of 82. It called the film 'a vile, Z-grade cesspool of midnighter waste.'",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.slashfilm.com/christmas-horror-movies-ranked/4/"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Lloyd Kaufman was in Yale's class of 1968, the same year as Oliver Stone and future president George W. Bush.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0442207",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTI5MzgyNjI4MF5BMl5BanBnXkFtZTcwNTQyMDI2Mg@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2850,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Co-director Thomas Edward Seymour cited The Lord of the Rings trilogy as his inspiration for making the Bikini Bloodbath films as a connected, back-to-back series.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Bikini_Bloodbath"
+      }
+    },
+    {
+      "t": 3000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Bikini Bloodbath films were distributed through Brightly, a company started by Thomas Edward Seymour's brother. Seymour said they'd only switch for a deal with Lions Gate or Sony.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "interview",
+        "url": "https://deadharvey.blogspot.com/2009/01/interview-with-thomas-seymour-co-writer.html"
+      }
+    },
+    {
+      "t": 3150,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "JoBlo's Jason Adams noted that this film has a steady stream of references to the 1983 fantasy movie Krull, along with the usual strip poker and shower scenes.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/awfully-good-bikini-bloodbath-christmas/amp/"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Debbie Rochon was first cast in the directors' earlier film The Land of College Prophets, but a machete accident on another horror set stopped her from doing it.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "interview",
+        "url": "https://deadharvey.blogspot.com/2009/01/interview-with-thomas-seymour-co-writer.html"
+      },
+      "person": "nm0004193",
+      "image": "https://m.media-amazon.com/images/M/MV5BMzIyNDAyMDY2NF5BMl5BanBnXkFtZTcwNTY1MzEzMQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "In 2013 the Raindance Film Festival put Bikini Bloodbath Christmas on its list of '12 Days of Christmas Horror Films'.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "In 2012 co-director Thomas Edward Seymour said he and his team were writing a script for a fourth Bikini Bloodbath film.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0997990",
+      "image": "https://m.media-amazon.com/images/M/MV5BODM5MzU1MjgtYWE1OS00ZWIxLWI3YWUtY2RkNjAwMDNkNGZmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Joe Bob Briggs' 2018 Christmas special 'A Very Joe Bob Christmas: Phantasm' references this film.",
+      "icon": "joebob",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    }
+  ]
+}
