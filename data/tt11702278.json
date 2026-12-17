@@ -1,0 +1,324 @@
+{
+  "schema": 1,
+  "imdbId": "tt11702278",
+  "title": "A Wrestling Christmas Miracle",
+  "year": 2020,
+  "runtimeSec": 5400,
+  "generatedAt": "2026-12-17T05:05:12.572Z",
+  "facts": [
+    {
+      "t": 75,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Mario Del Vecchio, who plays young wrestling champ Kace Gabriel, is a real-life standout youth wrestler and football player. The movie's mock-documentary intro isn't far from his own life.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm3782322",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTc3OTg5MDAtMGVhYi00NjQ5LWI3YzMtZmFhMjhmY2MyNjdkXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Robert Z'dar was reportedly cast in this film but had to leave after his pet mini horse was attacked by three pit bulls, according to IMDb trivia.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 430,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "A Wrestling Christmas Miracle got only a limited theatrical release on November 15, 2020, then hit streaming on December 11, 2020. It was made by Justice For All Productions.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.rottentomatoes.com/m/a_wrestling_christmas_miracle"
+      }
+    },
+    {
+      "t": 570,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Scott Schwartz (Uncle Ronald) was the kid in A Christmas Story (1983). VH1 ranked him number 85 on its 100 Greatest Kid Stars countdown in 2005.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0777432",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjMxMjM5MDM5Nl5BMl5BanBnXkFtZTcwMTQ0NTcxOA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 740,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Julie McCullough (Kitty Kat) was Playboy's Playmate of the Month for February 1986. She later played Julie Costello on the sitcom Growing Pains in 1989-90.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0567204",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTg1NTg3NTIxNF5BMl5BanBnXkFtZTYwOTUyMDg0._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 800,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Buddy Fitzpatrick, who plays inept crook Chuck, has also appeared on The Sopranos and in the earlier Mario Del Vecchio family film A Karate Christmas Miracle (2019).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0280496"
+    },
+    {
+      "t": 1000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "YouTube's The Cinema Snob reviewed this film on November 30, 2020. The episode billed it as the 'much anticipated sorta sequel' to A Karate Christmas Miracle.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://thetvdb.com/series/the-cinema-snob/episodes/8075905"
+      }
+    },
+    {
+      "t": 1180,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Prosecutor Denuyl is played by Todd Bridges, who was Willis on TV's Diff'rent Strokes (1978-86). Cue the line 'What you talkin' 'bout Willis?', Gary Coleman's catchphrase from that show.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Todd_Bridges"
+      }
+    },
+    {
+      "t": 1230,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "'Dynomite' is the catchphrase of J.J. on Good Times. Jimmie Walker, who played J.J. in 133 episodes (1974-79), says producer John Rich came up with it. He also cut Panasonic commercials with it.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Jimmie_Walker"
+      }
+    },
+    {
+      "t": 1300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Julie McCullough was stripped of her crown as Azalea Queen of Wilmington, NC's Azalea Festival because she had posed as a Playboy centerfold.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0567204",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTg1NTg3NTIxNF5BMl5BanBnXkFtZTYwOTUyMDg0._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Before this, Scott Schwartz did stand-up at the Comedy Store in 1989-90, on bills with Jim Carrey, Richard Pryor, Robin Williams and Sam Kinison.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0777432",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjMxMjM5MDM5Nl5BMl5BanBnXkFtZTcwMTQ0NTcxOA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Star Mario Del Vecchio also headlined A Karate Christmas Miracle (2019). This wrestling movie works as a spiritual follow-up, with the same holiday-and-sport formula.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm3782322",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTc3OTg5MDAtMGVhYi00NjQ5LWI3YzMtZmFhMjhmY2MyNjdkXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2148,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Sportscaster George Scott calls the tiger's tooth 'Congo for let's fight.' Tigers are native to Asia, so their teeth would be rare in Africa. IMDb lists it as a factual goof.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2330,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Cast member Gilbert Gottfried voiced the Aflac duck from 2000 to 2011, until Aflac fired him over his tweeted jokes about the Japan earthquake. He was also Iago in Disney's Aladdin (1992).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Gilbert_Gottfried"
+      }
+    },
+    {
+      "t": 2500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The Christmas carols, including Joy to the World and Deck the Halls, are performed by Suzi Lorraine, credited as Tricia Morrison.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Julie McCullough has worked as a stand-up comic since 2006 and as a magician's assistant at Hollywood's Magic Castle since 1987.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0567204",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTg1NTg3NTIxNF5BMl5BanBnXkFtZTYwOTUyMDg0._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3200,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film was shot in New Jersey, which is also where its young wrestling hero lives in the story. IMDb trivia notes there's a lot of real wrestling in it.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Scott Schwartz supports a child-actor charity, A Minor Consideration. He held a fundraising gala in 2015 and an event at the Hollywood Museum's Child Star exhibit in 2016.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0777432",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjMxMjM5MDM5Nl5BMl5BanBnXkFtZTcwMTQ0NTcxOA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3835,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "A line about a 'sensei at Cobra Kow' and 'sweep the leg' is a wink at The Karate Kid (1984). The film also nods to Mary Poppins, Star Wars and Diff'rent Strokes.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Karate Kid (1984), which this film winks at, cost about $8 million and grossed roughly $130 million worldwide. It was Hollywood's biggest sleeper hit of 1984.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/The_Karate_Kid"
+      }
+    },
+    {
+      "t": 4060,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Martin Kove, in this cast, played the villainous Sensei John Kreese in The Karate Kid (1984) and returned to the role in Netflix's Cobra Kai. He's also in Rambo: First Blood Part II (1985).",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Martin_Kove"
+      }
+    },
+    {
+      "t": 4200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "This micro-budget holiday oddity has been referenced in other movies, including the slasher Black Christmas 2006 (2020) and the comedy Trump vs. The Illuminati (2021).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4600,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Todd Bridges, who plays Prosecutor Denuyl here, wrote the memoir Killing Willis about leaving child stardom as Diff'rent Strokes' Willis behind. He was acquitted of attempted murder in 1989.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Todd_Bridges"
+      }
+    },
+    {
+      "t": 4800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Gilbert Gottfried, a cast member here, died April 12, 2022, aged 67. His gravestone reads 'Too Soon', a nod to the backlash over his 2001 Friars Club joke.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Gilbert_Gottfried"
+      }
+    },
+    {
+      "t": 5000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Jimmie Walker, the Good Times star name-checked in this film's jokes, also appeared in Airplane! (1980) and was a Match Game panelist. His 2012 memoir is titled Dyn-o-mite!",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Jimmie_Walker"
+      }
+    },
+    {
+      "t": 5200,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Martin Kove was also Detective Victor Isbecki on the cop show Cagney & Lacey from 1982 to 1988, years before Cobra Kai made his Karate Kid sensei a Netflix hit again.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Martin_Kove"
+      }
+    }
+  ]
+}
