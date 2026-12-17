@@ -1,0 +1,261 @@
+{
+  "schema": 1,
+  "imdbId": "tt27635828",
+  "title": "XXX-mas",
+  "year": 2023,
+  "runtimeSec": 4320,
+  "generatedAt": "2026-12-17T05:52:48.535Z",
+  "facts": [
+    {
+      "t": 300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "XXX-mas was made for a reported $32,000 budget, and it's a crowdfunded indie shot in St. Louis, Missouri.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 450,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director James Dean is not the Rebel Without a Cause star. Reviewer Richard Propes of The Independent Critic joked that the Fountaine director is \"not the dead one.\" Same name, very different career.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://theindependentcritic.com/fountaine_and_the_vengeful_nun_who_wouldn_t_die"
+      }
+    },
+    {
+      "t": 600,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Felissa Rose (Lana Luscious) debuted at 13 as killer Angela in the 1983 cult slasher Sleepaway Camp. Her XXX-mas role is a small, late-arriving cameo.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://theindependentcritic.com/xxxmas"
+      }
+    },
+    {
+      "t": 900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director James Dean's previous film was the nun-slasher Fountaine and the Vengeful Nun Who Wouldn't Die (2021). Louis Otero wrote that one too, then co-wrote XXX-mas with Dean.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://pophorror.com/?p=135669"
+      }
+    },
+    {
+      "t": 1200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "PopHorror's Jason Burke noted the script's in-jokes for filmmakers. It nods to 1970s horror directors like Wes Craven and Sean Cunningham, who started out in adult films.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://pophorror.com/?p=135669"
+      }
+    },
+    {
+      "t": 1350,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Ain't It Cool News's Pekosa Peligrosa said Dean's earlier short paid homage to They Call Her One Eye, Kill Bill and I Spit on Your Grave. That's the grindhouse DNA behind his later XXX-mas.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.aintitcool.com/maniac-nun-on-a-mission-to-kill-leo-fountaine-81966"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Felissa Rose turned down Sleepaway Camp sequels II and III because she'd enrolled at NYU's Tisch School of the Arts. She returned as Angela in Return to Sleepaway Camp in 2008.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "PopHorror's Jason Burke compared Drew Marvick's traumatized Santa to Freddy Krueger, citing his one-liners and obvious relish for the kills.",
+      "icon": "skull",
+      "byline": "Jason Burke",
+      "source": {
+        "type": "web",
+        "url": "https://pophorror.com/?p=135669"
+      }
+    },
+    {
+      "t": 1950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Richard Propes of The Independent Critic said the Dean and Louis Otero script \"actually makes us care about this crew\". That is a rarity for a slasher where the crew is there to be killed.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://theindependentcritic.com/xxxmas"
+      }
+    },
+    {
+      "t": 2100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Felissa Rose also appears regularly on Joe Bob Briggs' The Last Drive-In on Shudder. She produced music videos for the metal band Slayer in 2016.",
+      "icon": "joebob",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2250,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Joe Hammerstone plays Armando the Elf, Santa's sidekick. The Independent Critic's Richard Propes called the elf \"an absolute hoot.\" Chris Ruppert plays the adult film director, Johnny D.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://theindependentcritic.com/xxxmas"
+      }
+    },
+    {
+      "t": 2400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Drew Marvick (Santa) and Jessa Flux also appeared together in the horror comedy Murdercise (2023). Marvick's other holiday slasher credits include 13 Slays Till X-Mas (2020).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/468266/santa-gets-naughty-in-xxx-mas-new-blood-news"
+      }
+    },
+    {
+      "t": 2550,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Horror Society's Blacktooth gave XXX-mas 3.5 out of 5. They liked the \"fun deaths and plenty of blood\" but wanted gorier kills. They also mocked the cookie-induced diabetic coma plot device.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.horrorsociety.com/?p=234729"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "XXX-mas got a limited theatrical run in December 2023, with screenings in St. Louis, Narberth (PA) and New Orleans, according to Dread Central.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/468266/santa-gets-naughty-in-xxx-mas-new-blood-news"
+      }
+    },
+    {
+      "t": 2850,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The Independent Critic's Richard Propes counts impalings, stabbings, shootings, chokings and candy cane kills among the film's murders. He says the effects and makeup are all quite impressive.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://theindependentcritic.com/xxxmas"
+      }
+    },
+    {
+      "t": 3000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Richard Propes of The Independent Critic praised the cinematography by Daniel Garza as far exceeding what you'd expect from a low-budget indie.",
+      "icon": "camera",
+      "byline": "Richard Propes",
+      "source": {
+        "type": "web",
+        "url": "https://theindependentcritic.com/xxxmas"
+      }
+    },
+    {
+      "t": 3150,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Morrigan Thompson-Milam (Kristy Kreme) also appeared in Debbie Does Demons (2023), Lust, Magic, and the Witches' Sabbath (2023) and the 2024 creature feature Waspzilla.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm9454937",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTU3ZGVlMTgtNWYyYi00MjMzLWI3OTUtYjk2MmE1YjU1NDhjXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film runs only about 72 minutes and is unrated. The Independent Critic calls its makeup and gore effects quite impressive for the budget.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://theindependentcritic.com/xxxmas"
+      }
+    },
+    {
+      "t": 3450,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "PopHorror's Jason Burke says the film delivers \"boobs and blood.\" He recommends it to fans who like their Santas psychotic, especially as an after-Christmas watch.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://pophorror.com/?p=135669"
+      }
+    },
+    {
+      "t": 3700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "PopHorror noted a modern meta-layer. Morrigan Thompson's character Kristy Kreme speaks up about on-set comfort and safety, which echoes real conversations about adult and indie film sets.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://pophorror.com/?p=135669"
+      }
+    },
+    {
+      "t": 3900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Santa Drew Marvick's other credits include the anthology Dean of the Dead Presents: Holiday Horrors (2023), the slasher 10/31 Part 2 (2019) and The Macabre (2022).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm2664384",
+      "image": "https://m.media-amazon.com/images/M/MV5BMGRkMGQ2ZWEtYjY1YS00MWYwLTgxYjEtZmIxNGNlNDJjY2NhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    }
+  ]
+}
