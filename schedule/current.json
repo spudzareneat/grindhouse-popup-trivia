@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "fetchedAt": "2026-12-17T05:00:03.964Z",
-  "postId": "t3_1ym4yd9",
-  "title": "Weekend Grindhouse Schedule - Fri 12/18 - Sun 12/20",
-  "publishedAt": "2026-12-16T08:47:35+00:00",
+  "fetchedAt": "2026-12-23T17:00:00.513Z",
+  "postId": "t3_1yrpw3g",
+  "title": "Christmas Grindhouse Weekend Schedule - Fri 12/25 - Sun 12/27",
+  "publishedAt": "2026-12-23T10:08:49+00:00",
   "weekend": {
-    "fri": "2026-12-18",
-    "sat": "2026-12-19",
-    "sun": "2026-12-20"
+    "fri": "2026-12-25",
+    "sat": "2026-12-26",
+    "sun": "2026-12-27"
   },
   "days": [
     {
@@ -18,145 +18,263 @@
           "slug": "funky-cheese-friday",
           "items": [
             {
-              "title": "Santa With Muscles",
-              "year": "1992",
-              "display": "Santa With Muscles (1992)",
+              "title": "Elves",
+              "year": "1989",
+              "display": "Elves (1989)",
               "akas": [],
-              "imdbId": null,
-              "imdbRating": null,
-              "imdbVotes": null,
-              "info": null
-            },
-            {
-              "title": "A Wrestling Christmas Miracle",
-              "year": "2020",
-              "display": "A Wrestling Christmas Miracle (2020)",
-              "akas": [],
-              "imdbId": "tt11702278",
-              "imdbRating": 2.1,
-              "imdbVotes": 253,
+              "imdbId": "tt0099496",
+              "imdbRating": 4.2,
+              "imdbVotes": 2144,
               "info": {
-                "imdbId": "tt11702278",
-                "cleanTitle": "A Wrestling Christmas Miracle",
-                "cleanYear": 2020,
-                "rating": 3.7,
-                "runtime": 78,
+                "imdbId": "tt0099496",
+                "cleanTitle": "Elves",
+                "cleanYear": 1989,
+                "rating": 4.8,
+                "runtime": 89,
                 "genres": [
-                  "Family",
-                  "Comedy"
+                  "Horror"
                 ],
-                "poster": "https://image.tmdb.org/t/p/w342/3lz97Qb5QunfyoMkjpj1kvtxSl8.jpg",
-                "backdrop": "https://m.media-amazon.com/images/M/MV5BMzcyNTYxMzEtMWNlNS00ZGVjLThhMzUtYTEwYWI2OTAwY2Q0XkEyXkFqcGc@._V1_.jpg",
-                "overview": "An 11-year old phenom wrestler with an undefeated record, Kace Gabriel gives up the sport to write/direct a movie. He believes that if the film makes his best friend, Charlie, laugh on Christmas Day it will awake the boy from a coma.",
-                "certificate": null,
-                "parentalGuide": null,
+                "poster": "https://image.tmdb.org/t/p/w342/uh4T4xqhSTZ06TuHpJWc5H0DLyM.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/1oau12PHGl8exzD0DOhHvqj55WC.jpg",
+                "overview": "While conducting a pagan ritual in the woods with her friends, Kirsten inadvertently awakens the spirit of a demonic Christmas elf involved in a neo-Nazi plot to bring about the master race. After the rent-a-Santa in her department store is murdered, an unemployed, alcoholic ex-cop takes the job and the two set out to unravel the mystery.",
+                "certificate": "PG-13",
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Violence & Gore",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Moderate"
+                  }
+                ],
                 "cast": [
                   {
-                    "name": "Mario Del Vecchio",
-                    "nconst": "nm3782322",
-                    "character": "Kace Gabriel",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMTc3OTg5MDAtMGVhYi00NjQ5LWI3YzMtZmFhMjhmY2MyNjdkXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "name": "Dan Haggerty",
+                    "nconst": "nm0353624",
+                    "character": "Mike McGavin",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMjEwNzYyMDM4OV5BMl5BanBnXkFtZTcwMjY5NTYyMQ@@._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "The Brawler",
-                      "year": 2019,
-                      "tconst": "tt5471472"
+                      "title": "Big Stan",
+                      "year": 2007,
+                      "tconst": "tt0490086"
                     }
                   },
                   {
-                    "name": "Buddy Fitzpatrick",
-                    "nconst": "nm0280496",
-                    "character": "Chuck",
+                    "name": "Julie Austin",
+                    "nconst": "nm0042435",
+                    "character": "Kirsten",
                     "photo": null,
                     "knownFor": {
-                      "title": "The Business of Strangers",
-                      "year": 2001,
-                      "tconst": "tt0270259"
+                      "title": "Extreme Justice",
+                      "year": 1993,
+                      "tconst": "tt0106850"
                     }
                   },
                   {
-                    "name": "Julie McCullough",
-                    "nconst": "nm0567204",
-                    "character": "Kitty Kat",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMTg1NTg3NTIxNF5BMl5BanBnXkFtZTYwOTUyMDg0._V1_UX120_.jpg",
+                    "name": "Deanna Lund",
+                    "nconst": "nm0526154",
+                    "character": "Kirsten's Mother",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTcxOTMzMDMzMl5BMl5BanBnXkFtZTgwMjg0NDk3NTM@._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "The Blob",
-                      "year": 1988,
-                      "tconst": "tt0094761"
+                      "title": "Land of the Giants",
+                      "year": 1968,
+                      "tconst": "tt0062578"
                     }
                   }
                 ],
                 "killCount": null,
                 "links": {
-                  "imdb": "https://www.imdb.com/title/tt11702278/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt11702278",
-                  "wiki": "https://en.wikipedia.org/wiki/Adaptations_of_A_Christmas_Carol"
+                  "imdb": "https://www.imdb.com/title/tt0099496/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0099496",
+                  "wiki": "https://en.wikipedia.org/wiki/Elves_(film)"
                 }
               }
             },
             {
-              "title": "Feeders 2: Slay Bells",
-              "year": "1998",
-              "display": "Feeders 2: Slay Bells (1998)",
+              "title": "Invasion U.S.A.",
+              "year": "1985",
+              "display": "Invasion U.S.A. (1985)",
               "akas": [],
-              "imdbId": "tt0366436",
-              "imdbRating": 2.5,
-              "imdbVotes": 595,
+              "imdbId": "tt0089348",
+              "imdbRating": 5.5,
+              "imdbVotes": 13555,
               "info": {
-                "imdbId": "tt0366436",
-                "cleanTitle": "Feeders 2: Slay Bells",
-                "cleanYear": 1998,
-                "rating": 3.2,
-                "runtime": 72,
+                "imdbId": "tt0089348",
+                "cleanTitle": "Invasion U.S.A.",
+                "cleanYear": 1985,
+                "rating": 5.7,
+                "runtime": 107,
                 "genres": [
-                  "Comedy",
-                  "Horror",
-                  "Science Fiction"
+                  "Action",
+                  "Thriller"
                 ],
-                "poster": "https://image.tmdb.org/t/p/w342/9m4Z9K34UjdS4py6xCcaFcv3BbW.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/fYMCSiX5aZXu8GOKy0ir0dh54rX.jpg",
-                "overview": "Aliens invade Earth over the Christmas holidays, and it's up to Santa Claus and his elves to save the world.",
+                "poster": "https://image.tmdb.org/t/p/w342/mE5dSRTKW1dzV7D0pgP8sMxyIa9.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/4FGUzyY421gOjPwfRr3jNvEsJVX.jpg",
+                "overview": "A one-man army comes to the rescue of the United States when a spy attempts an invasion.",
                 "certificate": "R",
-                "parentalGuide": null,
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Violence & Gore",
+                    "severity": "Severe"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Moderate"
+                  }
+                ],
                 "cast": [
                   {
-                    "name": "Mark Polonia",
-                    "nconst": "nm0689789",
-                    "character": "Alan Parker",
-                    "photo": null,
+                    "name": "Chuck Norris",
+                    "nconst": "nm0001569",
+                    "character": "Matt Hunter",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BZDFjOWRiNDktMTMyNy00MDYxLWFkYjYtN2IxNTYyMzZmZjljXkEyXkFqcGc@._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "Land Shark",
-                      "year": 2017,
-                      "tconst": "tt6492158"
+                      "title": "The Expendables 2",
+                      "year": 2012,
+                      "tconst": "tt1764651"
                     }
                   },
                   {
-                    "name": "Maria Davis",
-                    "nconst": "nm0205087",
-                    "character": "Bernice Parker",
-                    "photo": null,
+                    "name": "Richard Lynch",
+                    "nconst": "nm0528433",
+                    "character": "Mikhail Rostov",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTM5MjY3MzQ2MF5BMl5BanBnXkFtZTcwNzAzNDYxOA@@._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "Jurassic Prey",
-                      "year": 2015,
-                      "tconst": "tt3469284"
+                      "title": "Halloween",
+                      "year": 2007,
+                      "tconst": "tt0373883"
                     }
                   },
                   {
-                    "name": "Courtney Polonia",
-                    "nconst": "nm1407636",
-                    "character": "Daughter",
+                    "name": "Melissa Prophet",
+                    "nconst": "nm0698697",
+                    "character": "Dahlia McGuire",
                     "photo": null,
                     "knownFor": {
-                      "title": "Among Us",
-                      "year": 2004,
-                      "tconst": "tt0360361"
+                      "title": "GoodFellas",
+                      "year": 1990,
+                      "tconst": "tt0099685"
                     }
                   }
                 ],
                 "killCount": null,
                 "links": {
-                  "imdb": "https://www.imdb.com/title/tt0366436/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0366436",
-                  "wiki": "https://en.wikipedia.org/wiki/Feeders_(film)"
+                  "imdb": "https://www.imdb.com/title/tt0089348/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0089348",
+                  "wiki": "https://en.wikipedia.org/wiki/Invasion_U.S.A._(1985_film)"
+                }
+              }
+            },
+            {
+              "title": "Don't Open Till Christmas",
+              "year": "1984",
+              "display": "Don't Open Till Christmas (1984)",
+              "akas": [],
+              "imdbId": "tt0089038",
+              "imdbRating": 4.8,
+              "imdbVotes": 3833,
+              "info": {
+                "imdbId": "tt0089038",
+                "cleanTitle": "Don't Open Till Christmas",
+                "cleanYear": 1984,
+                "rating": 4.9,
+                "runtime": 87,
+                "genres": [
+                  "Thriller",
+                  "Horror",
+                  "Mystery"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/8uvEijsQVg6HEg6x58LAeL6qjeF.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/6ERCPRGkG8kx0AYsnYXcUlpROgc.jpg",
+                "overview": "It's just days before Christmas in London, but not everyone is full of good cheer - as a maniac with a pathological hatred of Santa Claus stalks the streets, butchering any man that’s unlucky enough to be wandering around dressed as Old Saint Nick.",
+                "certificate": "R",
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Violence & Gore",
+                    "severity": "Severe"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Severe"
+                  }
+                ],
+                "cast": [
+                  {
+                    "name": "Edmund Purdom",
+                    "nconst": "nm0700803",
+                    "character": "Chief Inspector Harris",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTc0ODkzNDcyNV5BMl5BanBnXkFtZTgwNjIwMDkwMzE@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Pieces",
+                      "year": 1982,
+                      "tconst": "tt0082748"
+                    }
+                  },
+                  {
+                    "name": "Alan Lake",
+                    "nconst": "nm0482113",
+                    "character": "Giles Harrison",
+                    "photo": null,
+                    "knownFor": {
+                      "title": "The Avengers",
+                      "year": 1961,
+                      "tconst": "tt0054518"
+                    }
+                  },
+                  {
+                    "name": "Belinda Mayne",
+                    "nconst": "nm0562797",
+                    "character": "Kate Briosky",
+                    "photo": null,
+                    "knownFor": {
+                      "title": "Krull",
+                      "year": 1983,
+                      "tconst": "tt0085811"
+                    }
+                  }
+                ],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt0089038/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0089038",
+                  "wiki": "https://en.wikipedia.org/wiki/Don't_Open_till_Christmas"
                 }
               }
             }
@@ -167,206 +285,31 @@
           "slug": "friday-grindhouse-a-go-go",
           "items": [
             {
-              "title": "Trancers",
-              "year": "1984",
-              "display": "Trancers (1984)",
+              "title": "Silent Night Deadly Night 2",
+              "year": "1987",
+              "display": "Silent Night Deadly Night 2 (1987)",
               "akas": [],
-              "imdbId": "tt0090192",
-              "imdbRating": 6,
-              "imdbVotes": 9310,
+              "imdbId": "tt0093974",
+              "imdbRating": 3.9,
+              "imdbVotes": 10937,
               "info": {
-                "imdbId": "tt0090192",
-                "cleanTitle": "Trancers",
-                "cleanYear": 1984,
-                "rating": 5.9,
-                "runtime": 77,
+                "imdbId": "tt0093974",
+                "cleanTitle": "Silent Night, Deadly Night Part 2",
+                "cleanYear": 1987,
+                "rating": 4.3,
+                "runtime": 88,
                 "genres": [
-                  "Science Fiction",
-                  "Crime",
-                  "Action"
-                ],
-                "poster": "https://image.tmdb.org/t/p/w342/4Qx4KrimPXFNw8yRUBaZldcN8Ma.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/v6OO1ZbiOQVcF4GSvkw00chhgr2.jpg",
-                "overview": "Angel City trooper Jack Deth is sent back in time from 2247 to 1985 L.A. to inhabit the body of his ancestor. Deth's assignment is to find his archenemy, Whistler, who turns people into zombies, before the fiend is able to kill all the ancestors of the future's governing council.",
-                "certificate": "PG-13",
-                "parentalGuide": [
-                  {
-                    "category": "Sex & Nudity",
-                    "severity": "None"
-                  },
-                  {
-                    "category": "Violence & Gore",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Profanity",
-                    "severity": "Moderate"
-                  },
-                  {
-                    "category": "Alcohol, Drugs & Smoking",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Frightening & Intense Scenes",
-                    "severity": "Mild"
-                  }
-                ],
-                "cast": [
-                  {
-                    "name": "Tim Thomerson",
-                    "nconst": "nm0859772",
-                    "character": "Jack Deth",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMTg5NzEyNzI4MV5BMl5BanBnXkFtZTYwNTY1MDAz._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Near Dark",
-                      "year": 1987,
-                      "tconst": "tt0093605"
-                    }
-                  },
-                  {
-                    "name": "Helen Hunt",
-                    "nconst": "nm0000166",
-                    "character": "Leena",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMTM1OTk1ODIwMV5BMl5BanBnXkFtZTcwMTA0MTIwOQ@@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "As Good as It Gets",
-                      "year": 1997,
-                      "tconst": "tt0119822"
-                    }
-                  },
-                  {
-                    "name": "Michael Stefani",
-                    "nconst": "nm0824966",
-                    "character": "Whistler",
-                    "photo": null,
-                    "knownFor": {
-                      "title": "Mission: Impossible",
-                      "year": 1966,
-                      "tconst": "tt0060009"
-                    }
-                  }
-                ],
-                "killCount": null,
-                "links": {
-                  "imdb": "https://www.imdb.com/title/tt0090192/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0090192",
-                  "wiki": "https://en.wikipedia.org/wiki/Trancers"
-                }
-              }
-            },
-            {
-              "title": "Black Christmas",
-              "year": "1974",
-              "display": "Black Christmas (1974)",
-              "akas": [],
-              "imdbId": "tt0071222",
-              "imdbRating": 7.1,
-              "imdbVotes": 58080,
-              "info": {
-                "imdbId": "tt0071222",
-                "cleanTitle": "Black Christmas",
-                "cleanYear": 1974,
-                "rating": 7,
-                "runtime": 98,
-                "genres": [
-                  "Horror",
-                  "Mystery",
-                  "Crime"
-                ],
-                "poster": "https://image.tmdb.org/t/p/w342/ym0QcbrKNujzDyAU1IHGYUdRWub.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/7nxNnR9yftqVUoFvBdfr2akgu2A.jpg",
-                "overview": "As the residents of the Pi Kappa Sigma sorority house prepare for the festive season, a stranger begins to harass them with a series of obscene phone calls.",
-                "certificate": "R",
-                "parentalGuide": [
-                  {
-                    "category": "Sex & Nudity",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Violence & Gore",
-                    "severity": "Moderate"
-                  },
-                  {
-                    "category": "Profanity",
-                    "severity": "Severe"
-                  },
-                  {
-                    "category": "Alcohol, Drugs & Smoking",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Frightening & Intense Scenes",
-                    "severity": "Severe"
-                  }
-                ],
-                "cast": [
-                  {
-                    "name": "Olivia Hussey",
-                    "nconst": "nm0001377",
-                    "character": "Jess Bradford",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BZTk5NTc1Y2QtNzc1NS00ODJhLTk0MGYtZmU2Mzk3NjIwYTMwXkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "It",
-                      "year": 1990,
-                      "tconst": "tt0099864"
-                    }
-                  },
-                  {
-                    "name": "Keir Dullea",
-                    "nconst": "nm0001158",
-                    "character": "Peter",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMzFjZmUwNTgtYWQwYy00ZTUzLWE4MTEtZTQ1ZDVmZDNhZmFkXkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "2001: A Space Odyssey",
-                      "year": 1968,
-                      "tconst": "tt0062622"
-                    }
-                  },
-                  {
-                    "name": "Margot Kidder",
-                    "nconst": "nm0452288",
-                    "character": "Barb",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMjQ5OTQ5NDg5OV5BMl5BanBnXkFtZTgwMDYwMjE1NTM@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Superman",
-                      "year": 1978,
-                      "tconst": "tt0078346"
-                    }
-                  }
-                ],
-                "killCount": 7,
-                "links": {
-                  "imdb": "https://www.imdb.com/title/tt0071222/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0071222",
-                  "wiki": "https://en.wikipedia.org/wiki/Black_Christmas_(1974_film)"
-                }
-              }
-            },
-            {
-              "title": "Blood Beat",
-              "year": "1983",
-              "display": "Blood Beat (1983)",
-              "akas": [],
-              "imdbId": "tt0088822",
-              "imdbRating": 4.6,
-              "imdbVotes": 1889,
-              "info": {
-                "imdbId": "tt0088822",
-                "cleanTitle": "Blood Beat",
-                "cleanYear": 1983,
-                "rating": 4.5,
-                "runtime": 86,
-                "genres": [
+                  "Comedy",
                   "Horror"
                 ],
-                "poster": "https://image.tmdb.org/t/p/w342/ym1N2A5CSJiZGaF3mfnUpmdltx5.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/orOrFfaaQgBEY4Cq2iep4xxRvCI.jpg",
-                "overview": "Sarah and her boyfriend have decided to spend Christmas at his home in rural Wisconsin. However, upon arriving, she begins to feel a strange presence around her, and a mysterious figure garbed in a Samurai outfit begins murdering the townsfolk.",
+                "poster": "https://image.tmdb.org/t/p/w342/bg2wBjg5zNoVxZnt7RarVQBxUuj.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/gxAwYyGguTQEupsSR6Tzv7Nvrcn.jpg",
+                "overview": "Ricky is released from a mental hospital, taking with him the memory of his brother Billy's death and embarking on a journey of relentless revenge.",
                 "certificate": "R",
                 "parentalGuide": [
                   {
                     "category": "Sex & Nudity",
-                    "severity": "Mild"
+                    "severity": "Moderate"
                   },
                   {
                     "category": "Violence & Gore",
@@ -374,11 +317,11 @@
                   },
                   {
                     "category": "Profanity",
-                    "severity": "Mild"
+                    "severity": "Moderate"
                   },
                   {
                     "category": "Alcohol, Drugs & Smoking",
-                    "severity": "None"
+                    "severity": "Mild"
                   },
                   {
                     "category": "Frightening & Intense Scenes",
@@ -387,38 +330,227 @@
                 ],
                 "cast": [
                   {
-                    "name": "Helen Benton",
-                    "nconst": "nm0072929",
-                    "character": "Cathy",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BOGFmYmRhMzctNDMwYi00OGI0LWFkN2EtNGY3NmZjNjRlYzFjXkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": null
-                  },
-                  {
-                    "name": "Terry Brown",
-                    "nconst": "nm0114771",
-                    "character": "Gary",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BYWFlOTZjNDAtM2Y4MS00ZWE5LTgzMjgtMDEwMzVkNzBhMGNjXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "name": "Eric Freeman",
+                    "nconst": "nm0153004",
+                    "character": "Ricky Caldwell",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BOWIzZWIzMzctOWEzMC00MjBhLWEyMWQtYjk3M2MzMTkzOTc5XkEyXkFqcGc@._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "The Princess Diaries",
-                      "year": 2001,
-                      "tconst": "tt0247638"
+                      "title": "In Living Color",
+                      "year": 1990,
+                      "tconst": "tt0098830"
                     }
                   },
                   {
-                    "name": "Dana Day",
-                    "nconst": "nm1148369",
-                    "character": "Dolly",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BZDA4ZGZkNDAtZmY2My00MTM1LTgwZjEtZGEwYzY4NGE0ZDVlXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "name": "James Newman",
+                    "nconst": "nm0628119",
+                    "character": "Dr. Henry Bloom",
+                    "photo": null,
+                    "knownFor": {
+                      "title": "Evan Almighty",
+                      "year": 2007,
+                      "tconst": "tt0413099"
+                    }
+                  },
+                  {
+                    "name": "Elizabeth Kaitan",
+                    "nconst": "nm0435250",
+                    "character": "Jennifer",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BODAwODA3YjUtZmZkYi00ZjBhLWIzMTUtYTA2NTQyMWY2NDFlXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Twins",
+                      "year": 1988,
+                      "tconst": "tt0096320"
+                    }
+                  }
+                ],
+                "killCount": 13,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt0093974/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0093974",
+                  "wiki": "https://en.wikipedia.org/wiki/Silent_Night%2C_Deadly_Night_Part_2"
+                }
+              }
+            },
+            {
+              "title": "Treevenge",
+              "year": "2009",
+              "display": "Treevenge (2009)",
+              "akas": [],
+              "imdbId": "tt1343750",
+              "imdbRating": 7.3,
+              "imdbVotes": 3231,
+              "info": {
+                "imdbId": "tt1343750",
+                "cleanTitle": "Treevenge",
+                "cleanYear": 2008,
+                "rating": 6.7,
+                "runtime": 16,
+                "genres": [
+                  "Horror",
+                  "Comedy"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/f6CSUFegpqyvG7k5y3pUnpikAH1.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/x4LIiJtae15SkoGDKOBb6jWZs2g.jpg",
+                "overview": "Treevenge details the experiences and horrifying reality of the lives of Christmas trees. Clearly, for trees, Christmas isn’t the exciting “peace on earth” that is experienced by most. After being hacked down, and shipped away from their homes, they quickly become strung up, screwed into an upright position for all to see, exposed in a humiliation of garish decorations. But this Christmas will be different, this Christmas the trees have had enough, this Christmas the trees will fight back. Treevenge could be a short film about the end of days for Christmas trees, or perhaps, the end of humanity?",
+                "certificate": null,
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Violence & Gore",
+                    "severity": "Severe"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "Severe"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Severe"
+                  }
+                ],
+                "cast": [
+                  {
+                    "name": "Jonathan Torrens",
+                    "nconst": "nm0868474",
+                    "character": "Jim Macmichael",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTg1NjQ5OTM0Ml5BMl5BanBnXkFtZTcwNzg3NzgyMQ@@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Trailer Park Boys",
+                      "year": 2001,
+                      "tconst": "tt0290988"
+                    }
+                  },
+                  {
+                    "name": "Sarah Dunsworth",
+                    "nconst": "nm0243085",
+                    "character": "Cadence Macmichael",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTM0ODExMzQyNV5BMl5BanBnXkFtZTcwMDY5NTgwOA@@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Trailer Park Boys",
+                      "year": 2001,
+                      "tconst": "tt0290988"
+                    }
+                  },
+                  {
+                    "name": "Maris Morgan",
+                    "nconst": "nm4644409",
+                    "character": "Krista Macmichael",
+                    "photo": null,
                     "knownFor": null
                   }
                 ],
-                "killCount": null,
+                "killCount": 8,
                 "links": {
-                  "imdb": "https://www.imdb.com/title/tt0088822/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0088822",
-                  "wiki": "https://en.wikipedia.org/wiki/Khaidi_(1983_film)"
+                  "imdb": "https://www.imdb.com/title/tt1343750/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt1343750",
+                  "wiki": "https://en.wikipedia.org/wiki/Treevenge"
                 }
               }
+            },
+            {
+              "title": "Santa’s Slay",
+              "year": "2005",
+              "display": "Santa’s Slay (2005)",
+              "akas": [],
+              "imdbId": "tt0393685",
+              "imdbRating": 5.4,
+              "imdbVotes": 12717,
+              "info": {
+                "imdbId": "tt0393685",
+                "cleanTitle": "Santa's Slay",
+                "cleanYear": 2005,
+                "rating": 5.5,
+                "runtime": 85,
+                "genres": [
+                  "Comedy",
+                  "Fantasy",
+                  "Horror"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/sdd0TRVpMjAViiBPq0oufYOHg0m.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/xOfUAMzceH38mHxrm84CNXBteuT.jpg",
+                "overview": "Santa Claus is actually a demon who lost a bet with an angel, so he became the giver of toys and happiness. But this year the bet is off, and Santa is about to return to his evil ways.",
+                "certificate": "R",
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Violence & Gore",
+                    "severity": "Severe"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Moderate"
+                  }
+                ],
+                "cast": [
+                  {
+                    "name": "Bill Goldberg",
+                    "nconst": "nm0004966",
+                    "character": "Santa",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTcxNjMzNzI1OF5BMl5BanBnXkFtZTYwODYzNDE1._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "The Longest Yard",
+                      "year": 2005,
+                      "tconst": "tt0398165"
+                    }
+                  },
+                  {
+                    "name": "Douglas Smith",
+                    "nconst": "nm0808022",
+                    "character": "Nicolas Yuleson",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BZjA3ZmNjOWQtM2M2NC00NDZjLWE5NTYtMWM1ZjQyMGQ0ZjFhXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Big Little Lies",
+                      "year": 2017,
+                      "tconst": "tt3920596"
+                    }
+                  },
+                  {
+                    "name": "Emilie de Ravin",
+                    "nconst": "nm0211087",
+                    "character": "Mary 'Mac' Mackenzie",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMmY0MGM5Y2ItNDk2Yy00ZDQwLTk5Y2ItM2UxYTZjNTZhM2I4XkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Lost",
+                      "year": 2004,
+                      "tconst": "tt0411008"
+                    }
+                  }
+                ],
+                "killCount": 41,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt0393685/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0393685",
+                  "wiki": "https://en.wikipedia.org/wiki/Santa's_Slay"
+                }
+              }
+            },
+            {
+              "title": "The Gingerdead Man",
+              "year": "2009",
+              "display": "The Gingerdead Man (2009)",
+              "akas": [],
+              "imdbId": null,
+              "imdbRating": null,
+              "imdbVotes": null,
+              "info": null
             }
           ]
         },
@@ -427,30 +559,117 @@
           "slug": "friday-night-freak-show",
           "items": [
             {
-              "title": "Santa Claws",
-              "year": "1996",
-              "display": "Santa Claws (1996)",
+              "title": "Christmas Bloody Christmas",
+              "year": "2022",
+              "display": "Christmas Bloody Christmas (2022)",
               "akas": [],
-              "imdbId": "tt0117549",
-              "imdbRating": 3.2,
-              "imdbVotes": 1072,
+              "imdbId": "tt22042742",
+              "imdbRating": 5.1,
+              "imdbVotes": 7668,
               "info": {
-                "imdbId": "tt0117549",
-                "cleanTitle": "Santa Claws",
-                "cleanYear": 1996,
-                "rating": 3.2,
-                "runtime": 83,
+                "imdbId": "tt22042742",
+                "cleanTitle": "Christmas Bloody Christmas",
+                "cleanYear": 2022,
+                "rating": 5.3,
+                "runtime": 87,
                 "genres": [
                   "Horror"
                 ],
-                "poster": "https://image.tmdb.org/t/p/w342/m9ktBVhFfFznsMqU1EsRNKRbRWj.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/ideJjuwsAHS7ry2bs69dQ5k84eB.jpg",
-                "overview": "A young man finds his divorced mother having sex with a man in a Santa Claus hat and shoots them both dead. Years later, now thinking he is Santa Claus, the man develops an obsession with an erotic horror film star named Raven and begins stalking her.",
+                "poster": "https://image.tmdb.org/t/p/w342/60Dy8eA5QyUHKHBmojXUtZxWdo8.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/evxXVJtomJJbAXcDxF6wsCJzVDe.jpg",
+                "overview": "It's Christmas Eve and Tori just wants to get drunk and party, but when a robotic Santa Claus at a nearby toy store goes haywire and begins a rampant killing spree through her small town, she's forced into a battle for survival.",
+                "certificate": "Not Rated",
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Violence & Gore",
+                    "severity": "Severe"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "Severe"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Moderate"
+                  }
+                ],
+                "cast": [
+                  {
+                    "name": "Riley Dandy",
+                    "nconst": "nm6035288",
+                    "character": "Tori Tooms",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BYTJkMGE4NjItNmRiYi00MjM4LThhOWYtNTc1YjkyMzFlZTQxXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Interceptor",
+                      "year": 2022,
+                      "tconst": "tt14174940"
+                    }
+                  },
+                  {
+                    "name": "Sam Delich",
+                    "nconst": "nm6431173",
+                    "character": "Robbie Reynolds",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BNzRjMzI1OGItMTI4Yy00MGYxLThiNDItNGY0NDljZDg4OTIwXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Spiderhead",
+                      "year": 2022,
+                      "tconst": "tt9783600"
+                    }
+                  },
+                  {
+                    "name": "Jonah Ray",
+                    "nconst": "nm2370462",
+                    "character": "Jay",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BNjJiZjg3NGItZWE0Mi00ZTMwLTliZjQtNzdlODA3NGYwNTQ3XkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Weird: The Al Yankovic Story",
+                      "year": 2022,
+                      "tconst": "tt17076046"
+                    }
+                  }
+                ],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt22042742/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt22042742",
+                  "wiki": "https://en.wikipedia.org/wiki/Black_Christmas_(1974_film)"
+                }
+              }
+            },
+            {
+              "title": "Silent Night Deadly Night 5: The Toy Maker",
+              "year": "1991",
+              "display": "Silent Night Deadly Night 5: The Toy Maker (1991)",
+              "akas": [],
+              "imdbId": "tt0105410",
+              "imdbRating": 4.7,
+              "imdbVotes": 3589,
+              "info": {
+                "imdbId": "tt0105410",
+                "cleanTitle": "Silent Night, Deadly Night 5: The Toy Maker",
+                "cleanYear": 1991,
+                "rating": 4.7,
+                "runtime": 87,
+                "genres": [
+                  "Horror",
+                  "Science Fiction"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/dSA5fLdk14CglFluKVMohrjo7L4.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/4RkCzcqSaCB0cwL2g01H9vBoaEg.jpg",
+                "overview": "A toy maker's creations display some very human -- and deadly -- tendencies.",
                 "certificate": "R",
                 "parentalGuide": [
                   {
                     "category": "Sex & Nudity",
-                    "severity": "Moderate"
+                    "severity": "Mild"
                   },
                   {
                     "category": "Violence & Gore",
@@ -458,154 +677,68 @@
                   },
                   {
                     "category": "Profanity",
-                    "severity": "Severe"
-                  },
-                  {
-                    "category": "Alcohol, Drugs & Smoking",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Frightening & Intense Scenes",
-                    "severity": "Moderate"
-                  }
-                ],
-                "cast": [
-                  {
-                    "name": "Debbie Rochon",
-                    "nconst": "nm0004193",
-                    "character": "Raven Quinn",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMzIyNDAyMDY2NF5BMl5BanBnXkFtZTcwNTY1MzEzMQ@@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Flesh of the Unforgiven",
-                      "year": 2025,
-                      "tconst": "tt32421430"
-                    }
-                  },
-                  {
-                    "name": "Grant Sullivan",
-                    "nconst": "nm1930912",
-                    "character": "Wayne",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BYmI1MmI1YjMtYzI2Zi00NDNkLWI4ZTEtN2E5MmY2NTI0MTM2XkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "CSI: Crime Scene Investigation",
-                      "year": 2000,
-                      "tconst": "tt0247082"
-                    }
-                  },
-                  {
-                    "name": "John Mowod",
-                    "nconst": "nm0610286",
-                    "character": "Eric Quinn",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BYjg2YTNkMzItYzJkMC00ZjI1LWI5MWQtNGM3ODg5N2ZjNDkyXkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Lorenzo's Oil",
-                      "year": 1992,
-                      "tconst": "tt0104756"
-                    }
-                  }
-                ],
-                "killCount": null,
-                "links": {
-                  "imdb": "https://www.imdb.com/title/tt0117549/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0117549",
-                  "wiki": "https://en.wikipedia.org/wiki/Santa_Claws_(1996_film)"
-                }
-              }
-            },
-            {
-              "title": "All Through the House",
-              "year": "2015",
-              "display": "All Through the House (2015)",
-              "akas": [],
-              "imdbId": "tt4278962",
-              "imdbRating": 4.4,
-              "imdbVotes": 2712,
-              "info": {
-                "imdbId": "tt4278962",
-                "cleanTitle": "All Through the House",
-                "cleanYear": 2015,
-                "rating": 4.5,
-                "runtime": 80,
-                "genres": [
-                  "Horror"
-                ],
-                "poster": "https://image.tmdb.org/t/p/w342/f6SDQW6fH5jojqXkN3fQwPgUWNJ.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/eG5ybEjFQDlLIZUsSvMvH7LTbZ2.jpg",
-                "overview": "A deranged masked Santa-Slayer comes to town for some yuletide-terror. He leaves behind a bloody trail of mutilated bodies as he hunts his way to the front steps of the town's most feared and notorious home.",
-                "certificate": "TV-MA",
-                "parentalGuide": [
-                  {
-                    "category": "Sex & Nudity",
-                    "severity": "Severe"
-                  },
-                  {
-                    "category": "Violence & Gore",
-                    "severity": "Severe"
-                  },
-                  {
-                    "category": "Profanity",
                     "severity": "Mild"
                   },
                   {
                     "category": "Alcohol, Drugs & Smoking",
-                    "severity": "Mild"
+                    "severity": "None"
                   },
                   {
                     "category": "Frightening & Intense Scenes",
-                    "severity": "Moderate"
+                    "severity": "Severe"
                   }
                 ],
                 "cast": [
                   {
-                    "name": "Ashley Mary Nunes",
-                    "nconst": "nm5066609",
-                    "character": "Rachel Kimmel",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BYjRhNWM2OTEtN2RjNS00ZjBhLThjODctNGZmMzJlOTEwNDRlXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "name": "William Thorne",
+                    "nconst": "nm0861437",
+                    "character": "Derek",
+                    "photo": null,
                     "knownFor": {
-                      "title": "Robot Combat League",
-                      "year": 2013,
-                      "tconst": "tt2555256"
+                      "title": "Bill & Ted's Bogus Journey",
+                      "year": 1991,
+                      "tconst": "tt0101452"
                     }
                   },
                   {
-                    "name": "Jessica Cameron",
-                    "nconst": "nm2781723",
-                    "character": "Sheila",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMjMzMGM2MjctZTI3My00OTA1LWFhMTQtZmY2MmFkMmY4YTM2XkEyXkFqcGc@._V1_UX120_.jpg",
+                    "name": "Jane Higginson",
+                    "nconst": "nm0383522",
+                    "character": "Sarah Quinn",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BYzlkMWZlNzktMjgwOS00ZDJhLThjOTYtODg3MWM2ODE0MmY0XkEyXkFqcGc@._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "Camel Spiders",
-                      "year": 2011,
-                      "tconst": "tt1618372"
+                      "title": "General Hospital",
+                      "year": 1963,
+                      "tconst": "tt0056758"
                     }
                   },
                   {
-                    "name": "Melynda Kiring",
-                    "nconst": "nm5210434",
-                    "character": "Mrs. Garrett",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BOTI1ZmUwZTEtOTNjNC00MDA2LWJkZjEtYzIyN2U0ZjZkOGQwXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "name": "Van Quattro",
+                    "nconst": "nm0703013",
+                    "character": "Tom Quinn",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BOTdlMDk1NDctYjU3Ni00YTM0LTliMGYtZGEwZWQ4YzVhZDY0XkEyXkFqcGc@._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "Here Comes Santa",
-                      "year": 2011,
-                      "tconst": "tt2333366"
+                      "title": "Fight Club",
+                      "year": 1999,
+                      "tconst": "tt0137523"
                     }
                   }
                 ],
-                "killCount": null,
+                "killCount": 5,
                 "links": {
-                  "imdb": "https://www.imdb.com/title/tt4278962/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt4278962",
-                  "wiki": "https://en.wikipedia.org/wiki/All_Through_the_House"
+                  "imdb": "https://www.imdb.com/title/tt0105410/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0105410",
+                  "wiki": "https://en.wikipedia.org/wiki/Silent_Night%2C_Deadly_Night_5%3A_The_Toy_Maker"
                 }
               }
             },
             {
-              "title": "Silent Night Zombie Night",
-              "year": "2011",
-              "display": "Silent Night Zombie Night (2011)",
+              "title": "Silent Night",
+              "year": "2012",
+              "display": "Silent Night (2012)",
               "akas": [],
               "imdbId": "tt2347497",
               "imdbRating": 5.3,
-              "imdbVotes": 10934,
+              "imdbVotes": 10985,
               "info": {
                 "imdbId": "tt2347497",
                 "cleanTitle": "Silent Night",
@@ -671,7 +804,7 @@
                     "name": "Donal Logue",
                     "nconst": "nm0006610",
                     "character": "Santa Jim",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMTA0MjQ1Njc2NDdeQTJeQWpwZ15BbWU3MDM0OTU2Mzk@._V1_UX120_.jpg",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BOWNjZGE0NmMtOGMwYy00M2M4LWE3OTMtOTMxZDg3YWJmMjIyXkEyXkFqcGc@._V1_UX120_.jpg",
                     "knownFor": {
                       "title": "Zodiac",
                       "year": 2007,
@@ -683,14 +816,14 @@
                 "links": {
                   "imdb": "https://www.imdb.com/title/tt2347497/",
                   "letterboxd": "https://letterboxd.com/imdb/tt2347497",
-                  "wiki": "https://en.wikipedia.org/wiki/Silent_Night_(2012_film)"
+                  "wiki": null
                 }
               }
             }
           ]
         }
       ],
-      "date": "2026-12-18"
+      "date": "2026-12-25"
     },
     {
       "day": "Saturday",
@@ -700,404 +833,362 @@
           "slug": "psychedelic-saturday",
           "items": [
             {
-              "title": "The Christmas Dragon",
-              "year": "2014",
-              "display": "The Christmas Dragon (2014)",
+              "title": "Ski Wolf",
+              "year": "2008",
+              "display": "Ski Wolf (2008)",
               "akas": [],
-              "imdbId": "tt3918686",
-              "imdbRating": 4.5,
-              "imdbVotes": 1046,
-              "info": {
-                "imdbId": "tt3918686",
-                "cleanTitle": "The Christmas Dragon",
-                "cleanYear": 2014,
-                "rating": 6,
-                "runtime": 106,
-                "genres": [
-                  "Family",
-                  "Fantasy",
-                  "Adventure"
-                ],
-                "poster": "https://image.tmdb.org/t/p/w342/kUjPBs8T1g68Ho2gtd60fpSOmZM.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/8BRJA1OApbAOqH8f3f5MDQhVXP2.jpg",
-                "overview": "After receiving a magic crystal from a dying elf and a message to save the North and the fading spirit of Christmas, Ayden, an orphaned girl, sets out along with her friends to fulfil his last wish.",
-                "certificate": null,
-                "parentalGuide": [
-                  {
-                    "category": "Sex & Nudity",
-                    "severity": "None"
-                  },
-                  {
-                    "category": "Violence & Gore",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Profanity",
-                    "severity": "None"
-                  },
-                  {
-                    "category": "Alcohol, Drugs & Smoking",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Frightening & Intense Scenes",
-                    "severity": "Moderate"
-                  }
-                ],
-                "cast": [
-                  {
-                    "name": "Bailee Michelle Johnson",
-                    "nconst": "nm4121613",
-                    "character": "Ayden",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BOWZjNGUxMTUtN2EzNi00ZWJlLWI4ZjItNGFiYzMzYmY1MThmXkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "127 Hours",
-                      "year": 2010,
-                      "tconst": "tt1542344"
-                    }
-                  },
-                  {
-                    "name": "Paris Warner",
-                    "nconst": "nm6455381",
-                    "character": "Rosalynne",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BYzE1Y2U5YzAtMmZhYy00YWU1LWE2NGQtMzdiM2ZiNjY1NjBlXkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Not Cinderella's Type",
-                      "year": 2018,
-                      "tconst": "tt7231572"
-                    }
-                  },
-                  {
-                    "name": "David DeVilliers",
-                    "nconst": "nm4423693",
-                    "character": "Fin",
-                    "photo": null,
-                    "knownFor": {
-                      "title": "The Aquabats! Super Show!",
-                      "year": 2012,
-                      "tconst": "tt2228547"
-                    }
-                  }
-                ],
-                "killCount": null,
-                "links": {
-                  "imdb": "https://www.imdb.com/title/tt3918686/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt3918686",
-                  "wiki": "https://en.wikipedia.org/wiki/The_Christmas_Dragon"
-                }
-              }
-            },
-            {
-              "title": "Christmas Rush",
-              "year": "2002",
-              "display": "Christmas Rush (2002) aka Breakaway",
-              "akas": [
-                "Breakaway"
-              ],
-              "imdbId": "tt0315398",
-              "imdbRating": 5.1,
-              "imdbVotes": 883,
-              "info": {
-                "imdbId": "tt0315398",
-                "cleanTitle": "Christmas Rush",
-                "cleanYear": 2002,
-                "rating": 4.9,
-                "runtime": 100,
-                "genres": [
-                  "Action",
-                  "TV Movie"
-                ],
-                "poster": "https://image.tmdb.org/t/p/w342/zlyl33LAwld0WfCVLQ4D2x8B1LQ.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/iPEnevtKyOCVAfV8zoakS0cfPVA.jpg",
-                "overview": "In the season of giving, the department took his badge. Criminals took his wife. Now, one cop is taking matters into his own hands",
-                "certificate": "TV-PG",
-                "parentalGuide": [
-                  {
-                    "category": "Sex & Nudity",
-                    "severity": "None"
-                  },
-                  {
-                    "category": "Violence & Gore",
-                    "severity": "Moderate"
-                  }
-                ],
-                "cast": [
-                  {
-                    "name": "Dean Cain",
-                    "nconst": "nm0001002",
-                    "character": "Lt. Cornelius Morgan",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMTg5MDEzNDQ4MF5BMl5BanBnXkFtZTcwNzgxODQzMQ@@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Rat Race",
-                      "year": 2001,
-                      "tconst": "tt0250687"
-                    }
-                  },
-                  {
-                    "name": "Erika Eleniak",
-                    "nconst": "nm0000143",
-                    "character": "Catherine 'Cat' Morgan",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMjAyMTMxNzI5N15BMl5BanBnXkFtZTgwMjI0MDI1MDI@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "E.T. the Extra-Terrestrial",
-                      "year": 1982,
-                      "tconst": "tt0083866"
-                    }
-                  },
-                  {
-                    "name": "Roman Podhora",
-                    "nconst": "nm0687999",
-                    "character": "Rich Rajinsky",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BNWNkMTExNzItY2Q1Zi00ODA4LWIxYjUtZjViNWJiNDE3MjA2XkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Chicago",
-                      "year": 2002,
-                      "tconst": "tt0299658"
-                    }
-                  }
-                ],
-                "killCount": null,
-                "links": {
-                  "imdb": "https://www.imdb.com/title/tt0315398/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0315398",
-                  "wiki": "https://en.wikipedia.org/wiki/List_of_Christmas_films"
-                }
-              }
-            },
-            {
-              "title": "Jack Frost",
-              "year": "1997",
-              "display": "Jack Frost (1997)",
-              "akas": [],
-              "imdbId": "tt0116671",
+              "imdbId": "tt5899256",
               "imdbRating": 4.7,
-              "imdbVotes": 12337,
+              "imdbVotes": 69,
               "info": {
-                "imdbId": "tt0116671",
-                "cleanTitle": "Jack Frost",
-                "cleanYear": 1997,
-                "rating": 4.1,
-                "runtime": 86,
+                "imdbId": "tt5899256",
+                "cleanTitle": "Ski Wolf",
+                "cleanYear": 2008,
+                "rating": 4.7,
+                "runtime": 71,
                 "genres": [
-                  "Fantasy",
                   "Horror",
                   "Comedy"
                 ],
-                "poster": "https://image.tmdb.org/t/p/w342/sXOATwGluNbb9ezfG6DvXCiXvJp.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/mS7jSri8EP12a3h7Gg0oOkZ2Pv4.jpg",
-                "overview": "On his way to be executed, the vehicle containing notorious serial killer Jack Frost collides with a hazardous chemical truck, turning him into a snow covered mutant and unleashing him on the unsuspecting town of Snomonton.",
-                "certificate": "R",
-                "parentalGuide": [
-                  {
-                    "category": "Sex & Nudity",
-                    "severity": "Moderate"
-                  },
-                  {
-                    "category": "Violence & Gore",
-                    "severity": "Severe"
-                  },
-                  {
-                    "category": "Profanity",
-                    "severity": "Moderate"
-                  },
-                  {
-                    "category": "Alcohol, Drugs & Smoking",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Frightening & Intense Scenes",
-                    "severity": "Moderate"
-                  }
-                ],
+                "poster": "https://image.tmdb.org/t/p/w342/vFNiXNSNiyCwDGvH78cpVUhF5Gc.jpg",
+                "backdrop": "https://m.media-amazon.com/images/M/MV5BMWZiN2M0OWMtYzFiOS00YWFlLWIwZDgtMWJlMTY4NTkyMjg1XkEyXkFqcGc@._V1_.jpg",
+                "overview": "Inspired by the 1980s comedy hits Teen Wolf and Ski School, this low-budget spoof centers on a group of ski bums who are forced to momentarily set their non-stop partying ways aside to save their favorite ski resort from a hostile takeover. Packed with mischief, mayhem and moon-worshipping werewolves, this hilarious B-movie stars Casey Bowker, cult film legend Trent Haaga and adult film star Alix Lakehurst.",
+                "certificate": null,
+                "parentalGuide": [],
                 "cast": [
                   {
-                    "name": "Scott MacDonald",
-                    "nconst": "nm0531924",
-                    "character": "Jack Frost",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMDgwMGMzYjEtYTYxZS00NDcxLTlkYzUtYjRiZjFiYjBmNzMxXkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Jarhead",
-                      "year": 2005,
-                      "tconst": "tt0418763"
-                    }
-                  },
-                  {
-                    "name": "Christopher Allport",
-                    "nconst": "nm0021597",
-                    "character": "Sam",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMTU1MTY3NjM1NV5BMl5BanBnXkFtZTcwNDQ5Njc3MQ@@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "To Live and Die in L.A.",
-                      "year": 1985,
-                      "tconst": "tt0090180"
-                    }
-                  },
-                  {
-                    "name": "Stephen Mendel",
-                    "nconst": "nm0578833",
-                    "character": "Agent Manners",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BNWNhM2M4ZDAtZmExYS00OWFmLTk2MzktODkyMjE5MGQ0ZjExXkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Grey's Anatomy",
-                      "year": 2005,
-                      "tconst": "tt0413573"
-                    }
-                  }
-                ],
-                "killCount": 10,
-                "links": {
-                  "imdb": "https://www.imdb.com/title/tt0116671/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0116671",
-                  "wiki": "https://en.wikipedia.org/wiki/Jack_Frost_(1997_film)"
-                }
-              }
-            }
-          ]
-        }
-      ],
-      "date": "2026-12-19"
-    },
-    {
-      "day": "Saturday",
-      "sections": [
-        {
-          "name": "Christmas Bingo Begins!",
-          "slug": "christmas-bingo-begins",
-          "items": [
-            {
-              "title": "Silent Night Deadly Night",
-              "year": "1984",
-              "display": "Silent Night Deadly Night (1984)",
-              "akas": [],
-              "imdbId": "tt0088117",
-              "imdbRating": 5.8,
-              "imdbVotes": 23095,
-              "info": {
-                "imdbId": "tt0088117",
-                "cleanTitle": "Silent Night, Deadly Night",
-                "cleanYear": 1984,
-                "rating": 5.9,
-                "runtime": 79,
-                "genres": [
-                  "Thriller",
-                  "Horror"
-                ],
-                "poster": "https://image.tmdb.org/t/p/w342/ypj2JwAN4vWcc4zSqFCTgUwMbJV.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/x2vgmjG6yPh6dT6U4057KqsWXKh.jpg",
-                "overview": "After a man dressed as Santa Claus brutally murders Billy Chapman's parents, little Billy then endures the cruelty of a sadistic nun at his orphanage. Years later, when adult Billy has to fill in for an absent in-store Santa, his childhood trauma brings him to the breaking point.",
-                "certificate": "R",
-                "parentalGuide": [
-                  {
-                    "category": "Sex & Nudity",
-                    "severity": "Severe"
-                  },
-                  {
-                    "category": "Violence & Gore",
-                    "severity": "Severe"
-                  },
-                  {
-                    "category": "Profanity",
-                    "severity": "Moderate"
-                  },
-                  {
-                    "category": "Alcohol, Drugs & Smoking",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Frightening & Intense Scenes",
-                    "severity": "Severe"
-                  }
-                ],
-                "cast": [
-                  {
-                    "name": "Lilyan Chauvin",
-                    "nconst": "nm0154412",
-                    "character": "Mother Superior",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BNGU2ZGQyOTMtN2ZhNy00YmZhLWJmODgtNWE2NWRlMzJiMmUxXkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Catch Me If You Can",
-                      "year": 2002,
-                      "tconst": "tt0264464"
-                    }
-                  },
-                  {
-                    "name": "Gilmer McCormick",
-                    "nconst": "nm0566525",
-                    "character": "Sister Margaret",
+                    "name": "Casey Bowker",
+                    "nconst": "nm0101173",
+                    "character": "Scott Bateman",
                     "photo": null,
                     "knownFor": {
-                      "title": "Slaughterhouse-Five",
-                      "year": 1972,
-                      "tconst": "tt0069280"
+                      "title": "Teenape Vs. The Monster Nazi Apocalypse",
+                      "year": 2009,
+                      "tconst": "tt2700870"
                     }
                   },
                   {
-                    "name": "Toni Nero",
-                    "nconst": "nm0626270",
-                    "character": "Pamela",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BNzIzYmEwOTItNjljNS00ODE5LThmNzctMWMzYTJmMzFlOWY4XkEyXkFqcGc@._V1_UX120_.jpg",
+                    "name": "Trent Haaga",
+                    "nconst": "nm0351772",
+                    "character": "Ralston Zabka",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTQ2ODA2OTUzNl5BMl5BanBnXkFtZTgwNjQzNjQ1MjE@._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "Knight Rider",
-                      "year": 1982,
-                      "tconst": "tt0083437"
+                      "title": "Cheap Thrills",
+                      "year": 2013,
+                      "tconst": "tt2389182"
+                    }
+                  },
+                  {
+                    "name": "Billy Garberina",
+                    "nconst": "nm1435481",
+                    "character": "Uncle Bill",
+                    "photo": null,
+                    "knownFor": {
+                      "title": "Necroville",
+                      "year": 2007,
+                      "tconst": "tt1105289"
                     }
                   }
                 ],
-                "killCount": 13,
+                "killCount": null,
                 "links": {
-                  "imdb": "https://www.imdb.com/title/tt0088117/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0088117",
-                  "wiki": "https://en.wikipedia.org/wiki/Silent_Night%2C_Deadly_Night_(2025_film)"
+                  "imdb": "https://www.imdb.com/title/tt5899256/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt5899256",
+                  "wiki": "https://en.wikipedia.org/wiki/Kit_DesLauriers"
                 }
               }
             },
             {
-              "title": "I Come in Peace",
-              "year": "1995",
-              "display": "I Come in Peace (1995)",
+              "title": "Death Dimension",
+              "year": "1978",
+              "display": "Death Dimension (1978)",
               "akas": [],
-              "imdbId": null,
-              "imdbRating": null,
-              "imdbVotes": null,
-              "info": null
+              "imdbId": "tt0077408",
+              "imdbRating": 4.1,
+              "imdbVotes": 995,
+              "info": {
+                "imdbId": "tt0077408",
+                "cleanTitle": "Death Dimension",
+                "cleanYear": 1978,
+                "rating": 4.4,
+                "runtime": 88,
+                "genres": [
+                  "Action",
+                  "Science Fiction"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/2glYBCere8Dz5PGtCQg5zYjxedG.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/kWDpn5McVwf190a9dtafkzFmIqj.jpg",
+                "overview": "The Pig has a plan to eradicate some people with a freeze bomb that instantly freezes people to death. It is up to Detective Ash to stop him and protect the woman with the secret to the ice bomb embedded in a microdot under the skin of her forehead.",
+                "certificate": "R",
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Violence & Gore",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Mild"
+                  }
+                ],
+                "cast": [
+                  {
+                    "name": "Jim Kelly",
+                    "nconst": "nm0446485",
+                    "character": "Lt. Detective I. J. Ash",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BNDliZmVhMGQtNTE2My00MDk4LWE4YWQtMGQ5YzgwMWE4ZDlkXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Enter the Dragon",
+                      "year": 1973,
+                      "tconst": "tt0070034"
+                    }
+                  },
+                  {
+                    "name": "Harold Sakata",
+                    "nconst": "nm0757138",
+                    "character": "Santo 'The Pig' Massino",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BNzUzNzcxODg5NV5BMl5BanBnXkFtZTcwMTUxNTgzNA@@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Goldfinger",
+                      "year": 1964,
+                      "tconst": "tt0058150"
+                    }
+                  },
+                  {
+                    "name": "George Lazenby",
+                    "nconst": "nm0493872",
+                    "character": "Capt. Gallagher",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTQyMTI4OTMyNV5BMl5BanBnXkFtZTcwMTkyMzY0NA@@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "On Her Majesty's Secret Service",
+                      "year": 1969,
+                      "tconst": "tt0064757"
+                    }
+                  }
+                ],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt0077408/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0077408",
+                  "wiki": "https://en.wikipedia.org/wiki/Death_Dimension"
+                }
+              }
             },
             {
-              "title": "Christmas Evil",
-              "year": "1984",
-              "display": "Christmas Evil (1984)",
+              "title": "Black Dog",
+              "year": "1998",
+              "display": "Black Dog (1998)",
               "akas": [],
-              "imdbId": null,
-              "imdbRating": null,
-              "imdbVotes": null,
-              "info": null
+              "imdbId": "tt0120610",
+              "imdbRating": 5.5,
+              "imdbVotes": 10942,
+              "info": {
+                "imdbId": "tt0120610",
+                "cleanTitle": "Black Dog",
+                "cleanYear": 1998,
+                "rating": 6.4,
+                "runtime": 88,
+                "genres": [
+                  "Action",
+                  "Thriller"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/8hvt4L3EXWq3ANutok32ODQIGwV.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/g3OIqGPv36wGfe86NPjzWpAmQ7Y.jpg",
+                "overview": "An ex-con takes a job driving a truck cross country. What he doesn't know is that the truck is filled with illegal weapons and now he must fight to survive and save his family.",
+                "certificate": "PG-13",
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "None"
+                  },
+                  {
+                    "category": "Violence & Gore",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
+                    "severity": "None"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Mild"
+                  }
+                ],
+                "cast": [
+                  {
+                    "name": "Patrick Swayze",
+                    "nconst": "nm0000664",
+                    "character": "Jack Crews",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BNDM2NjI0MjYyMV5BMl5BanBnXkFtZTYwMjY1ODMz._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Dirty Dancing",
+                      "year": 1987,
+                      "tconst": "tt0092890"
+                    }
+                  },
+                  {
+                    "name": "Randy Travis",
+                    "nconst": "nm0871430",
+                    "character": "Earl",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTAyODY5ODUxMDdeQTJeQWpwZ15BbWU4MDI0NjAyMzQz._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "National Treasure: Book of Secrets",
+                      "year": 2007,
+                      "tconst": "tt0465234"
+                    }
+                  },
+                  {
+                    "name": "Meat Loaf",
+                    "nconst": "nm0001533",
+                    "character": "Red",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTIzNTQ4MjYyOV5BMl5BanBnXkFtZTcwNzgwNTEzMg@@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Fight Club",
+                      "year": 1999,
+                      "tconst": "tt0137523"
+                    }
+                  }
+                ],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt0120610/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0120610",
+                  "wiki": null
+                }
+              }
             }
           ]
         },
         {
-          "name": "Red Light Saturday Night",
-          "slug": "red-light-saturday-night",
+          "name": "Saturday Prime Time Drive-In",
+          "slug": "saturday-prime-time-drive-in",
           "items": [
             {
-              "title": "Last Stop on the Night Train",
-              "year": "1975",
-              "display": "Last Stop on the Night Train (1975)",
+              "title": "Deathstalker II: Duel of the Titans",
+              "year": "1987",
+              "display": "Deathstalker II: Duel of the Titans (1987)",
               "akas": [],
-              "imdbId": "tt0073836",
-              "imdbRating": 6.1,
-              "imdbVotes": 4113,
+              "imdbId": "tt0092860",
+              "imdbRating": 5.2,
+              "imdbVotes": 4957,
               "info": {
-                "imdbId": "tt0073836",
-                "cleanTitle": "Late Night Trains",
-                "cleanYear": 1975,
-                "rating": 6.1,
-                "runtime": 94,
+                "imdbId": "tt0092860",
+                "cleanTitle": "Deathstalker II: Duel of the Titans",
+                "cleanYear": 1987,
+                "rating": 5.7,
+                "runtime": 77,
                 "genres": [
-                  "Thriller",
-                  "Horror"
+                  "Action",
+                  "Adventure",
+                  "Comedy",
+                  "Fantasy"
                 ],
-                "poster": "https://image.tmdb.org/t/p/w342/2LDH11OuWVH1AdTqUVfSukkSfLa.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/7EkLWYI9y3WshPTSBzDH3YqIf1K.jpg",
-                "overview": "Two young women, Margaret and Lisa, are set to take the overnight train from Munich in Germany to stay with Lisa's parents in Italy for Christmas.  Unfortunately a pair of psychotic hoodlums and an equally demented nymphomaniac woman terrorize the pair.",
+                "poster": "https://image.tmdb.org/t/p/w342/uWWGVspUqMezWpXcaaB3yglWp8F.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/gw4AIyuNJApEfKYn00tkEqEoWlu.jpg",
+                "overview": "Deathstalker helps Reena the Seer out of a few jams, and she solicits his help for a bigger task. She reveals that she is actually Princess Evie, but the evil sorcerer had her abducted and cloned in order to seize control of the kingdom. Together they travel to the evil sorcerer's stronghold to restore the princess to her rightful position, encountering challenges along the way both from the sorcerer's goons and the fierce Amazon women.",
+                "certificate": "R",
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Violence & Gore",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Mild"
+                  }
+                ],
+                "cast": [
+                  {
+                    "name": "John Terlesky",
+                    "nconst": "nm0855613",
+                    "character": "Deathstalker",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BZDYyN2Y5YmEtMzEzZS00ZDc2LTkzZDItYTIyNWY3ODVmOTk0XkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Cerberus",
+                      "year": 2005,
+                      "tconst": "tt0421121"
+                    }
+                  },
+                  {
+                    "name": "Monique Gabrielle",
+                    "nconst": "nm0001249",
+                    "character": "Reena the Seer",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BNDRhN2IyZGYtZDdkNC00OGEzLTlkNGUtNGUwZTBiMThjNDc1XkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Bachelor Party",
+                      "year": 1984,
+                      "tconst": "tt0086927"
+                    }
+                  },
+                  {
+                    "name": "John Lazar",
+                    "nconst": "nm0493677",
+                    "character": "Jarek the Sorcerer",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTY5NDYyNDI3MV5BMl5BanBnXkFtZTcwODU3NDYzMQ@@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Beyond the Valley of the Dolls",
+                      "year": 1970,
+                      "tconst": "tt0065466"
+                    }
+                  }
+                ],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt0092860/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0092860",
+                  "wiki": "https://en.wikipedia.org/wiki/Conan_the_Barbarian_(1982_film)"
+                }
+              }
+            },
+            {
+              "title": "Phantasm III: Lord of the Dead",
+              "year": "1994",
+              "display": "Phantasm III: Lord of the Dead (1994)",
+              "akas": [],
+              "imdbId": "tt0110823",
+              "imdbRating": 6,
+              "imdbVotes": 11864,
+              "info": {
+                "imdbId": "tt0110823",
+                "cleanTitle": "Phantasm III: Lord of the Dead",
+                "cleanYear": 1994,
+                "rating": 5.8,
+                "runtime": 91,
+                "genres": [
+                  "Horror",
+                  "Science Fiction",
+                  "Action"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/uFv3H39YgyL568PTse5jGB6Ll8a.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/uLZ3NgKf2qLjSPyqNIEYYMABboB.jpg",
+                "overview": "The Tall Man, that imposing menace from Morningside Mortuary, is back and once again haunting the thoughts of the now-adult Mike and his friend, ex-Ice Cream vendor Reggie. The two continue their hunt for the mysterious figure and in his path of destruction encounter a variety of dangerous situations, friends and enemies.",
                 "certificate": "R",
                 "parentalGuide": [
                   {
@@ -1114,77 +1205,79 @@
                   },
                   {
                     "category": "Alcohol, Drugs & Smoking",
-                    "severity": "Moderate"
+                    "severity": "None"
                   },
                   {
                     "category": "Frightening & Intense Scenes",
-                    "severity": "Severe"
+                    "severity": "Moderate"
                   }
                 ],
                 "cast": [
                   {
-                    "name": "Flavio Bucci",
-                    "nconst": "nm0117885",
-                    "character": "Blackie",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMzU0MTE3Njg4OF5BMl5BanBnXkFtZTcwOTc3NzA0Mg@@._V1_UX120_.jpg",
+                    "name": "Reggie Bannister",
+                    "nconst": "nm0052410",
+                    "character": "Reggie",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BZWExODNiNGQtZWJjNC00NTliLTg2MjctNzU1ODhlZTFkZTFlXkEyXkFqcGc@._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "Grease",
-                      "year": 1978,
-                      "tconst": "tt0077631"
+                      "title": "Phantasm",
+                      "year": 1979,
+                      "tconst": "tt0079714"
                     }
                   },
                   {
-                    "name": "Macha Méril",
-                    "nconst": "nm0617736",
-                    "character": "The Lady on the Train",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BZjM1ZDEyMmYtZDdkZC00OGZjLTk1ODgtODVhOTgwY2JhYTJhXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "name": "A. Michael Baldwin",
+                    "nconst": "nm0049853",
+                    "character": "Mike",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BNTE5NmEwODAtMGI3MC00Y2ZjLWE1ZTItN2MyYTc1YzNhZWNmXkEyXkFqcGc@._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "Belle de Jour",
-                      "year": 1967,
-                      "tconst": "tt0061395"
+                      "title": "Phantasm",
+                      "year": 1979,
+                      "tconst": "tt0079714"
                     }
                   },
                   {
-                    "name": "Gianfranco De Grassi",
-                    "nconst": "nm0208656",
-                    "character": "Curly",
-                    "photo": null,
+                    "name": "Bill Thornbury",
+                    "nconst": "nm0861332",
+                    "character": "Jody",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BZjY3M2JlMGItNzdlZS00NWI4LTkxNjYtNmNmOTgwNGNiODVmXkEyXkFqcGc@._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "Savage Three",
-                      "year": 1975,
-                      "tconst": "tt0072966"
+                      "title": "Phantasm",
+                      "year": 1979,
+                      "tconst": "tt0079714"
                     }
                   }
                 ],
                 "killCount": null,
                 "links": {
-                  "imdb": "https://www.imdb.com/title/tt0073836/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0073836",
-                  "wiki": "https://en.wikipedia.org/wiki/Last_Stop_on_the_Night_Train"
+                  "imdb": "https://www.imdb.com/title/tt0110823/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0110823",
+                  "wiki": "https://en.wikipedia.org/wiki/Phantasm_III%3A_Lord_of_the_Dead"
                 }
               }
             },
             {
-              "title": "Bikini Bloodbath: Christmas",
-              "year": "2009",
-              "display": "Bikini Bloodbath: Christmas (2009)",
-              "akas": [],
-              "imdbId": "tt1146278",
-              "imdbRating": 4,
-              "imdbVotes": 219,
+              "title": "Plankton",
+              "year": "1994",
+              "display": "Plankton (1994) aka Creatures of the Abyss",
+              "akas": [
+                "Creatures of the Abyss"
+              ],
+              "imdbId": "tt0198913",
+              "imdbRating": 4.4,
+              "imdbVotes": 1149,
               "info": {
-                "imdbId": "tt1146278",
-                "cleanTitle": "Bikini Bloodbath: Christmas",
-                "cleanYear": 2009,
-                "rating": 3.9,
-                "runtime": 73,
+                "imdbId": "tt0198913",
+                "cleanTitle": "Creatures from the Abyss",
+                "cleanYear": 1994,
+                "rating": 4.4,
+                "runtime": 86,
                 "genres": [
-                  "Comedy",
-                  "Horror"
+                  "Horror",
+                  "Science Fiction"
                 ],
-                "poster": "https://image.tmdb.org/t/p/w342/kBNnPhBt7umLtlRFTGioBZHavFu.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/cXW7lPYh1sX8CTfH1UNNOOJDxvb.jpg",
-                "overview": "Jenny and Sharon are stalked by a killer chef ... again? This time ... It's Christmas.",
+                "poster": "https://image.tmdb.org/t/p/w342/gbNHmBsLTgEEehrJj37Uk6xZnYT.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/tZ0w21Hi0MoL7dPclJZ695zJ5Wn.jpg",
+                "overview": "Five teenagers embark on a boating trip off the coast of Florida. The teens get hopelessly lost at sea after they get caught in a fierce storm. Fortunately, the quintet stumble across an abandoned yacht in the middle of the ocean with a mysterious biology lab on board it. Unfortunately, there are also ferocious mutated prehistoric fish running amok on the yacht. Will any of the teens survive this harrowing ordeal?",
                 "certificate": "Not Rated",
                 "parentalGuide": [
                   {
@@ -1197,11 +1290,11 @@
                   },
                   {
                     "category": "Profanity",
-                    "severity": "Severe"
+                    "severity": "Moderate"
                   },
                   {
                     "category": "Alcohol, Drugs & Smoking",
-                    "severity": "Moderate"
+                    "severity": "Mild"
                   },
                   {
                     "category": "Frightening & Intense Scenes",
@@ -1210,68 +1303,74 @@
                 ],
                 "cast": [
                   {
-                    "name": "Debbie Rochon",
-                    "nconst": "nm0004193",
-                    "character": "Ms. Johnson",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMzIyNDAyMDY2NF5BMl5BanBnXkFtZTcwNTY1MzEzMQ@@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Flesh of the Unforgiven",
-                      "year": 2025,
-                      "tconst": "tt32421430"
-                    }
-                  },
-                  {
-                    "name": "Rachael Robbins",
-                    "nconst": "nm0730436",
-                    "character": "Jenny",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMTY1MjQwMzE1Nl5BMl5BanBnXkFtZTYwNDIzMzcy._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Methodic",
-                      "year": 2007,
-                      "tconst": "tt1067078"
-                    }
-                  },
-                  {
-                    "name": "Phil Hall",
-                    "nconst": "nm1843684",
-                    "character": "Gina Davis",
+                    "name": "Tony Domenici",
+                    "nconst": "nm1205113",
+                    "character": "Mike",
                     "photo": null,
                     "knownFor": {
-                      "title": "Fat Girl",
-                      "year": 2001,
-                      "tconst": "tt0243255"
+                      "title": "Don Matteo",
+                      "year": 2000,
+                      "tconst": "tt0178132"
+                    }
+                  },
+                  {
+                    "name": "Carlo Bon",
+                    "nconst": "nm15760868",
+                    "character": "Bobby",
+                    "photo": null,
+                    "knownFor": {
+                      "title": "Circle of Fear",
+                      "year": 1992,
+                      "tconst": "tt0198286"
+                    }
+                  },
+                  {
+                    "name": "Sharon Marino",
+                    "nconst": "nm0878654",
+                    "character": "Margareth",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BYzMyMDkxMGUtN2YxNi00OWUyLWFiODgtZTg2ZWU5ZGRhNWFmXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "A Fish Called Wanda",
+                      "year": 1988,
+                      "tconst": "tt0095159"
                     }
                   }
                 ],
                 "killCount": null,
                 "links": {
-                  "imdb": "https://www.imdb.com/title/tt1146278/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt1146278",
-                  "wiki": "https://en.wikipedia.org/wiki/Monique_Dupree"
+                  "imdb": "https://www.imdb.com/title/tt0198913/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0198913",
+                  "wiki": "https://en.wikipedia.org/wiki/Creatures_from_the_Abyss"
                 }
               }
-            },
+            }
+          ]
+        },
+        {
+          "name": "Red Light Saturday Night",
+          "slug": "red-light-saturday-night",
+          "items": [
             {
-              "title": "XXX-mas",
-              "year": "2023",
-              "display": "XXX-mas (2023)",
+              "title": "A Virgin Among the Living Dead",
+              "year": "1973",
+              "display": "A Virgin Among the Living Dead (1973)",
               "akas": [],
-              "imdbId": "tt27635828",
-              "imdbRating": 4.3,
-              "imdbVotes": 245,
+              "imdbId": "tt0066914",
+              "imdbRating": 4.9,
+              "imdbVotes": 3077,
               "info": {
-                "imdbId": "tt27635828",
-                "cleanTitle": "XXX-Mas",
-                "cleanYear": 2023,
-                "rating": 3.2,
-                "runtime": 73,
+                "imdbId": "tt0066914",
+                "cleanTitle": "A Virgin Among the Living Dead",
+                "cleanYear": 1973,
+                "rating": 4.8,
+                "runtime": 79,
                 "genres": [
                   "Horror"
                 ],
-                "poster": "https://image.tmdb.org/t/p/w342/8K3MzHzKWTdSeQ1tIGUOCluoDvs.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/iPiBdm4oKlYCqjGdOUQXU3vX7rU.jpg",
-                "overview": "A blood-thirsty Santa wreaks havoc on the set of an eccentric adult film director's latest production.",
-                "certificate": null,
+                "poster": "https://image.tmdb.org/t/p/w342/e07MrDe4dOZDZZCWEOwbiSmRlW9.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/whw3d4loX1b80U5XjKmJZyHbf8H.jpg",
+                "overview": "A girl arrives from London to visit her estranged relatives in a remote castle for the reading of her father's will. After a while she discovers that they are all in fact dead and her decision to live with them turns into a nightmare. Unable to leave she's drawn into a macabre underworld through visions of nude satanic rituals and her own impending sacrifice.",
+                "certificate": "Not Rated",
                 "parentalGuide": [
                   {
                     "category": "Sex & Nudity",
@@ -1279,68 +1378,217 @@
                   },
                   {
                     "category": "Violence & Gore",
-                    "severity": "Severe"
+                    "severity": "Moderate"
                   },
                   {
                     "category": "Profanity",
-                    "severity": "Severe"
+                    "severity": "Mild"
                   },
                   {
                     "category": "Alcohol, Drugs & Smoking",
-                    "severity": "Severe"
+                    "severity": "Mild"
                   },
                   {
                     "category": "Frightening & Intense Scenes",
-                    "severity": "Severe"
+                    "severity": "Moderate"
                   }
                 ],
                 "cast": [
                   {
-                    "name": "Drew Marvick",
-                    "nconst": "nm2664384",
-                    "character": "Santa Claus",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMGRkMGQ2ZWEtYjY1YS00MWYwLTgxYjEtZmIxNGNlNDJjY2NhXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "name": "Christina von Blanc",
+                    "nconst": "nm0079513",
+                    "character": "Christina",
+                    "photo": null,
                     "knownFor": {
-                      "title": "Pool Party Massacre",
-                      "year": 2017,
-                      "tconst": "tt5923752"
+                      "title": "Bell from Hell",
+                      "year": 1973,
+                      "tconst": "tt0069838"
                     }
                   },
                   {
-                    "name": "Felissa Rose",
-                    "nconst": "nm0741378",
-                    "character": "Lana Luscious",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMTgxNjk5NDkwN15BMl5BanBnXkFtZTcwNjIyOTkyMQ@@._V1_UX120_.jpg",
+                    "name": "Carmen Yazalde",
+                    "nconst": "nm0629548",
+                    "character": "Carmencé - Abigail and Howard's Daughter",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BOGM4NGZlZmQtNzM4MC00MWNiLWExMTEtNDk2ZTkxY2U4OWQxXkEyXkFqcGc@._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "Sleepaway Camp",
-                      "year": 1983,
-                      "tconst": "tt0086320"
+                      "title": "Dracula, Prisoner of Frankenstein",
+                      "year": 1972,
+                      "tconst": "tt0065660"
                     }
                   },
                   {
-                    "name": "Morrigan Thompson-Milam",
-                    "nconst": "nm9454937",
-                    "character": "Kristy Kreme",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMTU3ZGVlMTgtNWYyYi00MjMzLWI3OTUtYjk2MmE1YjU1NDhjXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "name": "Anne Libert",
+                    "nconst": "nm0508826",
+                    "character": "The Queen of the Night",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMmRkNzY1NDItMDZjMC00ZTliLTk1OWMtMzFiM2ZjYTEyOWU5XkEyXkFqcGc@._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "Debbie Does Demons",
-                      "year": 2023,
-                      "tconst": "tt12391962"
+                      "title": "The Erotic Rites of Frankenstein",
+                      "year": 1973,
+                      "tconst": "tt0068559"
                     }
                   }
                 ],
                 "killCount": null,
                 "links": {
-                  "imdb": "https://www.imdb.com/title/tt27635828/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt27635828",
-                  "wiki": "https://en.wikipedia.org/wiki/Desi_Lydic"
+                  "imdb": "https://www.imdb.com/title/tt0066914/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0066914",
+                  "wiki": "https://en.wikipedia.org/wiki/A_Virgin_Among_the_Living_Dead"
+                }
+              }
+            },
+            {
+              "title": "Pervert!",
+              "year": "2005",
+              "display": "Pervert! (2005)",
+              "akas": [],
+              "imdbId": "tt0460898",
+              "imdbRating": 4.5,
+              "imdbVotes": 2613,
+              "info": {
+                "imdbId": "tt0460898",
+                "cleanTitle": "Pervert!",
+                "cleanYear": 2005,
+                "rating": 4.9,
+                "runtime": 81,
+                "genres": [
+                  "Comedy",
+                  "Horror"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/byRmwND80CVgsKoC5Im2dDXv4aM.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/c8nSzFW59HSL2eWc3Nz07d2VhoX.jpg",
+                "overview": "While visiting his Bible-thumping yet lecherous father in the desert, randy college student James tries everything he can to hook up with the local curvaceous cuties, but his sex quest stalls when a bloodthirsty killer targets every buxom beauty in sight.",
+                "certificate": "Unrated",
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "Severe"
+                  },
+                  {
+                    "category": "Violence & Gore",
+                    "severity": "None"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Mild"
+                  }
+                ],
+                "cast": [
+                  {
+                    "name": "Malik Carter",
+                    "nconst": "nm0141790",
+                    "character": "Narrator",
+                    "photo": null,
+                    "knownFor": {
+                      "title": "Cobra",
+                      "year": 1986,
+                      "tconst": "tt0090859"
+                    }
+                  },
+                  {
+                    "name": "Sean Andrews",
+                    "nconst": "nm1458550",
+                    "character": "James",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BM2I4ZjMzMWMtNTYyOS00Y2UwLWFkNjQtMzk4ZTcwMDlhZjZhXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "The Smell of Success",
+                      "year": 2009,
+                      "tconst": "tt0985695"
+                    }
+                  },
+                  {
+                    "name": "Tula",
+                    "nconst": "nm1928956",
+                    "character": "Hitchhiker",
+                    "photo": null,
+                    "knownFor": null
+                  }
+                ],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt0460898/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0460898",
+                  "wiki": "https://en.wikipedia.org/wiki/Pervert!"
+                }
+              }
+            },
+            {
+              "title": "Die Watching",
+              "year": "1993",
+              "display": "Die Watching (1993)",
+              "akas": [],
+              "imdbId": "tt0106718",
+              "imdbRating": 4.3,
+              "imdbVotes": 333,
+              "info": {
+                "imdbId": "tt0106718",
+                "cleanTitle": "Die Watching",
+                "cleanYear": 1993,
+                "rating": 3,
+                "runtime": 88,
+                "genres": [
+                  "Horror",
+                  "Crime"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/w3uanncLtbavsPEVAPhaEWWlZ60.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/v7Q1A0vnaGXTdymR288pECQP5Ed.jpg",
+                "overview": "A serial killer who makes his living as an adult video maker/editor, becomes involved with an artist neighbour. He tries to keep his secret from her, but the police are slowly closing in on him.",
+                "certificate": "R",
+                "parentalGuide": null,
+                "cast": [
+                  {
+                    "name": "Christopher Atkins",
+                    "nconst": "nm0000803",
+                    "character": "Michael Terrence",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTU5NDM1NzE4OF5BMl5BanBnXkFtZTcwOTQ2MDU1Mw@@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "The Blue Lagoon",
+                      "year": 1980,
+                      "tconst": "tt0080453"
+                    }
+                  },
+                  {
+                    "name": "Vali Ashton",
+                    "nconst": "nm0039281",
+                    "character": "Nola Carlisle",
+                    "photo": null,
+                    "knownFor": {
+                      "title": "Blue Desert",
+                      "year": 1991,
+                      "tconst": "tt0101486"
+                    }
+                  },
+                  {
+                    "name": "Mike Jacobs Jr.",
+                    "nconst": "nm0414307",
+                    "character": "Adam Parker",
+                    "photo": null,
+                    "knownFor": {
+                      "title": "American Rampage",
+                      "year": 1989,
+                      "tconst": "tt0166972"
+                    }
+                  }
+                ],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt0106718/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0106718",
+                  "wiki": "https://en.wikipedia.org/wiki/Die_Watching"
                 }
               }
             }
           ]
         }
       ],
-      "date": "2026-12-19"
+      "date": "2026-12-26"
     },
     {
       "day": "Sunday",
@@ -1350,240 +1598,222 @@
           "slug": "the-sunday-classics",
           "items": [
             {
-              "title": "Santa Claus",
-              "year": "1959",
-              "display": "Santa Claus (1959)",
+              "title": "Snow Devils",
+              "year": "1967",
+              "display": "Snow Devils (1967)",
               "akas": [],
-              "imdbId": "tt0053241",
-              "imdbRating": 2.8,
-              "imdbVotes": 5437,
+              "imdbId": "tt0059104",
+              "imdbRating": 3.6,
+              "imdbVotes": 761,
               "info": {
-                "imdbId": "tt0053241",
-                "cleanTitle": "Santa Claus",
-                "cleanYear": 1959,
-                "rating": 6.7,
-                "runtime": 94,
+                "imdbId": "tt0059104",
+                "cleanTitle": "Snow Devils",
+                "cleanYear": 1967,
+                "rating": 3.7,
+                "runtime": 90,
                 "genres": [
-                  "Family",
-                  "Fantasy",
-                  "Comedy"
+                  "Science Fiction",
+                  "Adventure"
                 ],
-                "poster": "https://image.tmdb.org/t/p/w342/yZJsOKOh2JIUhZAaYt51R4sPYXA.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/eQQ0JokxpSbEN0QDeeishIYYM5k.jpg",
-                "overview": "Pitch, the mean-spirited devil, is trying to ruin Christmas. Santa Claus teams up with Merlin the Magician and the children of the world in order to save the day!",
+                "poster": "https://image.tmdb.org/t/p/w342/5mELeig8FzX2PcLlMx1R7SWEf8B.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/3arno04if3ibsfi078OjO6GISjG.jpg",
+                "overview": "A heroic expedition braves snow-whipped precipices and discovers the dreaded humanoids. But wait – these are extraterrestrial yetis who zipped in from outer space to conquer Earth by melting the polar ice caps with high-energy proton fields. Will mankind be global-warmed into surrender?",
                 "certificate": "G",
-                "parentalGuide": [
-                  {
-                    "category": "Sex & Nudity",
-                    "severity": "None"
-                  },
-                  {
-                    "category": "Violence & Gore",
-                    "severity": "None"
-                  },
-                  {
-                    "category": "Profanity",
-                    "severity": "None"
-                  },
-                  {
-                    "category": "Alcohol, Drugs & Smoking",
-                    "severity": "Mild"
-                  },
-                  {
-                    "category": "Frightening & Intense Scenes",
-                    "severity": "Mild"
-                  }
-                ],
-                "cast": [
-                  {
-                    "name": "José Elías Moreno",
-                    "nconst": "nm0604032",
-                    "character": "Santa Claus",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BNWIwOGM1NGQtNDBmNi00MDQ0LWEzMjAtNzM5M2U2ZmZiODEzXkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Las tres perfectas casadas",
-                      "year": 1953,
-                      "tconst": "tt0045260"
-                    }
-                  },
-                  {
-                    "name": "Cesáreo Quezadas 'Pulgarcito'",
-                    "nconst": "nm0703411",
-                    "character": "Pedro",
-                    "photo": null,
-                    "knownFor": {
-                      "title": "Tom Thumb and Little Red Riding Hood",
-                      "year": 1962,
-                      "tconst": "tt0053694"
-                    }
-                  },
-                  {
-                    "name": "José Luis Aguirre 'Trotsky'",
-                    "nconst": "nm2304330",
-                    "character": "El Diablo",
-                    "photo": null,
-                    "knownFor": {
-                      "title": "Salón de belleza",
-                      "year": 1951,
-                      "tconst": "tt0265686"
-                    }
-                  }
-                ],
-                "killCount": null,
-                "links": {
-                  "imdb": "https://www.imdb.com/title/tt0053241/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0053241",
-                  "wiki": null
-                }
-              }
-            },
-            {
-              "title": "The Christmas Martian",
-              "year": "1971",
-              "display": "The Christmas Martian (1971)",
-              "akas": [],
-              "imdbId": "tt0067400",
-              "imdbRating": 4.4,
-              "imdbVotes": 326,
-              "info": {
-                "imdbId": "tt0067400",
-                "cleanTitle": "The Christmas Martian",
-                "cleanYear": 1971,
-                "rating": 4.6,
-                "runtime": 65,
-                "genres": [
-                  "Family",
-                  "Comedy",
-                  "Science Fiction"
-                ],
-                "poster": "https://image.tmdb.org/t/p/w342/8SWOTsRpmjQGmgPztK0IFcxDIfK.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/3SzmUjfKSMslKOSYoe4F8YdsmCC.jpg",
-                "overview": "A martian comes to a small town in Quebec and becomes friends with the town children. He gives them candy to get the children into his spacecraft. This alarms the parents but he wins them over and they have a great big Christmas party.",
-                "certificate": null,
                 "parentalGuide": null,
                 "cast": [
                   {
-                    "name": "Catherine Leduc",
-                    "nconst": "nm0496660",
-                    "character": "Katou",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BOGRhY2Y2YTYtMzFjNS00OWY3LWIzYTItMDRiNzkwODQ0MTI5XkEyXkFqcGc@._V1_UX120_.jpg",
+                    "name": "Giacomo Rossi Stuart",
+                    "nconst": "nm0744351",
+                    "character": "Cmdr. Rod Jackson",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTM0ODM3MTM4MF5BMl5BanBnXkFtZTcwNTU5ODg0NA@@._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "Tout le monde en parle",
-                      "year": 2004,
-                      "tconst": "tt0431577"
+                      "title": "The Last Man on Earth",
+                      "year": 1964,
+                      "tconst": "tt0058700"
                     }
                   },
                   {
-                    "name": "François Gosselin",
-                    "nconst": "nm0331622",
-                    "character": "François",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BNmEwMDNmNzgtYmRiZC00MjUyLWIxNTktOTAzYjliMTc0YjhjXkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": null
+                    "name": "Ombretta Colli",
+                    "nconst": "nm0171851",
+                    "character": "Lisa Nielson",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTk2NDMxMmMtZDkzMi00OGE1LTg0OTAtYmRlMTdlZmYzZmQ5XkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "The Terrace",
+                      "year": 1980,
+                      "tconst": "tt0081616"
+                    }
                   },
                   {
-                    "name": "Marcel Sabourin",
-                    "nconst": "nm0754889",
-                    "character": "Le Martien",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BZDc2YTcyOGYtMDliYS00Yjg2LWJjMTEtNGVkMjQ0MmY5M2I5XkEyXkFqcGc@._V1_UX120_.jpg",
+                    "name": "Renato Baldini",
+                    "nconst": "nm0049766",
+                    "character": "Lt. Jim Harris",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMDcyZDVmODItMmZlYi00MGIxLTk3NjMtNjBkMTBmMzU5ZTQ5XkEyXkFqcGc@._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "The Sum of All Fears",
-                      "year": 2002,
-                      "tconst": "tt0164184"
+                      "title": "Girl with a Suitcase",
+                      "year": 1961,
+                      "tconst": "tt0054225"
                     }
                   }
                 ],
                 "killCount": null,
                 "links": {
-                  "imdb": "https://www.imdb.com/title/tt0067400/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0067400",
-                  "wiki": "https://en.wikipedia.org/wiki/The_Christmas_Martian"
+                  "imdb": "https://www.imdb.com/title/tt0059104/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0059104",
+                  "wiki": "https://en.wikipedia.org/wiki/The_Snow_Queen_(2012_film)"
                 }
               }
             },
             {
-              "title": "Santa and the Ice Cream Bunny",
-              "year": "1972",
-              "display": "Santa and the Ice Cream Bunny (1972)",
+              "title": "Winter Kill",
+              "year": "1974",
+              "display": "Winter Kill (1974)",
               "akas": [],
-              "imdbId": "tt0138074",
-              "imdbRating": 1.4,
-              "imdbVotes": 1825,
+              "imdbId": "tt0072411",
+              "imdbRating": 7,
+              "imdbVotes": 371,
               "info": {
-                "imdbId": "tt0138074",
-                "cleanTitle": "Santa and the Ice Cream Bunny",
-                "cleanYear": 1972,
-                "rating": 2.7,
-                "runtime": 70,
+                "imdbId": "tt0072411",
+                "cleanTitle": "Winter Kill",
+                "cleanYear": 1974,
+                "rating": 7.1,
+                "runtime": 94,
                 "genres": [
-                  "Fantasy",
-                  "Family"
+                  "Thriller",
+                  "Mystery",
+                  "TV Movie"
                 ],
-                "poster": "https://image.tmdb.org/t/p/w342/nyxCEzLSnMfA3zgaeCZPbf10Wmh.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/nDdtx8siYsOHEfCPx8rRVDY3MIM.jpg",
-                "overview": "Santa Claus finds his sleigh stuck in the sand on a Florida beach only days before Christmas Eve.",
-                "certificate": "G",
-                "parentalGuide": [
-                  {
-                    "category": "Sex & Nudity",
-                    "severity": "None"
-                  },
-                  {
-                    "category": "Violence & Gore",
-                    "severity": "None"
-                  },
-                  {
-                    "category": "Profanity",
-                    "severity": "None"
-                  },
-                  {
-                    "category": "Alcohol, Drugs & Smoking",
-                    "severity": "None"
-                  },
-                  {
-                    "category": "Frightening & Intense Scenes",
-                    "severity": "None"
-                  }
-                ],
+                "poster": "https://image.tmdb.org/t/p/w342/cY9zidDjFc0A4sjBuG0owlFZBxE.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/tHjj8km0eX18vMwAr6eQKgxRfZg.jpg",
+                "overview": "Someone is shooting the residents of a mountain resort town. Sheriff McNeill (Andy Griffith) must figure out the connection that links the victims and find the sniper before he (or she) kills again, and before the town council relieves him of duty.",
+                "certificate": "Not Rated",
+                "parentalGuide": null,
                 "cast": [
                   {
-                    "name": "Jay Ripley",
-                    "nconst": "nm0728009",
-                    "character": "Santa Claus",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BNzk2NjE1MDAtOTc2Mi00ZTFlLTkwZmYtMWEwNzZkYjdkYzg4XkEyXkFqcGc@._V1_UX120_.jpg",
+                    "name": "Andy Griffith",
+                    "nconst": "nm0341431",
+                    "character": "Sheriff Sam McNeill",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BNjU4NDg4OTI2M15BMl5BanBnXkFtZTYwMjU4Nzc4._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "True Grit",
-                      "year": 1969,
-                      "tconst": "tt0065126"
+                      "title": "Waitress",
+                      "year": 2007,
+                      "tconst": "tt0473308"
                     }
                   },
                   {
-                    "name": "Shay Garner",
-                    "nconst": "nm0307104",
-                    "character": "Thumbelina",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BOGIzYjA0OTQtZTM0Ny00OGEyLThhOWYtODk1ZTM0OTJkMGQ5XkEyXkFqcGc@._V1_UX120_.jpg",
+                    "name": "John Larch",
+                    "nconst": "nm0488024",
+                    "character": "Dr. Bill Hammond",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BNWUyMGRlYjctODE5YS00NThjLTg5ZTgtYzAzZjFkNzdhMzczXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Dirty Harry",
+                      "year": 1971,
+                      "tconst": "tt0066999"
+                    }
+                  },
+                  {
+                    "name": "Tim O'Connor",
+                    "nconst": "nm0640539",
+                    "character": "Bill Carter",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTY1MDU5NjAzMF5BMl5BanBnXkFtZTgwNDMzOTU1MTE@._V1_UX120_.jpg",
                     "knownFor": {
                       "title": "Star Trek: The Next Generation",
                       "year": 1987,
                       "tconst": "tt0092455"
                     }
+                  }
+                ],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt0072411/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0072411",
+                  "wiki": "https://en.wikipedia.org/wiki/Winter_Kills_(film)"
+                }
+              }
+            },
+            {
+              "title": "Empire of the Ants",
+              "year": "1977",
+              "display": "Empire of the Ants (1977)",
+              "akas": [],
+              "imdbId": "tt0075989",
+              "imdbRating": 4.4,
+              "imdbVotes": 6293,
+              "info": {
+                "imdbId": "tt0075989",
+                "cleanTitle": "Empire of the Ants",
+                "cleanYear": 1977,
+                "rating": 5,
+                "runtime": 89,
+                "genres": [
+                  "Horror",
+                  "Science Fiction"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/6cmuKjH92h2wrBlbj0WPaTdnpnl.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/fZqKC0Dw420APMovCTdneSURJDb.jpg",
+                "overview": "A Florida real estate developer and her captain lure investors to a property in the Everglades called Dreamland Shores, under false pretenses that the swampland will soon be developed. After the group arrives on a small island, they find it has been overrun by giant mutated ants, brought on by the dumping of toxic waste in the area.",
+                "certificate": "PG",
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "None"
                   },
                   {
-                    "name": "Pat Morrell",
-                    "nconst": "nm0606266",
-                    "character": "Mrs. Mole",
-                    "photo": null,
+                    "category": "Violence & Gore",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Mild"
+                  }
+                ],
+                "cast": [
+                  {
+                    "name": "Joan Collins",
+                    "nconst": "nm0001058",
+                    "character": "Marilyn Fryser",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTMyMjY3NzU2MV5BMl5BanBnXkFtZTYwOTg4OTQz._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "Thumbelina",
-                      "year": 1970,
-                      "tconst": "tt0134149"
+                      "title": "The Flintstones in Viva Rock Vegas",
+                      "year": 2000,
+                      "tconst": "tt0158622"
+                    }
+                  },
+                  {
+                    "name": "Robert Lansing",
+                    "nconst": "nm0487108",
+                    "character": "Dan Stokely",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTE5MTE1ODgxMV5BMl5BanBnXkFtZTYwMTU2OTYy._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Star Trek",
+                      "year": 1966,
+                      "tconst": "tt0060028"
+                    }
+                  },
+                  {
+                    "name": "John David Carson",
+                    "nconst": "nm0141268",
+                    "character": "Joe Morrison",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTkwMTQ2NzIzOV5BMl5BanBnXkFtZTgwNjI5ODEzMjE@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Pretty Woman",
+                      "year": 1990,
+                      "tconst": "tt0100405"
                     }
                   }
                 ],
                 "killCount": null,
                 "links": {
-                  "imdb": "https://www.imdb.com/title/tt0138074/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0138074",
-                  "wiki": "https://en.wikipedia.org/wiki/Santa_and_the_Ice_Cream_Bunny"
+                  "imdb": "https://www.imdb.com/title/tt0075989/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0075989",
+                  "wiki": null
                 }
               }
             }
@@ -1594,54 +1824,42 @@
           "slug": "sunday-slop-o-rama",
           "items": [
             {
-              "title": "Kirk Cameron's Saving Christmas",
-              "year": "2014",
-              "display": "Kirk Cameron's Saving Christmas (2014)",
+              "title": "The Dark Backward",
+              "year": "1991",
+              "display": "The Dark Backward (1991)",
               "akas": [],
-              "imdbId": null,
-              "imdbRating": null,
-              "imdbVotes": null,
-              "info": null
-            },
-            {
-              "title": "The Day of the Beast",
-              "year": "1995",
-              "display": "The Day of the Beast (1995)",
-              "akas": [],
-              "imdbId": "tt0112922",
-              "imdbRating": 7.3,
-              "imdbVotes": 25402,
+              "imdbId": "tt0101660",
+              "imdbRating": 5.8,
+              "imdbVotes": 2825,
               "info": {
-                "imdbId": "tt0112922",
-                "cleanTitle": "The Day of the Beast",
-                "cleanYear": 1995,
-                "rating": 7.3,
-                "runtime": 104,
+                "imdbId": "tt0101660",
+                "cleanTitle": "The Dark Backward",
+                "cleanYear": 1991,
+                "rating": 5.7,
+                "runtime": 101,
                 "genres": [
-                  "Horror",
-                  "Comedy",
-                  "Action"
+                  "Comedy"
                 ],
-                "poster": "https://image.tmdb.org/t/p/w342/yEXhgACPIV4PmTgHT2HS3Ko2oS3.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/ijBx6WyNU94rKKmt1iTkD9N1ujn.jpg",
-                "overview": "When a rogue priest discovers the exact date the Antichrist will be born, he enlists a Death Metal record store clerk and a cheesy TV psychic for an urban spree of gore, sacrilege and twisted humor to prevent the Apocalypse.",
+                "poster": "https://image.tmdb.org/t/p/w342/AneBCqqZ2DNIxAYHvg8FYE3TnUe.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/qAqFfB9J4QY6yxjfl7SiX7FXBwV.jpg",
+                "overview": "A man pursues stand-up comedy encouraged by his fellow garbage man. Though his friend, who accompanies him on accordion, continues to tell him how great he is, he actually stinks. When the \"comedian\" grows a third arm out of his back, the friend uses this twist to get him signed up with a sleazy talent agent, and it begins to look like his career is on the move, even though his girlfriend has left him.",
                 "certificate": "R",
                 "parentalGuide": [
                   {
                     "category": "Sex & Nudity",
-                    "severity": "Mild"
+                    "severity": "Moderate"
                   },
                   {
                     "category": "Violence & Gore",
-                    "severity": "Severe"
+                    "severity": "Mild"
                   },
                   {
                     "category": "Profanity",
-                    "severity": "Moderate"
+                    "severity": "Mild"
                   },
                   {
                     "category": "Alcohol, Drugs & Smoking",
-                    "severity": "Moderate"
+                    "severity": "Mild"
                   },
                   {
                     "category": "Frightening & Intense Scenes",
@@ -1650,111 +1868,220 @@
                 ],
                 "cast": [
                   {
-                    "name": "Álex Angulo",
-                    "nconst": "nm0029962",
-                    "character": "Cura",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BNGRmYTM0MzYtNTYwMi00OGIyLWFkOWEtN2IzNGE1ZWY2YjdjXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "name": "Judd Nelson",
+                    "nconst": "nm0000555",
+                    "character": "Marty Malt",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTg3ODUwODQ5OV5BMl5BanBnXkFtZTcwMTUzNzQyMg@@._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "Pan's Labyrinth",
-                      "year": 2006,
-                      "tconst": "tt0457430"
+                      "title": "The Breakfast Club",
+                      "year": 1985,
+                      "tconst": "tt0088847"
                     }
                   },
                   {
-                    "name": "Armando De Razza",
-                    "nconst": "nm0211089",
-                    "character": "Cavan",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BY2MzYmY1NjktNTY3Zi00ZDNkLTg0NjAtMDRkY2YzNzQ5YTRhXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "name": "Bill Paxton",
+                    "nconst": "nm0000200",
+                    "character": "Gus",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BNjY2NTQwOTAyNV5BMl5BanBnXkFtZTcwNTUyNjYwMw@@._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "There's Still Tomorrow",
-                      "year": 2023,
-                      "tconst": "tt21800162"
+                      "title": "Aliens",
+                      "year": 1986,
+                      "tconst": "tt0090605"
                     }
                   },
                   {
-                    "name": "Santiago Segura",
-                    "nconst": "nm0782213",
-                    "character": "José María",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMmUwZThhMDgtNWZlOS00OGM3LTlhYWMtYzM2ZTk3ODQ3OTZmXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "name": "Wayne Newton",
+                    "nconst": "nm0628611",
+                    "character": "Jackie Chrome",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BM2U1NWZjM2UtYjEzYy00MGU0LTgyZjgtYTUwYzhjNjJiZjA5XkEyXkFqcGc@._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "Pacific Rim",
-                      "year": 2013,
-                      "tconst": "tt1663662"
+                      "title": "Matchstick Men",
+                      "year": 2003,
+                      "tconst": "tt0325805"
                     }
                   }
                 ],
                 "killCount": null,
                 "links": {
-                  "imdb": "https://www.imdb.com/title/tt0112922/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0112922",
-                  "wiki": "https://en.wikipedia.org/wiki/The_Day_of_the_Beast"
+                  "imdb": "https://www.imdb.com/title/tt0101660/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0101660",
+                  "wiki": null
                 }
               }
             },
             {
-              "title": "Do You Fear What I Fear",
-              "year": "2025",
-              "display": "Do You Fear What I Fear (2025)",
+              "title": "The Toxic Avenger Part II",
+              "year": "1989",
+              "display": "The Toxic Avenger Part II (1989)",
               "akas": [],
-              "imdbId": "tt38704119",
+              "imdbId": "tt0098503",
               "imdbRating": 5,
-              "imdbVotes": 184,
+              "imdbVotes": 8687,
               "info": {
-                "imdbId": "tt38704119",
-                "cleanTitle": "Do You Fear What I Fear?",
-                "cleanYear": 2025,
-                "rating": 7.8,
-                "runtime": 87,
+                "imdbId": "tt0098503",
+                "cleanTitle": "The Toxic Avenger Part II",
+                "cleanYear": 1989,
+                "rating": 5.4,
+                "runtime": 95,
                 "genres": [
-                  "Mystery",
-                  "Thriller",
-                  "TV Movie"
+                  "Action",
+                  "Comedy",
+                  "Horror",
+                  "Science Fiction"
                 ],
-                "poster": "https://image.tmdb.org/t/p/w342/tweRvn1nnpq24eOIiGJBPFZB8RU.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/ecEhQoEEqKNhbL7sbDCJ7dNzf4Q.jpg",
-                "overview": "When Claire lands her dream job in the city, she thinks she’s finally escaped her picture-perfect Christmas hometown. But her fresh start turns chilling when eerie holiday decorations begin appearing in her apartment… each one a message from someone who knows her too well. Who is the dangerous ‘Secret Santa’ watching her? Is it her charming new neighbor? The ex who won’t let go? To find out, Claire will have to turn the tables and set a trap of her own.",
-                "certificate": "TV-PG",
-                "parentalGuide": null,
+                "poster": "https://image.tmdb.org/t/p/w342/m5o7B3VSAjvinjtSYxXD38senvb.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/oZQNh7OuSsLyPDyyEXPOFILQ6ko.jpg",
+                "overview": "Melvin Junko was a nerdy weakling until he fell into a vat of toxic waste, turning him into the first ever superhuman creature from New Jersey. This time, he takes on Tokyo.",
+                "certificate": "R",
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Violence & Gore",
+                    "severity": "Severe"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Mild"
+                  }
+                ],
                 "cast": [
                   {
-                    "name": "Ciara Hanna",
-                    "nconst": "nm3752578",
+                    "name": "Ron Fazio",
+                    "nconst": "nm0269793",
+                    "character": "The Toxic Avenger",
+                    "photo": null,
+                    "knownFor": {
+                      "title": "The Toxic Avenger Part III: The Last Temptation of Toxie",
+                      "year": 1989,
+                      "tconst": "tt0098502"
+                    }
+                  },
+                  {
+                    "name": "John Altamura",
+                    "nconst": "nm0022658",
+                    "character": "The Toxic Avenger",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMjM1OTIzNDg2Nl5BMl5BanBnXkFtZTgwNjUzNzI4MDI@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "The Toxic Avenger Part III: The Last Temptation of Toxie",
+                      "year": 1989,
+                      "tconst": "tt0098502"
+                    }
+                  },
+                  {
+                    "name": "Phoebe Legere",
+                    "nconst": "nm0499294",
                     "character": "Claire",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BNTMwMTJiYTEtNWE0ZC00NWY5LTgzNTUtZmRkZGI3NTE0MTZlXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMjI0MGM2YzAtNTg5YS00MThmLTgyODAtNDg3OGE3YTYwNjViXkEyXkFqcGc@._V1_UX120_.jpg",
                     "knownFor": {
-                      "title": "Power Rangers Megaforce",
-                      "year": 2013,
-                      "tconst": "tt2236126"
-                    }
-                  },
-                  {
-                    "name": "Josh Henderson",
-                    "nconst": "nm1259068",
-                    "character": "Steve",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMjAxOTkzODkwM15BMl5BanBnXkFtZTgwMzQyODA1NzM@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Desperate Housewives",
-                      "year": 2004,
-                      "tconst": "tt0410975"
-                    }
-                  },
-                  {
-                    "name": "Justin Cole",
-                    "nconst": "nm15271113",
-                    "character": "Miles",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMDgwZWE5MzctYjBkZi00ZjUzLTgwOWEtZjQwZTg4YTYwMjdkXkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Alien Weekend",
-                      "year": 2024,
-                      "tconst": "tt19842126"
+                      "title": "King of New York",
+                      "year": 1990,
+                      "tconst": "tt0099939"
                     }
                   }
                 ],
                 "killCount": null,
                 "links": {
-                  "imdb": "https://www.imdb.com/title/tt38704119/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt38704119",
-                  "wiki": "https://en.wikipedia.org/wiki/Primal_Fear_(film)"
+                  "imdb": "https://www.imdb.com/title/tt0098503/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0098503",
+                  "wiki": null
+                }
+              }
+            },
+            {
+              "title": "Bambi: The Reckoning",
+              "year": "2025",
+              "display": "Bambi: The Reckoning (2025)",
+              "akas": [],
+              "imdbId": "tt23621682",
+              "imdbRating": 4.8,
+              "imdbVotes": 7095,
+              "info": {
+                "imdbId": "tt23621682",
+                "cleanTitle": "Bambi: The Reckoning",
+                "cleanYear": 2025,
+                "rating": 5.7,
+                "runtime": 80,
+                "genres": [
+                  "Horror",
+                  "Thriller"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/ojtgTXIg32VAVLJhB453BVloxen.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/tG5ZSx57zkijfK975aENinlOdIy.jpg",
+                "overview": "After a mother and son get in a car wreck, they soon become hunted by Bambi, a mutated grief-stricken deer on a deadly rampage seeking revenge for the death of his mother and wife.",
+                "certificate": "Not Rated",
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "None"
+                  },
+                  {
+                    "category": "Violence & Gore",
+                    "severity": "Severe"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "Severe"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Moderate"
+                  }
+                ],
+                "cast": [
+                  {
+                    "name": "Nicola Wright",
+                    "nconst": "nm0942682",
+                    "character": "Mary",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BNjQ1OTdiYmUtOTMyYy00ZTIyLWE1OGYtN2JmYjNmYjIzMWI1XkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Bergerac",
+                      "year": 2025,
+                      "tconst": "tt9800658"
+                    }
+                  },
+                  {
+                    "name": "Roxanne McKee",
+                    "nconst": "nm1861467",
+                    "character": "Xana",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMjE1NzI3NDQ4Ml5BMl5BanBnXkFtZTgwODM1NDkyMjE@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Game of Thrones",
+                      "year": 2011,
+                      "tconst": "tt0944947"
+                    }
+                  },
+                  {
+                    "name": "Russell Geoffrey Banks",
+                    "nconst": "nm3086789",
+                    "character": "Andrew",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BNThlNTdiNDYtYzI1ZS00MDQ2LWE0MmMtMmI2ZGRlZGM1NGE5XkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Swatantrya Veer Savarkar",
+                      "year": 2024,
+                      "tconst": "tt14753612"
+                    }
+                  }
+                ],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt23621682/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt23621682",
+                  "wiki": "https://en.wikipedia.org/wiki/Bambi%3A_The_Reckoning"
                 }
               }
             }
@@ -1765,158 +2092,33 @@
           "slug": "last-call-sunday-night",
           "items": [
             {
-              "title": "An Ex-Hookers Christmas Carol",
-              "year": "1995",
-              "display": "An Ex-Hookers Christmas Carol (1995)",
+              "title": "Duck! A Carbine High Massacre",
+              "year": "1999",
+              "display": "Duck! A Carbine High Massacre (1999)",
               "akas": [],
-              "imdbId": "tt8001860",
-              "imdbRating": 4.3,
-              "imdbVotes": 36,
+              "imdbId": "tt0356561",
+              "imdbRating": 4.4,
+              "imdbVotes": 621,
               "info": {
-                "imdbId": "tt8001860",
-                "cleanTitle": "An Ex-Hooker's Christmas Carol",
-                "cleanYear": 1995,
-                "rating": 4.3,
-                "runtime": 73,
+                "imdbId": "tt0356561",
+                "cleanTitle": "Duck! The Carbine High Massacre",
+                "cleanYear": 1999,
+                "rating": 4.8,
+                "runtime": 102,
                 "genres": [
-                  "Comedy"
-                ],
-                "poster": "https://image.tmdb.org/t/p/w342/4H37RuybC1u2493KKfau9yfPQ1R.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/v19bcb8Ux9OX0YavxXTOpeG0klA.jpg",
-                "overview": "Meet Milly Harley (Laura Giglio) an ex-hooker with an attitude. And for her probation, she becomes the guardian of a mentally challenged young man (Timothy Hawk). Unaware of his magical haven of little snowmen, Milly is catapulted into one misadventure after another.",
-                "certificate": null,
-                "parentalGuide": null,
-                "cast": [
-                  {
-                    "name": "Dave Castiglione",
-                    "nconst": "nm1076193",
-                    "character": "Sgt. Burns",
-                    "photo": null,
-                    "knownFor": {
-                      "title": "Jacker 3: Road to Hell",
-                      "year": 2025,
-                      "tconst": "tt31948698"
-                    }
-                  },
-                  {
-                    "name": "Phyllis Crouthamel",
-                    "nconst": "nm9628482",
-                    "character": "Madam Trixie",
-                    "photo": null,
-                    "knownFor": null
-                  },
-                  {
-                    "name": "Deana Demko",
-                    "nconst": "nm0257922",
-                    "character": "Ruby",
-                    "photo": null,
-                    "knownFor": {
-                      "title": "Theta States",
-                      "year": 2017,
-                      "tconst": "tt5419398"
-                    }
-                  }
-                ],
-                "killCount": null,
-                "links": {
-                  "imdb": "https://www.imdb.com/title/tt8001860/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt8001860",
-                  "wiki": "https://en.wikipedia.org/wiki/List_of_United_States_Christmas_television_episodes"
-                }
-              }
-            },
-            {
-              "title": "A Corpse for Christmas",
-              "year": "2023",
-              "display": "A Corpse for Christmas (2023)",
-              "akas": [],
-              "imdbId": "tt27002895",
-              "imdbRating": 7.3,
-              "imdbVotes": 29,
-              "info": {
-                "imdbId": "tt27002895",
-                "cleanTitle": "A Corpse for Christmas",
-                "cleanYear": 2023,
-                "rating": 9.5,
-                "runtime": 103,
-                "genres": [
-                  "Horror"
-                ],
-                "poster": "https://image.tmdb.org/t/p/w342/acfXf631blDl54PsOKmdFbmRqQ5.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/yojr88CUCy4VCliSjdiHJBplj1c.jpg",
-                "overview": "NecroPhiladelphia splatter punks celebrate Christmas with old pagan customs and putrifaction passion.",
-                "certificate": null,
-                "parentalGuide": null,
-                "cast": [
-                  {
-                    "name": "Kasper Meltedhair",
-                    "nconst": "nm8149154",
-                    "character": "Izzy",
-                    "photo": null,
-                    "knownFor": {
-                      "title": "Hooker with a Hacksaw",
-                      "year": 2017,
-                      "tconst": "tt6388200"
-                    }
-                  },
-                  {
-                    "name": "Nicholas DeGideo",
-                    "nconst": "nm14618699",
-                    "character": "Dylan",
-                    "photo": null,
-                    "knownFor": {
-                      "title": "Coven of the Black Cube",
-                      "year": 2024,
-                      "tconst": "tt32659608"
-                    }
-                  },
-                  {
-                    "name": "Josh Christensen",
-                    "nconst": "nm3989055",
-                    "character": "Wyatt",
-                    "photo": null,
-                    "knownFor": {
-                      "title": "The Dark Military",
-                      "year": 2019,
-                      "tconst": "tt5108524"
-                    }
-                  }
-                ],
-                "killCount": null,
-                "links": {
-                  "imdb": "https://www.imdb.com/title/tt27002895/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt27002895",
-                  "wiki": "https://en.wikipedia.org/wiki/Corpse_Bride"
-                }
-              }
-            },
-            {
-              "title": "Jack Frost 2: Revenge of the Mutant Killer Snowmen",
-              "year": "2000",
-              "display": "Jack Frost 2: Revenge of the Mutant Killer Snowmen (2000)",
-              "akas": [],
-              "imdbId": "tt0239496",
-              "imdbRating": 3.7,
-              "imdbVotes": 4083,
-              "info": {
-                "imdbId": "tt0239496",
-                "cleanTitle": "Jack Frost 2: The Revenge of the Mutant Killer Snowman",
-                "cleanYear": 2000,
-                "rating": 4.4,
-                "runtime": 91,
-                "genres": [
-                  "Fantasy",
                   "Comedy",
-                  "Horror"
+                  "Drama",
+                  "Horror",
+                  "Crime"
                 ],
-                "poster": "https://image.tmdb.org/t/p/w342/j2H0BIZmIlZTW0gc8m6L6PHPQtb.jpg",
-                "backdrop": "https://image.tmdb.org/t/p/w780/mxrtjwsMu5Bd3mzWTLTK7pvk9rq.jpg",
-                "overview": "The sheriff and his deputies from the first movie decide to take a vacation in the Caribbean. Their holiday will be short-lived, however, as the thawed murderer gets inadvertently re-frozen and brought back to life. As if that weren't bad enough, he now has the ability to remain frozen even in tropical temperatures, and he's headed south to settle some old scores.",
-                "certificate": "R",
+                "poster": "https://image.tmdb.org/t/p/w342/gCMcQvchaicyiIS1gE2YF2eGPju.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/u4NBgrUEPhtTI1HZaKOOC8a18UG.jpg",
+                "overview": "Derwin and Derick, Neo-Nazis, plan to commit a school shooting and kill themselves after a sick joke by school jocks.",
+                "certificate": "Unrated",
                 "parentalGuide": [
                   {
                     "category": "Sex & Nudity",
-                    "severity": "Mild"
+                    "severity": "Moderate"
                   },
                   {
                     "category": "Violence & Gore",
@@ -1924,7 +2126,94 @@
                   },
                   {
                     "category": "Profanity",
+                    "severity": "Severe"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
                     "severity": "Moderate"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Severe"
+                  }
+                ],
+                "cast": [
+                  {
+                    "name": "William Hellfire",
+                    "nconst": "nm0375420",
+                    "character": "Derwin",
+                    "photo": null,
+                    "knownFor": {
+                      "title": "Bikini Girls on Dinosaur Planet",
+                      "year": 2005,
+                      "tconst": "tt0447606"
+                    }
+                  },
+                  {
+                    "name": "Joey Smack",
+                    "nconst": "nm0806370",
+                    "character": "Derick",
+                    "photo": null,
+                    "knownFor": {
+                      "title": "Sour Milk",
+                      "year": 2003,
+                      "tconst": "tt0476698"
+                    }
+                  },
+                  {
+                    "name": "Erin Brown",
+                    "nconst": "nm0612691",
+                    "character": "Bible Girl",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTUyMzkwNTAxOV5BMl5BanBnXkFtZTYwMTc2NTgy._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "The Lord of the G-Strings: The Femaleship of the String",
+                      "year": 2003,
+                      "tconst": "tt0323108"
+                    }
+                  }
+                ],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt0356561/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0356561",
+                  "wiki": "https://en.wikipedia.org/wiki/Duck!_The_Carbine_High_Massacre"
+                }
+              }
+            },
+            {
+              "title": "Murderlust",
+              "year": "1987",
+              "display": "Murderlust (1987)",
+              "akas": [],
+              "imdbId": "tt0243428",
+              "imdbRating": 4.9,
+              "imdbVotes": 383,
+              "info": {
+                "imdbId": "tt0243428",
+                "cleanTitle": "Murderlust",
+                "cleanYear": 1985,
+                "rating": 3.9,
+                "runtime": 90,
+                "genres": [
+                  "Thriller",
+                  "Horror"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/EgogHBlpfWcxIhwVZGKpjDlc1V.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/kGAX3JpoXsLx8dXEvBuooGDiC1h.jpg",
+                "overview": "A serial killer, who is actually a handsome Sunday school teacher, abducts young women and disposes their bodies in the Mojave Desert.",
+                "certificate": null,
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "Mild"
+                  },
+                  {
+                    "category": "Violence & Gore",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "Mild"
                   },
                   {
                     "category": "Alcohol, Drugs & Smoking",
@@ -1932,56 +2221,140 @@
                   },
                   {
                     "category": "Frightening & Intense Scenes",
-                    "severity": "Moderate"
+                    "severity": "Mild"
                   }
                 ],
                 "cast": [
                   {
-                    "name": "Christopher Allport",
-                    "nconst": "nm0021597",
-                    "character": "Sam Tiler",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BMTU1MTY3NjM1NV5BMl5BanBnXkFtZTcwNDQ5Njc3MQ@@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "To Live and Die in L.A.",
-                      "year": 1985,
-                      "tconst": "tt0090180"
-                    }
-                  },
-                  {
-                    "name": "Eileen Seeley",
-                    "nconst": "nm0781560",
-                    "character": "Anne Tiler",
-                    "photo": "https://m.media-amazon.com/images/M/MV5BYzE1MDIyNmEtZjI2OC00MTk3LTg0N2EtNTUwN2MyYmM1ZjIxXkEyXkFqcGc@._V1_UX120_.jpg",
-                    "knownFor": {
-                      "title": "Batman Forever",
-                      "year": 1995,
-                      "tconst": "tt0112462"
-                    }
-                  },
-                  {
-                    "name": "Chip Heller",
-                    "nconst": "nm0375289",
-                    "character": "Joe",
+                    "name": "Eli Rich",
+                    "nconst": "nm0723643",
+                    "character": "Steve",
                     "photo": null,
                     "knownFor": {
-                      "title": "Beverly Hills Cop",
-                      "year": 1984,
-                      "tconst": "tt0086960"
+                      "title": "Lock Up",
+                      "year": 1989,
+                      "tconst": "tt0097770"
+                    }
+                  },
+                  {
+                    "name": "Rochelle Taylor",
+                    "nconst": "nm0853091",
+                    "character": "Cheryl",
+                    "photo": null,
+                    "knownFor": null
+                  },
+                  {
+                    "name": "Dennis Gannon",
+                    "nconst": "nm0304453",
+                    "character": "Neil",
+                    "photo": null,
+                    "knownFor": {
+                      "title": "Evil Acts",
+                      "year": 2015,
+                      "tconst": "tt5182426"
                     }
                   }
                 ],
-                "killCount": 33,
+                "killCount": null,
                 "links": {
-                  "imdb": "https://www.imdb.com/title/tt0239496/",
-                  "letterboxd": "https://letterboxd.com/imdb/tt0239496",
-                  "wiki": "https://en.wikipedia.org/wiki/Jack_Frost_2%3A_Revenge_of_the_Mutant_Killer_Snowman"
+                  "imdb": "https://www.imdb.com/title/tt0243428/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0243428",
+                  "wiki": "https://en.wikipedia.org/wiki/Psycho_(franchise)"
+                }
+              }
+            },
+            {
+              "title": "Shadow Man",
+              "year": "2006",
+              "display": "Shadow Man (2006)",
+              "akas": [],
+              "imdbId": "tt0448114",
+              "imdbRating": 4,
+              "imdbVotes": 4507,
+              "info": {
+                "imdbId": "tt0448114",
+                "cleanTitle": "Shadow Man",
+                "cleanYear": 2006,
+                "rating": 4.4,
+                "runtime": 95,
+                "genres": [
+                  "Action",
+                  "Adventure",
+                  "Thriller"
+                ],
+                "poster": "https://image.tmdb.org/t/p/w342/wVIFtedmyXArke2Z5KIKvN8zagB.jpg",
+                "backdrop": "https://image.tmdb.org/t/p/w780/bLA4fdmyKTlMvbM2dfFv0C8m004.jpg",
+                "overview": "Rogue operatives within the C.I.A. smuggle a lethal virus out of the U.S. and use ex-intelligence officer Jack Foster (Seagal) as their courier. Unaware of the plot he's involved in, Jack takes his daughter on a trip to Europe, where she's kidnapped by a mysterious foreign agent. Now to save her and take down her kidnappers, Jack must blast his way into the shadowy world of international espionage, where enemies lurk at every corner and friends can turn on you in an instant!",
+                "certificate": "R",
+                "parentalGuide": [
+                  {
+                    "category": "Sex & Nudity",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Violence & Gore",
+                    "severity": "Severe"
+                  },
+                  {
+                    "category": "Profanity",
+                    "severity": "Severe"
+                  },
+                  {
+                    "category": "Alcohol, Drugs & Smoking",
+                    "severity": "Moderate"
+                  },
+                  {
+                    "category": "Frightening & Intense Scenes",
+                    "severity": "Mild"
+                  }
+                ],
+                "cast": [
+                  {
+                    "name": "Steven Seagal",
+                    "nconst": "nm0000219",
+                    "character": "Jack Foster",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTczNTU4ODcyMV5BMl5BanBnXkFtZTYwMzkyMjA1._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Under Siege",
+                      "year": 1992,
+                      "tconst": "tt0105690"
+                    }
+                  },
+                  {
+                    "name": "Eva Pope",
+                    "nconst": "nm0691116",
+                    "character": "Anya",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BNDQwMDk4NzQtZmZjZi00MTI2LWEwZmEtOWQ0NmQxMzRkNDNjXkEyXkFqcGc@._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Law & Order: UK",
+                      "year": 2009,
+                      "tconst": "tt1166893"
+                    }
+                  },
+                  {
+                    "name": "Imelda Staunton",
+                    "nconst": "nm0001767",
+                    "character": "Ambassador Cochran",
+                    "photo": "https://m.media-amazon.com/images/M/MV5BMTQ0NzcwOTE0NF5BMl5BanBnXkFtZTYwNjAxOTI1._V1_UX120_.jpg",
+                    "knownFor": {
+                      "title": "Harry Potter and the Order of the Phoenix",
+                      "year": 2007,
+                      "tconst": "tt0373889"
+                    }
+                  }
+                ],
+                "killCount": null,
+                "links": {
+                  "imdb": "https://www.imdb.com/title/tt0448114/",
+                  "letterboxd": "https://letterboxd.com/imdb/tt0448114",
+                  "wiki": "https://en.wikipedia.org/wiki/Shadow_Man_(2006_film)"
                 }
               }
             }
           ]
         }
       ],
-      "date": "2026-12-20"
+      "date": "2026-12-27"
     }
   ]
 }
