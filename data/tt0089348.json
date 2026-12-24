@@ -1,0 +1,637 @@
+{
+  "schema": 1,
+  "imdbId": "tt0089348",
+  "title": "Invasion U.S.A.",
+  "year": 1985,
+  "runtimeSec": 6420,
+  "generatedAt": "2026-12-24T05:06:06.449Z",
+  "facts": [
+    {
+      "t": 100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Cannon gave Invasion U.S.A. a $12 million budget, twice what Chuck Norris films normally got. Norris himself was paid almost $2 million.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 195,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Richard Lynch's villain Mikhail Rostov poses as a Coast Guard captain, but his shoulder boards carry a Navy-style star instead of the Coast Guard shield.",
+      "icon": "crosshair",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 270,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Richard Lynch (villain Mikhail Rostov) got his scarred face after setting himself on fire in Central Park on LSD in 1967. He later talked about it in an anti-drug documentary.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0528433",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTM5MjY3MzQ2MF5BMl5BanBnXkFtZTcwNzAzNDYxOA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 350,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The Bands About Movies site calls Richard Lynch's Rostov \"the best of all 80s bad guys\" in its Cannon Month review of the film.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2022/03/15/cannon-month-invasion-u-s-a-1985"
+      }
+    },
+    {
+      "t": 435,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The boat is said to be found off Boca Raton, but a Miami Police car is parked in front of it. Boca Raton is nearly an hour north of Miami.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 480,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Chuck Norris wanted Whoopi Goldberg for the reporter role. Director Joseph Zito overruled him, and Norris later wrote he never used that director again.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0001569",
+      "image": "https://m.media-amazon.com/images/M/MV5BZDFjOWRiNDktMTMyNy00MDYxLWFkYjYtN2IxNTYyMzZmZjljXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 560,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Melissa Prophet, who plays reporter Dahlia McGuire, was Miss California and a third runner-up at Miss USA. She also opened TV's The Gong Show as \"Miss Hollywood\".",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0698697"
+    },
+    {
+      "t": 700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Steven Berkoff was offered the villain role of Mikhail Rostov but turned it down because of the violence. Richard Lynch got the part instead.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 800,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Chuck Norris got the idea from a Reader's Digest article about terrorists loose in the U.S. He wondered what would happen if a Khomeini or Khadafi mobilized them.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0001569",
+      "image": "https://m.media-amazon.com/images/M/MV5BZDFjOWRiNDktMTMyNy00MDYxLWFkYjYtN2IxNTYyMzZmZjljXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Horror makeup legend Tom Savini is credited with the makeup effects on Invasion U.S.A., reuniting with director Joseph Zito from the slasher films he made before turning to Chuck Norris.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/invasion-usa-1985.htm"
+      }
+    },
+    {
+      "t": 1000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria wrote that the film takes about forty minutes to get Chuck Norris into real action, and he gave it one star.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/invasion-usa-1985.htm"
+      }
+    },
+    {
+      "t": 1125,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Invasion U.S.A. was the first film in a six-picture deal Chuck Norris signed with Cannon Films after the success of Missing in Action.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria noted that the script never really concerns itself with Communism, even though the film is sold as a Red invasion story.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/invasion-usa-1985.htm"
+      }
+    },
+    {
+      "t": 1440,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Cannon spent about $2 million on the Everglades sequence alone, a big chunk of the $12 million budget for a Chuck Norris film.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Chuck Norris co-wrote the screenplay with James Bruner. The story is credited to Bruner and Norris' brother, Aaron Norris.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/invasion-usa-1985.htm"
+      }
+    },
+    {
+      "t": 1750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Editor Daniel Loewenthal says Cannon cut nearly all the story and background characters to focus on Chuck Norris and action. That left the film a string of explosive set pieces.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1845,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "When the henchman Nikko shoots the couple on the beach, he uses a silenced pistol, but the soundtrack plays unsilenced gunshots.",
+      "icon": "crosshair",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1930,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Listen during the night beach landing: the mercenaries shout \"Beeilung, meine Herren!\" That's German for \"Move it, gentlemen!\" The landing was shot at Fort Pierce, Florida.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The production notes claim more than 10,000 extras and background performers worked on the film.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2215,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The title was not new: a 1952 sci-fi film also called Invasion U.S.A. came out 33 years earlier, and it is unrelated to this Chuck Norris movie.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2330,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The suburban street being blown up is real. Eight houses in College Park, Georgia, were due to be bulldozed for an airport runway, so Cannon destroyed them for the camera.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2415,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Goof alert: Mikhail Rostov's rocket launcher holds a single round, yet he fires six in a row while wrecking the subdivision without ever reloading.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2500,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "A PA told director Joseph Zito that Cannon boss Menahem Golan was on the phone. Zito feared budget cuts, but Golan loved the footage and gave him an extra $2 million.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0957263",
+      "image": "https://m.media-amazon.com/images/M/MV5BMzA3MjIzMzY3Nl5BMl5BanBnXkFtZTgwODIzNzI4MDI@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2650,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "In the German dub, villain Mikhail Rostov became \"Michael Hames\" and his backstory was changed to make him an American terrorist.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The BBFC trimmed 10 seconds from the UK cinema release, including bullet hits to a groin and a cocaine-snorting woman being struck. The video cut 4 more seconds. All were restored on a 2004 DVD.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Michael Wilmington of the Los Angeles Times called the film brutal and sadistic, but praised its non-stop action, a good score and a chilling performance by Richard Lynch.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Stuntman Max Maxwell was injured when terrorists' truck blasted through a garage door. The footage of that stunt made it into the final film.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3230,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria called the mall attack \"such a gleeful orgy of destruction\" that it becomes perversely enjoyable, even though he gave the film one star.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/invasion-usa-1985.htm"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The mall was a real one, Avondale Mall near Atlanta, due for renovation. The crew spent six days shooting there, and the attack sequence cost about $1 million.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3360,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "A villain leaves a bomb in a bag and a customer chases him to return it. Billy Drago played a villain here, then starred in The Untouchables (1987), which has a very similar scene.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3450,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Avondale Mall opened in 1964 as Columbia Mall. Cannon filmed the crashes and an escalator scene there in 1985, after Sears closed and before renovations. The mall was demolished in 2007.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Avondale_Mall"
+      }
+    },
+    {
+      "t": 3550,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Chuck Norris did most of his own stunts, including hanging off the side of a pickup as it plows through shopping center kiosks and windows.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3625,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "OC Weekly noted that composer Jay Chattaway's score is militant, with rapid staccato drumming. Synthesizers don't show up until about halfway through, in the car chase after the mall attack.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.ocweekly.com/?p=107270"
+      }
+    },
+    {
+      "t": 3700,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "During the Mustang chase, the car's passenger headlight goes missing, reappears, then vanishes again from shot to shot.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3900,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Hunter turns at a street sign reading \"Walker St.\" Chuck Norris later starred in Walker, Texas Ranger (1993).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "JoBlo's Chris Bumbray wrote that the mall shootout cost more than many complete Cannon films, and called Invasion U.S.A. \"the most testosterone-soaked bloodbath Cannon ever made.\"",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://joblo.com/?p=783253"
+      }
+    },
+    {
+      "t": 4250,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "A book discussed by JoBlo, Chuck Norris vs Communism, claims VHS copies of films like this one reached Romania under Communist rule and helped fuel the 1989 revolution.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://joblo.com/?p=783253"
+      }
+    },
+    {
+      "t": 4360,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Composer Jay Chattaway spent seven years with the U.S. Navy Band, scored the cult slasher Maniac, and later won an Emmy in 2001 for Star Trek: Voyager.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.ocweekly.com/?p=107270"
+      }
+    },
+    {
+      "t": 4470,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Kids in jeopardy on a school bus sing \"Row, Row, Row Your Boat\", just as in Dirty Harry (1971).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4600,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Until 2007, Invasion U.S.A. was MGM's second best-selling home video title, behind only Gone with the Wind (1939).",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4770,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The command center was filmed at the real Georgia-Pacific Center in Atlanta.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4870,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The movie playing as Matt Hunter is arrested is Earth vs. the Flying Saucers (1956).",
+      "icon": "saucer",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5000,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Roger Ebert gave the film 1.5 stars out of 4 and called it \"a brain-damaged, idiotic thriller, not even bad enough to be laughable.\"",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Variety called the film \"vicious-minded\" and a nadir for Chuck Norris, but admitted: \"Yes, it will make some money.\" It did.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Invasion U.S.A. opened at number one at the U.S. box office with $6.9 million. It made $17.5 million domestically and $24 million abroad.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5450,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Avenging Force (1986) was written as a sequel starring Chuck Norris as Matt Hunter. Norris passed, so the role was rewritten for Michael Dudikoff.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5525,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Chuck Norris said this huge battle sequence cost $5 million. He compared it to the battle in Gone with the Wind, with tanks and helicopters among real buildings.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Chuck Norris later admitted some sequences were \"too much\". He said you only see what you've done once you cut five months of shooting down to an hour and a half.",
+      "icon": "mic",
+      "byline": "Chuck Norris",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The body count is 129. Chuck Norris' character, Matt Hunter, personally kills 30 of them.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5850,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Chuck Norris was one of the greatest martial artists ever, yet he kicks only two people in the entire movie.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Joseph Zito spent a year of pre-production on Cannon's version of Spider-Man before it fell through over budget constraints.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0957263",
+      "image": "https://m.media-amazon.com/images/M/MV5BMzA3MjIzMzY3Nl5BMl5BanBnXkFtZTgwODIzNzI4MDI@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 6050,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film is referenced in Die Hard with a Vengeance (1995), Rango (2011), The Expendables 3 (2014) and the Cannon documentary Electric Boogaloo (2014).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 6150,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Pinnacle Books published a novelization in October 1985. It was by Jason Frost, a pen name of author Raymond Obstfeld.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 6250,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Jay Chattaway's score came out on LP in 1985. Intrada reissued it on CD in 2008 with extra music, limited to 1,000 copies.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 6350,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The closing credits give special thanks to the Georgia Army National Guard, Merv Griffin Enterprises, Anheuser-Busch and comedian Phyllis Diller.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    }
+  ]
+}
