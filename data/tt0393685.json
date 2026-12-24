@@ -1,0 +1,554 @@
+{
+  "schema": 1,
+  "imdbId": "tt0393685",
+  "title": "Santa's Slay",
+  "year": 2005,
+  "runtimeSec": 4680,
+  "generatedAt": "2026-12-24T05:19:37.687Z",
+  "facts": [
+    {
+      "t": 65,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The whole Mason family at this Christmas dinner is played by Jewish actors, an inside joke, since their characters are celebrating Christmas.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 110,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "This dinner table is star-packed: James Caan, Fran Drescher, Rebecca Gayheart and Chris Kattan all turn up as the opening victims, in a movie with a very modest budget.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/editorials/286286/drinking-with-the-dread-santas-slay-lays-a-christmas-horror-smackdown/"
+      }
+    },
+    {
+      "t": 170,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Slasher victims usually survive a whole movie before dying. In Santa's Slay, Santa's very first victim is the family dog.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 215,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "This opening massacre was shot in Los Angeles, after the rest of the movie had finished principal photography in Canada.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 285,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The opening-credits song, Christmas (Baby Please Come Home), was written by Phil Spector, Ellie Greenwich and Jeff Barry. Here it's performed by the Gore Gore Girls.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 345,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Writer-director David Steiman is a former assistant to Brett Ratner, the Rush Hour director. Ratner stayed on as a producer of Santa's Slay.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0825360",
+      "image": "https://m.media-amazon.com/images/M/MV5BYjlkM2Y4NzYtODVjZS00MjNjLTg5Y2MtMTE2M2IzMzA5ZGQ2XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 395,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Morbidly Beautiful compared foul-mouthed deli customer Mrs. Talbot to Mrs. Deagle, the nasty old landlady of Gremlins, praising writer-director David Steiman's colorful dialogue.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://morbidlybeautiful.com/2000s-holiday-horror-santas-slay/"
+      }
+    },
+    {
+      "t": 440,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Mrs. Talbot dumps 17 quarters on the counter for a $4.50 sandwich, then takes one back. Count them. She only paid $4.00.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 508,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Mrs. Talbot's yell of \"Suck it!\" at Santa's sleigh is a pro-wrestling in-joke. It was the catchphrase of WWF/WWE faction D-Generation X.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 600,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Emilie de Ravin (Mary 'Mac' Mackenzie) played Claire on Lost the year before. In Brick (2005) her American accent was so good that people thought her natural Australian accent was the fake.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0211087",
+      "image": "https://m.media-amazon.com/images/M/MV5BMmY0MGM5Y2ItNDk2Yy00ZDQwLTk5Y2ItM2UxYTZjNTZhM2I4XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 722,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Watch Nic's house keys: he takes one from under a statue, puts it back, grabs a second hidden behind a thermometer, then returns that one under the statue too.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 790,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Robert Culp (Grandpa) was Kelly Robinson on I Spy, opposite Bill Cosby. Culp even wrote several episodes, including the first.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0191685",
+      "image": "https://m.media-amazon.com/images/M/MV5BNmE2NzU3M2MtNzM4YS00MDJlLWIyMWMtNTA2NGNhYWVkNGUzXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 850,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Wetaskiwin, Alberta, played Hell Township. Locals who learned their town would double for a place called Hell joked that it was quite appropriate.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 980,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Three Wetaskiwin banks were redressed for the shoot: Bank of Snow, Hell's Bank and Stink Neckula Software, with a cartoon vampire on the sign. None of them made it on screen.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1075,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The ancient Book of Claus is written in Icelandic. Some believe parts of the Santa mythos come from Norse legends.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1175,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Writer-director David Steiman later told the This Week in Startups podcast how he got Jewish wrestler Bill Goldberg to play a killer Santa, and how he made Santa's buffalo-like sleigh beast fly.",
+      "icon": "mic",
+      "byline": "David Steiman — Director",
+      "source": {
+        "type": "web",
+        "url": "https://thisweekinstartups.com/episodes/a72f30-how-to-get-jewish-wrestler-goldberg-to-play-a-killer-santa"
+      }
+    },
+    {
+      "t": 1280,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Dave Thomas (Pastor Timmons) co-created Bob and Doug McKenzie with Rick Moranis. The SCTV hosers began as a protest against Canadian-content rules.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0858686",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzNlYmE0MjYtZjAzMy00MGI4LTk4Y2ItNTZkNWU3MWFlOTBmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1370,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Irony: Bill Goldberg, who plays Santa, is an observant Jew. Back in his football and wrestling days, he famously refused to work on the High Holidays.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0004966",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTcxNjMzNzI1OF5BMl5BanBnXkFtZTYwODYzNDE1._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1435,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Bill Goldberg says he walked onto this strip-club set among about 50 nude dancers and left with the only clothed woman, a stunt performer he soon married. He proposed 3.5 months later.",
+      "icon": "mic",
+      "byline": "Bill Goldberg — Santa",
+      "source": {
+        "type": "web",
+        "url": "https://www.foxsports.com/stories/wwe/wwes-goldberg-tells-funny-story-of-meeting-his-wife-while-dressed-as-killer-santa"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Actress Wanda Ferraton took the job believing the star was Jeff Goldblum. She discovered it was Bill Goldberg once on set, then met and married him within months.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1600,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Douglas Smith (Nicholas Yuleson) was born in Toronto. His father, producer Maurice Smith, made low-budget Canadian films during Douglas's childhood.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0808022",
+      "image": "https://m.media-amazon.com/images/M/MV5BZjA3ZmNjOWQtM2M2NC00NDZjLWE5NTYtMWM1ZjQyMGQ0ZjFhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1690,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "James Caan, who played Sonny Corleone in The Godfather, plays Darren Mason in the opening dinner massacre. Moria lists him as uncredited, and a low budget that paid only scale makes this a fun get.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/?p=123307"
+      }
+    },
+    {
+      "t": 1775,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Continuity goof: in this curling-stone moment, the position of the stone shifts between shots when Santa's stone is knocked into the hole.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The bulk of Santa's Slay was shot in just 28 days.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2045,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Santa dives through the deli's glass counter to tackle Mr. Green. That's a Spear, one of Bill Goldberg's signature wrestling finishers.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0004966",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTcxNjMzNzI1OF5BMl5BanBnXkFtZTYwODYzNDE1._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2150,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Stars Bill Goldberg (Santa) and Emilie de Ravin (Mary 'Mac' Mackenzie) share a birthday, December 27, two days after the holiday in the film.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "On Looney Tunes: Back in Action, Goldberg so intimidated Brendan Fraser that Fraser was terrified to hit him. Goldberg kept saying, \"It's what I do for a living.\"",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0004966",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTcxNjMzNzI1OF5BMl5BanBnXkFtZTYwODYzNDE1._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Robert Culp (Grandpa) had been in another Christmas horror film: Silent Night, Deadly Night 3: Better Watch Out! (1989).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0191685",
+      "image": "https://m.media-amazon.com/images/M/MV5BNmE2NzU3M2MtNzM4YS00MDJlLWIyMWMtNTA2NGNhYWVkNGUzXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2500,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Writer-director David Steiman says Jackie Chan's fight choreography inspired the film. He was watching Chan work on Rush Hour when the idea took shape.",
+      "icon": "mic",
+      "byline": "David Steiman — Director",
+      "source": {
+        "type": "web",
+        "url": "https://morbidlybeautiful.com/2000s-holiday-horror-santas-slay/"
+      },
+      "person": "nm0825360",
+      "image": "https://m.media-amazon.com/images/M/MV5BYjlkM2Y4NzYtODVjZS00MjNjLTg5Y2MtMTE2M2IzMzA5ZGQ2XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2575,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Santa's Slay was low-budget and couldn't pay above union scale, yet Morbidly Beautiful says the casting was skillful. Think James Caan, Fran Drescher and Chris Kattan, all in the opening act.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://morbidlybeautiful.com/2000s-holiday-horror-santas-slay/"
+      }
+    },
+    {
+      "t": 2650,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Wrestler-turned-actor Tom 'Tiny' Lister Jr. plays the gas attendant, a role he shot in only half a day. He's credited only as 'Gas Attendant', though the movie calls him Tiny.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The official body count for Santa's Slay is forty-one.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Second-unit director Andy Cheng previously worked as a stunt coordinator with Jackie Chan.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://morbidlybeautiful.com/2000s-holiday-horror-santas-slay/"
+      }
+    },
+    {
+      "t": 3050,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The tagline: \"He's making a list... pray you're not on it.\"",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 3105,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Bill Goldberg told NFL Network's Good Morning Football that the best part of making Santa's Slay was getting a sleigh driven by a buffalo-like beast.",
+      "icon": "mic",
+      "byline": "Bill Goldberg — Santa",
+      "source": {
+        "type": "web",
+        "url": "https://www.foxsports.com/stories/wwe/wwes-goldberg-tells-funny-story-of-meeting-his-wife-while-dressed-as-killer-santa"
+      }
+    },
+    {
+      "t": 3150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The A.V. Club's Randall Colburn liked it, calling Santa's Slay \"simultaneously vulgar and wholesome, stupid and satirical, violent and lighthearted.\"",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Goldberg, who plays Santa, went 176-0 after his WCW debut. Many believe WCW lost count of the exact number of wins and just picked a number.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0004966",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTcxNjMzNzI1OF5BMl5BanBnXkFtZTYwODYzNDE1._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3450,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Robert Culp (Grandpa) played three different murderers on Columbo, one of only five actors to play two or more killers on the show.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0191685",
+      "image": "https://m.media-amazon.com/images/M/MV5BNmE2NzU3M2MtNzM4YS00MDJlLWIyMWMtNTA2NGNhYWVkNGUzXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3600,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Not everyone loved it. Dread Central's Jon Condit gave Santa's Slay 1.5 out of 5 stars and called the writing and direction \"sloppy\" and \"amateurish.\"",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Santa's Slay got a shout-out in A Very Joe Bob Christmas: Phantasm (2018), Joe Bob Briggs' holiday special.",
+      "icon": "joebob",
+      "byline": "Joe Bob Briggs",
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3900,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "While filming the final Zamboni scene in Bruderheim, Alberta, one of the production's film trailers caught fire.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4050,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Before wrestling, Bill Goldberg played football for the Georgia Bulldogs, then the Falcons and Rams. A torn abdomen, with all the muscles detached from his pelvis, ended his football career.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0004966",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTcxNjMzNzI1OF5BMl5BanBnXkFtZTYwODYzNDE1._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4250,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Box Office Mojo lists Santa's Slay with no US theatrical gross at all. Its only recorded release is the United Arab Emirates on Feb 2, 2006, which earned $6,982.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.boxofficemojo.com/title/tt0393685"
+      }
+    },
+    {
+      "t": 4430,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "In the end credits, each name has a green gift bag for the nice cast and crew, or a red X for the naughty ones.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4520,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "In the blooper reel, Santa is asked if he's Ded Moroz, the Russian Father Frost. He answers in broken Russian: \"Yes, Svetlana, there is Santa Claus.\"",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4630,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "\"Who's next?\" was also Bill Goldberg's wrestling catchphrase after pinning opponents.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0004966",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTcxNjMzNzI1OF5BMl5BanBnXkFtZTYwODYzNDE1._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    }
+  ]
+}
