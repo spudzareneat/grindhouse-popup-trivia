@@ -1,0 +1,378 @@
+{
+  "schema": 1,
+  "imdbId": "tt0243428",
+  "title": "Murderlust",
+  "year": 1987,
+  "runtimeSec": 5400,
+  "generatedAt": "2026-12-24T06:16:22.377Z",
+  "facts": [
+    {
+      "t": 60,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film's poster tagline promised: \"Meet a killer of a different sort…\" The killer is a churchgoing Sunday school teacher.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 120,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Murderlust was shot in just twelve days, on weekends only, to save money on equipment rental.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 270,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Murderlust also circulated under the alternate title Mass Murder, according to the review roundup at Movies and Mania.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesandmania.com/2015/07/18/murderlust-1985-serial-killer-horror-movie-overview-reviews-intervision-dvd/"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Screenwriter James C. Lane spent about a year researching killers like Ted Bundy and the Hillside Strangler before writing the script.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "James C. Lane did triple duty: he wrote the screenplay, produced the film and composed the soundtrack, per Movies and Mania. Reviewer Ade Smith praised that synth score as engaging.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesandmania.com/2015/07/18/murderlust-1985-serial-killer-horror-movie-overview-reviews-intervision-dvd/"
+      }
+    },
+    {
+      "t": 780,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Every cast member was found through ads in Drama-Logue, a Los Angeles trade magazine for actors.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 960,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Donald M. Jones made his first feature, Project Nightmare, on a $5,000 bank loan, a deferred camera rental and weekend-only shooting. Same bargain-basement method as this film.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.nobudgetpodcast.com/writing/the-video-toaster-jeruzalem-2015-mandroid-1993-project-nightmare-1987/"
+      }
+    },
+    {
+      "t": 1140,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Screenwriter James C. Lane went to the real church used in the film when he was a kid.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1320,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Jones built the interiors for his first feature, Project Nightmare, in a studio in Pomona, California. Pomona is also where this film's church was filmed. Jones says he finished that film in 1979.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.nobudgetpodcast.com/writing/the-video-toaster-jeruzalem-2015-mandroid-1993-project-nightmare-1987/"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Apart from Lisa Nichols (Debbie), the kids in the Sunday school scenes were real Sunday school students.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1680,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Murderlust was Eli Rich's first starring role in a feature. He plays killer Steve Belmont, and he reportedly retired from acting around 1991.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://abucketofcorn.blogspot.com/2017/01/intervision-dvd-release-murderlust-1985.html"
+      },
+      "person": "nm0723643"
+    },
+    {
+      "t": 1860,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Ashley St. Jon, who plays the blonde prostitute, was a dancer at the Playboy Club in Los Angeles.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2040,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Eli Rich later played another disturbing role in The Jigsaw Murders (1989), directed by Jag Mundhra. Critic Stephen Broomer links it to his work here.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://artandtrash.ca/episodes/sympathy-for-the-devil"
+      },
+      "person": "nm0723643"
+    },
+    {
+      "t": 2220,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "When characters drink on screen, it's iced tea standing in for alcohol.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2400,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Critic Stephen Broomer, in a 2024 Art & Trash video essay, calls Murderlust \"the blackest of black comedies,\" a satire of Christian America's hypocrisy and naivety.",
+      "icon": "mic",
+      "byline": "Stephen Broomer",
+      "source": {
+        "type": "web",
+        "url": "https://artandtrash.ca/episodes/sympathy-for-the-devil"
+      }
+    },
+    {
+      "t": 2580,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The 1987 British Watershed Pictures VHS was cut by 2 minutes 33 seconds. Reviewer David Flint says the BBFC removed about that much in the late 1980s.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesandmania.com/2015/07/18/murderlust-1985-serial-killer-horror-movie-overview-reviews-intervision-dvd/"
+      }
+    },
+    {
+      "t": 2760,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Stephen Broomer compares Eli Rich's Steve Belmont to Henry in Henry: Portrait of a Serial Killer and to Patrick Bateman in American Psycho. He notes Belmont isn't based on a real person.",
+      "icon": "link",
+      "byline": "Stephen Broomer",
+      "source": {
+        "type": "web",
+        "url": "https://artandtrash.ca/episodes/sympathy-for-the-devil"
+      }
+    },
+    {
+      "t": 2940,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Bands About Movies says the church and bar scenes were shot around Los Angeles without permits, while the desert scenes were shot in the Mojave Desert.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2021/09/29/murderlust-1985/"
+      }
+    },
+    {
+      "t": 3120,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Donald M. Jones made Murderlust while Ted Bundy was still on death row, as Stephen Broomer's Art & Trash essay points out. Bundy was executed in 1989.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://artandtrash.ca/episodes/sympathy-for-the-devil"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Writer James C. Lane wrote all five of director Donald M. Jones' films, including Deadly Sunday, Project Nightmare and Housewife from Hell.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2021/09/29/murderlust-1985/"
+      }
+    },
+    {
+      "t": 3480,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Reviewer Ade Smith described Steve's ingratiating manner as \"sickly pre-Stepfather-like.\" The Stepfather, another film about a respectable-seeming killer, came out in 1987.",
+      "icon": "link",
+      "byline": "Ade Smith",
+      "source": {
+        "type": "web",
+        "url": "https://moviesandmania.com/2015/07/18/murderlust-1985-serial-killer-horror-movie-overview-reviews-intervision-dvd/"
+      }
+    },
+    {
+      "t": 3660,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Bands About Movies suggests this film could be seen as a precursor to Henry: Portrait of a Serial Killer (1986). It also notes the story resembles real-life BTK killer Dennis Rader.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2021/09/29/murderlust-1985/"
+      }
+    },
+    {
+      "t": 3840,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The Bloody Pit of Horror called it \"bland, very slow-moving and aimless.\" The Thrill Me! site found it \"fascinating as a study of a woman-hating serial killer.\"",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesandmania.com/2015/07/18/murderlust-1985-serial-killer-horror-movie-overview-reviews-intervision-dvd/"
+      }
+    },
+    {
+      "t": 4020,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Murderlust was shot on 16mm in 1985 but didn't reach video until 1987. Prism Entertainment released it in the US, and it was rented so often that store copies were rarely on the shelf.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2021/09/29/murderlust-1985/"
+      }
+    },
+    {
+      "t": 4200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Reviewer R.D. Francis of Bands About Movies calls the film a character study and \"a hard slice of dry, white toast.\" He says most kills are off-screen and bloodless, unlike other slashers of the era.",
+      "icon": "mic",
+      "byline": "R.D. Francis",
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2021/09/29/murderlust-1985/"
+      }
+    },
+    {
+      "t": 4380,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film's original film elements are lost. The 2017 Intervision DVD, released with a commentary by writer James C. Lane, runs nearly 7 minutes longer than the old tape.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/murderlust.html"
+      }
+    },
+    {
+      "t": 4560,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Bonnie Sikowitz (Marene, credited as Bonnie Schneider) later racked up TV credits on Spin City, Scrubs and Dawson's Creek.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesandmania.com/2015/07/18/murderlust-1985-serial-killer-horror-movie-overview-reviews-intervision-dvd/"
+      },
+      "person": "nm0773731"
+    },
+    {
+      "t": 4740,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Reviewer Ade Smith called Murderlust overlooked and praised its synth score and aerial desert shots. David Flint found it too tame next to Henry: Portrait of a Serial Killer.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesandmania.com/2015/07/18/murderlust-1985-serial-killer-horror-movie-overview-reviews-intervision-dvd/"
+      }
+    },
+    {
+      "t": 4920,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Dennis Gannon (Neil) reunited with director Donald M. Jones three decades later in Jones' direct-to-video comeback Evil Acts (2015).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://abucketofcorn.blogspot.com/2017/01/intervision-dvd-release-murderlust-1985.html"
+      },
+      "person": "nm0304453"
+    },
+    {
+      "t": 5100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Before Murderlust, director Donald M. Jones made the 1973 exploitation title Schoolgirls in Chains, among a long run of films where he also edited, shot and did effects himself.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://abucketofcorn.blogspot.com/2017/01/intervision-dvd-release-murderlust-1985.html"
+      }
+    },
+    {
+      "t": 5280,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Reel Reviews' Loron Hays gave the Intervision DVD of Murderlust 3 out of 5 beers, noting its bonus feature is director Donald M. Jones' first film, Project Nightmare.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.reelreviews.com/home-video/badsass-sinema-unearthed/murderlust-dvd-review"
+      }
+    }
+  ]
+}
