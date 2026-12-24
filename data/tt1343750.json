@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "imdbId": "tt1343750",
+  "title": "Treevenge",
+  "year": 2008,
+  "runtimeSec": 960,
+  "generatedAt": "2026-12-24T05:15:33.267Z",
+  "facts": [
+    {
+      "t": 60,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Producer Rob Cotterill told Fangoria the whole film cost 'probably under $5,000.' It shot over about 10 mostly-weekend days, using favors from friends around Halifax.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.fangoria.com/original/treevenge-interview/"
+      },
+      "person": "nm2639032",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTg5NDQ4OTExNl5BMl5BanBnXkFtZTcwNDc1NjgzNA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 105,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The opening theme is a cover of Riz Ortolani's Cannibal Holocaust music by the band Morte Macabre. Director Jason Eisener found them on MySpace, and they let him use it.",
+      "icon": "boombox",
+      "byline": "Jason Eisener — Director",
+      "source": {
+        "type": "web",
+        "url": "https://screenanarchy.com/2008/09/treevenge.html"
+      }
+    },
+    {
+      "t": 150,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The opening tree-harvesting 'camp' is a real working facility that ships about three million trees a year. Producer Rob Cotterill says the crew got in with a bottle of rum and polite requests.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.fangoria.com/original/treevenge-interview/"
+      }
+    },
+    {
+      "t": 195,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Jason Eisener says the idea came while his family decorated their tree. He thought how awful it must be from the tree's point of view, then pitched it to Rob Cotterill on the Hobo set.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://storiesinmedium.blogspot.com/2009/03/treevenge-interview.html"
+      },
+      "person": "nm2639032",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTg5NDQ4OTExNl5BMl5BanBnXkFtZTcwNDc1NjgzNA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 260,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Gremlins was a big influence on Treevenge. Eisener says the crew knew right away that the trees needed a tree-suit costume like the ones in that film.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://storiesinmedium.blogspot.com/2009/03/treevenge-interview.html"
+      }
+    },
+    {
+      "t": 330,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Eisener says his biggest influence was the 1970s Dinosaur Attack! trading cards. He wondered what a set of cards of trees attacking people on Christmas Day would look like.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://screenanarchy.com/2008/09/treevenge.html"
+      },
+      "person": "nm2639032",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTg5NDQ4OTExNl5BMl5BanBnXkFtZTcwNDc1NjgzNA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 375,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Eisener says Halifax police have been friendly to his guerrilla shoots, and have never shut one down for lacking permits.",
+      "icon": "camera",
+      "byline": "Jason Eisener — Director",
+      "source": {
+        "type": "web",
+        "url": "https://screenanarchy.com/2008/09/treevenge.html"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The tree voices were made from the actors' improvised noises, blended with squirrel, raccoon and dolphin sound effects. Producer Rob Cotterill says the trees needed their own language.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://storiesinmedium.blogspot.com/2009/03/treevenge.html"
+      }
+    },
+    {
+      "t": 470,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The trees' ultra-wide point-of-view shots were inspired by the killer's POV in Bob Clark's Black Christmas. The film was shot in HD on a Sony F900 operated by cinematographer Jeff Wheaton.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://screenanarchy.com/2008/09/treevenge.html"
+      }
+    },
+    {
+      "t": 540,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Treevenge was the first time Eisener gave up the camera. Hobo with a Shotgun was shot guerrilla-style, but this had a full crew, and he found directing an operator from a monitor hard.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://storiesinmedium.blogspot.com/2009/03/treevenge-interview.html"
+      },
+      "person": "nm2639032",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTg5NDQ4OTExNl5BMl5BanBnXkFtZTcwNDc1NjgzNA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 610,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Trailer Park Boys' Jonathan Torrens and Sarah Dunsworth star. Dunsworth also helped with costumes and casting and, with Rob Cotterill, scavenged discarded post-Christmas trees from curbsides.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://storiesinmedium.blogspot.com/2009/03/treevenge-interview.html"
+      },
+      "person": "nm0243085",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTM0ODExMzQyNV5BMl5BanBnXkFtZTcwMDY5NTgwOA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 690,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The suburban street scene needed about 30 trees and was shot at the end of January, after the holiday trees had been thrown out. Afterward the trees were recycled.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.fangoria.com/original/treevenge-interview/"
+      }
+    },
+    {
+      "t": 735,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Treevenge swept audience awards: Fantasia, Toronto After Dark, New York City Horror Film Festival and the San Francisco Independent Film Festival. Rue Morgue Magazine named it best short.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 780,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Eisener's 'Hobo with a Shotgun' fake trailer won a Grindhouse trailer contest run by SXSW and Robert Rodriguez. Treevenge's festival success then helped finance the Hobo feature.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://storiesinmedium.blogspot.com/2009/03/treevenge-interview.html"
+      }
+    },
+    {
+      "t": 830,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Treevenge played Sundance for the first time and won an Honorable Mention. Rob Cotterill said it was the first time the short had played to a non-converted audience.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://storiesinmedium.blogspot.com/2009/03/treevenge-interview.html"
+      }
+    }
+  ]
+}
