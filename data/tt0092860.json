@@ -1,0 +1,553 @@
+{
+  "schema": 1,
+  "imdbId": "tt0092860",
+  "title": "Deathstalker II: Duel of the Titans",
+  "year": 1987,
+  "runtimeSec": 4620,
+  "generatedAt": "2026-12-24T05:37:49.777Z",
+  "facts": [
+    {
+      "t": 75,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Roger Corman handed this to director Jim Wynorski right after Wynorski finished Chopping Mall (1986). It was the last sword-and-sorcery film Corman made in Argentina in the 1980s.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0691061",
+      "image": "https://m.media-amazon.com/images/M/MV5BZThlYTlmZTYtYjYyYy00ZmQ2LWFmMjItNjVjNDM0NTUxNzVlXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 131,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Toni Naples (Sultana) did her own stunts because director Jim Wynorski didn't want to pay for a stunt person.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0621062",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTAwOTUzNDY5NjleQTJeQWpwZ15BbWU3MDYxMTkwMjc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "On the way to day one, a cab in Buenos Aires let loose grapefruit-sized tarantulas on director Jim Wynorski and Monique Gabrielle. The driver stopped and swatted them out with an oily rag.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 245,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Monique Gabrielle plays both Reena and the evil clone because director Jim Wynorski needed more English speakers on set. A dual role gave him an extra character for free.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0001249",
+      "image": "https://m.media-amazon.com/images/M/MV5BNDRhN2IyZGYtZDdkNC00OGEzLTlkNGUtNGUwZTBiMThjNDc1XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 311,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The extras in this barroom brawl were real Argentine professional wrestlers.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 380,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Some tavern footage is recycled from the original Deathstalker (1983), including the Pig Man taking a bite of a roasted pig head.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 490,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "On the cheap, the same three or four stuntmen turn up in nearly every fight, and star John Terlesky wore a mask when playing extra swordsmen. So says reviewer Andrew Smith of Popcorn Pictures.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.popcornpictures.co.uk/post/deathstalker-ii-1987"
+      }
+    },
+    {
+      "t": 596,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Princess Evie's first costume was recycled. Lana Clarkson wore the same outfit as Kaira in the first Deathstalker (1983).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Monique Gabrielle is best known as the woman trying to seduce Tom Hanks in Bachelor Party (1984). She was Penthouse Pet of the Month in December 1982.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001249",
+      "image": "https://m.media-amazon.com/images/M/MV5BNDRhN2IyZGYtZDdkNC00OGEzLTlkNGUtNGUwZTBiMThjNDc1XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 775,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Reena the Seer's all-seeing crystal ball is really a glass doorknob.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.bulletproofaction.com/2017/11/11/10-things-you-didnt-know-about-deathstalker-ii/"
+      }
+    },
+    {
+      "t": 900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The original script was much more serious. Only after director Jim Wynorski reworked it did Deathstalker II become a comedy.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 960,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Jim Wynorski hired John LaZar (Jarek the Sorcerer) because LaZar played Z-Man in Russ Meyer's cult hit Beyond the Valley of the Dolls (1970).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0493677",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTY5NDYyNDI3MV5BMl5BanBnXkFtZTcwODU3NDYzMQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Jim Wynorski said Roger Corman was upset he missed the chance to produce Conan the Barbarian (1982): \"He should have done Conan... he said 'I'm gonna copy it', so that's what he did.\"",
+      "icon": "mic",
+      "byline": "Jim Wynorski — Director",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1200,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Star John Terlesky later became a TV director, with episodes of Agents of S.H.I.E.L.D. and The Brave, plus the films Judgment Day and Supreme Sanction.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.bulletproofaction.com/2017/11/11/10-things-you-didnt-know-about-deathstalker-ii/"
+      },
+      "person": "nm0855613",
+      "image": "https://m.media-amazon.com/images/M/MV5BZDYyN2Y5YmEtMzEzZS00ZDc2LTkzZDItYTIyNWY3ODVmOTk0XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Jim Wynorski recycled some sounds and music from his earlier Corman film Chopping Mall (1986).",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Jim Wynorski used leftover sets from Corman's earlier Argentine sword-and-sorcery films. He said they were \"pretty much trashed\" because he was the last to use them before demolition.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1560,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The rocky canyon in the film is a large gravel pit somewhere in Argentina, according to reviewer Andrew Smith of Popcorn Pictures.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.popcornpictures.co.uk/post/deathstalker-ii-1987"
+      }
+    },
+    {
+      "t": 1620,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The zombies in the cemetery were played by locals from a nearby town.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1700,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The generator ran out of power during the graveyard shoot.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1770,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "John LaZar (Jarek) has said his Z-Man role in Beyond the Valley of the Dolls typecast him as a freak. Z-Man reportedly inspired Dr. Frank-N-Furter in The Rocky Horror Show.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0493677",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTY5NDYyNDI3MV5BMl5BanBnXkFtZTcwODU3NDYzMQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1860,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Producer Frank Isaac was \"very upset\" about the constant script changes and phoned Roger Corman. Corman watched the dailies and said, \"This is fine, keep going.\"",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1960,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "To save money the swords were wooden and painted silver. Much of the shoot was at night, with fog machines hiding nearby houses and a highway.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.bulletproofaction.com/2017/11/11/10-things-you-didnt-know-about-deathstalker-ii/"
+      }
+    },
+    {
+      "t": 2100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "John Terlesky replaced Rick Hill as Deathstalker. Director Jim Wynorski cast him, plus Monique Gabrielle and Toni Naples, all of whom he had dated or worked with before.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0855613",
+      "image": "https://m.media-amazon.com/images/M/MV5BZDYyN2Y5YmEtMzEzZS00ZDc2LTkzZDItYTIyNWY3ODVmOTk0XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2220,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "María Socas (the Amazon Queen) was already a Corman veteran from The Warrior and the Sorceress (1984). Director Jim Wynorski told her to play it straight and he'd do the comedy around her.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0811940",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjVlZDUyMjctMWVmMS00MDljLTg1NWUtZmQxZTdjOTdlNDFkXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2340,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Director Jim Wynorski asked Roger Corman to send \"the biggest lady wrestler he could find.\" Corman sent Dee Booher, billed as Queen Kong, to play Gorgo.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2400,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Dee Booher, who plays Gorgo, was later Matilda the Hun on the wrestling show GLOW. She also played the Bearded Lady in Spaceballs (1987).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Dee_Booher"
+      }
+    },
+    {
+      "t": 2460,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "John Terlesky did most of his own fighting in the Gorgo match, which was shot in a single night. He did skip the flips.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.bulletproofaction.com/2017/11/11/10-things-you-didnt-know-about-deathstalker-ii/"
+      },
+      "person": "nm0855613",
+      "image": "https://m.media-amazon.com/images/M/MV5BZDYyN2Y5YmEtMzEzZS00ZDc2LTkzZDItYTIyNWY3ODVmOTk0XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2600,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Dee Booher (Gorgo) started as a masked mud-wrestling promoter called Queen Kong. Her first pro match was against a 700-pound bear after California barred her from wrestling men.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Dee_Booher"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The UK version cut all shots of the ninja star and the head clap in the wrestling match.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2780,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Composer Chuck Cirino built the score's war-cry effect by mixing his own scream with a hawk sound on a sampling keyboard.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bearmccreary.com/?p=22096"
+      }
+    },
+    {
+      "t": 2850,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Jim Wynorski and star John Terlesky lifted gags from Abbott & Costello, Warner Bros. cartoons, Laugh-In and Hawaii Five-O, often rewriting scenes the night before shooting.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.bulletproofaction.com/2017/11/11/10-things-you-didnt-know-about-deathstalker-ii/"
+      }
+    },
+    {
+      "t": 3000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Toni Naples (Sultana) refused topless scenes. Corman wanted nudity after seeing dailies, so director Jim Wynorski shot a body double. Naples later said she wished she'd done it herself.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0621062",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTAwOTUzNDY5NjleQTJeQWpwZ15BbWU3MDYxMTkwMjc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Roger Corman asked for more nudity, so topless bar-dancer shots were added later in Los Angeles, away from the Argentine shoot.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.bulletproofaction.com/2017/11/11/10-things-you-didnt-know-about-deathstalker-ii/"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Monique Gabrielle calls this her favorite film because of the dual role. She says she nearly got dropped into a pot of water that was supposed to be boiling.",
+      "icon": "mic",
+      "byline": "Monique Gabrielle",
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0001249",
+      "image": "https://m.media-amazon.com/images/M/MV5BNDRhN2IyZGYtZDdkNC00OGEzLTlkNGUtNGUwZTBiMThjNDc1XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3495,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Stunt breasts were used in the scene where Jarek revives Sultana, played by Toni Naples.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.bulletproofaction.com/2017/11/11/10-things-you-didnt-know-about-deathstalker-ii/"
+      }
+    },
+    {
+      "t": 3590,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Princess Evie's agonized-face headboard was previously used in the Corman sword-and-sorcery film Barbarian Queen (1985).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3680,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Jim Wynorski plays a dying soldier, credited as Arch Stanton. That's the name on the gravestone in The Good, the Bad and the Ugly, a favorite of his.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0691061",
+      "image": "https://m.media-amazon.com/images/M/MV5BZThlYTlmZTYtYjYyYy00ZmQ2LWFmMjItNjVjNDM0NTUxNzVlXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3800,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "John LaZar and John Terlesky rehearsed their big sword fight for two weeks. Terlesky and Toni Naples did their own fight too, with no doubles.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The 1983 original was written by Howard R. Cohen. Deathstalker II is the only entry in the first four-film series he didn't write. The next film was Deathstalker and the Warriors from Hell (1988).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Star John Terlesky choreographed the final duel as a homage to Five Fingers of Death (1972). He also directed part of it, his first directing work.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.bulletproofaction.com/2017/11/11/10-things-you-didnt-know-about-deathstalker-ii/"
+      },
+      "person": "nm0855613",
+      "image": "https://m.media-amazon.com/images/M/MV5BZDYyN2Y5YmEtMzEzZS00ZDc2LTkzZDItYTIyNWY3ODVmOTk0XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Jim Wynorski's career is the subject of the documentary Popatopolis (2009). It's named after one of his pseudonyms, Tom Popatopolous.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0691061",
+      "image": "https://m.media-amazon.com/images/M/MV5BZThlYTlmZTYtYjYyYy00ZmQ2LWFmMjItNjVjNDM0NTUxNzVlXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4250,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film's budget is listed at about $400,000, small even for a Corman production.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 4330,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film's first premiere was in Japan on September 12, 1987, distributed by Concorde Pictures, Roger Corman's company.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Deathstalker_II"
+      }
+    },
+    {
+      "t": 4545,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The closing credits hide 87 fake names, mostly movie characters like Norman Bates, Paul Kersey and Harry Callahan. Director Jim Wynorski also slipped in characters from his own films.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0691061",
+      "image": "https://m.media-amazon.com/images/M/MV5BZThlYTlmZTYtYjYyYy00ZmQ2LWFmMjItNjVjNDM0NTUxNzVlXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4590,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The end-credit outtakes include a topless Monique Gabrielle dancing on an apple crate. The crew is cracking up because the cameraman is on the floor, sweating to keep her in focus.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001249",
+      "image": "https://m.media-amazon.com/images/M/MV5BNDRhN2IyZGYtZDdkNC00OGEzLTlkNGUtNGUwZTBiMThjNDc1XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    }
+  ]
+}
