@@ -1,0 +1,480 @@
+{
+  "schema": 1,
+  "imdbId": "tt0110823",
+  "title": "Phantasm III: Lord of the Dead",
+  "year": 1994,
+  "runtimeSec": 5460,
+  "generatedAt": "2026-12-24T05:40:55.634Z",
+  "facts": [
+    {
+      "t": 75,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Universal retitled it 'Phantasm: Lord of the Dead' for its test release, fearing the public had forgotten the name 'Phantasm'. The end credits still say 'Phantasm III'.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 170,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Phantasm II earned about $8 million on a $3 million budget. Universal passed on funding a third film but offered to distribute it. Don Coscarelli made it for about $2.5 million.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 235,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The 1979 original Phantasm cost about $200,000 and grossed roughly $22 million, per JoBlo. Phantasm II cost about $3 million, which is why Universal got cautious about a third film.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/phantasm-iii-black-sheep/"
+      }
+    },
+    {
+      "t": 300,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Free of studio casting rules, director Don Coscarelli brought back A. Michael Baldwin as Mike after about 16 years. Universal's interference had pushed him out of Phantasm II.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0049853",
+      "image": "https://m.media-amazon.com/images/M/MV5BNTE5NmEwODAtMGI3MC00Y2ZjLWE1ZTItN2MyYTc1YzNhZWNmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 565,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The nurse at the desk, listening to a Walkman, is Jennifer Bross. She is the real-life wife of star A. Michael Baldwin (Mike).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 610,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Kathy Lester, the Lady in Lavender from the 1979 original Phantasm, came back for this film as an evil nurse, according to a 1993 set report.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://phantasmarchives.blogspot.com/2008/08/set-report-phantasm-iii.html"
+      }
+    },
+    {
+      "t": 780,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Kerry Prior handled the film's sphere effects. Many of the flying silver sphere shots were done in camera, with no digital help.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "This was the first Phantasm film with any digital effects. They were used sparingly: to shrink Bill Thornbury (Jody) into a sphere and to make the shimmering surface of the dimensional gate.",
+      "icon": "robot",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1030,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "To save money, the score mostly reuses music Fred Myrow and Christopher L. Stone wrote for Phantasm II. Only a few minutes of new music were composed.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1140,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Sphere effects supervisor Kerry Prior told Cine Fantastique this film has about 90 sphere shots, four times the first two films combined. He built 60 spheres, flown by radio control instead of cables.",
+      "icon": "robot",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://phantasm.com/the-secrets-of-phantasm"
+      }
+    },
+    {
+      "t": 1195,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Reggie Bannister spent at least ten minutes of filming locked inside the Barracuda's trunk, and he later described it as claustrophobic, according to a visitor's 1993 set report.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://phantasmarchives.blogspot.com/2008/08/set-report-phantasm-iii.html"
+      }
+    },
+    {
+      "t": 1290,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Kevin Connors plays young Tim, a boy fighting the Tall Man alone. Don Coscarelli meant the character as a nod to young Mike in the 1979 original.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0175518",
+      "image": "https://m.media-amazon.com/images/M/MV5BYmVjYTA1Y2MtNmZkOC00MzBjLTkyNDUtMmQ0N2U2MjhmNmI1XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1345,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Slant Magazine's Jeremiah Kipp said Don Coscarelli outdoes John Hughes here, calling the film a more honest version of the gleeful sadism in Home Alone.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1450,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The black 1970 Barracuda is the first in the series to be a real Hemicuda, which you can tell from its shaker hood. The earlier two films used 340 versions.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1530,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Tim names the dwarves 'Lurkers' and the spheres 'Sentinels'. Those are the only times in the series that the characters use those names.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1620,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Reggie Bannister, who played Reggie, died on August 9, 2026. He was the only cast member on set every day of shooting, and he often helped behind the camera.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0052410",
+      "image": "https://m.media-amazon.com/images/M/MV5BZWExODNiNGQtZWJjNC00NTliLTg2MjctNzU1ODhlZTFkZTFlXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1900,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Two of director Don Coscarelli's own children appear as orphans in this orphanage scene.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0181741",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTUxMzY0MzQ2N15BMl5BanBnXkFtZTYwMzY0MzM1._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Kevin Connors, who plays Tim, ate baked beans so noisily on set that the sound was toned down in post-production, according to a visitor's report from the 1993 shoot.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://phantasmarchives.blogspot.com/2008/08/set-report-phantasm-iii.html"
+      }
+    },
+    {
+      "t": 2150,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "This scene's sphere attack on Tanesha (Sarah Scott Davis) earned the film an NC-17 from the MPAA. Don Coscarelli appealed and lost, then cut the sequence heavily to get an R.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2260,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Rocky was inspired by funny karate-fighting women in the stories of author Joe R. Lansdale. Don Coscarelli had just started reading Lansdale while writing the script.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0377840",
+      "image": "https://m.media-amazon.com/images/M/MV5BZGIzMDJlZGUtNDE4Yi00MTg2LWI1NTEtY2VlOTE2MDUyMmFjXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2340,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Gloria Lynne Henry (Rocky) was a lead singer in the funk-rock band Chatter. She co-founded it with her cousin Brian Hardgroove, bassist of Public Enemy.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0377840",
+      "image": "https://m.media-amazon.com/images/M/MV5BZGIzMDJlZGUtNDE4Yi00MTg2LWI1NTEtY2VlOTE2MDUyMmFjXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2500,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The 1994 UK Guild video release was R-rated and then trimmed again by its distributors. They cut every shot of nunchakus, like the ones Rocky swings here.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Most of the shoot happened at night and took 45 days. Sets were built in a warehouse that used to be an egg hatchery.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3050,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Don Coscarelli gave the spheres personality here. One has a periscope eye, and the big golden one is nicknamed Big Bad Mama, with blades that spin like tops.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://phantasm.com/the-secrets-of-phantasm"
+      }
+    },
+    {
+      "t": 3250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria gave it 2.5 of 4 stars. He praised director Don Coscarelli's wild ideas but said the daytime scenes lose the funereal midnight mood of the first two films.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/horror/phantasm-iii-1994.htm"
+      }
+    },
+    {
+      "t": 3500,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Stuntman Bob Ivy launched the hearse off a seven-foot pipe ramp, and it flew over 160 feet. He got his own silver sphere as a prize and later played the title role in Bubba Ho-Tep.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3560,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Stuntman Bob Ivy was meant to hit the hearse ramp at about 50 mph but hit it at over 70. The 6,000-pound hearse cleared the Barracuda by inches, and Ivy was pulled out unconscious and hospitalized.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://phantasm.com/the-secrets-of-phantasm"
+      }
+    },
+    {
+      "t": 3640,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The mausoleum interiors were shot in a real one, Angeles Abbey in Compton. A fan set report from the shoot described its 1920s halls as run-down, with broken windows and puddles on the marble.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://phantasmarchives.blogspot.com/2008/08/set-report-phantasm-iii.html"
+      }
+    },
+    {
+      "t": 3780,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Angeles Abbey in Compton, the real mausoleum used here, was also a location for the 2005 Keanu Reeves film Constantine, according to a fan set report.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://phantasmarchives.blogspot.com/2008/08/set-report-phantasm-iii.html"
+      }
+    },
+    {
+      "t": 3950,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Don Coscarelli reportedly admitted he had run out of ideas after finishing this script. He joked that a Phantasm IV would only be made to earn money.",
+      "icon": "mic",
+      "byline": "Don Coscarelli",
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0181741",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTUxMzY0MzQ2N15BMl5BanBnXkFtZTYwMzY0MzM1._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "After wrapping in mid-1993, Universal sat on the film for nearly a year, undecided between a theatrical and a video release. It got a tiny theatrical run in 1994, then went to video in 1995.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "A May 1994 test release played Baton Rouge and Grand Rapids and did well. Universal still refused a wide release, and Reggie Bannister blamed a conflict with director Don Coscarelli.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4450,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "In 1996, the Los Angeles Times reported the film among the top 100 best-selling video titles. It went to video after a shaky theatrical start.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4525,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "JoBlo reports the film played just two test markets, St. Louis and Baton Rouge. It was the top-grossing title in both for each of its two weeks, before becoming a big video seller.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/phantasm-iii-black-sheep/"
+      }
+    },
+    {
+      "t": 4600,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The Los Angeles Times' Dennis Hunt called it 'just as gruesome, nightmarish and barely coherent as the first two.' He recommended it only to fans of the first two films.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Reggie Bannister started working horror conventions because he felt this film needed promoting after its limited release. He became known as the hardest working man in horror.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0052410",
+      "image": "https://m.media-amazon.com/images/M/MV5BZWExODNiNGQtZWJjNC00NTliLTg2MjctNzU1ODhlZTFkZTFlXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4850,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "On Joe Bob Briggs' show, Reggie Bannister (Reggie) explained the Phantasm timeline's strange order of events with a shrug: 'It's Phantasm, man.'",
+      "icon": "joebob",
+      "byline": "Reggie Bannister",
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/phantasm-iii-black-sheep/"
+      }
+    },
+    {
+      "t": 4950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "A workprint of the film circulates as a bootleg. It includes gore trimmed to get the R rating, and the 2005 Anchor Bay DVD was the first uncut release.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5100,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Don Coscarelli filmed an alternate ending in which Reggie and Tim bury the Tall Man's gold sphere in Alaska under a plaque reading 'Here Lies The Tall Man - R.I.P.' It went unused.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0181741",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTUxMzY0MzQ2N15BMl5BanBnXkFtZTYwMzY0MzM1._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5400,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The final credit's copyright warning says that illegal duplication may bring civil liability, criminal prosecution, and 'the wrath of The Tall Man.'",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    }
+  ]
+}
