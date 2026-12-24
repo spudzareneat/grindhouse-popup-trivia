@@ -1,0 +1,577 @@
+{
+  "schema": 1,
+  "imdbId": "tt0075989",
+  "title": "Empire of the Ants",
+  "year": 1977,
+  "runtimeSec": 5340,
+  "generatedAt": "2026-12-24T06:01:37.647Z",
+  "facts": [
+    {
+      "t": 150,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The red uniforms on the crew dumping radioactive barrels were leftovers from Blythe Danner's dream sequence in Futureworld, another American International Pictures movie, released a year earlier.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 240,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Empire of the Ants cost about $500,000 and took in roughly $2.5 million. That's five times its budget in giant-ant money.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 330,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Bert I. Gordon was nicknamed 'Mr. B.I.G.' by editor Forrest J Ackerman, for his initials and his giant-monster movies.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0330026",
+      "image": "https://m.media-amazon.com/images/M/MV5BZTBkODRkZjktM2I1Mi00Mzc4LTliNjQtNjU4MmIyM2I0YTBmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 380,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Joan Collins (Marilyn Fryser) went on to play Alexis Carrington in Dynasty, starting in 1981. This giant-ant movie is a few years before her TV comeback.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001058",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTMyMjY3NzU2MV5BMl5BanBnXkFtZTYwOTg4OTQz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 440,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Joan Collins was paid $45,000 to play real-estate huckster Marilyn Fryser.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001058",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTMyMjY3NzU2MV5BMl5BanBnXkFtZTYwOTg4OTQz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 502,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Continuity goof: when Pamela Susan Shoop's character, Coreen Bradford, pays the cab, the bank clock across the street reads 10:42. Cut back to the driver and it says 10:59.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 560,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Jacqueline Scott (Margaret Ellis) was best known as Richard Kimble's sister Donna Taft in the 1960s TV series The Fugitive.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0779261",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTIzOTY0Njc2NV5BMl5BanBnXkFtZTcwNzMyOTIzMQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Joan Collins later wrote of making this film: \"I gritted my teeth and made Ants.\" She said it was no art, but few jobs paid $35,000 for six weeks' work.",
+      "icon": "money",
+      "byline": "Joan Collins",
+      "source": {
+        "type": "web",
+        "url": "https://mutantreviewersmovies.com/2024/02/23/empire-of-the-ants-1977/"
+      },
+      "person": "nm0001058",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTMyMjY3NzU2MV5BMl5BanBnXkFtZTYwOTg4OTQz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 800,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "John David Carson (Joe Morrison) began as the voice of Dino Boy in Hanna-Barbera's Space Ghost, billed as Johnny Carson. He added 'David' after talk-show host Johnny Carson objected.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0141268",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTkwMTQ2NzIzOV5BMl5BanBnXkFtZTgwNjI5ODEzMjE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria wrote that the film 'solidly and resolutely rests atop a pile of Z movie forgettability.'",
+      "icon": "mic",
+      "byline": "Richard Scheib, Moria",
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/empire-of-the-ants-1977.htm"
+      }
+    },
+    {
+      "t": 1000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The New York Times' A.H. Weiler called the film 'dull' and said the effects were artificial and unexciting. He added that the actors' fright looked like play-acting.",
+      "icon": "mic",
+      "byline": "A.H. Weiler, The New York Times",
+      "source": {
+        "type": "web",
+        "url": "https://www.tcm.com/articles/1311645/empire-of-the-ants"
+      }
+    },
+    {
+      "t": 1070,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Robert Lansing (boat captain Dan Stokely) also starred as Gary Seven in the 1968 Star Trek episode 'Assignment: Earth'. It was meant as a pilot for a spin-off series that never happened.",
+      "icon": "rocket",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0487108",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTE5MTE1ODgxMV5BMl5BanBnXkFtZTYwMTU2OTYy._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1180,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The shoot was scheduled for eleven weeks. Six went to filming and special effects, and five to the actors.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.tcm.com/articles/1311645/empire-of-the-ants"
+      }
+    },
+    {
+      "t": 1250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Empire of the Ants was the third and last of American International Pictures' H. G. Wells films, after The Food of the Gods (1976) and The Island of Dr. Moreau (1977).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.sf-encyclopedia.com/entry/empire_of_the_ants"
+      }
+    },
+    {
+      "t": 1300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "This was the third Bert I. Gordon film to claim H. G. Wells as a source, and the eighth he directed about giant monsters. None of the three had much to do with Wells.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0330026",
+      "image": "https://m.media-amazon.com/images/M/MV5BZTBkODRkZjktM2I1Mi00Mzc4LTliNjQtNjU4MmIyM2I0YTBmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1400,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "As a promotional gimmick, theaters put live ant farms in their lobbies. They were not allowed near the concession counters.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Filming in the remote swamp was tough on the women. Pamela Susan Shoop said the bathrooms were a half-hour away by speedboat, so each trip took an hour round trip.",
+      "icon": "camera",
+      "byline": "Pamela Susan Shoop",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Robert Pine (Larry Graham) first turned the film down, fearing it would hurt his career. His agent argued few people would see it and he should take the money.",
+      "icon": "mic",
+      "byline": "Robert Pine",
+      "source": {
+        "type": "web",
+        "url": "https://www.tcm.com/articles/1311645/empire-of-the-ants"
+      }
+    },
+    {
+      "t": 1700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Some giant-ant shots reportedly used magnified footage of Panamanian bullet ants. Others put live insects on a miniature set lined with photos of the location.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1800,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The movie was shot in Florida at Belle Glade, Jensen Beach and Fort Pierce, plus the Everglades and Martin and St. Lucie Counties, in fall 1976.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.tcm.com/articles/1311645/empire-of-the-ants"
+      }
+    },
+    {
+      "t": 1915,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The giant ants were rubber props that crew members wiggled in front of the camera. Joan Collins complained they bumped and scratched the actors, herself included.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0001058",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTMyMjY3NzU2MV5BMl5BanBnXkFtZTYwOTg4OTQz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The SF Encyclopedia called this 'probably the worst' of AIP's Wells trilogy and 'thankfully the final instalment.' It also noted that 'continuity and scale errors proliferate.'",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.sf-encyclopedia.com/entry/empire_of_the_ants"
+      }
+    },
+    {
+      "t": 2050,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Florida turned freezing during the shoot. The cold was so bad that Pamela Susan Shoop's jaw dislocated mid-scream and she was sent to the hospital.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Robert Pine says the cast had to fall out of a rowboat into a river with apparent live alligators. Director Bert I. Gordon promised a protective cage, but it never showed up.",
+      "icon": "skull",
+      "byline": "Robert Pine",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "It opened in 1977, the same year as Star Wars and Close Encounters of the Third Kind. Next to their effects, its rear-projected ants and rubber puppets looked very homemade.",
+      "icon": "saucer",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mutantreviewersmovies.com/2024/02/23/empire-of-the-ants-1977/"
+      }
+    },
+    {
+      "t": 2400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Joan Collins says the stunt doubles arrived late, so the actors capsized the canoe themselves. She feared being called a prima donna if she refused, and she got scratched up in the dirty swamp water.",
+      "icon": "explosion",
+      "byline": "Joan Collins",
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001058",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTMyMjY3NzU2MV5BMl5BanBnXkFtZTYwOTg4OTQz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2550,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Joan Collins mostly drops her English accent to play Marilyn Fryser, but traces slip through in a few scenes.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001058",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTMyMjY3NzU2MV5BMl5BanBnXkFtZTYwOTg4OTQz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria noted that director Bert I. Gordon was still making 1950s-style monster movies. He called this the only 1970s monster film still blaming atomic waste.",
+      "icon": "radioactive",
+      "byline": "Richard Scheib, Moria",
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/empire-of-the-ants-1977.htm"
+      }
+    },
+    {
+      "t": 2850,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Joan Collins was nominated for the Saturn Award for Best Actress for this movie at the 5th Saturn Awards.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0001058",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTMyMjY3NzU2MV5BMl5BanBnXkFtZTYwOTg4OTQz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Joan Collins took over from Marilyn Monroe in 1955's The Girl in the Red Velvet Swing. Monroe was thought too old at 29 to play a 17-year-old.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001058",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTMyMjY3NzU2MV5BMl5BanBnXkFtZTYwOTg4OTQz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3050,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Gordon made the 'giant' ants by filming ordinary ants, then enlarging them, rear-projecting them or superimposing them over photos of the set. Close-ups used big puppets that prodded the actors.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.flickeringmyth.com/blu-ray-review-empire-of-the-ants-1977/"
+      }
+    },
+    {
+      "t": 3150,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria called Robert Lansing 'dour and unhappy throughout,' but said Joan Collins added to her 'considerable pile of camp classics.'",
+      "icon": "mic",
+      "byline": "Richard Scheib, Moria",
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/empire-of-the-ants-1977.htm"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Robert Pine says the producers filmed poisonous ants in South America. He thought ants from his own backyard would have looked about the same.",
+      "icon": "alien",
+      "byline": "Robert Pine",
+      "source": {
+        "type": "web",
+        "url": "https://www.tcm.com/articles/1311645/empire-of-the-ants"
+      }
+    },
+    {
+      "t": 3450,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "H. G. Wells' 1905 short story 'Empire of the Ants' also inspired 1974's Phase IV, a very different ant-invasion film.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Today the film sits at 10% on Rotten Tomatoes and 26 on Metacritic. It even became a New York Times crossword clue about its low Rotten Tomatoes rating.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The ant point-of-view shots, which look like peering through perforated metal, were a cheap optical effect, according to a Mutant Reviewers review.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mutantreviewersmovies.com/2024/02/23/empire-of-the-ants-1977/"
+      }
+    },
+    {
+      "t": 3760,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Albert Salmi (Sheriff Art Kincade) appeared in more than 150 film and TV productions, including Escape from the Planet of the Apes and Dragonslayer.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0758692",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTM3MjAxNDE2OV5BMl5BanBnXkFtZTcwMTUxMjkxOA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3900,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Brian De Palma's Blow Out (1981) and The Simpsons episode 'Deep Space Homer' (1994) both reference Empire of the Ants.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4040,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The rental agency owner's name on the window, 'J. Foote,' is a nod to James E. Foote, the film's transportation captain.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The UK didn't see this until 1979, as the bottom half of a double bill with The Brink's Job. The cinema cut was trimmed for an A certificate. The cuts were restored for a 2002 DVD, rated 15.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The trailer's tagline promised, 'For they shall inherit the Earth... sooner than you think!' The line was a nod to the Bible's meek.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.tcm.com/articles/1311645/empire-of-the-ants"
+      }
+    },
+    {
+      "t": 4400,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "In the slow-motion car plunge into the water, only the driver is visible inside. Moments later, five people are climbing out.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Bert I. Gordon, Hollywood's 'Mr. B.I.G.,' lived to 100 and died March 8, 2023.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0330026",
+      "image": "https://m.media-amazon.com/images/M/MV5BZTBkODRkZjktM2I1Mi00Mzc4LTliNjQtNjU4MmIyM2I0YTBmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4700,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Spot the goof: as ants crawl up the sugar refinery, some walk off the building into the sky. Director Bert I. Gordon filmed live ants crawling on a photograph of the building.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0330026",
+      "image": "https://m.media-amazon.com/images/M/MV5BZTBkODRkZjktM2I1Mi00Mzc4LTliNjQtNjU4MmIyM2I0YTBmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4800,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Bert I. Gordon wrote the script with Jack Turley. It loosely adapts H. G. Wells' 1905 story, first printed in the Strand Magazine, where the ants were intelligent but not giant.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.sf-encyclopedia.com/entry/empire_of_the_ants"
+      }
+    },
+    {
+      "t": 4900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "In 2003 the Insect Fear Film Festival at the University of Illinois honored director Bert I. Gordon, who made at least ten big-bug movies, with a retrospective and a plaque.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0330026",
+      "image": "https://m.media-amazon.com/images/M/MV5BZTBkODRkZjktM2I1Mi00Mzc4LTliNjQtNjU4MmIyM2I0YTBmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5050,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "A separate novel called Empire of the Ants was written by 'Lindsay West,' the pen name of prolific author Nancy Weber.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    }
+  ]
+}
