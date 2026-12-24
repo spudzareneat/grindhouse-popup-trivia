@@ -1,0 +1,479 @@
+{
+  "schema": 1,
+  "imdbId": "tt0077408",
+  "title": "Death Dimension",
+  "year": 1978,
+  "runtimeSec": 5280,
+  "generatedAt": "2026-12-24T05:31:55.673Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The ads sold this as \"The One Movie James Bond Himself Would Go See!\" The cast has three Bond veterans, including George Lazenby and Harold Sakata.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 160,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "This movie has lived under many names: Death Dimensions, Freeze Bomb, Icy Death, The Kill Factor and Black Eliminator.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.grindhousedatabase.com/index.php/Death_Dimension"
+      }
+    },
+    {
+      "t": 230,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The forehead microdot implant in the opening looks surprisingly real. The blog Nuts 4 R2 credits an impressive prosthetic.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://nuts4r2.blogspot.com/2021/11/death-dimension.html?m=1"
+      }
+    },
+    {
+      "t": 290,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The Pig's voice isn't Harold Sakata's. Actor James Hong dubbed the former Goldfinger henchman Oddjob for this film.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Harold Sakata, who plays The Pig, won a silver medal in weightlifting at the 1948 London Olympics before becoming a pro wrestler and then Oddjob in Goldfinger.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 595,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Jim Kelly (Detective Ash) played opposite Bruce Lee in Enter the Dragon (1973) and then headlined Black Belt Jones and Three the Hard Way in 1974.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Jim Kelly became a pro tennis player in 1975 and rose to No. 2 in California senior men's doubles. He later worked as a tennis coach.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 870,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Richard Scheib of Moria argues the freeze bomb is just a McGuffin. He calls this an action film that borrows from blaxploitation, kung fu and Bond, not real science fiction.",
+      "icon": "radioactive",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/death-dimension-1978.htm"
+      }
+    },
+    {
+      "t": 960,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Richard Scheib of Moria singled out Jim Kelly's \"Malt liquor – the Black Man's beer\" as one of the film's few amusing lines.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/death-dimension-1978.htm"
+      }
+    },
+    {
+      "t": 1050,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "George Lazenby was friends with Bruce Lee. They were to meet the evening Lee died to discuss Lazenby's role in a planned film, and they had planned to star together.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1155,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Goof spotted by IMDb contributors: in the apartment attack, Jim Kelly's Detective Ash leaves one thug behind to chase another, putting his girlfriend in danger.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Al Adamson made two films with Jim Kelly. The other was Black Samurai (1976), another Bond-flavored action picture.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1380,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Two Bond alumni share this cast: George Lazenby played 007 in 1969, and Harold Sakata played the hat-throwing henchman Oddjob in Goldfinger (1964).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1545,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Myron Bruce Lee, whose name suggests Bruce Lee but who is no relation, made his only film appearance here. His voice was dubbed by post-production coordinator Stan Foster.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1635,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The bordello scenes were shot at the Mustang Ranch, the famous legal brothel near Reno, Nevada.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://goodefficientbutchery.blogspot.com/2020/05/retro-review-death-dimension-1978.html?m=0"
+      }
+    },
+    {
+      "t": 1700,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The brothel scenes feature a cameo by Sally Conforte, the real madame of Nevada's Mustang Ranch, according to the blog Good Efficient Butchery.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://goodefficientbutchery.blogspot.com/2020/05/retro-review-death-dimension-1978.html?m=0"
+      }
+    },
+    {
+      "t": 1830,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "IMDb contributors note a goof: several thugs defending the bordello wear pantyhose over their heads. They were guarding their own turf and had no reason to hide their identities.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1930,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Composer Chuck Ransdell's only soundtrack credit is this film. The blog Nuts 4 R2 suspects much of the score is needle-drop library music.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://nuts4r2.blogspot.com/2021/11/death-dimension.html?m=1"
+      }
+    },
+    {
+      "t": 2000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "One poster promised: \"That Man from ENTER THE DRAGON is back to Bust You...Then Bust You Apart!\"",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.grindhousedatabase.com/index.php/Death_Dimension"
+      }
+    },
+    {
+      "t": 2195,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Cinematographer Gary Graver used a kaleidoscopic lens filter on some of the downtown Los Angeles footage, according to a review on Good Efficient Butchery.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://goodefficientbutchery.blogspot.com/2020/05/retro-review-death-dimension-1978.html?m=0"
+      }
+    },
+    {
+      "t": 2300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Writer-producer Harry Hope was busy in 1978. He also produced director Al Adamson's teen comedy Sunset Cove, which was long thought lost until a print resurfaced.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.grindhousedatabase.com/index.php/Sunset_Cove"
+      }
+    },
+    {
+      "t": 2400,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Cinematographer Gary Graver also shot for Orson Welles and was his last cinematographer. Graver said, \"I went from Al Adamson to Orson Welles, quickly.\"",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Gary_Graver"
+      }
+    },
+    {
+      "t": 2500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Harold Sakata wrestled in Japan in the 1950s and mentored Rikidozan, the father of Japanese pro wrestling.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2600,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film was partly an Italian co-production, with producer Dick Randall's Spectacular Film Productions. Screenwriter Harry Hope had also written Adamson's The Doomsday Machine.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://goodefficientbutchery.blogspot.com/2020/05/retro-review-death-dimension-1978.html?m=0"
+      }
+    },
+    {
+      "t": 2870,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Aldo Ray (Verde) had such a raspy voice that a Navy officer called him \"the first frogman who sounded like one.\" He served in the Navy's Underwater Demolition Teams in WWII.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2940,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Harold Sakata's villain The Pig strokes a pet tortoise instead of a cat, a wink at Blofeld, the Bond villain famous for petting a white cat, says the blog Nuts 4 R2.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://nuts4r2.blogspot.com/2021/11/death-dimension.html?m=1"
+      }
+    },
+    {
+      "t": 3005,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Terry Moore (Madam Marie) was Oscar-nominated for Best Supporting Actress for Come Back, Little Sheba (1952). She was also the heroine of Mighty Joe Young (1949).",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3085,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The Santa Monica address Felicia gives, 1827 21st Street, is a real house, a 7-bedroom home built in 1920 and valued around two million dollars in 2022.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Terry Moore claimed she secretly married Howard Hughes on a yacht in 1949. The marriage was never legally recognized, but Hughes's estate paid her a settlement in 1984.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Harold Sakata liked playing Oddjob so much that he reportedly adopted \"Oddjob\" as an informal middle name. This film bills him as Harold \"Odd Job\" Sakata.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3400,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Rehearsing his hat-throw at a statue's head, Harold Sakata failed to get it to fall off cleanly. Told to stand clear, he threw his iron-brimmed hat and decapitated it on the first take.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Aldo Ray, a 1950s leading man, later voiced Sgt. Billy in the animated The Secret of NIMH (1982).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3650,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "One tagline punned: \"Breaking The Ice With A New Science Fiction Film.\" Another promised: \"When East meets West...All hell breaks loose!\"",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.grindhousedatabase.com/index.php/Death_Dimension"
+      }
+    },
+    {
+      "t": 3800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Al Adamson often re-released unsuccessful films under new titles until they turned a profit. This one came back in 1980 as Freeze Bomb.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://goodefficientbutchery.blogspot.com/2020/05/retro-review-death-dimension-1978.html?m=0"
+      }
+    },
+    {
+      "t": 3955,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Dave Sindelar of Fantastic Movie Musings wrote that George Lazenby comes off best of the name actors in this film.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://fantasticmoviemusings.com/2019/09/08/death-dimension-1978/"
+      }
+    },
+    {
+      "t": 4200,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "George Lazenby is estimated to be the wealthiest actor ever to have played James Bond, despite quitting the series after one film.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4330,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "A car-over-a-cliff shot in this film reuses footage from director Al Adamson's earlier movies, according to the blog Nuts 4 R2. Adamson was a notorious recycler.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://nuts4r2.blogspot.com/2021/11/death-dimension.html?m=1"
+      }
+    },
+    {
+      "t": 4460,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "This tram sequence was shot at the Palm Springs Aerial Tramway without sound, so the small sound crew had to build all the audio in post-production.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film is part of Germany's SchleFaZ series, short for \"worst films of all time.\" Two hosts in costume mock it. It aired on German station Nitro in September 2024.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The big aircraft explosion is stock footage that director Al Adamson also reused in other late-70s films, including Black Heat (1976), according to Good Efficient Butchery.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://goodefficientbutchery.blogspot.com/2020/05/retro-review-death-dimension-1978.html?m=0"
+      }
+    },
+    {
+      "t": 5000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jim Kelly died of cancer on June 29, 2013, aged 67, in San Diego. He was remembered mainly for Enter the Dragon.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    }
+  ]
+}
