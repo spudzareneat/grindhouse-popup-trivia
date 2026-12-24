@@ -1,0 +1,477 @@
+{
+  "schema": 1,
+  "imdbId": "tt0066914",
+  "title": "A Virgin Among the Living Dead",
+  "year": 1973,
+  "runtimeSec": 6300,
+  "generatedAt": "2026-12-24T05:46:05.469Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Wikipedia says some shots, like this opening seafront scene, were filmed in Spain, even though most of director Jesús Franco's shoot took place in Portugal.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 135,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "On his commentary track, Tim Lucas argues the opening road trip recreates Soledad Miranda's final drive. Miranda was Franco's muse and died in a car accident.",
+      "icon": "mic",
+      "byline": "Tim Lucas",
+      "source": {
+        "type": "web",
+        "url": "https://www.austinchronicle.com/screens/dvdanger-alyce-kills-a-virgin-among-the-living-dead-12089147/"
+      }
+    },
+    {
+      "t": 240,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Jesús Franco shot this under the title La nuit des étoiles filantes (The Night of the Shooting Stars). Distributors changed it to Une vierge chez les morts vivants.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Franco's script was only 45 pages long. He was known for finishing on time and on budget, which usually bought him the freedom to do whatever he wanted.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 545,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Around the nine-minute mark, Christina von Blanc's shadow falls across the piano player's face, then vanishes and reappears between shots. It's a continuity slip.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The film was shot in November and December 1971 but not released until 1973. It played the Cannes Film Market that year to find distributors.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 850,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Wikipedia says the castle scenes were shot around the Palácio dos Condes de Castro Guimarães in Cascais, Portugal, and in nearby Sintra.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The woodland chapel is real: the Chapel of Saint Sebastian in Gandarinha Park, Cascais, near Lisbon. It's open to the public.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1150,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Jesús Franco said this was one of his favorite films. He liked the imaginative plot and enthusiastic actors, and it was made at a very happy time in his life.",
+      "icon": "mic",
+      "byline": "Jesús Franco — Director",
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001238",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjAzODY1MjQ1MF5BMl5BanBnXkFtZTYwNDg2NDEz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The production company, Prodif Ets., was supposedly based in Liechtenstein. Franco biographer Stephen Thrower called it 'notoriously untraceable' and suggested it was a tax shelter.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1375,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria called star Cristine von Blanc, who plays Christina, 'innocent' in beauty and one of director Jesús Franco's best leading ladies. He praised the film's 'dreamy eroticism.'",
+      "icon": "star",
+      "byline": "Richard Scheib — Moria",
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/horror/a-virgin-among-the-living-dead-1973.htm"
+      }
+    },
+    {
+      "t": 1450,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Franco made other films for Prodif Ets., such as Nightmares Come at Night (1973). The company never worked with any other director.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1600,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "While making this film, Franco used the time to shoot extra material for Jungfrauen-Report, a film that had started shooting earlier in 1971 for producer Artur Brauner.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "It was the first career nude scene for both Carmen Yazalde and star Christina von Blanc. It was also the only one for Linda Hastreiter.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Almost nothing is known about star Christina von Blanc, who is also credited as Cristine. Even her real name is unknown.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0079513"
+    },
+    {
+      "t": 2000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The UK video label Careyvision later put out a truncated print of this film with the footage optically censored, according to the Desperate Living review.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://desperate-living.com/2016/11/28/review-a-virgin-among-the-living-dead/"
+      }
+    },
+    {
+      "t": 2100,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Howard Vernon (Uncle Howard) appeared in about 40 Jesús Franco films, starting with The Awful Dr. Orloff (1962). He also worked with Jean-Luc Godard and Fritz Lang.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0894677",
+      "image": "https://m.media-amazon.com/images/M/MV5BYzNkZTY3MWMtNTVmOS00YjEyLTg0ZTItMDQyOTQ3ZGNhOTI5XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Howard Vernon's father was Swiss and his mother American. During the Nazi occupation of Paris, he worked as an on-air presenter for the regime-controlled TV station Fernsehsender Paris.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0894677",
+      "image": "https://m.media-amazon.com/images/M/MV5BYzNkZTY3MWMtNTVmOS00YjEyLTg0ZTItMDQyOTQ3ZGNhOTI5XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Franco also acts in the film as Basilio, a wanderer who talks to a chicken's head. His wife, Nicole Guettard, plays a nurse.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2022/02/01/jess-franco-month-a-virgin-among-the-living-dead-1973/"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Franco's muse Soledad Miranda died in a car accident just as she was about to break out. Historian Tim Lucas reads this film as Franco's grief therapy after her death.",
+      "icon": "skull",
+      "byline": "Tim Lucas",
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/virginliving"
+      }
+    },
+    {
+      "t": 2900,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "In 1981, producers hired director Jean Rollin to shoot zombie footage for this film. Rollin said he shot about 20 minutes in one day, and he never watched the finished movie.",
+      "icon": "skull",
+      "byline": "Jean Rollin",
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The 1973 French release was titled Christina princesse de l'érotisme. It added orgy scenes directed by Pierre Querut with actors who weren't in Franco's 1971 footage.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Composer Bruno Nicolai's score mixes Edda Dell'Orso-sung lullabies, avant-garde jazz, early-70s muzak and prog rock, according to the Desperate Living review of this Jesús Franco film.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://desperate-living.com/2016/11/28/review-a-virgin-among-the-living-dead/"
+      }
+    },
+    {
+      "t": 3500,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The 1993 Redemption video cut 1 min 19 sec to heavily trim the rape scene. The 1985 UK video had the longer print and was passed uncut.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Wikipedia says this was released on US home video as Zombie 4: A Virgin Among the Living Dead. It has no connection to the Zombie films of Lucio Fulci.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3800,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Producers felt Jesús Franco's film 'wasn't sexy enough,' so they added more. Jean Rollin's zombie scenes used white face paint and a long wig, and star Christina von Blanc isn't in them.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.austinchronicle.com/screens/dvdanger-alyce-kills-a-virgin-among-the-living-dead-12089147/"
+      }
+    },
+    {
+      "t": 3900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Franco appeared in the Catholic Church's 1970s list of the most dangerous filmmakers, alongside Luis Buñuel. Buñuel was curious enough to ask to meet him.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001238",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjAzODY1MjQ1MF5BMl5BanBnXkFtZTYwNDg2NDEz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4100,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The Mondo Digital review says composer Bruno Nicolai's score is among the most effective ever written for a film. Franco called Nicolai 'quite mad' in an interview.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/virginliving"
+      }
+    },
+    {
+      "t": 4300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Chris Alexander of Fangoria called Franco's original cut 'a loose, atmospheric masterpiece of pure cinema.' Austin Chronicle's Richard Whittaker said it's the best cut of the film.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4400,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "A condensed version of this film turned up in a 1986 US compilation tape called Zombiethon, per Richard Scheib of Moria. The zombies in it came from Jean Rollin's 1981 add-on footage.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/horror/a-virgin-among-the-living-dead-1973.htm"
+      }
+    },
+    {
+      "t": 4500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Peter Dendle's The Zombie Movie Encyclopedia called it 'an atrophied psychological horror, over-stylish and impressionistic to the point of incoherence.'",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The German book Die schlechtesten Filme aller Zeiten (2002) by Rolf Giesen and Ronald M. Hahn lists this among 'The Worst Movies of All Times.'",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Moria's Richard Scheib notes this was one of ten films Jesús Franco made in 1973 alone. Franco is credited with around 199 features between 1957 and 2013.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/horror/a-virgin-among-the-living-dead-1973.htm"
+      }
+    },
+    {
+      "t": 4900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Franco openly said he despised his own films and wished he'd made Citizen Kane or The Grapes of Wrath, or something like the films of Vincente Minnelli.",
+      "icon": "mic",
+      "byline": "Jesús Franco — Director",
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001238",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjAzODY1MjQ1MF5BMl5BanBnXkFtZTYwNDg2NDEz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Franco worked under many pseudonyms, often borrowing jazz names such as trumpeter Clifford Brown and pianist James P. Johnson.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001238",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjAzODY1MjQ1MF5BMl5BanBnXkFtZTYwNDg2NDEz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Franco received an Honorary Goya Award in 2009 from Spain's film academy. He directed about 173 features, many in Spain, France, West Germany, Portugal and Italy.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0001238",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjAzODY1MjQ1MF5BMl5BanBnXkFtZTYwNDg2NDEz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Tyler Foster of DVD Talk called it 'a bizarre, hallucinatory blast of dream logic.' He said it's 'a challenging movie' but not necessarily a bad one.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dvdtalk.com/reviews/61448/christina-princess-of-eroticism-and-a-virgin-among-the-living-dead-remastered-edition/"
+      }
+    },
+    {
+      "t": 5600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria compared this film's finale, with its characters walking into water, to the ending of the 1971 horror film Let's Scare Jessica to Death.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/horror/a-virgin-among-the-living-dead-1973.htm"
+      }
+    },
+    {
+      "t": 5700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "In 2013 Redemption released a Blu-ray with Franco's original cut. Gordon Sullivan of DVD Verdict called it 'a triumph for Franco fans, though unlikely to appeal outside that demographic.'",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Cult filmmaker Jean Rollin's low-budget horror films of the 1970s share this film's dreamlike, gothic and erotic tone. Rollin shot the zombie inserts added in 1981.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    }
+  ]
+}
