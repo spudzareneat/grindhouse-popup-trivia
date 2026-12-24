@@ -1,0 +1,387 @@
+{
+  "schema": 1,
+  "imdbId": "tt0099496",
+  "title": "Elves",
+  "year": 1989,
+  "runtimeSec": 5340,
+  "generatedAt": "2026-12-24T05:02:25.647Z",
+  "facts": [
+    {
+      "t": 120,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Star Dan Haggerty (Mike McGavin) was TV's Grizzly Adams. Here he plays a chain-smoking, drunken ex-cop turned department-store Santa.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.allmovie.com/movie/elves-v15647/review"
+      },
+      "person": "nm0353624",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjEwNzYyMDM4OV5BMl5BanBnXkFtZTcwMjY5NTYyMQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Composer Vladimir Horunzhy, who scored Elves, was born in Kyiv, moved to the US in 1981 and studied with Jerry Goldsmith. Later he scored the Stephen King miniseries The Langoliers (1995).",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Vladimir_Horunzhy"
+      }
+    },
+    {
+      "t": 480,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Effects artist Vincent Guastini sculpted the elf. He was embarrassed by it at first and thought it was on par with Ghoulies. He said it was based on Rick Baker's work on Gremlins.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/203672/theyre-still-not-working-santa-vincent-guastini-1989s-elves"
+      }
+    },
+    {
+      "t": 600,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The night before shooting, a dremel tool snagged and tore apart the elf's rubber face. Effects artist Vincent Guastini patched it all night with latex. The crew nicknamed it 'Patches.'",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/203672/theyre-still-not-working-santa-vincent-guastini-1989s-elves"
+      }
+    },
+    {
+      "t": 800,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Christmas horror began long before Elves. The Canadian film Black Christmas (1974) is considered the genre's classic, and Stephen Thrower has cited it as an influence on Halloween (1978).",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Christmas_horror"
+      }
+    },
+    {
+      "t": 1000,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Reviewer Justin Burning of Confluence of Cult called Elves 'one of the crazier, shittier, more cigarette-centric flicks to spin terror from tinsel,' then gave it 7.5 out of 10.",
+      "icon": "mic",
+      "byline": "Justin Burning — Confluence of Cult",
+      "source": {
+        "type": "web",
+        "url": "https://confluenceofcult.squarespace.com/reviews/review-elves-1989"
+      }
+    },
+    {
+      "t": 1150,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Mansell Rivers-Bland, who plays the villain Rubinkreuz, also appeared in the BBC's I, Claudius (1976) and the ghost story Lady in White (1988).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0729589"
+    },
+    {
+      "t": 1300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The elf's head was assembled in New Jersey and shipped to Colorado. Ken Walker built the animatronics. Ken Brilliant sculpted a larger head for close-ups.",
+      "icon": "robot",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/203672/theyre-still-not-working-santa-vincent-guastini-1989s-elves"
+      }
+    },
+    {
+      "t": 1450,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "IMDb's connections list says Elves nods to Dumbo, How the Grinch Stole Christmas!, Dawn of the Dead, Critters, Teenage Mutant Ninja Turtles and Ghostbusters II.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Despite the plural title, Confluence of Cult's review notes the film has only one elf, represented by a single rubber bust and arm.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://confluenceofcult.squarespace.com/reviews/review-elves-1989"
+      }
+    },
+    {
+      "t": 1700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Patrick Denver, son of Gilligan's Island star Bob Denver, got the elf-builder job for Vincent Guastini. Denver worked for Windstar, a Colorado company moving into low-budget horror.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/203672/theyre-still-not-working-santa-vincent-guastini-1989s-elves"
+      }
+    },
+    {
+      "t": 1900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Dread Central's staff review gave Elves 1 out of 5. It said the elf looks like a puppet on a stick and the production values are close to public-access TV, but enjoyed the unintentional laughs.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dreadcentral.com/news/3590/from-here-to-obscurity-elves"
+      }
+    },
+    {
+      "t": 2100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Elves was shot in Colorado Springs, Colorado. Effects artist Vincent Guastini recalls the cold of a winter shoot.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/203672/theyre-still-not-working-santa-vincent-guastini-1989s-elves"
+      }
+    },
+    {
+      "t": 2300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Borah Silver, who plays Kirsten's Grandfather, also appeared in John Carpenter's Escape from New York (1981) and Blue Collar (1978).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0798657",
+      "image": "https://m.media-amazon.com/images/M/MV5BMWUyZjhhZTEtZWM1OC00NjUyLWFiMGYtYTA1YWU0NTJkMjQ4XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Effects artist Vincent Guastini grew up idolizing Dan Haggerty as TV's Grizzly Adams, then became friends with him on this shoot. Guastini also plays tuba in a street band in the film's mall scene.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/203672/theyre-still-not-working-santa-vincent-guastini-1989s-elves"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The Bedlam Files calls Elves 'ludicrous straight-to-video anti-Christmas trash.' It recommends John Christopher's novel The Little People as a far better take on similar material.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://thebedlamfiles.com/film/elves/"
+      }
+    },
+    {
+      "t": 2900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The library where Dan Haggerty's character asks for a book on mystical symbols and runes is the real Old Colorado City Carnegie Library in Colorado Springs.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.5280.com/2018/09/visit-the-colorado-sets-of-these-scary-bad-movies/"
+      }
+    },
+    {
+      "t": 3100,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Deanna Lund (Kirsten's Mother) turned down a part in Rosemary's Baby. Irwin Allen, producer of Land of the Giants, doubted she'd finish in time, despite director Roman Polanski's assurances.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Deanna_Lund"
+      },
+      "person": "nm0526154",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTcxOTMzMDMzMl5BMl5BanBnXkFtZTgwMjg0NDk3NTM@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film's library scene has a goof: in a Dewey Decimal library, occult books would be in the 130s. Section 666, where Mike McGavin is sent, is actually for ceramics.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Deanna Lund was so embarrassed by her role as a lesbian stripper in Tony Rome (1967) that she had her name removed from the credits.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Deanna_Lund"
+      },
+      "person": "nm0526154",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTcxOTMzMDMzMl5BMl5BanBnXkFtZTgwMjg0NDk3NTM@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Dan Haggerty's Walk of Fame star was once removed. It was meant to honor actor Don Haggerty, and the committee had misspelled the name. Dan later got his own star outside Grauman's Chinese Theatre.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0353624",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjEwNzYyMDM4OV5BMl5BanBnXkFtZTcwMjY5NTYyMQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3850,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Jeffrey Mandel went on to work in sci-fi TV and video. He wrote for the series Super Force (1990) and made Cyber-C.H.I.C. (1990) and Firehead (1991).",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0541654"
+    },
+    {
+      "t": 4000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Deanna Lund (Kirsten's Mother) starred as Valerie Ames Scott in Irwin Allen's sci-fi series Land of the Giants, and later wrote a 1992 novella continuing that show.",
+      "icon": "saucer",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0526154",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTcxOTMzMDMzMl5BMl5BanBnXkFtZTgwMjg0NDk3NTM@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Silent Night, Deadly Night (1984) set off protests over its killer Santa. TriStar pulled it about a week after release, after six versions of its TV ad went to the MPA for approval.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Christmas_horror"
+      }
+    },
+    {
+      "t": 4300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Elves arrived late in the 1980s wave of killer-Christmas movies. Christmas Evil, Don't Open Till Christmas and Silent Night, Deadly Night came first. It went straight to video.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://thebedlamfiles.com/film/elves/"
+      }
+    },
+    {
+      "t": 4450,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Elves is still cited today. IMDb's connections list it as referenced in Joe Bob Briggs' 2018 holiday special A Very Joe Bob Christmas: Phantasm, and in Christmas Evil (2022).",
+      "icon": "joebob",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Wikipedia says Elves had a limited 1989 theatrical release rated PG-13. It reached VHS on December 19, 1994 through AIP Home Video and Hemdale, and still had no DVD or Blu-ray as of 2026.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4750,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Elves was even spoofed in the 2012 comedy The Good Friday: Evil Easter II, according to IMDb's connections list.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Rotten Tomatoes lists Elves at 0% from 5 critic reviews. AllMovie called it \"brilliant lunacy\" for schlock fans, and the film is still beloved by bad-movie audiences.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.allmovie.com/movie/elves-v15647/review"
+      }
+    },
+    {
+      "t": 5050,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Elves composer Vladimir Horunzhy later produced the Jim Carrey comedy High Strung (1991), his first feature as a producer.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Vladimir_Horunzhy"
+      }
+    },
+    {
+      "t": 5200,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Jeffrey Mandel co-wrote Elves with Mike Griffin and Bruce Taylor. Mark Paglia produced and Ken Carmack shot it. Mandel is credited in the crew list as \"elfbrows\".",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://thebedlamfiles.com/film/elves/"
+      },
+      "person": "nm0541654"
+    }
+  ]
+}
