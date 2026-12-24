@@ -1,0 +1,337 @@
+{
+  "schema": 1,
+  "imdbId": "tt0198913",
+  "title": "Plankton",
+  "year": 1994,
+  "runtimeSec": 5160,
+  "generatedAt": "2026-12-24T05:43:17.294Z",
+  "facts": [
+    {
+      "t": 120,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Plankton was shot between Miami, Florida and Rome, Italy. It's an Italian production that went by the English title Creatures from the Abyss.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "DVD Talk says Al Passeri's real name is Massimiliano Cerchi, per a 1999 interview on the disc. Some sources even list Cerchi as this film's director.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dvdtalk.com/reviews/review/7072"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "This was the directorial debut of Al Passeri, a special effects artist who had earlier worked on the killer-octopus movie Tentacles (1977).",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm2336411"
+    },
+    {
+      "t": 600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "DVD Talk's reviewer says the film borrows from Piranha II, Leviathan and Friday the 13th Part VIII. Mutant fish, a trapped crew and a boat full of teens.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dvdtalk.com/reviews/review/7072"
+      }
+    },
+    {
+      "t": 780,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Budget: about $250,000. That had to cover a yacht, a mutant-fish menagerie and a transatlantic shoot between Miami and Rome.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 960,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Deran Sarafian plays Professor Clark here. He also directed Death Warrant (1990) with Jean-Claude Van Damme and Terminal Velocity (1994), and later 23 episodes of TV's House.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Deran_Sarafian"
+      }
+    },
+    {
+      "t": 1140,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Rejected taglines included \"Yo Ho Ho and A Bottle of Radioactive Material\" (it gave away the twist) and \"Sixteen Teens... on A Dead Man's Boat!\" (the film has fewer than six teens).",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1320,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Professor Clark actor Deran Sarafian is the son of director Richard C. Sarafian and the nephew of Robert Altman, so Hollywood directing runs in the family.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Deran_Sarafian"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Clive Davies' book Spinegrinder trashes most of the film, but calls its stop-motion monster effects \"quite good.\"",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1680,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Deran Sarafian (Professor Clark) was also the lead, Kenny, in the Italian-Filipino Zombi 3 (1988). Director Lucio Fulci reportedly left that production before it was finished.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Deran_Sarafian"
+      }
+    },
+    {
+      "t": 1860,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Bleeding Skull called this movie a ripoff of Piranha. It also said it looks like it was shot by the Friday the 13th Part VIII crew and written by Troma's Lloyd Kaufman.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2040,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "VideoHound's Golden Movie Retriever rated the film 2.5 stars. It cites bad acting, atrocious dubbing and lackluster pacing, but says the mutant-plankton plot is odd enough to stand out.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://encyclopedia.com/arts/culture-magazines/creatures-abyss"
+      }
+    },
+    {
+      "t": 2220,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Actress Sharon Twomey, billed here as Sharon Marino, played Margareth. Her screen debut was in A Fish Called Wanda (1988), so she has fish on her résumé twice.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0878654",
+      "image": "https://m.media-amazon.com/images/M/MV5BYzMyMDkxMGUtN2YxNi00OWUyLWFiODgtZTg2ZWU5ZGRhNWFmXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Special effects artist Al Passeri, who directed this film, also did effects work on the Italian horror film Madhouse (1981), more than a decade before his directing debut here.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2580,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The English-language credits and IMDb list different names for the cast. Mike is billed as Clay Rogers on Wikipedia and as Tony Domenici on IMDb.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2760,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "DVD Talk's reviewers said the film's early \"bombastic nature and sheer ineptitude are mesmerizing.\" They also found the ship's interior \"very unusual.\"",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.horroranthologymovies.com/?p=2785"
+      }
+    },
+    {
+      "t": 2940,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "DVD Talk praised the practical makeup and stop-motion monsters as a welcome change from CGI. It called them \"particularly disgusting and unique looking.\"",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.horroranthologymovies.com/scifi-horror/creatures-from-the-abyss-1994-sci-fi-horror-film-delivers-the-3bs/"
+      }
+    },
+    {
+      "t": 3120,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Horror Anthology Movies called this \"an entertaining no-budget sci-fi horror flick with an aquatic theme.\" It was a Florida-shot Italian production.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.horroranthologymovies.com/?p=2785"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "HorrorNews.net grumbled about the dubbing and effects but still said the film is worth your time. It called it \"quite quotable\" and a great party movie.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3480,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Media Blasters re-released the earlier Creatures from the Abyss DVD in 2003 as Plankton. DVD Talk noted it had the same transfer under a new title and cover art, and was $5 cheaper.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dvdtalk.com/reviews/review/7072"
+      }
+    },
+    {
+      "t": 3660,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Al Passeri went on to make The Mummy Theme Park (2000) and Flight to Hell (2003). A 2025 German-language film, Die Mumie schlägt zurück, references this one.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm2336411"
+    },
+    {
+      "t": 3840,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Sam Panico of Bands About Movies has watched all of Al Passeri's films. He says the director has a distinctive style he hasn't seen from other filmmakers.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2023/08/16/the-films-of-alvaro-passeri-creatures-from-the-abyss-plankton-1994"
+      }
+    },
+    {
+      "t": 4020,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Bands About Movies' review of Plankton says it is so bad that it \"circles the sun like Christopher Reeve Superman and comes back twice as horrible.\"",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2023/08/16/the-films-of-alvaro-passeri-creatures-from-the-abyss-plankton-1994"
+      }
+    },
+    {
+      "t": 4200,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Bands About Movies calls it an aquatic slasher and singles out the frantic, strobing editing. DVD Talk similarly said it was over-edited with repeated establishing shots of the ship.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2023/08/16/the-films-of-alvaro-passeri-creatures-from-the-abyss-plankton-1994"
+      }
+    },
+    {
+      "t": 4380,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "IMDb lists this film as referencing Sam Raimi's The Evil Dead (1981).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4560,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "VideoHound's Golden Movie Retriever warns that the film's last act is tough for squeamish viewers. It says fans of gory 1980s horror will enjoy it.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://encyclopedia.com/arts/culture-magazines/creatures-abyss"
+      }
+    },
+    {
+      "t": 4740,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film is mostly dubbed, and IMDb users flag the dubbing as poor. In some scenes the voices don't line up with the actors' mouths at all.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4920,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "DVD Talk's reviewer said Plankton picks up in its final third. The site also warned that most viewers will hate it, as it's cheesy horror at its worst.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dvdtalk.com/reviews/review/7072"
+      }
+    }
+  ]
+}
