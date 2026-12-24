@@ -1,0 +1,461 @@
+{
+  "schema": 1,
+  "imdbId": "tt23621682",
+  "title": "Bambi: The Reckoning",
+  "year": 2025,
+  "runtimeSec": 4800,
+  "generatedAt": "2026-12-24T06:10:52.998Z",
+  "facts": [
+    {
+      "t": 70,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Nicola Wright, who narrates this opening as Mary, was attached to the film before Dan Allen was even hired to direct it.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0942682",
+      "image": "https://m.media-amazon.com/images/M/MV5BNjQ1OTdiYmUtOTMyYy00ZTIyLWE1OGYtN2JmYjNmYjIzMWI1XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 150,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Bambi: The Reckoning reportedly cost just $325,000. Its franchise-starter, Winnie-the-Pooh: Blood and Honey, reportedly earned over $5 million on a $50,000 budget.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.fangoria.com/bambi-the-reckoning-theaters/"
+      }
+    },
+    {
+      "t": 220,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Filming took just twenty days, from January 6 to January 26, 2024, in and around London.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 285,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Xana star Roxanne McKee was a Game of Thrones alum: she played Doreah, handmaiden to Daenerys, in 2011-2012. She also starred in Wrong Turn 5 and The Legend of Hercules.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm1861467",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjE1NzI3NDQ4Ml5BMl5BanBnXkFtZTgwODM1NDkyMjE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 360,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Dan Allen said the shoot ran almost entirely at night, with temperatures around -3°C for much of it. Crew said it was the hardest film in the series to shoot.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bloody-flicks.co.uk/2024/05/02/director-dan-allen-talks-bambi-the-reckoning"
+      }
+    },
+    {
+      "t": 470,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Tom Mulheron (Benji) has also appeared in Slow Horses, Inside No. 9 and The Lost City of Z.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm7555194"
+    },
+    {
+      "t": 545,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "For the taxi flip, the stunt team used pistons plus a second car mounted inside a huge motorised rolling tube, with a camera on a roll rig. The actors reportedly hated shooting it.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 620,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Because the night shoot was so cold and muddy, the cast were put in coats for most of the film. After reviewing early footage, the production cut back on the coats.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 730,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Russell Geoffrey Banks (Andrew) began as a stand-in for Bradley Cooper on The Hangover Part II and Jeffrey Dean Morgan on Shanghai.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm3086789",
+      "image": "https://m.media-amazon.com/images/M/MV5BNThlNTdiNDYtYzI1ZS00MDQ2LWE0MmMtMmI2ZGRlZGM1NGE5XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 790,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Samira Mighty (Harriet) first became known on Love Island. She originally auditioned for the lead role of Xana but was judged too young for it.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm8826367",
+      "image": "https://m.media-amazon.com/images/M/MV5BYjFhNzEyNDItNDA2MC00NGI4LTg2ZDctNmRlZjcyMzllNzkwXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 845,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Dan Allen said extra gore was still to be shot after the main shoot, to \"dial it up to 11\" with \"savage deer action.\"",
+      "icon": "skull",
+      "byline": "Dan Allen — Director",
+      "source": {
+        "type": "web",
+        "url": "https://bloody-flicks.co.uk/2024/05/02/director-dan-allen-talks-bambi-the-reckoning"
+      }
+    },
+    {
+      "t": 900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Scott Chambers was first set to direct this film. He switched to Peter Pan's Neverland Nightmare because he felt it suited his style better, and Dan Allen took over.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1050,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The 1928 English Bambi translator, Whittaker Chambers, later exposed as a Soviet spy, had shaky Austrian German. His version garbles some idioms and drops phrases from Felix Salten's novel.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://lithub.com/a-syrupy-love-fest-on-the-blasphemous-disneyfication-of-felix-saltens-bambi"
+      }
+    },
+    {
+      "t": 1200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Felix Salten's 1923 novel Bambi has been read as a parable of Jewish persecution in Europe. Disney's 1942 cartoon softened it. The English translation was by Whittaker Chambers.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1350,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Bambi author Felix Salten sold the film rights in 1933 for just $1,000 to director Sidney Franklin, who passed them to Disney. Salten watched the 1942 cartoon in exile in Zurich.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://lithub.com/a-syrupy-love-fest-on-the-blasphemous-disneyfication-of-felix-saltens-bambi"
+      }
+    },
+    {
+      "t": 1490,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The slow-motion shot of Harriet running across the front garden with Bambi behind her was inspired by the Korean monster movie The Host.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Dan Allen pointed out that Felix Salten's original Bambi book \"has often been considered a horror,\" which helped justify turning it into a creature feature.",
+      "icon": "mic",
+      "byline": "Dan Allen — Director",
+      "source": {
+        "type": "web",
+        "url": "https://bloody-flicks.co.uk/2024/05/02/director-dan-allen-talks-bambi-the-reckoning"
+      }
+    },
+    {
+      "t": 1700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Dan Allen's pitch was an R-rated Jurassic Park: \"You're still going to get that violence, you're still going to get the gore, but not at Peter Pan level.\"",
+      "icon": "mic",
+      "byline": "Dan Allen — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/bambi-twisted-childhood/"
+      }
+    },
+    {
+      "t": 1900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "This is the first Twisted Childhood film with an entirely CGI creature. Stephanie Bellgardt of Boiling Point Media designed Bambi, and the crew only had a stand-in hoof and two stand-in heads on set.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria gave the film three stars and called it \"effectively Bambi by way of Prophecy,\" the 1979 mutant-animal monster movie. He said it looks like more than a B movie.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/?p=139744"
+      }
+    },
+    {
+      "t": 2100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Dan Allen argued the Bambi and Peter Pan films are more faithful to their books than Disney's versions. He said: \"I genuinely think that, in many ways, these adaptations are more faithful.\"",
+      "icon": "mic",
+      "byline": "Dan Allen — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/bambi-twisted-childhood/"
+      }
+    },
+    {
+      "t": 2300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The VFX team took Bambi's spine from Moder, the monster in The Ritual. They roughed up the model so he looks battle-worn but not like a zombie deer.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Dan Allen admitted he feared the film would end up \"the next Birdemic\" if the VFX didn't land. The crew also took lighting ideas from Jurassic Park.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Paul Chapinal of Film-News called the deer CGI \"ropey\" but praised \"some very good set pieces.\" The film played London FrightFest in August 2025 and runs about 81 minutes.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.film-news.co.uk/review/UK/6257/Cinema/Bambi-The-Reckoning"
+      }
+    },
+    {
+      "t": 2900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film's carnivorous rabbits are CGI, and the script never says the name Thumper. The only Thumper most viewers know is Disney's 1942 character, so the omission keeps the film clear of Disney.",
+      "icon": "radioactive",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3070,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The computer monitor in Michael and Simon's lair shows a honey badger. It is a nod to Flower, the skunk from the 1923 novel and the 1942 Disney film.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3380,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Dan Allen wanted to expand the novel's environmental message. The film's hunters stand for \"the mistreatment of nature\" and disregard for it.",
+      "icon": "mic",
+      "byline": "Dan Allen — Director",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3465,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "In the US, the film opened on about 300 screens and took $105,642 its first weekend, per The Numbers. Its $534,030 worldwide total there is around $361,843 from overseas.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.the-numbers.com/movie/Bambi-The-Reckoning-(2025-United-Kingdom)"
+      }
+    },
+    {
+      "t": 3550,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Tom Mulheron (Benji) enjoyed shooting a scene with an explosion, and claimed he really felt the blast.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm7555194"
+    },
+    {
+      "t": 3650,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Bambi: The Reckoning was first slated for release in late 2024. It reached US cinemas on July 25, 2025, via ITN Distribution with Seismic Releasing, then the UK on August 15.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film's Wilbexr Pharmaceuticals toxic-waste storyline is the film's own invention. Salten's 1923 novel has no mutations, only hunters.",
+      "icon": "radioactive",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3850,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The first Twisted Childhood film, Winnie-the-Pooh: Blood and Honey, won five Golden Raspberry Awards. Bambi: The Reckoning was the first in the series to get mostly positive reviews.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Matt Donato called the film \"an audaciously bloody but distractingly humourless creature feature\" and one of the Twisted Childhood Universe's better entries.",
+      "icon": "mic",
+      "byline": "Matt Donato",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4050,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Abby Monteil of The Daily Beast called the film an \"unabashedly C-tier creature feature,\" adding that a horror movie about a zombified deer \"isn't goofy enough.\"",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.thedailybeast.com/obsessed/bambi-the-reckoning-mutant-bambi-goes-after-the-humans-that-killed-his-family/"
+      }
+    },
+    {
+      "t": 4150,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Reviewer Aaron Gillingham praised the special effects but found the characters too stereotyped, calling them \"exaggerated stereotypes.\"",
+      "icon": "mic",
+      "byline": "Aaron Gillingham",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Rotten Tomatoes lists the film at 59% positive from 17 reviews. The film grossed about $1 million worldwide, and TMDB lists its budget as $325,000.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4450,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The closing song is \"if you'd fallen in love with me\" by Kilu, produced by Sam Ellwood. Greg Birkumshaw composed the score.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4560,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The credits say \"Shot on location in the Wild Wood.\" The woods were filmed at Wilding Wood in Lewes, England.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film reached streaming on Peacock on March 27, 2026, after VOD platforms including Amazon Prime in August 2025.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    }
+  ]
+}
