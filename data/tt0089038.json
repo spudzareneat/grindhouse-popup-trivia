@@ -1,0 +1,475 @@
+{
+  "schema": 1,
+  "imdbId": "tt0089038",
+  "title": "Don't Open Till Christmas",
+  "year": 1984,
+  "runtimeSec": 5160,
+  "generatedAt": "2026-12-24T05:09:40.238Z",
+  "facts": [
+    {
+      "t": 104,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "In this opening car murder, shot from the killer's point of view, the camera itself briefly shows up in the reflection of the driver's window.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 150,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Director Edmund Purdom only agreed to star in this film if he could also direct. It became his only film as director, and he quit before it was done.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0700803",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTc0ODkzNDcyNV5BMl5BanBnXkFtZTgwNjIwMDkwMzE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Shooting began in December 1982 and took nearly two years. After Edmund Purdom quit, writer Derek Ford directed for just two days before being fired, then editor Ray Selfe took over.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Writer Alan Birkinshaw rewrote most of the script and shot extra murders that didn't need the main cast. Unhappy with the result, he took the pseudonym 'Al McGoohan'.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 490,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Outside Kate Briosky's flat, the street chip market looks distinctly summery. The film is set at Christmas but was shot over almost two years.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 560,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Birkinshaw estimated he directed about half the film and was behind most of the gory murder scenes, according to the Good Efficient Butchery blog.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://goodefficientbutchery.blogspot.com/2014/12/cult-classics-revisited-dont-open-till.html"
+      }
+    },
+    {
+      "t": 700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Star Edmund Purdom (Chief Inspector Harris) is the only actor ever to have his Grauman's Chinese Theatre prints removed, days after The Egyptian premiered. Yul Brynner's later took the spot.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0700803",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTc0ODkzNDcyNV5BMl5BanBnXkFtZTgwNjIwMDkwMzE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Purdom was the 'Replacement Star': he took the lead in The Student Prince after Mario Lanza's weight gain, and in The Egyptian after Marlon Brando passed.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0700803",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTc0ODkzNDcyNV5BMl5BanBnXkFtZTgwNjIwMDkwMzE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 855,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Mark Jones, who plays Detective Sergeant Powell, was also in The Empire Strikes Back (1980) and the Doctor Who serial The Seeds of Doom.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0428752",
+      "image": "https://m.media-amazon.com/images/M/MV5BYzliYjJjMmUtYTUzNy00ZjI4LWJhNDAtZWE0NDU1MDhkNTJhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Producer Dick Randall had just settled in London after about a decade working in Italy and Hong Kong. He and Stephen Minasian also made Pieces, which starred Purdom as the killer.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://goodefficientbutchery.blogspot.com/2014/12/cult-classics-revisited-dont-open-till.html"
+      }
+    },
+    {
+      "t": 1150,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Robert Van Dusen's Substack review claims writer Derek Ford, who briefly took over directing, was fired after two days for turning up drunk on both of them.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://robertvandusen.substack.com/p/holiday-horror-dont-open-till-christmas"
+      }
+    },
+    {
+      "t": 1255,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Pat Astley, who plays nude model Sharon, was Mr. Grace's nurse on the British sitcom Are You Being Served? This was her final film.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://screenanarchy.com/2011/12/dont-open-till-christmas-dvd-review.html"
+      }
+    },
+    {
+      "t": 1350,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Hysteria Lives! gave the film 1.5 out of 5 stars, calling it 'a Christmas turkey (with side trimming of cheese, natch) par excellence!'",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria gave it two stars out of five. He said it flips Silent Night, Deadly Night by having the killer target Santas, and that Soho gives it a sordid backdrop.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/horror/dont-open-till-christmas-1984.htm"
+      }
+    },
+    {
+      "t": 1700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Cheryl Eddy of Gizmodo called it 'proudly nasty and absolutely unafraid to beat its Santa gimmick into the ground.' She says she watches it every year.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://gizmodo.com/dont-open-till-christmas-might-be-the-sleaziest-holiday-1848189669"
+      }
+    },
+    {
+      "t": 1745,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "A Santa kill by electrocution via Christmas lights was scrapped when the set caught fire.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1790,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The film credits a character named Dr. Bridle, played by Nicholas Donnelly, but his scenes were cut. They later turned up as a bonus on Vinegar Syndrome's Blu-ray.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1835,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Special makeup effects were by Italian artist Pino Ferranti, who had worked with horror filmmakers Dario Argento and Lucio Fulci.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2050,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Co-producer Steve Minasian owned Esquire Theaters and invested in Georgetown Productions, the company behind Friday the 13th, though he had no creative input there.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://goodefficientbutchery.blogspot.com/2014/12/cult-classics-revisited-dont-open-till.html"
+      }
+    },
+    {
+      "t": 2200,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The London Dungeon sequence was filmed twice to add more gore. Management were so upset by the crew's conduct that they banned future film shoots there.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2260,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Fangoria's Samantha McLaren wrote you get a good nosey around the gruesome London Dungeon here, 'without paying the exorbitant admission fee.'",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2380,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "As a doomed Santa wanders the London Dungeon, a camera shadow can be glimpsed near the guillotine. Cheap tourist-trap sets leave little room to hide.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2550,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "A making-of doc shows Edmund Purdom directing the peep-show murder, saying 'I'm not really interested in showing a lot of blood here.' Alan Birkinshaw later reshot it with buckets of blood.",
+      "icon": "mic",
+      "byline": "Edmund Purdom — Director",
+      "source": {
+        "type": "web",
+        "url": "https://goodefficientbutchery.blogspot.com/2014/12/cult-classics-revisited-dont-open-till.html"
+      }
+    },
+    {
+      "t": 2650,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Alan Lake, who plays Giles Harrison, was once offered the role of Morgus in the Doctor Who serial The Caves of Androzani.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0482113"
+    },
+    {
+      "t": 2900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Stripper Sherry became the final girl by accident. Her scene was reshot twice with different actresses, and under Ray Selfe it grew into the lead role.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Gerry Sundquist (Cliff Boyd) was spotted by casting director Doreen Jones while working at a Kellogg's factory.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0839213",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjg4YzViMTEtMWEzZi00ODFjLWFiZDYtYjY5MzIxNDRjYmI4XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "UK censors cut 2 minutes 13 seconds from the 1985 video release, mostly from the added murders. A 2003 UK DVD restored the cuts.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film opened in New York City on 7 December 1984 via 21st Century Film Corporation. Variety called it 'a poorly made horror picture.'",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3480,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "It opened in a handful of New York theaters on the same day as Beverly Hills Cop, 2010 and City Heat, and never went wide. Vestron Video then released it on VHS.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://goodefficientbutchery.blogspot.com/2014/12/cult-classics-revisited-dont-open-till.html"
+      }
+    },
+    {
+      "t": 3560,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Caroline Munro's cameo was shot in a single day. She was filming Slaughter High for the same producers at the time, and the scene was added to pad the runtime.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3605,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Caroline Munro sings 'Warrior of Love' here as herself. The song is uncredited in the film.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3783,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Belinda Mayne, who plays Kate Briosky, is the daughter of actor Ferdy Mayne. She was named after Belinda Fair, the musical in which her parents met.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0562797"
+    },
+    {
+      "t": 3900,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Alan Lake, who plays Giles Harrison, died by suicide in October 1984, five months after his wife Diana Dors died. It was his last film, and the film's last credit for Gerry Sundquist too.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0482113"
+    },
+    {
+      "t": 4000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The Vinegar Syndrome Blu-ray restores about fifteen minutes of deleted scenes, including an extra twist ending.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4150,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "It's referenced in Slumber Party Massacre III and Silent Night, Deadly Night V: The Toy Maker.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4335,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Kate Briosky grabs a telephone that never leaves its cradle, yet Detective Sergeant Powell hears her on the other end anyway.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4450,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Roland Squire wrote that Edmund Purdom's Hollywood career stalled after a scandalous relationship with Tyrone Power's wife. Purdom then moved to Italy.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://blueprintreview.co.uk/2025/12/dont-open-till-christmas-88-films/"
+      },
+      "person": "nm0700803",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTc0ODkzNDcyNV5BMl5BanBnXkFtZTgwNjIwMDkwMzE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4600,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film's body count is 14. Many of the kills were added late, shot without the main cast.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Matt Donato of /Film ranked it 46th of 82 Christmas horror films. He called it 'overreacting to the max' with 'a Santa slaying fetish.'",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4950,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film is widely believed to be in the public domain, so many companies have put it on DVD. Vinegar Syndrome released a restored Blu-ray on 25 October 2022.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    }
+  ]
+}
