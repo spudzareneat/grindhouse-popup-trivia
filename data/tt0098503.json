@@ -1,0 +1,459 @@
+{
+  "schema": 1,
+  "imdbId": "tt0098503",
+  "title": "The Toxic Avenger Part II",
+  "year": 1989,
+  "runtimeSec": 6120,
+  "generatedAt": "2026-12-24T06:07:34.503Z",
+  "facts": [
+    {
+      "t": 110,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Directors Lloyd Kaufman and Michael Herz shot over four hours of footage. Kaufman's wife Patricia, then NYC Film Commissioner, suggested splitting it into this film and Part III.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 155,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Melvin's last name was Ferd in the 1984 original. It became Junko here so the sequel's Japanese-father plot would make sense.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 240,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Phoebe Legere (Claire) made her film debut here. She's a Juilliard-trained composer who plays accordion and violin. Claire was called Sara in the first film.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0499294",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjI0MGM2YzAtNTg5YS00MThmLTgyODAtNDg3OGE3YTYwNjViXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 380,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Rick Collins (the Chairman) first auditioned for Toxie but was too short. The Chairman was written as an obese man until Lloyd Kaufman rewrote him for Collins, who was a biker in the first film.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0172635",
+      "image": "https://m.media-amazon.com/images/M/MV5BYTAzOWUxZmQtM2U0Yy00ZDQ4LTgxMzYtMzQ5OTAzM2U3YWZhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 650,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Two actors play Toxie: John Altamura was fired mid-shoot for \"abusing his authority\", per Lloyd Kaufman. Ron Fazio took over, but Altamura's scenes stayed in, so both are credited.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0022658",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjM1OTIzNDg2Nl5BMl5BanBnXkFtZTgwNjUzNzI4MDI@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 820,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Michael Jai White made his acting debut here as one of the Apocalypse Inc. executives. He also helped choreograph the New York fight scenes.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/The_Toxic_Avenger_Part_II"
+      }
+    },
+    {
+      "t": 1100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Ron Fazio was only supposed to be Toxie's long-shot double. He also played the executive whose head gets spun, because he wanted to show his family he was in the movie.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0269793"
+    },
+    {
+      "t": 1400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "One ponytailed, bearded villain playing with eggs is a nod to Robert De Niro's Louis Cyphre in Angel Heart (1987), right down to the mole.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Lisa Gaye (Mona Malfaire) later appeared in Class of Nuke 'Em High Part II (1991), another Troma film, which also featured Toxie in one scene.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1642,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Phoebe Legere arranged and sang this Amazing Grace. Her best-known song, \"Marilyn Monroe\", opens the film Mondo New York.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0499294",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjI0MGM2YzAtNTg5YS00MThmLTgyODAtNDg3OGE3YTYwNjViXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Michael Jai White says he was cast as a small thug part in a cattle call, then ended up doubling for Toxie in a couple of scenes. It was his first time ever on a movie set.",
+      "icon": "mic",
+      "byline": "Michael Jai White",
+      "source": {
+        "type": "interview",
+        "url": "https://www.avclub.com/michael-jai-white-on-martial-arts-heavy-makeup-and-st-1798279772"
+      }
+    },
+    {
+      "t": 1990,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "During filming of the Toxie and Claire romance scene, Phoebe Legere's boyfriend visited the set. He was removed after rude, erratic behavior.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2080,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Toxie's tape of \"Gidget Goes to Tokyo\" is a joke on the 1963 movie Gidget Goes to Rome.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2130,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Troma told its Japanese production manager it had only $200,000 to spend in Japan. Lloyd Kaufman says he picked Japan to avoid making the same movie again.",
+      "icon": "money",
+      "byline": "Lloyd Kaufman — Director",
+      "source": {
+        "type": "web",
+        "url": "https://dvdtalk.com/horror/blog/2_or_3_things_i_know_about_tox.html"
+      }
+    },
+    {
+      "t": 2210,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Much of the Tokyo footage was shot guerrilla-style. Real Japanese bystanders can be seen double-taking at the costumed Toxie walking by.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2325,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Japanese-born Troma fan Tetsu Fujimura became the studio's Japanese agent and helped scout the trip. Production manager Binbun Furusawa then ran the Tokyo shoot, per Lloyd Kaufman.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dvdtalk.com/horror/blog/2_or_3_things_i_know_about_tox.html"
+      }
+    },
+    {
+      "t": 2440,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Squashing a man's nose into a taiyaki was the first sequel idea Lloyd Kaufman had, while visiting Tokyo to promote the first Toxic Avenger.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Lloyd Kaufman says Ridley Scott's Black Rain shot in Japan just before this film and annoyed locals with an American style. Troma deliberately worked Japanese-style, with box lunches.",
+      "icon": "camera",
+      "byline": "Lloyd Kaufman — Director",
+      "source": {
+        "type": "web",
+        "url": "https://dvdtalk.com/horror/blog/2_or_3_things_i_know_about_tox.html"
+      }
+    },
+    {
+      "t": 2870,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Masami's English was too rough, so Kaufman's wife Pat, NYC's Film Commissioner, dubbed her. Co-director Michael Herz dubbed Big Mac Bunko. Kaufman said the lines were incomprehensible.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dvdtalk.com/horror/blog/2_or_3_things_i_know_about_tox.html"
+      }
+    },
+    {
+      "t": 3060,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Lloyd Kaufman says every cast and crew member got a private room in Tokyo because the hotel rooms were tiny. He calls it a first for Troma.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dvdtalk.com/horror/blog/2_or_3_things_i_know_about_tox.html"
+      }
+    },
+    {
+      "t": 3250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Go Nagai, creator of the anime Devilman and Cutie Honey, makes a cameo appearance in the film.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/The_Toxic_Avenger_Part_II"
+      }
+    },
+    {
+      "t": 3340,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "A Humane Society rep was wrongly told Troma would kill a real horse in this film. They reportedly walked into Troma's offices carrying a gun to intimidate the filmmakers.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3500,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The Tokyo locations include Tokyo Tower, Senso-ji temple in Asakusa, Harajuku station, a pachinko parlour and the real Tsukiji fish market, where Toxie hunts for his father.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://tokyofox.net/2013/01/28/review-films-set-in-japan-the-toxic-avenger-part-ii-1989/"
+      }
+    },
+    {
+      "t": 3620,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Rikiya Yasuoka, who plays Big Mac Bunko, was a Japanese singer and actor of mixed Italian-Japanese descent. He's also in Tampopo (1985) and Black Rain (1989).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0946683",
+      "image": "https://m.media-amazon.com/images/M/MV5BMmFlODVkYjAtYmI3My00MDRlLWEzYzctYmI5ODg2MDJkNjUwXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3900,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The Japanese fight coordinator staged these brawls about twice as fast as a typical American fight, according to Lloyd Kaufman.",
+      "icon": "knuckles",
+      "byline": "Lloyd Kaufman — Director",
+      "source": {
+        "type": "web",
+        "url": "https://dvdtalk.com/horror/blog/2_or_3_things_i_know_about_tox.html"
+      }
+    },
+    {
+      "t": 4020,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Lloyd Kaufman says Troma drove a real school bus over a cliff for this film, though on screen he admits it looks like a miniature.",
+      "icon": "explosion",
+      "byline": "Lloyd Kaufman",
+      "source": {
+        "type": "web",
+        "url": "https://dvdtalk.com/horror/blog/2_or_3_things_i_know_about_tox.html"
+      }
+    },
+    {
+      "t": 4220,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Washington Post's Richard Harrington reviewed it in 1989: \"This sequel seems less inspired than calculated,\" lacking the silly, surreal energy of earlier Troma films.",
+      "icon": "censor",
+      "byline": "Richard Harrington — The Washington Post",
+      "source": {
+        "type": "web",
+        "url": "https://366weirdmovies.com/the-toxic-avenger-part-ii/"
+      }
+    },
+    {
+      "t": 4350,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The uncut version, with about 10 extra minutes of gore, exists only on Japanese VHS and in later Troma sets. Warner's 1989 US video release came in R-rated and unrated versions.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The UK's BBFC cut 1 minute 7 seconds from early video releases, removing fish used as nunchakus and a starfish used as a throwing star. The cuts were restored on a 2004 DVD.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4700,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Director Lloyd Kaufman appears in the film uncredited as a sumo wrestler, and also voices the fish salesman.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/The_Toxic_Avenger_Part_II"
+      },
+      "person": "nm0442207",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTI5MzgyNjI4MF5BMl5BanBnXkFtZTcwNTQyMDI2Mg@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film cost about $2.5 million and earned only about $793,000, per TMDB. Troma still kept the franchise going with Part III the same year.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 5100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Germany's FSK cut over 8 minutes for violence to get a \"Not under 18\" rating. The uncut version only received that rating in February 2021.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5330,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Part III: The Last Temptation of Toxie, hinted at here, was made from the same four-plus hours of footage. It reached theaters in November 1989, nine months after this film's February release.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5445,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Gregory J. Smalley of 366 Weird Movies argues this sequel is slightly better than the 1984 original. He says it swaps mean-spirited teen revenge for pure comic spoof.",
+      "icon": "trophy",
+      "byline": "Gregory J. Smalley — 366 Weird Movies",
+      "source": {
+        "type": "web",
+        "url": "https://366weirdmovies.com/the-toxic-avenger-part-ii/"
+      }
+    },
+    {
+      "t": 5560,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Rick Collins (the Chairman) is a New York lawyer in real life. He is one of only two people to appear on screen in every Toxic Avenger movie.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0172635",
+      "image": "https://m.media-amazon.com/images/M/MV5BYTAzOWUxZmQtM2U0Yy00ZDQ4LTgxMzYtMzQ5OTAzM2U3YWZhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5760,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "As of April 2024, Wikipedia reports a 0% Rotten Tomatoes rating for this film, based on seven reviews.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5930,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The Chairman-and-Malfaire ending bit was conceived and directed by Rick Collins, who plays the Chairman.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0172635",
+      "image": "https://m.media-amazon.com/images/M/MV5BYTAzOWUxZmQtM2U0Yy00ZDQ4LTgxMzYtMzQ5OTAzM2U3YWZhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 6050,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The credits include gags like Best Lay \"Selma Feltathigh\" and Sushi Chef \"Ginger N. Mustard\", plus a warning that unauthorized copying is \"a very naughty thing to do\".",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    }
+  ]
+}
