@@ -1,0 +1,455 @@
+{
+  "schema": 1,
+  "imdbId": "tt0356561",
+  "title": "Duck! The Carbine High Massacre",
+  "year": 1999,
+  "runtimeSec": 6060,
+  "generatedAt": "2026-12-24T06:13:44.280Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The opening text admits the film is offensive, saying it was bound to become a movie eventually, or worse a made-for-TV one, so the filmmakers decided to \"do it first.\"",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Co-director William Hellfire said he made the film on painkillers for cancer pain: \"I don't remember most of Duck!\" He called it a \"semi-subconscious, drugged-out, zombified state.\"",
+      "icon": "mic",
+      "byline": "William Hellfire — Co-director",
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0375420"
+    },
+    {
+      "t": 400,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Wikipedia reports this was made for about $3,000. TMDB lists a $5,000 budget. Either way, it's one of the cheapest Columbine-inspired films ever made.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 550,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Before this, Factory 2000 mostly made fetish-driven movies. Per Wikipedia, Duck! was its first based on a real event, the Columbine massacre.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The film was shot on consumer VHS camcorders, including a broadcast Super VHS camera and a handheld RCA, and edited in Adobe Premiere.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2023/01/26/duck-the-carbine-high-massacre-1999"
+      }
+    },
+    {
+      "t": 850,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Directors William Hellfire and Joey Smack star as the killers Derwin and Derick. They also play other roles, including the parents, in various costumes, per Daily Grindhouse's review.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dailygrindhouse.com/thewire/no-budget-nightmares-duck-the-carbine-high-massacre-1999/"
+      }
+    },
+    {
+      "t": 1000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film was shot at an actual high school. Mondo Digital says that led to legal trouble over firearms on school property.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/duck"
+      }
+    },
+    {
+      "t": 1150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Blu-ray commentary has Hellfire and producer Pete Jacelone. Mondo Digital says they discuss the trouble of using stage blood in real locations and the film's punk attitude.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/duck"
+      }
+    },
+    {
+      "t": 1300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "It's often called the first film inspired by the Columbine massacre. Its makers, the Factory 2000 collective, wanted to make it before a \"family values\" TV movie could.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1450,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Hellfire said the FBI discouraged action against him and Joey Smack after their arrests, noting it was \"only a movie.\" He says the local Ringwood police wanted to get on TV.",
+      "icon": "crosshair",
+      "byline": "William Hellfire — Co-director",
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0375420"
+    },
+    {
+      "t": 1600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Erin Brown, who plays Bible Girl and is better known as Misty Mundae, said the film brought hate mail and death threats, and she called it the most controversial picture she'd ever done.",
+      "icon": "star",
+      "byline": "Erin Brown",
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0612691",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTUyMzkwNTAxOV5BMl5BanBnXkFtZTYwMTc2NTgy._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film's isolated soundtrack on the Blu-ray features Bob Bert (of Sonic Youth and Pussy Galore), Hide, and Today Is The Day, per Horror Society's review.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.horrorsociety.com/?p=216192"
+      }
+    },
+    {
+      "t": 1900,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "No distributor would touch it. The first VHS copies were sold through one of Factory 2000's own websites, and a Shock O'Rama VHS followed in 2000.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2050,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film premiered at CBGB in New York. Court TV filmed the screening, and the footage ended up on the 2004 DVD as part of its coverage of the controversy.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmblitz.org/BLITZ/BLIT0843.HTM"
+      }
+    },
+    {
+      "t": 2200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Joe Bob Briggs wrote in United Press International that the acting was horrible, but he found the gore effects \"outstanding\" and the film \"eerie and powerful -- IF you can get through it.\"",
+      "icon": "joebob",
+      "byline": "Joe Bob Briggs",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2350,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jim McLennan's Film Blitz review gave it a B, calling it \"crass and very crude\" but \"pretty damn brave.\" He wrote that the directors got off with community service after their arrests.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmblitz.org/BLITZ/BLIT0843.HTM"
+      }
+    },
+    {
+      "t": 2500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Joe Bob Briggs guessed in UPI that it was made by friends long called \"freaks\" (punks, goths, headbangers) who wanted to show what might have driven the real killers.",
+      "icon": "joebob",
+      "byline": "Joe Bob Briggs",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2650,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Film Blitz's review joked the filmmakers likely spent more on legal fees than on the production itself.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmblitz.org/BLITZ/BLIT0843.HTM"
+      }
+    },
+    {
+      "t": 2850,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Arkansas Democrat-Gazette called it \"blatantly exploitative,\" a low-budget direct-to-video \"spoof\" thrown together mere weeks after the massacre.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "After the arrests, William Hellfire says the news covered them for two weeks. He says Fox News called them \"copy cat killers\" and Nancy Grace made faces at them.",
+      "icon": "mic",
+      "byline": "William Hellfire",
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0375420"
+    },
+    {
+      "t": 3250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Brian Orndorf's Blu-ray review called it \"impossibly dull\" and likened it to a terrible school play a parent is forced to sit through.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://brianorndorf.com/2022/01/29/blu-ray-review-2-25"
+      }
+    },
+    {
+      "t": 3400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film reportedly helped pay Hellfire's legal fees after the weapons arrests.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3550,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Daily Grindhouse's No-Budget Nightmares column gave it two nightmares out of five. It called it a \"remarkably brave and occasionally poignant satire\" and said the two leads have an easy chemistry.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dailygrindhouse.com/thewire/no-budget-nightmares-duck-the-carbine-high-massacre-1999/"
+      }
+    },
+    {
+      "t": 3700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Experimental metal band Today Is The Day appears in the film, hired by a Christian after-school club that thinks they're a Christian rock band.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3850,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Mondo Digital notes that the school-shooting-as-black-comedy idea predates this film: it points to Heathers. It also compares the film's stage blood to the effects in Dawn of the Dead.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/duck"
+      }
+    },
+    {
+      "t": 4000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Film Threat's Chris Parcellin wrote in 2000 that it is \"in incredibly bad taste,\" but that the filmmakers \"score big points on attitude alone.\"",
+      "icon": "reel",
+      "byline": "Chris Parcellin — Film Threat",
+      "source": {
+        "type": "web",
+        "url": "https://filmthreat.com/uncategorized/duck-the-carbine-high-massacre/"
+      }
+    },
+    {
+      "t": 4150,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Peep Shows: Cult Film and the Cine-Erotic called the film \"deliberately provocative and controversial.\" DVD Talk labeled it an \"ultra-controversial Columbine satire.\"",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Erin Brown was the girlfriend of co-director William Hellfire at the time, according to Mondo Digital's review of the Blu-ray.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/duck"
+      },
+      "person": "nm0612691",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTUyMzkwNTAxOV5BMl5BanBnXkFtZTYwMTc2NTgy._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4450,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Horror Society's Blacktooth called the acting \"extremely amateur but it's not bad.\" The site noted co-star Erin Brown, as Misty Mundae, later became an indie horror icon.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.horrorsociety.com/?p=216192"
+      }
+    },
+    {
+      "t": 4600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Mondo Digital reads the film as a critique of the media's hand-wringing over the tragedy rather than a jab at the victims. It calls it a \"very uncomfortable viewing experience.\"",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/duck"
+      }
+    },
+    {
+      "t": 4750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Hellfire and Smack mainly made fetish-oriented horror movies for W.A.V.E Productions before turning to Columbine, according to the Bands About Movies retrospective.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2023/01/26/duck-the-carbine-high-massacre-1999"
+      }
+    },
+    {
+      "t": 4900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Film Threat's review said the film starts slow but \"picks up a head of steam.\" It ended with: if you dig senseless carnage with a smile, this is your flick.",
+      "icon": "reel",
+      "byline": "Chris Parcellin — Film Threat",
+      "source": {
+        "type": "web",
+        "url": "https://filmthreat.com/uncategorized/duck-the-carbine-high-massacre/"
+      }
+    },
+    {
+      "t": 5050,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "IMDb lists Duck! as referenced in Postal 2: Corkscrew RuLes! (2005), a spin-off of the notoriously controversial video game series.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "William Hellfire said cast members staged a mutiny and wanted to walk off set during the shooting scenes. He and Joey Smack had a especially cruel, gruesome scene with Erin Brown.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5350,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Joey Smack also made short 16mm films. Six of them, including \"Today More Than Ever\" and \"Sour Milk,\" are on the Blu-ray. \"Sour Milk\" later became a 2003 feature.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/duck"
+      },
+      "person": "nm0806370"
+    },
+    {
+      "t": 5450,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "AllRovi's Jason Buchanon said it isn't \"nearly as offensive as one might imagine.\" He blamed its sub-Troma production quality for keeping it from being taken seriously.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Shriek Show released the DVD in 2004 and Saturn's Core issued a Blu-ray in 2021. Later films like Elephant and Zero Day tackled the same subject in a more serious way.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Joey Smack, who co-directed the film and plays Derick, died of a heroin overdose in 2019.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0806370"
+    }
+  ]
+}
