@@ -1,0 +1,349 @@
+{
+  "schema": 1,
+  "imdbId": "tt0072411",
+  "title": "Winter Kill",
+  "year": 1974,
+  "runtimeSec": 5640,
+  "generatedAt": "2026-12-24T05:58:32.983Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Winter Kill aired April 15, 1974 as an ABC Movie of the Week. It was really a pilot: ABC hoped Andy Griffith's sheriff would become a weekly series. It never did.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The 1972 James Garner film this pilot descends from, They Only Kill Their Masters, was the last major movie shot on MGM's backlot before the lot was sold and redeveloped.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/They_Only_Kill_Their_Masters"
+      }
+    },
+    {
+      "t": 300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "This is a remake of a remake. Producer Lane Slate reworked the 1972 James Garner film They Only Kill Their Masters into a TV pilot, and Winter Kill was his second try.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 372,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Slate's first try was 1973's Isn't It Shocking?, starring Alan Alda as the police chief. It moved the story to Oregon. Winter Kill moved it to a snowy California ski town.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 430,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Louise Latham, the dispatcher Doris, made her film debut in Alfred Hitchcock's Marnie (1964). Decades later she played Perky Sugarbaker, mother of the title sisters, on TV's Designing Women.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Louise_Latham"
+      }
+    },
+    {
+      "t": 560,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The snowy 'Eagle Lake' of the story was filmed in the San Bernardino Mountains, around Big Bear Valley and Snow Valley, California.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 650,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Some scenes in the 1972 Garner film were shot on MGM's 'Carvel Street' set from the Andy Hardy movies. Co-star Ann Rutherford had appeared in 17 of those Hardy pictures.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/They_Only_Kill_Their_Masters"
+      }
+    },
+    {
+      "t": 720,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The 1972 James Garner mystery that spawned this pilot earned about $1,005,000 in US/Canada theatrical rentals.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/They_Only_Kill_Their_Masters"
+      }
+    },
+    {
+      "t": 800,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Dr. Bill Hammond is played by John Larch, who was a pro baseball player before acting and didn't start until he was 38. He later played a police captain in Dirty Harry (1971).",
+      "icon": "star",
+      "byline": "John Larch",
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0488024",
+      "image": "https://m.media-amazon.com/images/M/MV5BNWUyMGRlYjctODE5YS00NThjLTg5ZTgtYzAzZjFkNzdhMzczXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1000,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Co-writer John Michael Hayes wrote Hitchcock's Rear Window, To Catch a Thief, The Trouble with Harry and The Man Who Knew Too Much. A credit fight over the last one ended their partnership.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/John_Michael_Hayes"
+      }
+    },
+    {
+      "t": 1090,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Lawrence Pressman, who plays lawyer Peter Lockhard, later played Principal Moore in American Pie (1999). He also starred on Broadway in The Man in the Glass Booth, directed by Harold Pinter.",
+      "icon": "star",
+      "byline": "Lawrence Pressman",
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0696303",
+      "image": "https://m.media-amazon.com/images/M/MV5BNjE0N2Y5YzQtMTFhZC00ZjVlLWI5YWItOGJmZmIxZjUyOWJjXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1200,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Joyce Van Patten (Grace Lockhard) is the sister of Dick Van Patten. She was once married to Martin Balsam, and their daughter is actress Talia Balsam. She also appeared in The Bad News Bears (1976).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Joyce_Van_Patten"
+      }
+    },
+    {
+      "t": 1350,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Mayor Clinton Bickford is played by Eugene Roche, the original 'Ajax Man' in 1970s TV cleanser commercials. He was first cast as Mr. Carlson on WKRP in Cincinnati, then replaced by Gordon Jump.",
+      "icon": "sunglasses",
+      "byline": "Eugene Roche",
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0733929",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTYwOTgzMjg0MF5BMl5BanBnXkFtZTcwNjA4NTgyMQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1470,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Jud Taylor, a TV-movie veteran, also directed the 1971 Shelley Winters thriller Revenge before landing this Andy Griffith pilot.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://madefortvmayhem.blogspot.com/2011/11/winter-kill-1974.html"
+      }
+    },
+    {
+      "t": 1590,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Nick Nolte (ski bum Dave Michaels) told the AV Club he stuffed Andy Griffith's police car with Playboy and Hustler on the follow-up series. Griffith: 'It's really not too funny, Nick.'",
+      "icon": "mic",
+      "byline": "Nick Nolte",
+      "source": {
+        "type": "interview",
+        "url": "https://avclub.com/nick-nolte-on-dropping-acid-and-putting-porno-mags-in-a-1798253764"
+      }
+    },
+    {
+      "t": 1760,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Bill Carter is played by Tim O'Connor. He was best known as Elliott Carson on TV's Peyton Place, and he later joined Buck Rogers in the 25th Century.",
+      "icon": "star",
+      "byline": "Tim O'Connor",
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0640539",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTY1MDU5NjAzMF5BMl5BanBnXkFtZTgwNDMzOTU1MTE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2100,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Andy Griffith hated the idea of a studio audience on The Andy Griffith Show, so it was shot like a movie. Here he swaps Mayberry's Sheriff Taylor for a sheriff chasing a sniper.",
+      "icon": "sunglasses",
+      "byline": "Andy Griffith",
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0341431",
+      "image": "https://m.media-amazon.com/images/M/MV5BNjU4NDg4OTI2M15BMl5BanBnXkFtZTYwMjU4Nzc4._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2322,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Sheree North (diner owner Betty) was once groomed by 20th Century-Fox as Marilyn Monroe's replacement. Life ran the cover line 'Sheree North Takes Over from Marilyn Monroe.'",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Sheree_North"
+      }
+    },
+    {
+      "t": 2450,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Writer John Michael Hayes also adapted Peyton Place (1957) and got an Oscar nomination. Co-star Tim O'Connor later played Elliott Carson on the Peyton Place TV series.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/John_Michael_Hayes"
+      }
+    },
+    {
+      "t": 2600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Jud Taylor acted before he directed. He played Goff in The Great Escape (1963), and he later served as president of the Directors Guild of America from 1981 to 1983.",
+      "icon": "camera",
+      "byline": "Jud Taylor — Director",
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0852676",
+      "image": "https://m.media-amazon.com/images/M/MV5BNTE5MjEyMjkwOF5BMl5BanBnXkFtZTcwOTc3ODkxOA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2750,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Nick Nolte told the AV Club he warned Andy Griffith on the spin-off series that he wasn't Don Knotts and didn't know how they'd fill the comedy gap. Griffith said, 'Something will happen.'",
+      "icon": "mic",
+      "byline": "Nick Nolte",
+      "source": {
+        "type": "interview",
+        "url": "https://avclub.com/nick-nolte-on-dropping-acid-and-putting-porno-mags-in-a-1798253764"
+      }
+    },
+    {
+      "t": 3100,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The spin-off series Adams of Eagle Lake aired on ABC in early 1975 with Griffith as Sheriff Sam Adams and Nick Nolte as Officer Jerry Troy. It lasted only two episodes, and Jud Taylor directed one.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Adams_of_Eagle_Lake"
+      }
+    },
+    {
+      "t": 3350,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The spin-off Adams of Eagle Lake ran only two episodes before ABC's The Rockford Files took over its time slot, according to Made for TV Mayhem.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://madefortvmayhem.blogspot.com/2011/11/winter-kill-1974.html"
+      }
+    },
+    {
+      "t": 3600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The same character kept coming back with new names. He was Sam McNeill here, Sam Adams in 1975, then Abel Marsh in 1977's The Girl in the Empty Grave and Deadly Game. No series ever sold.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Sheree North, who plays diner owner Betty, later became known as Kramer's mother, Babs Kramer, on Seinfeld, appearing in 'The Switch' (1995) and the 1998 finale.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Sheree_North"
+      }
+    },
+    {
+      "t": 4000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The 1975 spin-off cleaned up the original Garner film. Per She Blogged By Night, it dropped some of the seedier jokes, including homophobic and bestiality gags.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://shebloggedbynight.com/?p=5493"
+      }
+    },
+    {
+      "t": 4400,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Griffith won a 1997 Grammy for his gospel album I Love to Tell the Story: 25 Timeless Hymns. This was well after his TV cop days.",
+      "icon": "trophy",
+      "byline": "Andy Griffith",
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0341431",
+      "image": "https://m.media-amazon.com/images/M/MV5BNjU4NDg4OTI2M15BMl5BanBnXkFtZTYwMjU4Nzc4._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Griffith found playing the nasty TV star in A Face in the Crowd (1957) distasteful and avoided villains until the 1970s. This sheriff is a long way from that role.",
+      "icon": "star",
+      "byline": "Andy Griffith",
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0341431",
+      "image": "https://m.media-amazon.com/images/M/MV5BNjU4NDg4OTI2M15BMl5BanBnXkFtZTYwMjU4Nzc4._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    }
+  ]
+}
