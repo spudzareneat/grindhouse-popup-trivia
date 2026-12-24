@@ -1,0 +1,425 @@
+{
+  "schema": 1,
+  "imdbId": "tt0120610",
+  "title": "Black Dog",
+  "year": 1998,
+  "runtimeSec": 5340,
+  "generatedAt": "2026-12-24T05:34:39.372Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Before Patrick Swayze signed on, Kevin Sorbo (TV's Hercules) was the star. Sorbo pitched Black Dog as \"Die Hard meets Speed.\"",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 150,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Kevin Hooks started as a child actor in Sounder (1972) and later played Morris Thorpe on the TV series The White Shadow. He also directed Passenger 57.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0393661",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTI1MzczNTEyN15BMl5BanBnXkFtZTYwOTAxNTY3._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 215,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "A pyrotechnic effect backfired on the Black Dog set and badly hurt three crew members. Director Kevin Hooks said, \"We didn't know if these people were going to live.\"",
+      "icon": "explosion",
+      "byline": "Kevin Hooks — Director",
+      "source": {
+        "type": "web",
+        "url": "https://dailybruin.com/1998/04/29/swayze-gets-back-in-drivers-se"
+      }
+    },
+    {
+      "t": 300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "In July 1997 Kevin Sorbo was announced as the star for about $3 million. The shoot was planned around his break from Hercules: The Legendary Journeys.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Patrick Swayze went through real truck driving school and earned a Class A commercial driver's license to play ex-trucker Jack Crews.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000664",
+      "image": "https://m.media-amazon.com/images/M/MV5BNDM2NjI0MjYyMV5BMl5BanBnXkFtZTYwMjY1ODMz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 536,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The FBI headquarters in this scene is really the Georgia-Pacific building in downtown Atlanta.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Patrick Swayze reportedly turned down Con Air (1997) to make Black Dog.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000664",
+      "image": "https://m.media-amazon.com/images/M/MV5BNDM2NjI0MjYyMV5BMl5BanBnXkFtZTYwMjY1ODMz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 960,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Country star Randy Travis, who plays Earl, had no acting experience before this. The Daily Bruin called it his first big film role.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dailybruin.com/1998/04/29/swayze-gets-back-in-drivers-se"
+      },
+      "person": "nm0871430",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTAyODY5ODUxMDdeQTJeQWpwZ15BbWU4MDI0NjAyMzQz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1060,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Gabriel Casseus, who plays undercover agent Sonny, also appeared in the supernatural thriller Fallen in 1998. His co-star Graham Beckel (Frank Cutler) was in it too, uncredited.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0144133",
+      "image": "https://m.media-amazon.com/images/M/MV5BZjA5M2NlZWEtZWJiZi00NmQxLWI2YjctNjY5ZDRjN2Q1MTYyXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Before Black Dog, Meat Loaf (Red) had acted with the New York Shakespeare Festival and in Steve Martin's Leap of Faith. Patrick Swayze called him \"a very accomplished actor.\"",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dailybruin.com/1998/04/29/swayze-gets-back-in-drivers-se"
+      },
+      "person": "nm0001533",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTIzNTQ4MjYyOV5BMl5BanBnXkFtZTcwNzgwNTEzMg@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1323,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "\"Drivin' My Life Away\" is a cover of Eddie Rabbitt's trucker hit. Rhett Akins' version was released as a single from the Black Dog soundtrack.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Swayze had broken both legs in 1997 when a horse threw him into a tree on the indie film Letters From A Killer. He told the Daily Bruin his main worry on Black Dog was getting hurt again.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dailybruin.com/1998/04/29/swayze-gets-back-in-drivers-se"
+      },
+      "person": "nm0000664",
+      "image": "https://m.media-amazon.com/images/M/MV5BNDM2NjI0MjYyMV5BMl5BanBnXkFtZTYwMjY1ODMz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1650,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Brian Vincent, who plays the bladder-challenged Wes, is a Juilliard School of Drama graduate. He also co-wrote a song with Randy Travis for this film.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0898595",
+      "image": "https://m.media-amazon.com/images/M/MV5BNTI3OWU2ZjItOTRiMi00YjJiLWI0NTgtZmUyMTZiNTA3NTc3XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1780,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Producer Raffaella De Laurentiis, daughter of Dino De Laurentiis, is one of ten producers in Black Dog's credits. Film Threat's Brad Slager wondered why so many would back a trucker movie.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmthreat.com/uncategorized/milk-carton-cinema-black-dog-2/"
+      }
+    },
+    {
+      "t": 1900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Black Dog was the last film of veteran stunt driver Carey Loftin. He died after production wrapped.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2183,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "This weigh station is really on I-20 at Lithia Springs, Georgia. The film says it's in North Carolina.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2420,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Swayze said he rarely does action films because they must avoid \"gratuitous violence\" and still leave room for real acting.",
+      "icon": "mic",
+      "byline": "Patrick Swayze",
+      "source": {
+        "type": "web",
+        "url": "https://dailybruin.com/1998/04/29/swayze-gets-back-in-drivers-se"
+      },
+      "person": "nm0000664",
+      "image": "https://m.media-amazon.com/images/M/MV5BNDM2NjI0MjYyMV5BMl5BanBnXkFtZTYwMjY1ODMz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2690,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Stunt coordinator Vic Armstrong says the producers fired the original stunt team. They brought him in to film the truck chase, so the credits list two sets of stunt coordinators.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The A.V. Club's Nathan Rabin said Patrick Swayze underplays so much he seems to be \"a truck-driving android.\" He called Randy Travis's Earl the Jim Nabors role of the movie.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://avclub.com/black-dog-1798196368"
+      }
+    },
+    {
+      "t": 3000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Black Dog opened May 1, 1998 at #5, with $4.8 million from 2,025 theaters. It finished with about $12.9 million domestic, against a reported $30 million budget.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://the-numbers.com/movie/Black-Dog"
+      }
+    },
+    {
+      "t": 3150,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "A year after Black Dog, Meat Loaf appeared in David Fincher's Fight Club (1999). He was also the voice and face of the Rocky Horror Picture Show's Eddie.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001533",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTIzNTQ4MjYyOV5BMl5BanBnXkFtZTcwNzgwNTEzMg@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The Austin Chronicle's Marjorie Baumgarten called Meat Loaf's villain \"more tired than yesterday's meatloaf\" and said the film was \"best kept on a short leash.\"",
+      "icon": "sunglasses",
+      "byline": "Marjorie Baumgarten — Austin Chronicle",
+      "source": {
+        "type": "web",
+        "url": "https://austinchronicle.com/events/film/1998-05-08/black-dog"
+      }
+    },
+    {
+      "t": 3560,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Before movies, Patrick Swayze danced at Disneyland as Prince Charming from Cinderella. One of his Cinderellas was Michelle Pfeiffer.",
+      "icon": "disco",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000664",
+      "image": "https://m.media-amazon.com/images/M/MV5BNDM2NjI0MjYyMV5BMl5BanBnXkFtZTYwMjY1ODMz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Nitrate Online's Elias Savada reviewed Black Dog on release day: \"high octane energy, but running on a near empty script stuck in neutral.\"",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://nitrateonline.com/rblackdog.html"
+      }
+    },
+    {
+      "t": 3827,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The song playing, \"My Greatest Fear,\" was sung by Randy Travis. It was co-written by Brian Vincent, the actor who plays Wes in the film.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0898595",
+      "image": "https://m.media-amazon.com/images/M/MV5BNTI3OWU2ZjItOTRiMi00YjJiLWI0NTgtZmUyMTZiNTA3NTc3XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3980,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Gabriel Casseus, who plays undercover agent Sonny Boxer, went on to appear in Black Hawk Down (2001) and Takers (2010).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0144133",
+      "image": "https://m.media-amazon.com/images/M/MV5BZjA5M2NlZWEtZWJiZi00NmQxLWI2YjctNjY5ZDRjN2Q1MTYyXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4132,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The bridge where the FBI pulls the truck over is the Cape Fear Memorial Bridge in Wilmington, NC. It is one of the few drawbridges left whose center span lifts straight up.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Randy Travis (Earl) has had 16 number-one country hits, including \"Forever and Ever, Amen.\" He was inducted into the Country Music Hall of Fame in 2016.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0871430",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTAyODY5ODUxMDdeQTJeQWpwZ15BbWU4MDI0NjAyMzQz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4450,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Film Threat's Brad Slager said Black Dog's plot was \"on par with a rejected episode of 'B.J. and the Bear'\" but that over-the-top acting suits its audience.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmthreat.com/uncategorized/milk-carton-cinema-black-dog-2/"
+      }
+    },
+    {
+      "t": 4620,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Gary Allan's \"Highway Junkie\" on the soundtrack had already been recorded by Randy Travis, who plays Earl, on his 1996 album Full Circle.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4831,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Jack Crews' \"hound from hell\" line may nod to Meat Loaf's hit album Bat Out of Hell. The album trilogy has sold over 100 million records.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001533",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTIzNTQ4MjYyOV5BMl5BanBnXkFtZTcwNzgwNTEzMg@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4960,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Black Dog holds a 15% Rotten Tomatoes score. It has since gained a cult following with car fans, including at RADwood, as one of the last action road movies built on practical effects.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5150,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The Black Dog soundtrack album of country artists came out in April 1998 on Decca Nashville. It peaked at #30 on Billboard's Top Country Albums chart.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5250,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Black Dog was released by Universal Pictures, founded in 1912 and the oldest surviving film studio in the United States.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    }
+  ]
+}
