@@ -1,0 +1,528 @@
+{
+  "schema": 1,
+  "imdbId": "tt0101660",
+  "title": "The Dark Backward",
+  "year": 1991,
+  "runtimeSec": 6060,
+  "generatedAt": "2026-12-24T06:04:44.303Z",
+  "facts": [
+    {
+      "t": 100,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Writer-director Adam Rifkin picked the title by opening Shakespeare's The Tempest and pointing at a page. \"Dark backward\" was sitting there, out of context.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmthreat.com/uncategorized/adam-rifkin-comes-clean-part-2/"
+      },
+      "person": "nm0726472",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTk1MTQ0MDU0MF5BMl5BanBnXkFtZTYwMDcxMjU0._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 154,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Director Adam Rifkin was only 19 when he wrote this, his first screenplay, after watching a night of stand-up comedy in 1985.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0726472",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTk1MTQ0MDU0MF5BMl5BanBnXkFtZTYwMDcxMjU0._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 254,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Bill Paxton (Gus) had recently done Aliens, Near Dark and Weird Science. He later directed the horror film Frailty (2001) and starred in Titanic and Twister.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0000200",
+      "image": "https://m.media-amazon.com/images/M/MV5BNjY2NTQwOTAyNV5BMl5BanBnXkFtZTcwNTUyNjYwMw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 330,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Budget about $2 million. The film grossed just $28,654 in North America, so it earned back roughly 1.4 cents on the dollar.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 471,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Lara Flynn Boyle (Rosarita) was Donna Hayward on Twin Peaks (1990–91) around the time of this movie. She later played villain Serleena in Men in Black II.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0001223",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTY0MzY3OTY3OF5BMl5BanBnXkFtZTYwNDkxOTI0._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Adam Rifkin said he was surprised to land Judd Nelson, Bill Paxton, Wayne Newton and James Caan. He credited the script's unconventional tone, which actors hadn't seen before.",
+      "icon": "mic",
+      "byline": "Adam Rifkin — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/274934/adam-rifkin-talks-directors-cut-the-dark-backward-his-last-conversation-with-bill-paxton"
+      }
+    },
+    {
+      "t": 750,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film premiered at the Santa Barbara International Film Festival on March 9, 1991. New York got it July 26, 1991, and Los Angeles waited until November 22.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 850,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Adam Rifkin says the film \"looked so much more expensive than it cost,\" and that the famous cast helped make the cheap production seem bigger.",
+      "icon": "money",
+      "byline": "Adam Rifkin — Director",
+      "source": {
+        "type": "web",
+        "url": "https://filmthreat.com/uncategorized/adam-rifkin-comes-clean-part-2/"
+      }
+    },
+    {
+      "t": 991,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The rotting chicken Bill Paxton's Gus chows down on was made of oatmeal and baby food.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The uncredited Garbage Dump Girl was played by hairstylist Nina L. Sussman. The actress first hired got breast implants before filming, which wasn't the look Adam Rifkin wanted.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1250,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Star Judd Nelson (Marty Malt) was John Bender in The Breakfast Club and voiced Hot Rod/Rodimus Prime in The Transformers: The Movie (1986).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0000555",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTg3ODUwODQ5OV5BMl5BanBnXkFtZTcwMTUzNzQyMg@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1351,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "James Caan (Dr. Scurvy) took the lead in Misery (1990) after Jack Nicholson turned it down, a year before this film. Caan had earlier turned down Nicholson's role in Cuckoo's Nest.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001001",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTI5NjkyNDQ3NV5BMl5BanBnXkFtZTcwNjY5NTQ0Mw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Writer-director Adam Rifkin wanted to shoot in black and white, but nobody would allow it. So the film embraced color in a bizarre, carnival way instead.",
+      "icon": "camera",
+      "byline": "Adam Rifkin — Director",
+      "source": {
+        "type": "web",
+        "url": "https://stagebuddy.com/film/interview-director-adam-rifkin-weirdness-cult-masterpiece-dark-backward"
+      },
+      "person": "nm0726472",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTk1MTQ0MDU0MF5BMl5BanBnXkFtZTYwMDcxMjU0._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1704,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Wayne Newton, \"Mr. Las Vegas,\" got a Saturn Award nomination for Best Supporting Actor as talent agent Jackie Chrome.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0628611",
+      "image": "https://m.media-amazon.com/images/M/MV5BM2U1NWZjM2UtYjEzYy00MGU0LTgyZjgtYTUwYzhjNjJiZjA5XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Principal photography began August 14, 1990 in Los Angeles and wrapped in mid-September, about a month of shooting.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1990,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The third arm came from Alterian Studios, the makeup effects shop supervised by Tony Gardner. Gary Bentley's Special Effects Systems handled the film's mechanical effects.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/fantasy/dark-backward-1991.htm"
+      }
+    },
+    {
+      "t": 2100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Janet Maslin of The New York Times said Judd Nelson \"gives the film's best performance, which is not to say anything pleasant about the others.\"",
+      "icon": "reel",
+      "byline": "Janet Maslin — NYT",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Wayne Newton's role as Professor Joe Butcher in Licence to Kill (1989) fulfilled an old ambition to be in a James Bond movie.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0628611",
+      "image": "https://m.media-amazon.com/images/M/MV5BM2U1NWZjM2UtYjEzYy00MGU0LTgyZjgtYTUwYzhjNjJiZjA5XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2500,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Rolling Stone's Peter Travers wrote that the result \"would be more excusable if he had written it nineteen years ago when he was six.\"",
+      "icon": "censor",
+      "byline": "Peter Travers — Rolling Stone",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "James Caan was first tested for Sonny Corleone in The Godfather, was briefly slated for Michael, then went back to Sonny. It earned him an Oscar nomination.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001001",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTI5NjkyNDQ3NV5BMl5BanBnXkFtZTcwNjY5NTQ0Mw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Kevin Thomas of the Los Angeles Times called it \"a work of real craftsmanship\" with superlative production design and a \"cockamamie carousel music score.\"",
+      "icon": "reel",
+      "byline": "Kevin Thomas — Los Angeles Times",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Wayne Newton once threatened Johnny Carson over Tonight Show jokes attacking his manhood. Carson stopped telling them.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0628611",
+      "image": "https://m.media-amazon.com/images/M/MV5BM2U1NWZjM2UtYjEzYy00MGU0LTgyZjgtYTUwYzhjNjJiZjA5XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Adam Rifkin says people outside the studios loved it but \"everybody at a studio hated it.\" He says no studio would hire him afterward, and he's surprised he wasn't banned from the lots.",
+      "icon": "mic",
+      "byline": "Adam Rifkin — Director",
+      "source": {
+        "type": "web",
+        "url": "https://filmthreat.com/uncategorized/adam-rifkin-comes-clean-part-2/"
+      }
+    },
+    {
+      "t": 3400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The year before this, Adam Rifkin directed the horror comedy The Invisible Maniac (1990), reportedly under a pseudonym. So this wasn't quite his first time behind the camera.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/fantasy/dark-backward-1991.htm"
+      },
+      "person": "nm0726472",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTk1MTQ0MDU0MF5BMl5BanBnXkFtZTYwMDcxMjU0._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria gave it two stars. He compared it to the absurdist flops Crimewave and Lunatics: A Love Story, and said most of the world \"scratched their head\" at it.",
+      "icon": "reel",
+      "byline": "Richard Scheib — Moria",
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/fantasy/dark-backward-1991.htm"
+      }
+    },
+    {
+      "t": 3700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Bill Paxton was nearly cast as the lead in Darkman (1990). When his friend Liam Neeson got it, Paxton reportedly didn't speak to him for months.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000200",
+      "image": "https://m.media-amazon.com/images/M/MV5BNjY2NTQwOTAyNV5BMl5BanBnXkFtZTcwNTUyNjYwMw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3866,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Look in the Sloppy's crowd behind Wayne Newton's Jackie Chrome: Billy Bob Thornton sits dozing in a cowboy hat.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4050,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Adam Rifkin, a former cartoonist, designed the poster for the caveman comedy Encino Man as a favor. Fifteen years later he wrote, directed and starred in his own, Homo Erectus.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0726472",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTk1MTQ0MDU0MF5BMl5BanBnXkFtZTYwMDcxMjU0._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Marc Savlov of The Austin Chronicle called it \"a crude, rude fairy tale for our times,\" horrible but \"so on target.\" He described Los Angeles here as a seething dung-heap.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.austinchronicle.com/screens/the-dark-backward-12004268/"
+      }
+    },
+    {
+      "t": 4250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Adam Rifkin says he made The Chase, a Charlie Sheen action film for 20th Century Fox, as a deliberate \"polar opposite\" of this movie: something studios could see earning money.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmthreat.com/uncategorized/adam-rifkin-comes-clean-part-2/"
+      },
+      "person": "nm0726472",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTk1MTQ0MDU0MF5BMl5BanBnXkFtZTYwMDcxMjU0._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4450,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "In 2018 Adam Rifkin called this his sentimental favorite, the only thing he wrote not influenced by outside voices: \"I wrote it purely from my heart.\"",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0726472",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTk1MTQ0MDU0MF5BMl5BanBnXkFtZTYwMDcxMjU0._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4580,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Talent scout Dirk Delta is played by Rob Lowe. He and Judd Nelson were both in St. Elmo's Fire (1985), and both are in the so-called Brat Pack.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Rob Lowe (Dirk Delta) and Bill Paxton (Gus) later played outlaw brothers Jesse and Frank James in the TV movie Frank & Jesse (1994).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4850,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Adam Rifkin's 2011 horror anthology Chillerama is among the later films that reference The Dark Backward.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0726472",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTk1MTQ0MDU0MF5BMl5BanBnXkFtZTYwMDcxMjU0._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film reached VHS from RCA/Columbia in 1992, and Sony put out a special edition DVD on October 3, 2007.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Cult status, confirmed: the Alamo Drafthouse in Brooklyn screened The Dark Backward on January 31, 2018, as part of its Weird Wednesdays series.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://stagebuddy.com/film/interview-director-adam-rifkin-weirdness-cult-masterpiece-dark-backward"
+      }
+    },
+    {
+      "t": 5200,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Lara Flynn Boyle got her SAG card on Ferris Bueller's Day Off (1986), though all her screen time was cut. She also auditioned for Ally McBeal.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001223",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTY0MzY3OTY3OF5BMl5BanBnXkFtZTYwNDkxOTI0._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5350,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Adam Rifkin on Bill Paxton: \"Working with Bill was absolutely one of the greatest joys of my life.\" The two stayed close friends until Paxton's death in 2017.",
+      "icon": "mic",
+      "byline": "Adam Rifkin — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/274934/adam-rifkin-talks-directors-cut-the-dark-backward-his-last-conversation-with-bill-paxton"
+      },
+      "person": "nm0000200",
+      "image": "https://m.media-amazon.com/images/M/MV5BNjY2NTQwOTAyNV5BMl5BanBnXkFtZTcwNTUyNjYwMw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The original ending had Marty go back to being unfunny. It was changed to something more light-hearted.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Adam Rifkin says Bill Paxton (Gus) kept trying to make the character even bigger. Rifkin: \"Only Bill could be this big but also real.\"",
+      "icon": "mic",
+      "byline": "Adam Rifkin — Director",
+      "source": {
+        "type": "web",
+        "url": "https://stagebuddy.com/film/interview-director-adam-rifkin-weirdness-cult-masterpiece-dark-backward"
+      },
+      "person": "nm0000200",
+      "image": "https://m.media-amazon.com/images/M/MV5BNjY2NTQwOTAyNV5BMl5BanBnXkFtZTcwNTUyNjYwMw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Wayne Newton was once listed in the Guinness Book of World Records as the world's highest-paid entertainer, yet declared bankruptcy in 1992.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0628611",
+      "image": "https://m.media-amazon.com/images/M/MV5BM2U1NWZjM2UtYjEzYy00MGU0LTgyZjgtYTUwYzhjNjJiZjA5XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5850,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Marc Savlov of The Austin Chronicle called Judd Nelson's casting as the \"most atrocious comedian in the world\" gleefully against type. He found Bill Paxton \"just too wild to be real.\"",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.austinchronicle.com/screens/the-dark-backward-12004268/"
+      }
+    }
+  ]
+}
