@@ -1,0 +1,473 @@
+{
+  "schema": 1,
+  "imdbId": "tt0093974",
+  "title": "Silent Night, Deadly Night Part 2",
+  "year": 1987,
+  "runtimeSec": 5280,
+  "generatedAt": "2026-12-24T05:13:02.390Z",
+  "facts": [
+    {
+      "t": 100,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "This sequel cost about $250,000 and had a 10-day shoot for the new scenes. Director Lee Harry and co-writer Joseph H. Earle pitched it as mostly a re-edit of the 1984 original.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 190,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Lee Harry had never directed a film. The producers hired the editor to rework Silent Night, Deadly Night into a 'new' movie, and about 25 minutes of the first film's footage ended up here.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 300,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Eric Freeman (Ricky) hadn't seen the first film before shooting and said he wouldn't have done this one if he had. He recalled a paycheck of about $1,500.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 360,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "All of the scenes between Ricky and psychiatrist Dr. Henry Bloom (James Newman) were shot over just two days.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 430,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The first film's producers first wanted a re-cut of the original with new scenes of a mental patient, so the story would look like an inmate's ravings. That idea grew into this sequel.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 520,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Eric Freeman got mixed direction. Lee Harry wanted a wisecracking Freddy Krueger type. Co-writer Joe Earle shouted 'more' and 'crazier' from the sidelines, Freeman said.",
+      "icon": "mic",
+      "byline": "Eric Freeman — Ricky",
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/82694/30th-anniversary-silent-night-deadly-night-retrospective-part-2/2"
+      }
+    },
+    {
+      "t": 620,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Charles E. Sellier Jr. directed the 1984 original. The company behind this sequel wanted him back, but he declined.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 780,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Ricky's surname was Chapman in the first film and is Caldwell here. Nobody seems to know why it changed.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "David Heavener auditioned for Ricky. Lee Harry and Joe Earle wanted him, but producer Lawrence Appelbaum was too freaked out by him to agree.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1050,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The new scenes were shot in California, not the snowier Utah of the original. Eric Freeman's kill scenes were filmed around Sierra Madre.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/silentnighttwo.html"
+      }
+    },
+    {
+      "t": 1130,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Eric Freeman (Ricky) told FilmInquiry he went in to audition for 'cop number five, not the lead.' Tired of silent bit parts, he asked for the lead on his way out of the studio lot.",
+      "icon": "mic",
+      "byline": "Eric Freeman — Ricky Caldwell",
+      "source": {
+        "type": "web",
+        "url": "https://www.filminquiry.com/interview-eric-freeman"
+      },
+      "person": "nm0153004",
+      "image": "https://m.media-amazon.com/images/M/MV5BOWIzZWIzMzctOWEzMC00MjBhLWEyMWQtYjk3M2MzMTkzOTc5XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film was panned on release. Slant Magazine's Eric Henderson said Eric Freeman's Ricky 'takes overacting to eyebrow-lifting new levels.'",
+      "icon": "mic",
+      "byline": "Eric Henderson — Slant Magazine",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1375,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "This sequel and the first film had no big names, but the next three Silent Night, Deadly Night sequels landed Richard Beymer, Robert Culp, Maud Adams and Mickey Rooney.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film got a limited US release on April 10, 1987, from Ascot Entertainment. It grossed only $154,323.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1625,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Eric Freeman (Ricky) said fans clap when they see the film, and that some people assumed he was dead, lost, or 'a gigolo in Thailand.' He calls his long absence 'being Rip Van Winkle.'",
+      "icon": "mic",
+      "byline": "Eric Freeman — Ricky Caldwell",
+      "source": {
+        "type": "web",
+        "url": "https://www.filminquiry.com/interview-eric-freeman"
+      },
+      "person": "nm0153004",
+      "image": "https://m.media-amazon.com/images/M/MV5BOWIzZWIzMzctOWEzMC00MjBhLWEyMWQtYjk3M2MzMTkzOTc5XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The BBFC refused a UK video certificate in 1987 because the distributor wouldn't cut a double murder and shots of topless women being killed. The ban lasted until the film was released uncut in 2020.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1880,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "IMDb counts 22 bodies in this sequel, even though roughly half the movie is flashbacks recycled from the 1984 original.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Co-writer Joseph H. Earle and Lee Harry reportedly wrote the script over a weekend, according to the film's original audio commentary as described by Mondo Digital.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/silentnighttwo.html"
+      }
+    },
+    {
+      "t": 2250,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Darrel Guilbeau, who plays 15-year-old Ricky, was actually 24. He later became a busy anime voice actor, including the lead in Durarara!!.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film is referenced in Captain Marvel (2019), Borderlands 2 and the 2006 Black Christmas remake, among many others.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2650,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Charles E. Sellier Jr., director of the 1984 original, turned down this sequel. Dread Central reports he didn't want to be tied to another film that could stir the same controversy.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/retrospectives/82694/30th-anniversary-silent-night-deadly-night-retrospective-part-2/"
+      }
+    },
+    {
+      "t": 2800,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Eric Freeman (Ricky) went on to Murder Weapon (1989) and the sketch show In Living Color (1990), per IMDb.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3066,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Eric Freeman has described the umbrella, jumper-cable and Garbage Day kills as shot at locations in Sierra Madre, California, in a Blu-ray featurette.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/silentnighttwo.html"
+      }
+    },
+    {
+      "t": 3225,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Joe Bob Briggs hosted this film on The Last Drive-In. It aired December 13, 2019 on Shudder as the Season 6 finale, with a 141-minute runtime.",
+      "icon": "joebob",
+      "byline": "Joe Bob Briggs",
+      "source": {
+        "type": "web",
+        "url": "https://www.thetvdb.com/series/the-last-drive-in-with-joe-bob-briggs/episodes/7495109"
+      }
+    },
+    {
+      "t": 3381,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Elizabeth Kaitan (Jennifer) was also in Friday the 13th Part VII: The New Blood (1988). She appears on the Splatter University poster but isn't in that film.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0435250",
+      "image": "https://m.media-amazon.com/images/M/MV5BODAwODA3YjUtZmZkYi00ZjBhLWIzMTUtYTA2NTQyMWY2NDFlXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3525,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Elizabeth Kaitan (Jennifer) was born in Hungary and moved to the US at age eight. She modeled in New York in the early 1980s for the Brenda Kay Agency before acting.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0435250",
+      "image": "https://m.media-amazon.com/images/M/MV5BODAwODA3YjUtZmZkYi00ZjBhLWIzMTUtYTA2NTQyMWY2NDFlXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3670,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The movie Ricky and Jennifer watch is the gas station robbery from the first Silent Night, Deadly Night, so this sequel is partly showing the original inside itself.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3760,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Every vehicle used to kill someone in this movie, like Chip's car, is 'Santa Red.' It's a nod to the Santa suit that drives Ricky's rampage.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3950,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Production reportedly used vodka shots as an acting aid, according to the 'Slay Bells Ring Again' Blu-ray documentary as described by Mondo Digital.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/silentnighttwo.html"
+      }
+    },
+    {
+      "t": 4173,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "For 'Garbage Day!' Eric Freeman tried a subtle, monotone, Clint Eastwood-style read over several takes. Lee Harry used the most over-the-top take.",
+      "icon": "mic",
+      "byline": "Eric Freeman — Ricky",
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/82694/30th-anniversary-silent-night-deadly-night-retrospective-part-2/2"
+      }
+    },
+    {
+      "t": 4250,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "'Garbage Day!' became an early YouTube meme and a big part of the film's cult reputation as a so-bad-it's-good classic.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4320,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Eric Freeman on his own performance: 'There are not many performances as awful as that.' He calls it the worst of his career.",
+      "icon": "mic",
+      "byline": "Eric Freeman — Ricky",
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/82694/30th-anniversary-silent-night-deadly-night-retrospective-part-2/2"
+      }
+    },
+    {
+      "t": 4395,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "James Newman (Dr. Bloom) was fighting with producer Lawrence Appelbaum the day Bloom's death was filmed. As the body bag was loaded, he flipped the camera off, hidden behind other actors.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0628119"
+    },
+    {
+      "t": 4460,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The Salvation Army Santa was played by cinematographer Harvey Genkins, after the hired actor never showed. Co-writer Joe Earle dubbed the voice and copied Genkins' Brooklyn accent.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4600,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Mother Superior's address is 666, the number of the Beast. Two different houses were used for her home.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Lee Harry on the film's laughs: 'Ultimately, Joe and I just wanted to get that laugh.' He's pleased and surprised by its cult following.",
+      "icon": "mic",
+      "byline": "Lee Harry — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/82694/30th-anniversary-silent-night-deadly-night-retrospective-part-2/2"
+      }
+    },
+    {
+      "t": 4930,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Lee Harry won a Student Academy Award in 1978 for Button, Button, and later cut trailers, including for No Country for Old Men.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0366045",
+      "image": "https://m.media-amazon.com/images/M/MV5BZWExM2IxMTMtZGQ0NS00YWY2LWJjNTEtNDlmNzg0MTM3MGFjXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5030,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Ricky was recast for Silent Night, Deadly Night 3: Better Watch Out! (1989), where Bill Moseley played him and wrapped up the Chapman brothers' story.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5110,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The film ran short, so nearly ten minutes of closing credits were added. They list the full cast and crew of both this film and the first one.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5190,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Producers couldn't find Eric Freeman for the 2003 DVD commentary. He finally joined a commentary on the 2018 Scream Factory Blu-ray.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    }
+  ]
+}
