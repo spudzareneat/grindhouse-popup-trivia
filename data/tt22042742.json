@@ -1,0 +1,428 @@
+{
+  "schema": 1,
+  "imdbId": "tt22042742",
+  "title": "Christmas Bloody Christmas",
+  "year": 2022,
+  "runtimeSec": 5160,
+  "generatedAt": "2026-12-24T05:22:22.331Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Joe Begos first pitched this as a Silent Night, Deadly Night remake with a Terminator-style android killer. It was rejected as too far from the original, so he made it his own movie.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/552800/inside-the-making-of-christmas-bloody-christmas-dont-be-frightened-by-all-the-noise-on-the-island-of-misfit-toys"
+      },
+      "person": "nm3976308",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzZhZDQ5OGItZmVlNC00YzU2LWJkNTgtZjVhNGMyZGM0YjVkXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 165,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Joe Begos says he made this for \"dirtbag metalheads who don't have any family.\" He's said that's been his own situation for a decade, and his Christmas tradition is just going to a party.",
+      "icon": "mic",
+      "byline": "Joe Begos — Director",
+      "source": {
+        "type": "web",
+        "url": "https://slashfilm.com/1151831/joe-begos-wrote-christmas-bloody-christmas-for-all-the-dirtbag-metalheads"
+      },
+      "person": "nm3976308",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzZhZDQ5OGItZmVlNC00YzU2LWJkNTgtZjVhNGMyZGM0YjVkXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 240,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Begos wrote the script in about four days, building on his rejected remake treatment.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/552800/inside-the-making-of-christmas-bloody-christmas-dont-be-frightened-by-all-the-noise-on-the-island-of-misfit-toys"
+      }
+    },
+    {
+      "t": 330,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Snow machines were only shown to director Joe Begos three days before shooting began. He admits they were a nightmare: they ruin the sound, and wind can blow the fake snow right out of frame.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://movieweb.com/director-joe-begos-christmas-bloody-christmas-interview/"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The snowy small town was shot in Placerville, California, in July. The crew covered nearly two blocks in neon lights and fake snow, and filmed from about 7 p.m. to 8 a.m.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/552800/inside-the-making-of-christmas-bloody-christmas-dont-be-frightened-by-all-the-noise-on-the-island-of-misfit-toys"
+      }
+    },
+    {
+      "t": 600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The shops and bars on screen are real Placerville businesses. The toy store is the real T.W. Bonkers Toy & Candy Emporium, which later redecorated with the film's props. Its Santa was a friendly one.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 690,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Star Riley Dandy (Tori) says the toy store's owner let the cast grab free candy while the gory scenes were shot. She took home a stuffed rabbit as a souvenir.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/552800/inside-the-making-of-christmas-bloody-christmas-dont-be-frightened-by-all-the-noise-on-the-island-of-misfit-toys"
+      },
+      "person": "nm6035288",
+      "image": "https://m.media-amazon.com/images/M/MV5BYTJkMGE4NjItNmRiYi00MjM4LThhOWYtNTc1YjkyMzFlZTQxXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 780,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Joe Begos insisted on shooting on film, which is costly and leaves little room for error. He believes it improves the performances and the effects.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/552800/inside-the-making-of-christmas-bloody-christmas-dont-be-frightened-by-all-the-noise-on-the-island-of-misfit-toys"
+      },
+      "person": "nm3976308",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzZhZDQ5OGItZmVlNC00YzU2LWJkNTgtZjVhNGMyZGM0YjVkXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 885,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Goof: when Sam Delich (Robbie Reynolds) turns around, his jacket lifts and the mic pack on his belt is visible.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 960,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Joe Begos calls the killer Santa a \"real $300,000 animatronic robot stomping through the snow on 16mm.\" Many low-budget slashers use a guy in a mask. This one has a six-figure machine.",
+      "icon": "money",
+      "byline": "Joe Begos — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.austinchronicle.com/screens/joe-begos-wishes-you-a-christmas-bloody-christmas-12834028/"
+      },
+      "person": "nm3976308",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzZhZDQ5OGItZmVlNC00YzU2LWJkNTgtZjVhNGMyZGM0YjVkXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1050,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Begos designed and built the robot Santa from scratch. Three were planned for the stunts, but only one was finished in time for filming.",
+      "icon": "robot",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/552800/inside-the-making-of-christmas-bloody-christmas-dont-be-frightened-by-all-the-noise-on-the-island-of-misfit-toys"
+      },
+      "person": "nm3976308",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzZhZDQ5OGItZmVlNC00YzU2LWJkNTgtZjVhNGMyZGM0YjVkXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Star Abraham Benrubi plays the killer Santa. Joe Begos didn't want a stuntman, because the physique would be different. Benrubi also played a real Santa Claus in A Country Christmas (2013).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1375,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Effects company Russell FX gave the robot Santa translucent skin, so the wiring shows through. They also wove neon lighting into its understructure to match the film's glowing look.",
+      "icon": "robot",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.austinchronicle.com/screens/joe-begos-wishes-you-a-christmas-bloody-christmas-12834028/"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jonah Ray (Jay) hosts Mystery Science Theater 3000 as Jonah Heston, so he's a movie-riffing pro playing a toy-store clerk in a slasher.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm2370462",
+      "image": "https://m.media-amazon.com/images/M/MV5BNjJiZjg3NGItZWE0Mi00ZTMwLTliZjQtNzdlODA3NGYwNTQ3XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jeff Daniel Phillips (Sheriff Monroe) was the original caveman in the GEICO commercials for 8 years. He has also been in four Rob Zombie films.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0680489",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTc0MjliYjAtNTE2ZC00MTk2LWIzMDktNDE0Y2RhMzczMjUxXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1875,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Studio worry about the Silent Night, Deadly Night fanbase didn't convince director Joe Begos: \"I'm the f****** fanbase, so I didn't really buy that.\"",
+      "icon": "mic",
+      "byline": "Joe Begos — Director",
+      "source": {
+        "type": "web",
+        "url": "https://slashfilm.com/1151831/joe-begos-wrote-christmas-bloody-christmas-for-all-the-dirtbag-metalheads"
+      },
+      "person": "nm3976308",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzZhZDQ5OGItZmVlNC00YzU2LWJkNTgtZjVhNGMyZGM0YjVkXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2000,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "A four-minute one-take conversation about Black Christmas was written on the backs of script pages during lunch. It was shot an hour later.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/552800/inside-the-making-of-christmas-bloody-christmas-dont-be-frightened-by-all-the-noise-on-the-island-of-misfit-toys"
+      }
+    },
+    {
+      "t": 2125,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Joe Begos cites From Dusk Till Dawn as a model for the film's midpoint shift. It starts as a hangout movie, then turns into a nonstop chase movie.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.austinchronicle.com/screens/joe-begos-wishes-you-a-christmas-bloody-christmas-12834028/"
+      }
+    },
+    {
+      "t": 2250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Production covered 7.5 weeks, and many crew members slept at the historic Cary Hotel in Placerville, which also appears in the film.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2500,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Joe Begos cast himself as Benny, a neighbor. He told Digital Trends he wanted a cameo and \"figured why not have the coolest kill.\"",
+      "icon": "mic",
+      "byline": "Joe Begos",
+      "source": {
+        "type": "web",
+        "url": "https://www.slashfilm.com/1144457/why-christmas-bloody-christmas-director-joe-begos-gave-himself-the-coolest-kill"
+      },
+      "person": "nm3976308",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzZhZDQ5OGItZmVlNC00YzU2LWJkNTgtZjVhNGMyZGM0YjVkXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Tori's house exterior is really the inside of her neighbor's house, and vice versa. The two houses have nearly identical layouts, and the forest outside her kitchen window is real.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2875,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "On the third day of filming, star Riley Dandy (Tori) slammed a station wagon door on director Joe Begos' hand.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/552800/inside-the-making-of-christmas-bloody-christmas-dont-be-frightened-by-all-the-noise-on-the-island-of-misfit-toys"
+      }
+    },
+    {
+      "t": 3000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Star Riley Dandy (Tori) had never seen Halloween or The Terminator before being cast. Begos was surprised by her instinctive delivery.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/552800/inside-the-making-of-christmas-bloody-christmas-dont-be-frightened-by-all-the-noise-on-the-island-of-misfit-toys"
+      },
+      "person": "nm6035288",
+      "image": "https://m.media-amazon.com/images/M/MV5BYTJkMGE4NjItNmRiYi00MjM4LThhOWYtNTc1YjkyMzFlZTQxXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3125,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "To get one shot, director Joe Begos hung off the side of a car moving at about 60 mph. Star Riley Dandy (Tori) also wanted to do a donut stunt in the cop car, but safety concerns stopped it.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/552800/inside-the-making-of-christmas-bloody-christmas-dont-be-frightened-by-all-the-noise-on-the-island-of-misfit-toys"
+      },
+      "person": "nm3976308",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzZhZDQ5OGItZmVlNC00YzU2LWJkNTgtZjVhNGMyZGM0YjVkXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Joe Begos says The Terminator is his favorite movie ever. He had an itch to make a killer-robot movie, and he cites it as why he started making movies.",
+      "icon": "link",
+      "byline": "Joe Begos",
+      "source": {
+        "type": "web",
+        "url": "https://slashfilm.com/1151831/joe-begos-wrote-christmas-bloody-christmas-for-all-the-dirtbag-metalheads"
+      },
+      "person": "nm3976308",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzZhZDQ5OGItZmVlNC00YzU2LWJkNTgtZjVhNGMyZGM0YjVkXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3375,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Sam Delich (Robbie) says he spent nearly four hours with his head between Riley Dandy's legs for one scene. Her modesty sticker melted from his breath, which she remembers as a bonding moment.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/552800/inside-the-making-of-christmas-bloody-christmas-dont-be-frightened-by-all-the-noise-on-the-island-of-misfit-toys"
+      },
+      "person": "nm6431173",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzRjMzI1OGItMTI4Yy00MGYxLThiNDItNGY0NDljZDg4OTIwXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film has 487 uses of profanity, about 5.6 per minute, by one count.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3625,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Joe Begos says some of Tori's opinions are his own. He calls Pet Sematary 2 and Blair Witch 2 the most enjoyable entries in their franchises, and the film name-checks Pet Sematary II.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.austinchronicle.com/screens/joe-begos-wishes-you-a-christmas-bloody-christmas-12834028/"
+      },
+      "person": "nm3976308",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzZhZDQ5OGItZmVlNC00YzU2LWJkNTgtZjVhNGMyZGM0YjVkXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Begos operated the camera himself, including in freezing water on set. He stayed in with star Riley Dandy instead of taking breaks.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/552800/inside-the-making-of-christmas-bloody-christmas-dont-be-frightened-by-all-the-noise-on-the-island-of-misfit-toys"
+      },
+      "person": "nm3976308",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzZhZDQ5OGItZmVlNC00YzU2LWJkNTgtZjVhNGMyZGM0YjVkXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Begos credits cinematographer Brian Sowell's lighting of the neon small-town streets as a major source of the film's look. Begos' longtime editor Josh Ethier also plays bartender Larry.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://slashfilm.com/1151831/joe-begos-wrote-christmas-bloody-christmas-for-all-the-dirtbag-metalheads"
+      }
+    },
+    {
+      "t": 4350,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "An ambulance crash and explosion was filmed in front of a live audience of Placerville residents. It was Jeff Daniel Phillips' first day on set.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/552800/inside-the-making-of-christmas-bloody-christmas-dont-be-frightened-by-all-the-noise-on-the-island-of-misfit-toys"
+      }
+    },
+    {
+      "t": 4600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Christmas Bloody Christmas opened December 9, 2022, in 301 theaters and made $139,932 that weekend. It streamed on Shudder the same day.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4850,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Rotten Tomatoes certified it Fresh at 78%. Its consensus: it isn't quite as fun as a murderous robot Santa ought to be, \"but for fans of holiday horror\" it is \"still a gift.\"",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    }
+  ]
+}
