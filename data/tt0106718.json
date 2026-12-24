@@ -1,0 +1,474 @@
+{
+  "schema": 1,
+  "imdbId": "tt0106718",
+  "title": "Die Watching",
+  "year": 1993,
+  "runtimeSec": 5280,
+  "generatedAt": "2026-12-24T05:52:09.825Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Die Watching was the last film released by New World Pictures, the studio Roger Corman founded in 1970 to make Death Race 2000 and Piranha-style cult hits.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 245,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "No theaters for this one: Die Watching went straight to US video on August 25, 1993, and reached DVD from Image Entertainment in 1999.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 400,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The story borrows heavily from Michael Powell's British shocker Peeping Tom (1960), about a killer who films his victims. Die Watching swaps in a porn-video editor.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 555,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Peeping Tom was so reviled in 1960 that critic C.A. Lejeune wrote it was a long time since a film disgusted her so much. Director Michael Powell made only five largely forgotten films afterward.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.slashfilm.com/994834/the-peeping-tom-controversy-explained-how-martin-scorsese-helped-save-a-forgotten-gem"
+      }
+    },
+    {
+      "t": 710,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Martin Scorsese rescued Peeping Tom: while making Raging Bull he was offered $5,000 to present a re-release. He asked for a print instead. It reopened at the 1979 New York Film Festival.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.slashfilm.com/994834/the-peeping-tom-controversy-explained-how-martin-scorsese-helped-save-a-forgotten-gem"
+      }
+    },
+    {
+      "t": 865,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Star Christopher Atkins (Michael Terrence) was picked from 4,000 hopefuls to play Richard in The Blue Lagoon (1980). A friend had pressured him into going to the audition.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000803",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTU5NDM1NzE4OF5BMl5BanBnXkFtZTcwOTQ2MDU1Mw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1020,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Before The Blue Lagoon, Christopher Atkins was teaching sailing in Rye, New York. It was how he ended up a teen idol.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000803",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTU5NDM1NzE4OF5BMl5BanBnXkFtZTcwOTQ2MDU1Mw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1175,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Christopher Atkins says drinking cost him the lead in Footloose. He turned up impaired to the meeting, and the part went to Kevin Bacon. He has been sober for nearly 40 years.",
+      "icon": "mic",
+      "byline": "Christopher Atkins",
+      "source": {
+        "type": "web",
+        "url": "https://www.foxnews.com/entertainment/blue-lagoon-star-christopher-atkins-alcohol-cost-iconic-footloose-role-getting-sober.amp"
+      },
+      "person": "nm0000803",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTU5NDM1NzE4OF5BMl5BanBnXkFtZTcwOTQ2MDU1Mw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1252,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Star Christopher Atkins was Golden Globe-nominated as Best New Star for The Blue Lagoon (1980). Three years later he won the Razzie for Worst Actor for A Night in Heaven (1983).",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Christopher_Atkins"
+      },
+      "person": "nm0000803",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTU5NDM1NzE4OF5BMl5BanBnXkFtZTcwOTQ2MDU1Mw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1330,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Christopher Atkins hit #71 on the Billboard Hot 100 in 1982 with 'How Can I Live Without Her', from his film The Pirate Movie. VH1 later ranked him #76 on its 100 Greatest Teen Stars.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000803",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTU5NDM1NzE4OF5BMl5BanBnXkFtZTcwOTQ2MDU1Mw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1407,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Christopher Atkins, who plays killer Michael Terrence, reunited with Blue Lagoon co-star Brooke Shields in 1999 when he appeared on her sitcom Suddenly Susan.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Christopher_Atkins"
+      },
+      "person": "nm0000803",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTU5NDM1NzE4OF5BMl5BanBnXkFtZTcwOTQ2MDU1Mw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1485,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Before this direct-to-video turn, Christopher Atkins played Peter Richards on the primetime soap Dallas from 1983 to 1984.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0000803",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTU5NDM1NzE4OF5BMl5BanBnXkFtZTcwOTQ2MDU1Mw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1562,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Christopher Atkins posed nude for Playgirl in 1982. In July 2025 he returned to the magazine's cover, shot by photographer Greg Gorman.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Christopher_Atkins"
+      },
+      "person": "nm0000803",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTU5NDM1NzE4OF5BMl5BanBnXkFtZTcwOTQ2MDU1Mw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1640,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Tim Thomerson (Detective Lewis) is best known as time-traveling future cop Jack Deth in the Trancers film series. He also appeared in most of its sequels.",
+      "icon": "robot",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Tim_Thomerson"
+      },
+      "person": "nm0859772",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTg5NzEyNzI4MV5BMl5BanBnXkFtZTYwNTY1MDAz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1795,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "In Dollman (1991), Tim Thomerson plays Brick Bardo, a Dirty Harry-style alien cop only 13 inches tall.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Tim_Thomerson"
+      },
+      "person": "nm0859772",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTg5NzEyNzI4MV5BMl5BanBnXkFtZTYwNTY1MDAz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Tim Thomerson (Detective Lewis) began as a stand-up comedian and got as far as The Tonight Show with Johnny Carson.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0859772",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTg5NzEyNzI4MV5BMl5BanBnXkFtZTYwNTY1MDAz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2020,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Tim Thomerson (Detective Lewis) got his break when director Robert Altman saw his stand-up act and cast him in A Wedding. Earlier he built sets and props at San Diego's Old Globe Theatre.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Tim_Thomerson"
+      },
+      "person": "nm0859772",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTg5NzEyNzI4MV5BMl5BanBnXkFtZTYwNTY1MDAz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2105,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Tim Thomerson has made 9 films with B-movie director Albert Pyun.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0859772",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTg5NzEyNzI4MV5BMl5BanBnXkFtZTYwNTY1MDAz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2260,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Tim Thomerson served in an Army Reserve tank company in California alongside the late actor Brion James. The two worked as cooks.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0859772",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTg5NzEyNzI4MV5BMl5BanBnXkFtZTYwNTY1MDAz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2415,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Detective Barry is played by a real world champion. Carlos Palomino won the WBC welterweight title in 1976 by stopping John H. Stracey in London in the 12th round.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Carlos_Palomino"
+      },
+      "person": "nm0658735"
+    },
+    {
+      "t": 2570,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "While still champion in 1978, Carlos Palomino guest-starred on the sitcom Taxi as a boxer. He accidentally hit Tony Danza for real during one scene.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Carlos_Palomino"
+      },
+      "person": "nm0658735"
+    },
+    {
+      "t": 2725,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Carlos Palomino defended his title seven times before losing it to Wilfred Benitez in 1979. A 1980 Miller Lite ad campaign pushed him toward acting.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Carlos_Palomino"
+      },
+      "person": "nm0658735"
+    },
+    {
+      "t": 2880,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Carlos Palomino (Detective Barry) was inducted into the World Boxing Hall of Fame in 1989 and the International Boxing Hall of Fame in June 2004.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0658735"
+    },
+    {
+      "t": 3035,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Carlos Palomino also appeared in the Star Trek: Voyager episode 'The Fight', which aired March 24, 1999.",
+      "icon": "rocket",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Carlos_Palomino"
+      },
+      "person": "nm0658735"
+    },
+    {
+      "t": 3190,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Charles Davis was an Irish actor who came to the US in the late 1940s to play Og the leprechaun in the Broadway musical Finian's Rainbow. He did the role over 1,000 times.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0204332"
+    },
+    {
+      "t": 3345,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Charles Davis started on the stage of Dublin's Abbey Theatre. His wife, actress Marilyn O'Connor, co-headlined the Finian's Rainbow national tour with him.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0204332"
+    },
+    {
+      "t": 3500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Charles Davis co-founded the Hollywood School of Drama and Repertory Theater with actor Dan O'Herlihy. He later taught acting in Thousand Oaks, California.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0204332"
+    },
+    {
+      "t": 3655,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The script is by Kenneth J. Hall. VideoHound's Golden Movie Retriever sums the film up as a 'sleazy erotic thriller about a video director' who may also kill the women he films.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://encyclopedia.com/arts/culture-magazines/die-watching"
+      }
+    },
+    {
+      "t": 3810,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The UK video release of Die Watching was cut by nearly 3 minutes.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3965,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Filming took place around Venice, Los Angeles. Locations include the Ballona Creek bike path and a street with the 'A Call to Earth's Caretakers' mural on Hampton Drive.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4040,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Hampton Drive mural used as a Venice location was painted in 1991, two years before filming. It's a 15-by-100-foot Earth Day spray-paint piece on the side of a Gold's Gym.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.themcla.org/node/307"
+      }
+    },
+    {
+      "t": 4120,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Die Watching is name-checked in the 1998 film Girls of the 'B' Movies, which spoofs cheap straight-to-video exploitation fare.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4275,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Roger Corman sold New World Pictures in 1983 for about $16.5 million. The studio had launched directors Jonathan Demme, Ron Howard and Joe Dante.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/New_World_Pictures"
+      }
+    },
+    {
+      "t": 4430,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "In 1986 New World, the studio behind Die Watching, bought Marvel Entertainment Group, the parent of Marvel Comics. It sold Marvel to Ronald Perelman's Andrews Group in January 1989.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/New_World_Pictures"
+      }
+    },
+    {
+      "t": 4585,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Peeping Tom lead Karlheinz Böhm said the 1960 premiere ended with no applause. The cast was 'completely stunned'. Roger Ebert later put it on his Great Movies list.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.slashfilm.com/994834/the-peeping-tom-controversy-explained-how-martin-scorsese-helped-save-a-forgotten-gem"
+      }
+    },
+    {
+      "t": 4740,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "When Peeping Tom opened in the US in 1962, the Catholic Legion of Decency condemned it as objectionable. Powell reportedly said he made a film nobody wanted to see, which everyone later wanted to see.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.slashfilm.com/994834/the-peeping-tom-controversy-explained-how-martin-scorsese-helped-save-a-forgotten-gem"
+      }
+    },
+    {
+      "t": 4895,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Tim Thomerson also played a comic-book style hero in a candy commercial, the Blur, who was obviously based on the Flash.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0859772",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTg5NzEyNzI4MV5BMl5BanBnXkFtZTYwNTY1MDAz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    }
+  ]
+}
