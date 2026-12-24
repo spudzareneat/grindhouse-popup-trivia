@@ -1,0 +1,395 @@
+{
+  "schema": 1,
+  "imdbId": "tt0105410",
+  "title": "Silent Night, Deadly Night 5: The Toy Maker",
+  "year": 1991,
+  "runtimeSec": 5160,
+  "generatedAt": "2026-12-24T05:25:40.048Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "In 1984 Mickey Rooney wrote an open letter calling the makers of the first Silent Night, Deadly Night \"scum\" who should be \"run out of town.\" Seven years later he took the lead in this sequel.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://nathanrabin.substack.com/p/after-condemning-the-original-mickey"
+      }
+    },
+    {
+      "t": 200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Rooney's 1984 protest letter reportedly opened with \"How dare they!\" He said he backed free speech but didn't want a Santa with a gun killing people.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://nathanrabin.substack.com/p/after-condemning-the-original-mickey"
+      }
+    },
+    {
+      "t": 330,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The film was originally titled Toy Boy. Producer Brian Yuzna and Martin Kitrosser co-wrote it, with Kitrosser directing.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/82713/30th-anniversary-silent-night-deadly-night-retrospective-part-3/3?page=3/"
+      }
+    },
+    {
+      "t": 480,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Brian Yuzna produced part 4, Initiation, and came to regret dropping the Christmas theme. He pitched an evil toymaker story, which became this film.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/82713/30th-anniversary-silent-night-deadly-night-retrospective-part-3/3?page=3/"
+      }
+    },
+    {
+      "t": 620,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Producer Richard Gladstein heard Yuzna's toymaker pitch while visiting the set of Guyver, the directing debut of effects artist Screaming Mad George. Yuzna chose to stay a producer, not direct.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/82713/30th-anniversary-silent-night-deadly-night-retrospective-part-3/3?page=3/"
+      }
+    },
+    {
+      "t": 760,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Yuzna gave his friend Martin Kitrosser his first directing job here. Kitrosser had been script supervisor on Friday the 13th films and co-wrote parts 3 and 5 of that series.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/82713/30th-anniversary-silent-night-deadly-night-retrospective-part-3/3?page=3/"
+      }
+    },
+    {
+      "t": 900,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "After directing this, Martin Kitrosser became script supervisor on every Quentin Tarantino film, including Kill Bill.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 975,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "JoBlo's retrospective says producer Brian Yuzna built this story from scripts he already had lying around, then gave it a Christmas coat of paint.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/sndn-5-black-sheep/"
+      }
+    },
+    {
+      "t": 1050,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The toymaker's name, Joe Petto, riffs on Geppetto, and his son Pino on Pinocchio. Babysitter Meredith even reads Pinocchio to Derek at bedtime.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "JoBlo's retrospective puts the budget at about $250,000. It says the script feels like a patchwork of Pinocchio, family drama and Santa slasher.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/sndn-5-black-sheep/"
+      }
+    },
+    {
+      "t": 1380,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Brian Bremer, who plays Pino, also appeared in the horror films Pumpkinhead and Society, per JoBlo's retrospective.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/sndn-5-black-sheep/"
+      }
+    },
+    {
+      "t": 1560,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Clint Howard, who returns here from part 4, started as a toddler on The Andy Griffith Show and later played the alien Balok on Star Trek. His brother is director Ron Howard.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Clint_Howard"
+      }
+    },
+    {
+      "t": 1740,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The girl asking Santa for Bride of Re-Animator is Zoe Yuzna, daughter of producer-writer Brian Yuzna, who directed that 1990 film.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1830,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Spot the man in the Santa line wearing a Re-Animator shirt. It's a plug for producer Brian Yuzna's 1985 hit.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1960,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Daily Grindhouse called casting Mickey Rooney inspired: he was the voice of Santa Claus in the Rankin-Bass Christmas specials, and had loudly attacked this series' killer-Santa premise.",
+      "icon": "star",
+      "byline": "Daily Grindhouse",
+      "source": {
+        "type": "web",
+        "url": "https://dailygrindhouse.com/thewire/silent-night-deadly-night-5/"
+      }
+    },
+    {
+      "t": 2100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Neith Hunter (Kim) and Conan Yuzna (Lonnie) return from part 4, Initiation. Kim has now adopted Lonnie, while Clint Howard's Ricky from Initiation also returns even though he died in that film.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Effects artist Screaming Mad George, who built the toys and Pino here, also did makeup effects for Predator, Big Trouble in Little China and The Abyss.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Screaming_Mad_George"
+      }
+    },
+    {
+      "t": 2400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Producer Richard N. Gladstein plays a silent extra here. In part 4, Initiation, he was credited as producer and also played a character with a full role.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2550,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Horror Bound likened the mysterious army-jacketed stranger Noah Adams (Tracy Fraim) to Kyle Reese, the time-traveling soldier from The Terminator.",
+      "icon": "link",
+      "byline": "Horror Bound",
+      "source": {
+        "type": "web",
+        "url": "https://www.horrorbound.net/blog/2020/8/19/silent-night-deadly-night-5"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Exterior shots of Sarah's workplace use the Van Nuys headquarters of Live Home Video. That company released this film on VHS in November 1991.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2850,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Producer Brian Yuzna told Dread Central he was unhappy with how the killer toys turned out. They were less cool and elaborate than he had pictured.",
+      "icon": "mic",
+      "byline": "Brian Yuzna — Producer",
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/82713/30th-anniversary-silent-night-deadly-night-retrospective-part-3/3"
+      }
+    },
+    {
+      "t": 3000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Dread Central says the film's notable effects include a toy larva that exits through a victim's eye. It also has a sex scene interrupted by toy soldiers and a boy on rocket-powered skates.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/82713/30th-anniversary-silent-night-deadly-night-retrospective-part-3/3?page=3/"
+      }
+    },
+    {
+      "t": 3150,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Critic Nathan Rabin noted the poster shows stuffed animals with glowing eyes, but the film has none. Its killer toys are all metal and plastic.",
+      "icon": "reel",
+      "byline": "Nathan Rabin",
+      "source": {
+        "type": "web",
+        "url": "https://nathanrabin.substack.com/p/after-condemning-the-original-mickey"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Wikipedia notes the film went direct-to-video, like parts 3 and 4. The original 1984 film had played theaters before TriStar pulled it after protests.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3450,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Mickey Rooney was nominated for four acting Oscars: Babes in Arms, The Human Comedy, The Bold and the Brave and The Black Stallion. He also got an honorary Oscar.",
+      "icon": "trophy",
+      "byline": "Mickey Rooney",
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Mickey_Rooney"
+      }
+    },
+    {
+      "t": 3600,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Yuzna joked to Dread Central about this film: \"I guess I'm the guy who killed the franchise.\" No other entry followed until the 2012 remake, Silent Night.",
+      "icon": "mic",
+      "byline": "Brian Yuzna — Producer",
+      "source": {
+        "type": "web",
+        "url": "https://www.dreadcentral.com/news/82713/30th-anniversary-silent-night-deadly-night-retrospective-part-3/3?page=3/"
+      }
+    },
+    {
+      "t": 3750,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Screaming Mad George co-directed The Guyver (1991) with Steve Wang. He also fronted a late-1970s punk band called The Mad.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Screaming_Mad_George"
+      }
+    },
+    {
+      "t": 3900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Bloody Disgusting called it \"one of the most fun horror sequels of all time.\" Tim Brayton of Antagony & Ecstasy dismissed it as \"junky direct-to-video pap.\"",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4050,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Horror Bound compared Mickey Rooney turning up in this cheap sequel to Orson Welles turning up in a Transformers movie.",
+      "icon": "sunglasses",
+      "byline": "Horror Bound",
+      "source": {
+        "type": "web",
+        "url": "https://www.horrorbound.net/blog/2020/8/19/silent-night-deadly-night-5"
+      }
+    },
+    {
+      "t": 4200,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Its toy-gone-wrong menace later got nods from Terrifier 3 (2024), and it was spoofed in Caesar and Otto's Deadly Xmas (2012).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4450,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Nathan Rabin called Mickey Rooney easily the best part of the film. He imagined Rooney \"stopped hating and started participating\" after reading the script.",
+      "icon": "mic",
+      "byline": "Nathan Rabin",
+      "source": {
+        "type": "web",
+        "url": "https://nathanrabin.substack.com/p/after-condemning-the-original-mickey"
+      }
+    },
+    {
+      "t": 4700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "In 2022 Lionsgate's Vestron Video Collector's Series released this film in a Blu-ray set with parts 3 and 4.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Mickey Rooney starred in 78 Mickey McGuire shorts as a kid, then played Andy Hardy in a hit MGM series. He also made musicals with Judy Garland.",
+      "icon": "reel",
+      "byline": "Mickey Rooney",
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Mickey_Rooney"
+      }
+    }
+  ]
+}
