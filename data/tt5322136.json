@@ -1,0 +1,369 @@
+{
+  "schema": 1,
+  "imdbId": "tt5322136",
+  "title": "Party Night",
+  "year": 2017,
+  "runtimeSec": 4200,
+  "generatedAt": "2026-12-31T05:28:29.402Z",
+  "facts": [
+    {
+      "t": 120,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Troy Escamilla pitched Party Night as a cross between 1981's The Mutilator and Prom Night, and called it \"truly a love letter to fans of the genre.\"",
+      "icon": "mic",
+      "byline": "Troy Escamilla — Director",
+      "source": {
+        "type": "web",
+        "url": "https://horrorfuel.com/?p=19650"
+      },
+      "person": "nm4747256"
+    },
+    {
+      "t": 210,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Troy Escamilla promised no cop-out kills: \"I did not want any cop out off screen deaths.\" Every murder in Party Night plays out in bloody view.",
+      "icon": "skull",
+      "byline": "Troy Escamilla — Director",
+      "source": {
+        "type": "web",
+        "url": "https://theindiehorrorreview.blogspot.com/2016/08/?m=0"
+      }
+    },
+    {
+      "t": 300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Troy Escamilla wanted no Scream-style winking: \"Something dark, sinister and not at all funny.\" His rule for this slasher: \"We're not making a self-aware film.\"",
+      "icon": "mic",
+      "byline": "Troy Escamilla — Director",
+      "source": {
+        "type": "web",
+        "url": "https://gavinschmitt.com/?p=5110"
+      },
+      "person": "nm4747256"
+    },
+    {
+      "t": 390,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Heather Benson created the practical gore effects. Director Troy Escamilla called her work \"gruesomely brilliant.\"",
+      "icon": "skull",
+      "byline": "Heather Benson — Special effects makeup",
+      "source": {
+        "type": "web",
+        "url": "https://theindiehorrorreview.blogspot.com/2016/08/?m=0"
+      }
+    },
+    {
+      "t": 480,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Kickstarter promo art's red solo cup came from a Fiverr graphic designer, who delivered it \"within a day,\" director Troy Escamilla said.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://gavinschmitt.com/?p=5110"
+      },
+      "person": "nm4747256"
+    },
+    {
+      "t": 570,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Party Night was Troy Escamilla's first time on a film set. Co-director Renee K. Smith helped; he says directing fell to him a few days into filming.",
+      "icon": "camera",
+      "byline": "Troy Escamilla — Director",
+      "source": {
+        "type": "web",
+        "url": "https://theindiehorrorreview.blogspot.com/2016/08/?m=0"
+      }
+    },
+    {
+      "t": 660,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The shoot used ten acres of land just outside Houston with the main house and every structure the script needed. The cast and crew stayed at the house for the 16-day shoot.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://gavinschmitt.com/?p=5110"
+      }
+    },
+    {
+      "t": 750,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Party Night's Kickstarter was all-or-nothing, and it hit its goal with two days left, according to director Troy Escamilla. It ended up raising $12,281.",
+      "icon": "money",
+      "byline": "Troy Escamilla — Director",
+      "source": {
+        "type": "web",
+        "url": "https://thehorrorsyndicate.com/review-party-night-2017"
+      }
+    },
+    {
+      "t": 840,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Party Night's Kickstarter aimed for just $10,500 by March 10, 2016. It funded on March 12 and the film shot that June.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://horrornews.net/?p=106225"
+      }
+    },
+    {
+      "t": 930,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Principal photography ran June 8 to 22, 2016. Day one was a tuxedo shop scene with three young male actors, and a bedroom scene with three actresses followed the next day.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://thehorrorsyndicate.com/review-party-night-2017"
+      }
+    },
+    {
+      "t": 1020,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Troy Escamilla also runs FrightMeter.com, a horror site he started in 2007 along with the annual Fright Meter Awards. This is his first feature.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://horrorfuel.com/?p=19650"
+      },
+      "person": "nm4747256"
+    },
+    {
+      "t": 1110,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Derek Huey shot Party Night. Director Troy Escamilla called the cinematographer \"a true artist.\" The crew was tiny, with everyone wearing multiple hats.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://theindiehorrorreview.blogspot.com/2016/08/?m=0"
+      }
+    },
+    {
+      "t": 1200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Dread Central's Matt Boiselle praised the gore as practical effects, not CGI, that look convincing on a small budget. He called it \"a good, old-fashioned beer and blood-fest.\"",
+      "icon": "skull",
+      "byline": "Matt Boiselle — Dread Central",
+      "source": {
+        "type": "web",
+        "url": "https://dreadcentral.com/reviews/203429/party-night-2016"
+      }
+    },
+    {
+      "t": 1380,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Dread Central's Matt Boiselle scored Party Night 3 out of 5. He knocked the \"suspect performances\" and the killer's limited screen time but called it a fun throwback.",
+      "icon": "trophy",
+      "byline": "Matt Boiselle — Dread Central",
+      "source": {
+        "type": "web",
+        "url": "https://dreadcentral.com/reviews/203429/party-night-2016"
+      }
+    },
+    {
+      "t": 1470,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Troy Escamilla wanted viewers to care about the teens so the brutal deaths would hit harder. He also wanted the film \"bloody but still fun.\"",
+      "icon": "mic",
+      "byline": "Troy Escamilla — Director",
+      "source": {
+        "type": "web",
+        "url": "https://theindiehorrorreview.blogspot.com/2016/08/?m=0"
+      }
+    },
+    {
+      "t": 1560,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Dismembering Christmas writer-producer Kevin Sommerfield advised on Party Night after reading the script, and also produced it. The Dismembering Christmas film plays on a TV in this movie.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://gavinschmitt.com/?p=5110"
+      }
+    },
+    {
+      "t": 1740,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Troy Escamilla grew up in the 1980s VHS era. He says his parents took him to see Poltergeist as a very young child.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://gavinschmitt.com/?p=5110"
+      },
+      "person": "nm4747256"
+    },
+    {
+      "t": 1920,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Travis actor Billy Brannigan went on a strict diet to look slim as the \"All-American jock.\" He also pitched playing the character as a smoker, and Troy Escamilla said yes.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm6849615",
+      "image": "https://m.media-amazon.com/images/M/MV5BMmZkZWIzNTQtMTIwMi00ZTk1LThjM2ItZmVmM2RkMDI4NTdiXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Laurel Toupal, who plays Amy, was cast just two weeks before filming after the original actress dropped out. This was her screen debut.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm7491260",
+      "image": "https://m.media-amazon.com/images/M/MV5BMDE2NjI1NzctNTVkMy00ZDE0LWI1MWEtYjZiODJjNzgwM2E2XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2280,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Tommie Vegas (Molly) is a cousin of Pat and Lolly Vegas of Redbone, the first all-Native American rock group. Redbone had the hit \"Come and Get Your Love.\"",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm2734394",
+      "image": "https://m.media-amazon.com/images/M/MV5BYzdmMzg1ZDItODYxMS00MzM4LWE2ZGQtMmFiMDdhMTU4ZTJiXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2460,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Joe Grisaffi, the film's Radio DJ, founded SouthwestCasting.com in Houston. His grandfather once managed jazz legend Louis Armstrong.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0003784",
+      "image": "https://m.media-amazon.com/images/M/MV5BMzhhY2U5ODktNDk4ZC00ZDViLTg3ODItMGVjNDI1MmM1YmQ5XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2640,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Destinie Orndoff (Olivia) saw her first horror film in a theater at age six: Freddy vs. Jason. Her favorite film is A Nightmare on Elm Street.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm7430198"
+    },
+    {
+      "t": 2820,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Troy Escamilla named Black Christmas (1974) as his favorite horror film. He also cited Hell Night and Prom Night as inspirations.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm4747256"
+    },
+    {
+      "t": 3000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Party Night is the third feature-length slasher screenplay Troy Escamilla wrote. He named Prom Night, Hell Night and Halloween as influences.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://pophorror.com/?p=11942"
+      },
+      "person": "nm4747256"
+    },
+    {
+      "t": 3150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Frank Fulci of Repulsive Reviews gave Party Night 3.5 out of 5. He praised the natural cast but mocked the killer's costume, a plain everyday track jacket.",
+      "icon": "star",
+      "byline": "Frank Fulci — Repulsive Reviews",
+      "source": {
+        "type": "web",
+        "url": "https://repulsivereviews.com/review/party-night/"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The killer's mask was still undecided during Kickstarter. Director Troy Escamilla only promised it would be masked, in keeping with the 1980s slashers he loves.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://gavinschmitt.com/?p=5110"
+      },
+      "person": "nm4747256"
+    },
+    {
+      "t": 3450,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jared Letourneau of The Horror Syndicate called Party Night an affectionate 80s tribute with campy dialogue. He picked the blood spurts as the best part and praised Tommie Vegas and Laurel Toupal.",
+      "icon": "star",
+      "byline": "Jared Letourneau — The Horror Syndicate",
+      "source": {
+        "type": "web",
+        "url": "https://thehorrorsyndicate.com/review-party-night-2017"
+      }
+    },
+    {
+      "t": 3600,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Wild Eye Releasing distributed Party Night. The film runs about 70 minutes.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://tv.apple.com/movie/umc.cmc.6wjmy9hj5apv49wvs3ik19ulu"
+      }
+    },
+    {
+      "t": 3900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film's killer never gets a stated motive. Frank Fulci of Repulsive Reviews said it doesn't matter in the end.",
+      "icon": "skull",
+      "byline": "Frank Fulci — Repulsive Reviews",
+      "source": {
+        "type": "web",
+        "url": "https://repulsivereviews.com/review/party-night/"
+      }
+    }
+  ]
+}
