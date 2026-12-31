@@ -1,0 +1,358 @@
+{
+  "schema": 1,
+  "imdbId": "tt0093872",
+  "title": "Robot Holocaust",
+  "year": 1987,
+  "runtimeSec": 4740,
+  "generatedAt": "2026-12-31T05:15:16.436Z",
+  "facts": [
+    {
+      "t": 130,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Tim Kincaid shot most of Robot Holocaust in about 15 days around the abandoned Brooklyn Navy Yard, which stands in for the ruins of New Terra.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 225,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Italian audiences got a different cut: the narration you're hearing now appears only at the start of the Italian version, while the U.S. cut narrates the whole movie.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 295,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Silver Emulsion's reviewer called J. Buzz Von Ornsteiner's robot sidekick Klyton a budget-priced C-3PO. The film also nods to Star Wars and Alien, per IMDb's connections list.",
+      "icon": "robot",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.silveremulsion.com/2011/05/31/robot-holocaust-1986/"
+      }
+    },
+    {
+      "t": 396,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Variety's reviewer, credited as 'Lor.', said the acting was mostly deadpan, except for Angelika Jager (the villainess Valaria), who was 'camping it up.'",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 560,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Rick Gianasi, who plays the killer robot Torque, was a Tim Kincaid regular and later worked with the schlock studios Troma and Z-Films, according to Mondo Digital.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/robotholocaust"
+      }
+    },
+    {
+      "t": 620,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Nadine Hartstein (Deeja) speaks fluent French and Hebrew and grew up in Sri Lanka and Liberia. She later became a New York City real estate agent.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0366455"
+    },
+    {
+      "t": 700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The score was recycled from other Charles Band productions, notably Laserblast (1978). Silver Emulsion's reviewer thought the Laserblast music fit this film better than it fit Laserblast.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.silveremulsion.com/2011/05/31/robot-holocaust-1986/"
+      }
+    },
+    {
+      "t": 875,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Jennifer Delora (Queen Nyla) is deaf, with 100% hearing loss in one ear. She has two PhDs and became a professor teaching American Sign Language at New York University.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0217709",
+      "image": "https://m.media-amazon.com/images/M/MV5BODkwNTFlNjgtOTY2ZS00MWU3LTk1MGYtOTdkYjhiNzk0OGE4XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1065,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Some prints of the Pleasure Machine scene show a topless man and woman holding a plasma globe, and a bare-breasted Valaria caressing it. Most U.S. prints cut it.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Besides the Brooklyn Navy Yard, director Tim Kincaid shot Robot Holocaust on then-undeveloped Roosevelt Island in New York City, according to Ronin Flix's review of the film.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://itsblogginevil.com/tag/c3po"
+      }
+    },
+    {
+      "t": 1345,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Angelika Jager, who plays the villainess Valaria, has no other on-screen acting role, according to Silver Emulsion.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.silveremulsion.com/2011/05/31/robot-holocaust-1986/"
+      }
+    },
+    {
+      "t": 1445,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Variety's 1987 review said the film lacked the production values for a theatrical release. It also called the monsters 'disappointing' and noted the giant worms were hand puppets.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Loron Hays of Reel Reviews called the sewer worms awful but funny, comparing the film to 'Mad Max on a tiny budget.' He gave the Blu-ray 4 out of 5.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.reelreviews.com/home-video/badsass-sinema-unearthed/robot-holocaust-blu-ray-review"
+      }
+    },
+    {
+      "t": 1815,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "J. Buzz Von Ornsteiner, who plays robot Klyton, became 'Dr. Buzz,' a licensed forensic psychologist and TV personality who gave commentary on the series CopyCat Killers.",
+      "icon": "robot",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0902779",
+      "image": "https://m.media-amazon.com/images/M/MV5BOTFlMjM2ZTAtMDExMC00OWQ3LTljYjAtY2E3NDJjY2YyZWY1XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film was shot in New York, so the Manhattan skyline pokes through behind several scenes set in a deadly, irradiated wasteland.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2050,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Neo, the hero who can breathe the poisoned air, was Norris Culf's first lead role, according to Ronin Flix's review of the film.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://itsblogginevil.com/tag/c3po"
+      }
+    },
+    {
+      "t": 2200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Robot Holocaust aired on the first season of Mystery Science Theater 3000. Fans and the show's own characters had complained about the lack of color films, so the series picked this one.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2450,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Robot Holocaust opens with a 'Wizard Video Presents' title. Wizard was a subsidiary of Empire International Pictures, the company Charles Band founded after leaving Media Home Entertainment.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.horrorgeeklife.com/2022/09/22/robot-holocaust-blu-ray-review/"
+      }
+    },
+    {
+      "t": 2690,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Queen Nyla's line 'If we wake up dead, we'll know who to blame!' by Jennifer Delora has been called one of the worst film quotes of all time.",
+      "icon": "mic",
+      "byline": "Jennifer Delora",
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0217709",
+      "image": "https://m.media-amazon.com/images/M/MV5BODkwNTFlNjgtOTY2ZS00MWU3LTk1MGYtOTdkYjhiNzk0OGE4XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2900,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Tim Kincaid, born Timothy Gambiani, is also the gay adult filmmaker Joe Gage. Mondo Digital says Joe Gage is the namesake of Michael Madsen's character in The Hateful Eight.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/robotholocaust"
+      },
+      "person": "nm0454199",
+      "image": "https://m.media-amazon.com/images/M/MV5BNjFjODJjMjItNmU1OS00MGE0LWE0MWYtN2IyYWY5YmUzNzhlXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Ronin Flix says the design of robot Klyton, Neo's sidekick, borrows from C-3PO and also from MAC, the alien-robot mascot of the infamous 1988 film Mac and Me.",
+      "icon": "robot",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://itsblogginevil.com/tag/c3po"
+      }
+    },
+    {
+      "t": 3150,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "To make the film as colorful as possible, director Tim Kincaid showed his art and cinematography crew the 1965 Mario Bava film Planet of the Vampires.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0454199",
+      "image": "https://m.media-amazon.com/images/M/MV5BNjFjODJjMjItNmU1OS00MGE0LWE0MWYtN2IyYWY5YmUzNzhlXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3275,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Production company Taryn Productions, a Charles Band subsidiary, is named after Band's daughter, according to Ronin Flix's review of Robot Holocaust.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://itsblogginevil.com/tag/c3po"
+      }
+    },
+    {
+      "t": 3400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jennifer Delora (Queen Nyla) toured with The Go-Go's on their 25th anniversary tour and was named the band's honorary fifth Go-Go.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0217709",
+      "image": "https://m.media-amazon.com/images/M/MV5BODkwNTFlNjgtOTY2ZS00MWU3LTk1MGYtOTdkYjhiNzk0OGE4XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Mondo Digital says this was the third of six sci-fi films from Tim Kincaid, who began as an actor in the 1972 film Quadroon.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/robotholocaust"
+      },
+      "person": "nm0454199",
+      "image": "https://m.media-amazon.com/images/M/MV5BNjFjODJjMjItNmU1OS00MGE0LWE0MWYtN2IyYWY5YmUzNzhlXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Tim Kincaid hoped this would start a series set in New Terra. He wanted the sequel set on an abandoned space station, but it was never made.",
+      "icon": "rocket",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0454199",
+      "image": "https://m.media-amazon.com/images/M/MV5BNjFjODJjMjItNmU1OS00MGE0LWE0MWYtN2IyYWY5YmUzNzhlXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4200,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Though it was made for home video, Robot Holocaust was released theatrically in Italy.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4400,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film was spoofed in the 1990 movie Rocketship X-M, and referenced in Robot Ninja (1989), Women of the Prehistoric Planet (1990) and Santa Claus Conquers the Martians (1991).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4550,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Charles Band's Wizard Video label released the film direct-to-video in the U.S. about nine months after production. Variety reviewed the tape.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    }
+  ]
+}
