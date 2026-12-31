@@ -1,0 +1,474 @@
+{
+  "schema": 1,
+  "imdbId": "tt0074653",
+  "title": "The Human Tornado",
+  "year": 1976,
+  "runtimeSec": 5760,
+  "generatedAt": "2026-12-31T05:38:50.838Z",
+  "facts": [
+    {
+      "t": 87,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Pause-button alert: a September 1975 Playboy centerfold, Playmate of the Month Mesina Miller, is visible on the set around the 1:27 mark.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 135,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Star Rudy Ray Moore's outfit keeps changing between shots in this stand-up opening, because the footage appears to be stitched together from different performances of his live stage show.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Comedian Rudy Ray Moore didn't just star as Dolemite. He was also the main financier of this sequel.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The first Dolemite (1975) was mostly paid for by star Rudy Ray Moore himself, with friends, film students and comedians as cast and crew. Shooting started and stopped as money allowed, over a year.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Dolemite"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Cliff Roquemore came from Detroit theater and taught acting at LA's Inner City Cultural Center. He also directed Petey Wheatstraw (1977) and Disco Godfather (1979) with Rudy Ray Moore.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 520,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Rudy Ray Moore's rhyming, profane records earned him the title \"Godfather of Rap.\" Snoop Dogg said: \"without Rudy Ray Moore, there would be no Snoop Dogg, and that's for real.\"",
+      "icon": "mic",
+      "byline": "Snoop Dogg",
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Rudy_Ray_Moore"
+      },
+      "person": "nm0601834",
+      "image": "https://m.media-amazon.com/images/M/MV5BZTk0ZjA5YmYtZTQ5Ni00MzkxLWI1OTEtZjVmYjliMjMyMDk1XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 620,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Eddie Murphy played Rudy Ray Moore in Dolemite Is My Name (2019). The film earned Golden Globe nominations for Best Musical or Comedy Picture and for Murphy as Best Actor.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Dolemite_Is_My_Name"
+      }
+    },
+    {
+      "t": 705,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Bo is played by future Ghostbusters star Ernie Hudson, credited here as \"Louis Hudson.\" He went on to play Winston Zeddemore in Ghostbusters (1984) and Warden Glynn on HBO's Oz.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Ernie_Hudson"
+      }
+    },
+    {
+      "t": 820,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Ernie Hudson (Bo) wasn't available for all his scenes, so a body double stood in for him whenever needed.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 945,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Watch the balcony leap: Dolemite wears underpants before he jumps but is fully naked when he lands in the getaway car.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 990,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Dolemite is fleeing an Alabama sheriff, but the chase runs through LA's Griffith Park, with the Hollywood sign visible. The movie then says they must get moving to California.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1035,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "In the car chase, the driving shots are visibly sped up, and some shots show a black patch on the right side of the camera lens.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1080,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "That cave is Bronson Cave in Griffith Park, famous from the 1966 Batman TV series, Invasion of the Body Snatchers (1956) and It Conquered the World (1956).",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1140,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The production filmed at various LA locations without permits.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1220,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "One home-video tape release of this film cut out the \"ride for a ride\" driver scene entirely and moved the opening credits sequence to where it would have been.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1301,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Dolemite brags about his new shoes while his lips never move. The line was dubbed in later.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1380,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Lady Reed (Queen Bee) had a real comedy career. She released a 1970 party record, \"Rudy Ray Moore presents: The Lady Reed Album, Queen Bee Talks.\"",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0715539"
+    },
+    {
+      "t": 1442,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Jimmy Lynch, who plays club MC Mr. Motion, designed every outfit he wears in the film himself.",
+      "icon": "disco",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0528345"
+    },
+    {
+      "t": 1495,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The funk singer in the orange bell-bottom jumpsuit is lip-syncing. He keeps pulling the mic away from his face and the audio never changes.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1560,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The Hollywood Reporter singled out Sir Lady Java, Herb Graham (mobster Cavaletti) and Jerry Jones (Pete, who also wrote the script) for praise.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Dimension Pictures bought the film in 1976. Daily Variety and BoxOffice announced the deal for a planned June 23 release.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film officially premiered July 23, 1976, at the Rialto Theatre in Atlanta. It opened in about twenty Los Angeles theaters and several in New York on October 13.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2050,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Los Angeles Times called this sequel \"dumber\" than the first Dolemite, but also much funnier.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2150,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Rudy Ray Moore said the title came from Stella Young, a comedienne he watched in Cleveland clubs as a teen. \"The Human Tornado\" was her nickname, and he learned her act.",
+      "icon": "mic",
+      "byline": "Rudy Ray Moore",
+      "source": {
+        "type": "web",
+        "url": "https://www.austinchronicle.com/screens/put-your-weight-on-it-11732433/"
+      }
+    },
+    {
+      "t": 2250,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "When singer Patti Williams is introduced, her backing band starts playing, but the drummer on stage isn't playing.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Rudy Ray Moore lived in a decrepit hotel to keep squatters out. It became the shooting location for every film he produced in the 1970s.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0601834",
+      "image": "https://m.media-amazon.com/images/M/MV5BZTk0ZjA5YmYtZTQ5Ni00MzkxLWI1OTEtZjVmYjliMjMyMDk1XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2530,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Queen Bee, played by Lady Reed here, was played by Da'Vine Joy Randolph in Dolemite Is My Name (2019). Randolph won several awards, including an AAFCA Best Supporting Actress prize.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Dolemite_Is_My_Name"
+      },
+      "person": "nm0715539"
+    },
+    {
+      "t": 2590,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "When Queen Bee says Cavaletti thinks he's the \"new Godfather,\" the film is referencing The Godfather (1972).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Several scenes from this sequel were recreated in Dolemite Is My Name (2019), even though that Eddie Murphy film is about the making of the first Dolemite (1975).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "TMDB lists the budget at $200,000, double the roughly $100,000 estimate for the first Dolemite.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 3310,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "A cop is addressed as \"Mannix,\" a nod to the TV detective series Mannix (1967).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3450,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Several cinematographers reportedly came and went on this shoot, Dean Cundey among them. Cundey later shot Jurassic Park and Back to the Future, according to Mondo Digital's account of the production.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/humantor.html"
+      }
+    },
+    {
+      "t": 3600,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "For Dolemite's sex scene with Mrs. Cavaletti, the bed was put on a dolly so it could be rocked and moved.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "2 Live Crew credited Rudy Ray Moore's act as the source of their obscenity-laden lyrics. Moore later appeared on tracks by Big Daddy Kane, Busta Rhymes, Snoop Dogg and Ol' Dirty Bastard.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Rudy_Ray_Moore"
+      },
+      "person": "nm0601834",
+      "image": "https://m.media-amazon.com/images/M/MV5BZTk0ZjA5YmYtZTQ5Ni00MzkxLWI1OTEtZjVmYjliMjMyMDk1XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3990,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Howard Jackson plays himself. He was a Marine who joined Chuck Norris's fighting team, held a 6th-degree Tang Soo Do black belt under Norris, and later worked as Norris's bodyguard and stuntman.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0413595"
+    },
+    {
+      "t": 4150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Howard Jackson, nicknamed \"California Flash,\" was the first Black martial artist in the Black Belt Hall of Fame. He was WKA World Full-Contact Welterweight champion from 1980 to 1984.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0413595"
+    },
+    {
+      "t": 4700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Moe Howard of The Three Stooges was a fan of Rudy Ray Moore and reportedly encouraged director Cliff Roquemore to work with him, according to a Reel Reviews Blu-ray write-up.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://reelreviews.com/home-video/badsass-sinema-unearthed/the-human-tornado-blu-ray-review"
+      }
+    },
+    {
+      "t": 4900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "According to the American Film Institute, period reviews of this film mostly focused on its shortcomings, especially the editing and continuity.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5560,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The American Film Institute catalog lists \"Dolemite II: The Human Tornado\" as an alternate title. It ties the film's later cult following to Rudy Ray Moore's 2008 New York Times obituary.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://catalog.afi.com/Catalog/moviedetails/56068"
+      }
+    },
+    {
+      "t": 5690,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Rudy Ray Moore revived Dolemite once more in The Return of Dolemite (2002), later retitled The Dolemite Explosion on DVD. It came after the quasi-sequel Shaolin Dolemite (1999).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Dolemite"
+      },
+      "person": "nm0601834",
+      "image": "https://m.media-amazon.com/images/M/MV5BZTk0ZjA5YmYtZTQ5Ni00MzkxLWI1OTEtZjVmYjliMjMyMDk1XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    }
+  ]
+}
