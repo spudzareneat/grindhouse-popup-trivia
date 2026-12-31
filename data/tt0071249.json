@@ -1,0 +1,785 @@
+{
+  "schema": 1,
+  "imdbId": "tt0071249",
+  "title": "Bring Me the Head of Alfredo Garcia",
+  "year": 1974,
+  "runtimeSec": 6720,
+  "generatedAt": "2026-12-31T06:13:33.167Z",
+  "facts": [
+    {
+      "t": 65,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Only three credits open the film. Everything else, including the title itself, is saved for the very end. Director Sam Peckinpah wanted it that lean.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 130,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The idea came from Peckinpah's friend Frank Kowalski, who pitched a title: \"Bring Me the Head of...\" and the hook that \"the guy is already dead.\" Peckinpah loved it on the spot.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Peckinpah told Variety, \"For me, Hollywood no longer exists.\" Hollywood unions branded the film a \"runaway\" production and threatened a boycott. Peckinpah said he was misquoted.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0001603",
+      "image": "https://m.media-amazon.com/images/M/MV5BOTIzYTVhYzYtOTg1Zi00Mzg5LWE5NTEtOTM3ZjE1MzNjZGQxXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 270,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Emilio Fernández, who plays El Jefe, was a famed Mexican director. Screenwriter Gordon T. Dawson said he was just as nasty in real life: \"He absolutely plays himself.\"",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film cost about $1.5 million and earned only about $700,000. It flopped, and Peckinpah still called it the one film of his released the way he intended.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 450,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Mexican censors approved the script on one condition: show jet planes hunting for Alfredo. That is why a story that sounds like an old western is set in the modern jet age.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.bfi.org.uk/sight-and-sound/features/just-films-maam-behind-scenes-peckinpahs-bring-me-head-alfredo-garcia"
+      }
+    },
+    {
+      "t": 500,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Helmut Dantine, who plays Max, was the desperate refugee in Casablanca. Peckinpah dedicated his last film, The Osterman Weekend, to Dantine's memory.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0200626",
+      "image": "https://m.media-amazon.com/images/M/MV5BZDEwNjExMjEtZjgxMy00YmE5LTg3YTctMDQzYmExYzc2ZDY0XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 590,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The Tlaquepaque bar was a real Plaza Garibaldi dive. Peckinpah took one look and said, \"This is for real.\" Crew told him its owner was rumored to have killed a woman there.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 640,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Comic Mort Sahl was first cast as one of the hitmen but quit when delays hit his schedule. Producer Martin Baum, once their agent, flew in Gig Young and Robert Webber.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.tcm.com/articles/209008/bring-me-the-head-of-alfredo-garcia"
+      }
+    },
+    {
+      "t": 700,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Look at the brick wall behind Warren Oates at the piano. The fake dollar bill there carries a caricature of Richard Nixon, Sam Peckinpah's dig at the president.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 870,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The photo of Alfredo Garcia passed around the bar is really star Warren Oates, made up to look Spanish.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 945,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "When the hitman Quill (Gig Young) gives his name as \"Fred C. Dobbs,\" it is a nod to Humphrey Bogart in The Treasure of the Sierra Madre. Peckinpah called that film possibly the finest ever made.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1050,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Isela Vega beat actress Aurora Clavel for Elita. Director Sam Peckinpah had Clavel wipe off her makeup at casting and told his team, \"You see? This is Elita.\" Vega's earthier look won.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.bfi.org.uk/sight-and-sound/features/just-films-maam-behind-scenes-peckinpahs-bring-me-head-alfredo-garcia"
+      },
+      "person": "nm0891835",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTQ2NTkwMTI0N15BMl5BanBnXkFtZTgwODI5NzIxMTE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1180,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Robert Webber (hitman Sappensly) was Juror No. 12 in 12 Angry Men and General Denton in The Dirty Dozen.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0916434",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTM2MTA3NzYxNl5BMl5BanBnXkFtZTcwMTM0OTUwOA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Warren Oates was a great character actor, but only four of his films gave him the lead: Chandler, Cockfighter, Dillinger and this one. Peckinpah gave him this one as a gift.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0643105",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTMxMDUwMDkxOV5BMl5BanBnXkFtZTcwMjk3NDcyNA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1295,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Robert Webber, who plays hitman Sappensly, came up with the idea that his character and Gig Young's Quill are a couple. Peckinpah supported it.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0916434",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTM2MTA3NzYxNl5BMl5BanBnXkFtZTcwMTM0OTUwOA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Peckinpah's first choices for Bennie, James Coburn and Peter Falk, both passed. Falk was busy shooting Columbo. Oates got the lead by default.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.tcm.com/articles/209008/bring-me-the-head-of-alfredo-garcia"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Gig Young won the Best Supporting Actor Oscar for They Shoot Horses, Don't They? Five years later he played hitman Quill here, and his career had slid.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0949574",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjIwNjgwNzA5MV5BMl5BanBnXkFtZTcwMTA4MjgxOA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1560,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The Playboy centerfold in Bennie's room is Geri Glass, Miss September 1973. Peckinpah himself had been interviewed in Playboy's August 1972 issue.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1620,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Peckinpah made this film in Mexico after the studio recut Pat Garrett and Billy the Kid. It was the only film of his that he got final cut on.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001603",
+      "image": "https://m.media-amazon.com/images/M/MV5BOTIzYTVhYzYtOTg1Zi00Mzg5LWE5NTEtOTM3ZjE1MzNjZGQxXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Isela Vega was nominated for Best Actress at Mexico's 1975 Ariel Awards for playing Elita. She lost to Pilar Pellicer, in a film directed by her own co-star Emilio Fernández.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0891835",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTQ2NTkwMTI0N15BMl5BanBnXkFtZTgwODI5NzIxMTE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Demolition Man (1993) has a character named Alfredo Garcia, played by Benjamin Bratt. It is a wink at this film.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Gig Young was cast as the Waco Kid in Blazing Saddles but was fired days into shooting. Mel Brooks replaced him with Gene Wilder because Young was suffering delirium tremens.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0949574",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjIwNjgwNzA5MV5BMl5BanBnXkFtZTcwMTA4MjgxOA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2050,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "In Gilmore Girls, Rory gets a big gift box and jokes, \"You brought me the head of Alfredo Garcia.\" Ryan Reynolds also used the title in an out-of-office email after selling Aviation Gin.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Peckinpah was once offered Superman (1978) but dropped out after he pulled a gun during a meeting with producer Ilya Salkind.",
+      "icon": "crosshair",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001603",
+      "image": "https://m.media-amazon.com/images/M/MV5BOTIzYTVhYzYtOTg1Zi00Mzg5LWE5NTEtOTM3ZjE1MzNjZGQxXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2250,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Screenwriter Gordon T. Dawson said director Sam Peckinpah's own favorite among his films was The Ballad of Cable Hogue. That was the film he was making when this one's title was first pitched to him.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2350,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Isela Vega kept pressing Warren Oates to propose after Peckinpah yelled cut. Oates's real emotional reaction stayed in, and Peckinpah rewrote the next scene around it, says Kris Kristofferson.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.tcm.com/articles/209008/bring-me-the-head-of-alfredo-garcia"
+      }
+    },
+    {
+      "t": 2490,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Kris Kristofferson plays one of the bikers. Harry Dean Stanton nearly got the part. Kristofferson worked for scale because he wanted to work with Peckinpah.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2650,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Warren Oates appeared in five National Film Registry films: Ride the High Country, In the Heat of the Night, The Wild Bunch, Two-Lane Blacktop and Badlands.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0643105",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTMxMDUwMDkxOV5BMl5BanBnXkFtZTcwMjk3NDcyNA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2760,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "While meeting young actresses for the female lead, director Sam Peckinpah went by the alias \"San Samuel\" with casting director Lonka Becker.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.bfi.org.uk/sight-and-sound/features/just-films-maam-behind-scenes-peckinpahs-bring-me-head-alfredo-garcia"
+      }
+    },
+    {
+      "t": 2870,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Audiences still argue over Elita's motives in the biker scene. Gordon T. Dawson says it was written straightforwardly, but Peckinpah and his actors \"went off script.\"",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2930,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Before shooting her topless scene, Isela Vega stripped her shirt off in front of the whole crew and said, \"Take a good long look,\" so no one would stare while she worked.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0891835",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTQ2NTkwMTI0N15BMl5BanBnXkFtZTgwODI5NzIxMTE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Peckinpah hired Mexican cinematographer Álex Phillips Jr. They bonded over a dislike of wide-angle lenses and a love of zooms. Peckinpah said he shot few takes but lots of angles.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3100,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Roger Ebert gave it four stars and called it \"some kind of bizarre masterpiece.\" Most critics hated it, and Ebert later put it on his Great Movies list.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Variety's Arthur D. Murphy called the film \"turgid melodrama at its worst.\" The New York Times' Nora Sayre dismissed one scene as \"gratuitous garbage.\"",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Screenwriter Gordon T. Dawson recalled a set full of melancholy and defeat. He blamed Peckinpah's cocaine use, introduced by Warren Oates, and vowed never to work with Peckinpah again.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.tcm.com/articles/209008/bring-me-the-head-of-alfredo-garcia"
+      }
+    },
+    {
+      "t": 3400,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film was shot in Mexico, but Mexican censorship meant the script had to say the story took place in Spain.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3475,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Gene Siskel of the Chicago Tribune gave it three of four stars. He said Peckinpah's best talent was the lyrical bond between outcasts, as with Bennie and Elita and in The Ballad of Cable Hogue.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3550,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Cinematographer Roger Deakins cited this film, among other Peckinpah movies, as a visual inspiration for No Country for Old Men.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3600,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "This was the last Peckinpah film starring Warren Oates. They reunited four years later in China 9, Liberty 37, with Oates in a supporting role.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0643105",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTMxMDUwMDkxOV5BMl5BanBnXkFtZTcwMjk3NDcyNA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Warren Oates was paid $50,000 for his one great lead role, as Bennie.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0643105",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTMxMDUwMDkxOV5BMl5BanBnXkFtZTcwMjk3NDcyNA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3800,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Gordon T. Dawson, the co-writer, began as a costume man. He said he first liked Warren Oates because the actor always hung up his clothes.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Peckinpah rarely explained his films. Dawson recalled him saying, \"When I read Pauline Kael's review I'll tell you what it was about.\"",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001603",
+      "image": "https://m.media-amazon.com/images/M/MV5BOTIzYTVhYzYtOTg1Zi00Mzg5LWE5NTEtOTM3ZjE1MzNjZGQxXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Peckinpah's ex-wife Begonia Palacios pressed him to reunite on set and was sent away. He told Garner Simmons, who plays one of El Jefe's bodyguards, \"The film comes first.\"",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://cinephiliabeyond.org/?p=29899"
+      }
+    },
+    {
+      "t": 4110,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Warren Oates wasn't sure how to play the grave-escape scene, so he took mushrooms first. Gordon T. Dawson said it took the actor two or three days to come down.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0643105",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTMxMDUwMDkxOV5BMl5BanBnXkFtZTcwMjk3NDcyNA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jim Reardon's 1986 animated short Bring Me the Head of Charlie Brown spoofs both this film's title and Peckinpah's slow-motion violence.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4400,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Late in the shoot, with the crew drained, Peckinpah and the producers bought out a local bar and threw a surprise party. Filming wrapped three days before Christmas 1973.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Hawkwind's 1985 live album Bring Me the Head of Yuri Gagarin riffs on this film's title.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4600,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The Mexican crew adored Peckinpah at first. By the end, Gordon T. Dawson said, \"the bloom was totally off that rose.\"",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The BBC Radio 4 panel show I'm Sorry I Haven't a Clue has a long-running gag, led by Graeme Garden, of punning on this film's title in its Film Club round.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4800,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Industrial band Chemlab sampled a shootout from this film on \"Exile on Mainline,\" the opening track of its 1998 album East Side Militia.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4888,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The production brought a fly expert down from California to breed and control the swarm for the severed-head scenes.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4990,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The sack riding in Bennie's car was filled with meat, standing in for the head. The meat was what drew the flies, according to Garner Simmons's commentary.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Gordon T. Dawson said crews \"over-prepare for Sam.\" Peckinpah's departments never wanted to be without whatever he wanted on a given day, which kept his films over budget.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Garner Simmons, who wrote a Peckinpah biography and was on set as a bodyguard extra, described the director that winter as \"fragile,\" not the brawling legend people expected.",
+      "icon": "mic",
+      "byline": "Garner Simmons",
+      "source": {
+        "type": "web",
+        "url": "https://cinephiliabeyond.org/?p=29899"
+      }
+    },
+    {
+      "t": 5300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film premiered on August 14, 1974, and lost money. At one early preview, only ten people were left in the theater by the end.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://cinephiliabeyond.org/?p=29899"
+      }
+    },
+    {
+      "t": 5400,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Entertainment Weekly ranked the film No. 15 on its 2007 \"Guilty Pleasures: Testosterone Edition\" list. It is also in the book 1001 Movies You Must See Before You Die.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "In 1991 punk band Iron Prostate released a single, \"Bring Me the Head of Jerry Garcia.\" Several other bands have done the same Grateful Dead pun.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5600,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Garner Simmons, who later wrote the Peckinpah book Peckinpah: A Portrait in Montage, plays one of El Jefe's bodyguards. He also photographed the shoot.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://cinephiliabeyond.org/?p=29899"
+      }
+    },
+    {
+      "t": 5740,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Pauline Kael of The New Yorker called it a \"time-machine foul-up,\" with modern airborne killers in the romanticized Mexico of an earlier movie era.",
+      "icon": "reel",
+      "byline": "Pauline Kael",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5870,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The Time magazine in this hotel room is a fake cover, with Richard Nixon and the word \"Impeached!\" Peckinpah put in this second dig at Nixon months before Nixon's real resignation.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 6130,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The last stretch of filming took place at the Hacienda de San Juan near Teotihuacán. Pilgrims chanting on the road to the Guadalupe basilica could be heard in the crew's audio recordings.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://cinephiliabeyond.org/?p=29899"
+      }
+    },
+    {
+      "t": 6190,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "One of the nuns at the hacienda is Sharon Peckinpah, the director's eldest sister.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 6240,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The priest at the baptism names the baby in Latin: David Samuel. That is also Peckinpah's own full name, David Samuel Peckinpah.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001603",
+      "image": "https://m.media-amazon.com/images/M/MV5BOTIzYTVhYzYtOTg1Zi00Mzg5LWE5NTEtOTM3ZjE1MzNjZGQxXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 6350,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The script had Bennie surviving with the money. Peckinpah rewrote the end so he dies, then handed Dawson a list of 14 shots and left the final day's shooting to him.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 6500,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "An earlier script ending had Bennie escaping with a getaway driver named Carlos. Garner Simmons argued Bennie should finish alone, and Peckinpah later shot Bennie's death.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.bfi.org.uk/sight-and-sound/features/just-films-maam-behind-scenes-peckinpahs-bring-me-head-alfredo-garcia"
+      }
+    }
+  ]
+}
