@@ -1,0 +1,443 @@
+{
+  "schema": 1,
+  "imdbId": "tt0372921",
+  "title": "Flesh for the Beast",
+  "year": 2003,
+  "runtimeSec": 5340,
+  "generatedAt": "2026-12-31T05:59:58.787Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Flesh for the Beast was the first in-house production for distributor Media Blasters, a company better known for releasing other people's cult and Euro-horror films.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmthreat.com/uncategorized/flesh-for-the-beast/"
+      }
+    },
+    {
+      "t": 175,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Films in Review reported that writer-director Terry West's film was shot in just 18 days, entirely inside one derelict mansion.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmsinreviewarchives.com/2003/10/28/flesh-for-the-beast/"
+      }
+    },
+    {
+      "t": 260,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Star Jennifer Leigh, credited as Jane Scarlett, nearly lost the role of Erin Cooper because producers thought she looked too young. Her four tattoos were covered with makeup.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm1391524",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTAyNTA2NTkxNjdeQTJeQWpwZ15BbWU2MDQwOTQ5Mg@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 335,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The mansion was reportedly used earlier for the Oscar-winning A Beautiful Mind and the Julia Roberts drama Mona Lisa Smile, per a Films in Review report on the shoot.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmsinreviewarchives.com/2003/10/28/flesh-for-the-beast/"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Film Threat noted the male leads share names with horror authors: Jack Ketchum, Douglas Clegg and John Stoker, a nod to Jack Ketchum, Douglas Clegg and Bram Stoker.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmthreat.com/uncategorized/flesh-for-the-beast/"
+      }
+    },
+    {
+      "t": 500,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Horror and Bond-girl icon Caroline Munro plays the gypsy in a cameo. Roy Frumkes of Films in Review said it was arguably her best work.",
+      "icon": "star",
+      "byline": "Roy Frumkes — Films in Review",
+      "source": {
+        "type": "web",
+        "url": "https://filmsinreviewarchives.com/2003/10/28/flesh-for-the-beast/"
+      }
+    },
+    {
+      "t": 580,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Terry M. West also made Satan's School for Lust (2002) and the parody Play-Mate of the Apes (2002) before this film.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm1066849"
+    },
+    {
+      "t": 660,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Roy Frumkes of Films in Review wrote that the first 62 minutes made this a contender for best indie horror flick of the year, then said the third act stumbled.",
+      "icon": "trophy",
+      "byline": "Roy Frumkes — Films in Review",
+      "source": {
+        "type": "web",
+        "url": "https://filmsinreviewarchives.com/2003/10/28/flesh-for-the-beast/"
+      }
+    },
+    {
+      "t": 740,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Jennifer Leigh sang in punk bands as a teen and now fronts the all-female punk band The Devotchkas.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm1391524",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTAyNTA2NTkxNjdeQTJeQWpwZ15BbWU2MDQwOTQ5Mg@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 820,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The DVD featurette has the producers citing Lucio Fulci and Dario Argento as influences. Film Threat's reviewer thought director Terry West was channeling Jean Rollin more than either.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmthreat.com/uncategorized/flesh-for-the-beast/"
+      }
+    },
+    {
+      "t": 900,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Moonlighting web designer Jennifer Leigh built the film's first official website. Her client list also includes guitarist Buckethead, whose music is heard in the film.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm1391524",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTAyNTA2NTkxNjdeQTJeQWpwZ15BbWU2MDQwOTQ5Mg@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1060,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Mondo Digital says the haunted-house setup follows The Legend of Hell House, and also compares it to The Shining. It calls the film an homage to 1970s-80s Euro gothic horror.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.mondo-digital.com/fleshbeast.html"
+      }
+    },
+    {
+      "t": 1220,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Leigh and co-star Ruby Larocca (who plays succubus Cassandra) met on this shoot and ended up living together as roommates for a while.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Film Threat's Eric Campos said the film's mood recalls the Silent Hill video games. He compared one gut-spewing set piece to Lucio Fulci's City of the Living Dead.",
+      "icon": "skull",
+      "byline": "Eric Campos — Film Threat",
+      "source": {
+        "type": "web",
+        "url": "https://filmthreat.com/uncategorized/flesh-for-the-beast-2/"
+      }
+    },
+    {
+      "t": 1380,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film was shot in Yonkers, New York.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1460,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Producer Carl Morano and executive producer John Sirabella, president of Media Blasters, made this. Morano later directed the 2013 web-series sequel Tsukiko's Curse.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmsinreviewarchives.com/2003/10/28/flesh-for-the-beast/"
+      }
+    },
+    {
+      "t": 1540,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The New York Times said the film would most appeal to gore hounds and recalled the grisly Italian horror of the 1970s and 80s, especially Lucio Fulci's.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Several cast members used different screen names: Jennifer Leigh as Jane Scarlett, Jim Coope as Jim Coop, and David Runco as Victor Flynn.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1860,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Mondo Digital praised the moody atmosphere and mobile camerawork, but said the latex masks aren't nearly as impressive as the gore.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesandmania.com/2015/07/10/flesh-for-the-beast-reviews-movie-film-horror-2003-overview-cast-plot/"
+      }
+    },
+    {
+      "t": 2020,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Buckethead, the masked guitarist, is credited with composing the film's score.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesandmania.com/2015/07/10/flesh-for-the-beast-reviews-movie-film-horror-2003-overview-cast-plot/"
+      }
+    },
+    {
+      "t": 2100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Both Film Threat and Films in Review's Roy Frumkes thought the rubber-and-latex effects might have benefited from horror makeup legend Tom Savini, even just for a couple of days.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmsinreviewarchives.com/2003/10/28/flesh-for-the-beast/"
+      }
+    },
+    {
+      "t": 2180,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The title song, Flesh For The Beast, was performed by The Deli Creeps.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2340,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "A tune whistled in the film is Tchaikovsky's 1812 Overture, performed by actor Aaron Clayton, who plays Douglas Clegg.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2420,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The site Horror News said this film focuses less on the scares and more on the naked girls and gore.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesandmania.com/2015/07/10/flesh-for-the-beast-reviews-movie-film-horror-2003-overview-cast-plot/"
+      }
+    },
+    {
+      "t": 2500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film's dialogue nods to The Exorcist (1973) and Mel Brooks' History of the World: Part I (1981).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2660,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "TV Guide called the film \"Derivative, indifferently acted, artlessly photographed and awash in nudity and rudimentary gore effects.\"",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2820,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Film Threat says the actresses come largely from the Seduction Cinema stable of erotic-horror regulars.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmthreat.com/uncategorized/flesh-for-the-beast/"
+      }
+    },
+    {
+      "t": 2980,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Rotten Tomatoes scores the film 50% from 10 reviews. Metacritic gives it 28 out of 100 from 5.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3140,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Sergio Jones, who plays John Stoker, is the brother of actor Clay Enniss, whose real name is Clay Alarcon.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0016015",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTkyNTQzMzIxMl5BMl5BanBnXkFtZTgwMjk1NzgwMzE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Media Blasters released a Flesh for the Beast graphic novel on October 26, 2004. It doesn't adapt the film. It tells separate stories about the succubi's life in the mansion.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3460,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "One graphic-novel story has a succubus falling in love with a college professor and getting pregnant.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3620,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jennifer Leigh later turned up in Freak Out (2004) and Hollywood She-Wolf (2006). She also took part in the horror-comedy follow-up work around Shadow: Dead Riot.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm1391524",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTAyNTA2NTkxNjdeQTJeQWpwZ15BbWU2MDQwOTQ5Mg@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3780,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film's tagline was: \"Open the gate. Step in. Lose your mind.\"",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 3940,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film has a loose follow-up listed on IMDb, The Pick Up (2009), and is referenced in the 2009 film Red Hook.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4100,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "In 2013, director Carl Morano shot a web-series sequel, Flesh for the Beast: Tsukiko's Curse. It has six episodes and stars Maho Honda as a young psychic.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The web series sequel debuted at the Bizarre AC film festival on December 16, 2013. It later aired on the Toku network on July 5, 2017.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4600,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The unrated version adds a four-minute montage of the three succubi dancing and smearing blood on their naked bodies.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    }
+  ]
+}
