@@ -1,0 +1,406 @@
+{
+  "schema": 1,
+  "imdbId": "tt0102859",
+  "title": "Science Crazed",
+  "year": 1990,
+  "runtimeSec": 4980,
+  "generatedAt": "2026-12-31T06:24:06.604Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "RedLetterMedia's Jay Bauman has named Science Crazed the worst movie he has ever seen.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Writer-director Ron Switzer also plays the mad scientist, Dr. Wilbur Frank. Donna Switzer plays the doctor's wife.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "http://www.dvdbeaver.com/film5/dvd_reviews_62/science_crazed.htm"
+      },
+      "person": "nm0842833"
+    },
+    {
+      "t": 300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Science Crazed was shot in 1987, but sources disagree on its release year: 1989, 1990 and 1991 all appear. It was also reportedly known as The Fiend.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://telescopefilm.com/film/41791-science-crazed"
+      }
+    },
+    {
+      "t": 410,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Much of Science Crazed was shot in director Ron Switzer's own apartment, which was decorated with horror movie posters. The film changes locations without redressing it.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "http://www.dvdbeaver.com/film5/dvd_reviews_62/science_crazed.htm"
+      }
+    },
+    {
+      "t": 520,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The original 16mm film elements are lost. Videonomicon's 2016 DVD was built from the 1990 Triworld Films VHS, the only source anyone could find.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.nobudgetpodcast.com/writing/science-crazed-returns-talking-videonomicons-jon-vaughn-tyler-baptist/"
+      }
+    },
+    {
+      "t": 640,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Star Cameron Klein (Terry) says he was horrified when he first saw the finished film. DVD Beaver says he now appreciates its cult following.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "http://www.dvdbeaver.com/film5/dvd_reviews_62/science_crazed.htm"
+      }
+    },
+    {
+      "t": 760,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Writer-director Ron Switzer made only this one film, and nobody could find him. Videonomicon's team said people tied to the film believed he may have died.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.nobudgetpodcast.com/writing/science-crazed-returns-talking-videonomicons-jon-vaughn-tyler-baptist/"
+      }
+    },
+    {
+      "t": 880,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Mondo Digital reports that star Cameron Klein recalls the script for Science Crazed being almost nonexistent. He also recalls an impoverished, penny-pinching shoot.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.mondo-digital.com/sickpicks34.html"
+      }
+    },
+    {
+      "t": 1000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Videonomicon's Jon Vaughn found Science Crazed while browsing hundreds of tapes on eBay around 2008. He bought it for the cover and the title, with almost no info online.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.nobudgetpodcast.com/writing/science-crazed-returns-talking-videonomicons-jon-vaughn-tyler-baptist/"
+      }
+    },
+    {
+      "t": 1110,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Pontypool author Tony Burgess called Science Crazed \"what a film would be if it were thinking of being a film one day.\" His six-minute appraisal is titled \"Science Crazed Changes Everything.\"",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "http://www.dvdbeaver.com/film5/dvd_reviews_62/science_crazed.htm"
+      }
+    },
+    {
+      "t": 1220,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "To restore it, Tyler Baptist of Videonomicon merged two transfers of the same VHS tape. He went frame by frame, swapping in clean frames wherever one tape glitched.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.nobudgetpodcast.com/writing/science-crazed-returns-talking-videonomicons-jon-vaughn-tyler-baptist/"
+      }
+    },
+    {
+      "t": 1335,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The creature's makeup artist, Cameron Scholes, got a short featurette called \"Cameron's Grim Stitch Factory\" on the film's DVD. He later worked on Resident Evil: Afterlife.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.mondo-digital.com/sickpicks34.html"
+      },
+      "person": "nm1279953"
+    },
+    {
+      "t": 1450,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Videonomicon's Jon Vaughn called Science Crazed \"the most classic Canadian Sci-Fi/Horror/Comedy probably ever.\" He called watching it a \"next level art experiment.\"",
+      "icon": "mic",
+      "byline": "Jon Vaughn — Videonomicon",
+      "source": {
+        "type": "web",
+        "url": "https://www.nobudgetpodcast.com/writing/science-crazed-returns-talking-videonomicons-jon-vaughn-tyler-baptist/"
+      }
+    },
+    {
+      "t": 1565,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "VHS collector Ben Ruffett spent about a year emailing Science Crazed's cast and crew. He wanted to learn why the film is so strange, and says it still remains a mystery.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://lunchmeatvhs.com/blogs/blog/ontario-videovore-ben-ruffet-offers-up-obscure-vhs-screenings-with-hamiltons-trash-cinema-and-contributes-some-of-his-analog-expertise-to-the-upcoming-videonomicon-vhs-re-issue-of-science-cra"
+      }
+    },
+    {
+      "t": 1680,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Videonomicon's Tyler Baptist called the film lumbering, repetitive and hypnotic. He said it felt like a religious experience and left a friend speechless.",
+      "icon": "mic",
+      "byline": "Tyler Baptist — Videonomicon",
+      "source": {
+        "type": "web",
+        "url": "https://www.nobudgetpodcast.com/writing/science-crazed-returns-talking-videonomicons-jon-vaughn-tyler-baptist/"
+      }
+    },
+    {
+      "t": 1790,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The Notes From the Back Row podcast called Science Crazed a \"WTF trashterpiece.\" Its hosts singled out the creature's heavy breathing and toilet-paper-like bandages.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.back-row.com/home/2019/5/20/episode-17-hoser-horror-science-crazed-amp-the-pit"
+      }
+    },
+    {
+      "t": 1900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Tony Della Ventura plays the title creature, billed as The 'Fiend'. Reviewer Esme Grey of Triskaidekafiles suspects the grunts come from voice actor Frank Welker, though she doesn't confirm it.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.triskaidekafiles.com/reviews/2018/3/26/science-crazed-1991"
+      },
+      "person": "nm2730268"
+    },
+    {
+      "t": 2010,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Videonomicon, the label that revived Science Crazed, began as a Saskatoon video store in 2013. It also released Jesus Christ Vampire Hunter and The Complete Harry Knuckles Collection.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.nobudgetpodcast.com/writing/science-crazed-returns-talking-videonomicons-jon-vaughn-tyler-baptist/"
+      }
+    },
+    {
+      "t": 2120,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Esme Grey of Triskaidekafiles noted that all of the film's dialogue appears to be overdubbed. She also suspected it was shot with one camera and one light.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.triskaidekafiles.com/reviews/2018/3/26/science-crazed-1991"
+      }
+    },
+    {
+      "t": 2230,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Reviewer Esme Grey of Triskaidekafiles counted 11 deaths in Science Crazed. She also said the monster's wounded leg oozes green paint instead of blood.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.triskaidekafiles.com/reviews/2018/3/26/science-crazed-1991"
+      }
+    },
+    {
+      "t": 2340,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Sunday \"Bad\" Movies blog estimated about thirty minutes could be cut from Science Crazed. It blamed repeated shots, including recurring workout footage and hallway shuffling.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://sundaybadmovies.blogspot.com/2014/04/science-crazed-1989-or-1991.html"
+      }
+    },
+    {
+      "t": 2450,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The end credits reportedly thank \"Pizza Pizza Domino's\" for catering, which fits the film's famously bargain-basement production.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.mondo-digital.com/sickpicks34.html"
+      }
+    },
+    {
+      "t": 2560,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The Sunday \"Bad\" Movies blog says most characters are credited without real names. Its theory is that the budget couldn't cover character names.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://sundaybadmovies.blogspot.com/2014/04/science-crazed-1989-or-1991.html"
+      }
+    },
+    {
+      "t": 2670,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Videonomicon's Tyler Baptist said securing the rights to Science Crazed took years of searching. It was a dream project for both Videonomicon founders after they saw the film.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.nobudgetpodcast.com/writing/science-crazed-returns-talking-videonomicons-jon-vaughn-tyler-baptist/"
+      }
+    },
+    {
+      "t": 2780,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Actress Catherine Bruhier made her screen debut in Science Crazed. She later appeared in Due South and Kim's Convenience, and in The Best Man Holiday.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0115816",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjMzODYxNjQ4NV5BMl5BanBnXkFtZTgwMDAwMzI2MDE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Catherine Bruhier was born in Belize and raised in New Brunswick. She now works as an actress and filmmaker in Canada and the US.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0115816",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjMzODYxNjQ4NV5BMl5BanBnXkFtZTgwMDAwMzI2MDE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3220,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The film was featured heavily in RedLetterMedia's \"Best of the Worst: Christmas Wheel of the Worst\" special in 2024.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3440,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Science Crazed gets a shout-out in the 2013 film Adjust Your Tracking, a documentary about VHS collectors.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3660,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Podcaster Doug Tilley of No-Budget Nightmares covered Science Crazed on Episode 29 and runs a fan page for it. He is also the reason several other bloggers watched it.",
+      "icon": "mic",
+      "byline": "Doug Tilley",
+      "source": {
+        "type": "web",
+        "url": "https://www.nobudgetpodcast.com/writing/science-crazed-returns-talking-videonomicons-jon-vaughn-tyler-baptist/"
+      }
+    },
+    {
+      "t": 3900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The tagline reads: \"Something is very wrong in research and development.\"",
+      "icon": "radioactive",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 4150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Esme Grey of Triskaidekafiles counted about ten minutes of looping exercise footage. She still gave the film four out of five countries for entertainment value.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.triskaidekafiles.com/reviews/2018/3/26/science-crazed-1991"
+      }
+    },
+    {
+      "t": 4400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Triskaidekafiles compares the creature's look to the Toxic Avenger. It has a bandaged head, toeless feet and a face the film barely shows.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.triskaidekafiles.com/reviews/2018/3/26/science-crazed-1991"
+      }
+    },
+    {
+      "t": 4900,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The closing credits tease a sequel, \"Revenge of the 'Fiend'.\" Nobody has ever found evidence that it was made.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    }
+  ]
+}
