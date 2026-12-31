@@ -1,0 +1,394 @@
+{
+  "schema": 1,
+  "imdbId": "tt0102187",
+  "title": "Karate Cop",
+  "year": 1991,
+  "runtimeSec": 5400,
+  "generatedAt": "2026-12-31T05:02:35.138Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Karate Cop was shot in just 17 days, which helps explain the bargain-bin vibe.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 245,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Karate Cop's predecessor Omega Cop (1990), which also starred Ron Marchini as John Travis, was made on a budget of just $180,000.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Omega_Cop"
+      }
+    },
+    {
+      "t": 400,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "During production, star Ron Marchini and his wife were shot at from a car's backseat while walking in Stockton's Grupe Park after a day of filming. Neither was hurt.",
+      "icon": "crosshair",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 550,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "In Omega Cop, the film before this one, Adam West (TV's Batman) worked just two days for roughly seven scenes. Director Paul Kyriazi says West wrote his own opening narration about the ozone layer.",
+      "icon": "mic",
+      "byline": "Paul Kyriazi — Director, Omega Cop",
+      "source": {
+        "type": "interview",
+        "url": "https://cathode13.blogspot.com/2009/08/10-questions-interview-with-writer-and.html"
+      }
+    },
+    {
+      "t": 700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "David Carradine, star of TV's Kung Fu, was reportedly paid $10,000 for a single day of work on this movie.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 850,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "RiffTrax's pitch for Karate Cop says the producers made no attempt to replace Adam West, the star of Omega Cop. Instead they cast David Carradine as the film's bigger name.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://rifftrax.com/karate-cop"
+      }
+    },
+    {
+      "t": 1000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Karate Cop is the follow-up to Omega Cop (1990). Ron Marchini plays John Travis in both films and also produced them.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/karatecop.htm"
+      }
+    },
+    {
+      "t": 1150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Omega Cop director Paul Kyriazi had made Death Machines with Ron Marchini 15 years earlier. Marchini trusted him to make low-budget action look big. Karate Cop switched to director Alan Roberts.",
+      "icon": "camera",
+      "byline": "Paul Kyriazi",
+      "source": {
+        "type": "interview",
+        "url": "https://cathode13.blogspot.com/2009/08/10-questions-interview-with-writer-and.html"
+      }
+    },
+    {
+      "t": 1300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "In France the film was released as Dragon Cop.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1450,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Omega Cop was the fifth and last film for director Paul Kyriazi before he left filmmaking. He returned with Forbidden Power in 2018.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2021/06/21/repost-omega-cop-1990-and-karate-cop-1991"
+      }
+    },
+    {
+      "t": 1600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Alan Roberts also made adult-themed films like Young Lady Chatterley, and in 1983 designed the controversial, poor-selling Atari 2600 game X-Man.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1750,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Alan Roberts also made The Happy Hooker Goes Hollywood (1980) for Cannon Films on a $2 million budget. It starred Adam West, the same Adam West who headlined Omega Cop.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/The_Happy_Hooker_Goes_Hollywood"
+      },
+      "person": "nm0003085"
+    },
+    {
+      "t": 1900,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Alan Roberts, who directed this film, later worked on Desert Warriors. Others substantially altered it into the anti-Islamic film Innocence of Muslims (2012).",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2050,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "David Carradine once said in a 2005 interview that he made nineteen movies in eighteen months. That pace explains how a $10,000 one-day cameo in Karate Cop fit into his schedule.",
+      "icon": "star",
+      "byline": "David Carradine",
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/David_Carradine"
+      }
+    },
+    {
+      "t": 2200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Star Ron Marchini was a real karate champion. Black Belt magazine ranked him the top US competitor in 1969, and Chuck Norris called him one of his toughest opponents.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Ron_Marchini"
+      }
+    },
+    {
+      "t": 2350,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "A dozen years after Karate Cop, David Carradine's career revived when he played the title villain in Quentin Tarantino's Kill Bill (2003). The role won him a Saturn Award.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/David_Carradine"
+      }
+    },
+    {
+      "t": 2500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Ron Marchini co-wrote the 1974 book Power Training in Kung-Fu and Karate with fellow martial artist Leo Fong, and ran Renbukai karate schools in his hometown of Stockton.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Ron_Marchini"
+      }
+    },
+    {
+      "t": 2650,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Nobody agrees when Karate Cop came out. Wikipedia says 1991, Richard Scheib's Moria review lists 1993, and Rotten Tomatoes says 1992.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/karatecop.htm"
+      }
+    },
+    {
+      "t": 2800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Carrie Chambers (Rachel) began filming Sleepaway Camp IV: The Survivor, but that production shut down after a few days.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2950,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Denny Grayson co-wrote Karate Cop's screenplay with star Ron Marchini and Bill Zide. Grayson also plays the Priest in the film.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/karatecop.htm"
+      }
+    },
+    {
+      "t": 3100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria gave Karate Cop one star, calling Ron Marchini's attempt at Eastwood-style terseness 'phlegmatic dopiness'.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/karatecop.htm"
+      }
+    },
+    {
+      "t": 3250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria gave Omega Cop, Karate Cop's predecessor, only half a star. He did credit it as an early adopter of climate-catastrophe themes.",
+      "icon": "radioactive",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/omega-cop-1990.htm"
+      }
+    },
+    {
+      "t": 3400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film was shot around Stockton and Lodi, California, the home turf of star and producer Ron Marchini.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3550,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The Marchini movies were a family business. Ron Marchini's wife, Jo Anne Marchini, was executive producer on Omega Cop, the film before this one.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Omega_Cop"
+      }
+    },
+    {
+      "t": 3700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Mystery Science Theater 3000 alumni Michael J. Nelson, Bill Corbett and Kevin Murphy riffed Karate Cop for RiffTrax, released September 24, 2019.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3850,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Besides Dragon Cop, this series had another alias. Omega Cop, the first John Travis film, was also released as John Travis: Solar Survivor.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Omega_Cop"
+      }
+    },
+    {
+      "t": 4000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Red Letter Media featured Karate Cop on an episode of their show Best of the Worst.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Ron Marchini's last on-screen role was Karate Raider (1995), costarring Burt Ward, TV's Robin. Marchini's earlier Omega Cop had Adam West, TV's Batman.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://cinepunx.com/?p=4954"
+      }
+    },
+    {
+      "t": 4300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Karate Cop is name-checked in the 2010 film The Hooker with a Heart of Gold and in the 2019 shorts Our VHS Collection and Our DVD and Blu-ray Collection.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Omega Cop director Paul Kyriazi pitched the first John Travis film as a Road Warrior-style end-of-the-world movie, shot cheaply in Stockton, California.",
+      "icon": "camera",
+      "byline": "Paul Kyriazi",
+      "source": {
+        "type": "interview",
+        "url": "https://cathode13.blogspot.com/2009/08/10-questions-interview-with-writer-and.html"
+      }
+    },
+    {
+      "t": 4700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "In the UK, the video release lost 3 seconds to earn an 18 certificate.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4850,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The RiffTrax Karate Cop commentary was written by Mike Nelson, Bill Corbett, Conor Lastowka and Sean Thomason, with contributing writers including Gail Simone.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://rifftrax.com/karate-cop"
+      }
+    },
+    {
+      "t": 5000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Michael M. Foley (Lincoln's Champion) ran a karate school in Placerville, California, and now teaches in Post Falls, Idaho.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    }
+  ]
+}
