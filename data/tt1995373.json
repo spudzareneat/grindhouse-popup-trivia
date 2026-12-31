@@ -1,0 +1,344 @@
+{
+  "schema": 1,
+  "imdbId": "tt1995373",
+  "title": "Mutant War",
+  "year": 1988,
+  "runtimeSec": 4920,
+  "generatedAt": "2026-12-31T05:31:47.158Z",
+  "facts": [
+    {
+      "t": 75,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Brett Piper says Mutant War wasn't his idea. The buyer of his first film, Battle for the Lost Planet, kept rejecting his pitches because he wanted \"the same movie all over again.\"",
+      "icon": "mic",
+      "byline": "Brett Piper — Director",
+      "source": {
+        "type": "web",
+        "url": "https://stuartrwest.blogspot.com/2019/03/brett-piper-movie-making-maverick.html"
+      },
+      "person": "nm0684879"
+    },
+    {
+      "t": 170,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The credits name \"Chapter Two Enterprises\" as producer, a company that appears to have been formed just to make this sequel to Brett Piper's first film, Battle for the Lost Planet.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bmovieenema.com/2020/08/21/mutant-war-1988"
+      }
+    },
+    {
+      "t": 442,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Harry Trent's narration recaps the pig-faced Liezags and the Neutron-90 bomb from the first film, Battle for the Lost Planet. That film was also released as Galaxy Destroyer.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 600,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Cameron Mitchell worked only two days on Mutant War, and he insisted on having his dialogue written on cue cards on his first day.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 900,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Brett Piper called veteran actor Cameron Mitchell \"a pussycat\" and said he enjoyed working with him, even though Mitchell was only there two days.",
+      "icon": "mic",
+      "byline": "Brett Piper — Director",
+      "source": {
+        "type": "web",
+        "url": "https://stuartrwest.blogspot.com/2019/03/brett-piper-movie-making-maverick.html"
+      },
+      "person": "nm0684879"
+    },
+    {
+      "t": 1200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Star Matt Mitler (Harry Trent) studied theatre with Jerzy Grotowski and psychotherapy with Carl Rogers and R. D. Laing. He later founded the Dzieci Theatre in 1997.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Matt_Mitler"
+      }
+    },
+    {
+      "t": 1350,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Brett Piper says the first Harry Trent film was always titled Battle for the Lost Planet. He has no idea where the alternate title \"Galaxy\" came from.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://stuartrwest.blogspot.com/2019/03/brett-piper-movie-making-maverick.html"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Most of Mutant War was shot in New Hampshire, which stands in for a ruined, mutant-infested Earth.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1620,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Deborah Quayle (Beth) was the intended lead of Brett Piper's later film They Bite (1992). Piper says she turned it down because it was a non-union production.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://stuartrwest.blogspot.com/2019/03/brett-piper-movie-making-maverick.html"
+      }
+    },
+    {
+      "t": 1900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Brett Piper's later monster movies include A Nymphoid Barbarian in Dinosaur Hell (1990), which also stars Mark Deshaies, and Queen Crab (2015).",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2100,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The film's budget is listed on TMDB as just $60,000. Director Brett Piper said the first film, Battle for the Lost Planet, cost about that much.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://stuartrwest.blogspot.com/2019/03/brett-piper-movie-making-maverick.html"
+      }
+    },
+    {
+      "t": 2250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Harry Trent's big laser gun is reportedly a Maglite flashlight bolted to sci-fi parts and mounted on top of his station wagon, per B-Movie Enema's review.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bmovieenema.com/2020/08/21/mutant-war-1988"
+      }
+    },
+    {
+      "t": 2400,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Matt Wedge of Daily Grindhouse wrote that Mutant War \"feels more like a pilot for a Harry Trent TV show than a movie,\" and that director Brett Piper \"settles for a smaller story.\"",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "http://dailygrindhouse.com/thewire/exploitation-education-mutant-war-1988/"
+      }
+    },
+    {
+      "t": 2490,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Harry Trent is the only character carried over from Battle for the Lost Planet. The first film's biker allies are swapped for punks in this sequel.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "http://dailygrindhouse.com/thewire/exploitation-education-mutant-war-1988/"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Brett Piper favors old-school effects like matte paintings, miniatures and stop-motion over CGI. That's why the monsters have a Ray Harryhausen feel.",
+      "icon": "alien",
+      "byline": "Brett Piper — Director",
+      "source": {
+        "type": "web",
+        "url": "https://demonsofcelluloid.blogspot.com/2020/08/mutant-war.html"
+      },
+      "person": "nm0684879"
+    },
+    {
+      "t": 2900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Brett Piper on why he makes movies: \"I got into movie making so I could build monsters and bring them to life on screen.\"",
+      "icon": "mic",
+      "byline": "Brett Piper — Director",
+      "source": {
+        "type": "web",
+        "url": "https://stuartrwest.blogspot.com/2019/03/brett-piper-movie-making-maverick.html"
+      }
+    },
+    {
+      "t": 3000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Star Matt Mitler (Harry Trent) later wrote, directed and starred in the indie Cracking Up, which won Best Film at the Venice International Film Festival's Critics' Week.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Matt_Mitler"
+      }
+    },
+    {
+      "t": 3100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Brett Piper says Battle for the Lost Planet cost about $60,000. That was \"a good deal more\" than his earlier feature Dying Day, so he started with real money.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://stuartrwest.blogspot.com/2019/03/brett-piper-movie-making-maverick.html"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Brian Orndorf's Blu-ray review noted that Brett Piper had more money and technology than on the first film. He also said the effects lose some of that film's DIY charm.",
+      "icon": "robot",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://brianorndorf.com/2019/06/18/blu-ray-review-mutant-war"
+      }
+    },
+    {
+      "t": 3540,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Robin Lovett, who plays the alien gunrunner selling plasma rifles, also appeared in Battle for the Lost Planet (1986), the first Harry Trent film.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3750,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Demons of Celluloid compared Mutant War to Hell Comes to Frogtown (1988), since both have creatures abducting women for breeding. Reinhart Rex's breeding scheme is a big part of this film.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://demonsofcelluloid.blogspot.com/2020/08/mutant-war.html"
+      }
+    },
+    {
+      "t": 3820,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Cameron Mitchell (Reinhart Rex) originated the role of Happy Loman in Death of a Salesman on Broadway in 1949. He won a Theatre World Award and repeated the role in the 1951 film.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Cameron_Mitchell_(actor)"
+      }
+    },
+    {
+      "t": 3960,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "On the Blu-ray, director Brett Piper is critical of Mutant War. He says it was early in his career and he mostly sees its flaws, according to Horror DNA's review.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.horrordna.com/movies/battle-for-the-lost-planet-mutant-war-blu-ray-review"
+      }
+    },
+    {
+      "t": 4060,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The same year as Mutant War, Cameron Mitchell played Commander Alex Jansen in Space Mutiny (1988). Mystery Science Theater 3000 later riffed on it in episode 820.",
+      "icon": "saucer",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Cameron_Mitchell_(actor)"
+      }
+    },
+    {
+      "t": 4200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Brett Piper says Mutant War was \"drastically recut\" after he handed it over, so he never saw the final version he made.",
+      "icon": "reel",
+      "byline": "Brett Piper — Director",
+      "source": {
+        "type": "web",
+        "url": "https://stuartrwest.blogspot.com/2019/03/brett-piper-movie-making-maverick.html"
+      },
+      "person": "nm0684879"
+    },
+    {
+      "t": 4350,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Before his B-movie years, Cameron Mitchell starred as Buck Cannon in the NBC Western The High Chaparral (1967–1971). The series won a 1970 BAMBI Award.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Cameron_Mitchell_(actor)"
+      }
+    },
+    {
+      "t": 4500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Cameron Mitchell later told Fangoria he didn't remember the film. Director Brett Piper says Mitchell wrote that it was the worst location he'd seen in all his years in the business.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://stuartrwest.blogspot.com/2019/03/brett-piper-movie-making-maverick.html"
+      }
+    },
+    {
+      "t": 4750,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The tagline reads: \"Earth... a nice place to breed. But you wouldn't want to live there.\"",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    }
+  ]
+}
