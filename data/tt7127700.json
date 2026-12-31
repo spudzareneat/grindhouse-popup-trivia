@@ -1,0 +1,436 @@
+{
+  "schema": 1,
+  "imdbId": "tt7127700",
+  "title": "Bonehill Road",
+  "year": 2017,
+  "runtimeSec": 5040,
+  "generatedAt": "2026-12-31T06:31:17.266Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Todd Sheets called Bonehill Road a \"dream project\" and made the werewolf entirely with practical effects, no CGI. It was his 25th feature since he started shooting on video in 1989.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/linnea-quigley-takes-on-a-werewolf-in-bonehill-road-106/"
+      },
+      "person": "nm0790743"
+    },
+    {
+      "t": 200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Bonehill Road cost about $13,700, and director Todd Sheets says nearly all of it went into the creature suits and gore. He has said he never takes a salary as director.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://cinepunx.com/?p=7123"
+      }
+    },
+    {
+      "t": 300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Bonehill Road is a love letter to werewolf classics: An American Werewolf in London, The Howling and Dog Soldiers, according to JoBlo's coverage of director Todd Sheets' project.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/linnea-quigley-takes-on-a-werewolf-in-bonehill-road-106/"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The title is a real place. Director Todd Sheets says the idea dates to about 1991 and was named for an abandoned house at the corner of Bonehill and Wolf Road near his home.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "interview",
+        "url": "https://www.horrorgeeklife.com/?p=45473"
+      }
+    },
+    {
+      "t": 520,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film's tagline is \"Stranded... but not alone.\"",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 640,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Todd Sheets first imagined Bonehill Road as a Texas Chain Saw Massacre-style story, with werewolves in place of cannibals. It took him about 26 years to make it.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "interview",
+        "url": "https://www.horrorgeeklife.com/?p=45473"
+      }
+    },
+    {
+      "t": 740,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "While shooting a bathroom scene, director Todd Sheets leaned too close to some candles and set his own hair on fire. He was so focused on the shot that he didn't notice.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0790743"
+    },
+    {
+      "t": 860,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Todd Sheets shot in 2K and upscaled to 4K, adding grain so it would look like gritty, handheld 16mm. He wanted it \"in-your-face\" rather than slick.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "interview",
+        "url": "https://www.horrorgeeklife.com/?p=45473"
+      }
+    },
+    {
+      "t": 960,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Bonehill Road played over 70 film festivals worldwide and won more than a dozen awards. At some screenings, audiences were encouraged to howl and dress as werewolves for prizes.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1100,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The werewolf masks came from England (GES FX), and Sheets made each one look different. Effects artist Joe Castro (Terror Toons) handled the transformations and built fangs onto an actor's own teeth.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "interview",
+        "url": "https://www.horrorgeeklife.com/?p=45473"
+      }
+    },
+    {
+      "t": 1260,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The first transformation shoot took place on a very hot August evening, and director Todd Sheets felt it wasn't quite right. Redo scenes were shot in Los Angeles in Joe Castro's studio.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "interview",
+        "url": "https://www.horrorgeeklife.com/?p=45473"
+      }
+    },
+    {
+      "t": 1400,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Todd Sheets, the film's director, was dubbed the \"Prince of Gore\" for the splatter videos he made in Kansas City from the late 1980s. He grew up on grindhouse theaters.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.kcur.org/post/kansas-city-filmmaker-todd-sheets-making-horror-movies"
+      },
+      "person": "nm0790743"
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Effects artist Joe Castro had only 16 days' notice before the Los Angeles shoot. He did about 80% of the transformation involving Dilynn Fawn Harvey's character, Lucy, per Cinepunx.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://cinepunx.com/?p=7123"
+      }
+    },
+    {
+      "t": 1620,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Todd Sheets said of his early films, \"Anything I made before '93 I kind of disowned.\" He counts Zombie Bloodbath (1993) as the first one he made with serious effort.",
+      "icon": "mic",
+      "byline": "Todd Sheets — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.kcur.org/post/kansas-city-filmmaker-todd-sheets-making-horror-movies"
+      }
+    },
+    {
+      "t": 1840,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Todd Sheets shot Zombie Bloodbath at Park University during the 1993 Kansas City flood. Zombie extras reportedly helped sandbag the river between takes.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.kcur.org/post/kansas-city-filmmaker-todd-sheets-making-horror-movies"
+      }
+    },
+    {
+      "t": 1960,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Todd Sheets' Indiegogo campaign for Bonehill Road was 553% funded, per Film Threat. Every backer was promised a credit in the end titles.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://filmthreat.com/reviews/bonehill-road/"
+      }
+    },
+    {
+      "t": 2060,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Todd Sheets had a heart attack and quadruple bypass in 2012. He wrote his next film, The House of Forbidden Secrets, from his hospital bed.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.kcur.org/post/kansas-city-filmmaker-todd-sheets-making-horror-movies"
+      },
+      "person": "nm0790743"
+    },
+    {
+      "t": 2280,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Todd Sheets took a seven-year break from filmmaking after his friend Dennis Kingsolver died in 2005. Kingsolver had given him studio space at the Catacombs Haunted House.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.kcur.org/post/kansas-city-filmmaker-todd-sheets-making-horror-movies"
+      }
+    },
+    {
+      "t": 2400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Bonehill Road premiered at the Screenland Armour Theater in Kansas City in October 2017. Its festival debut followed at the Buffalo Dreams Fantastic Film Festival on November 4.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/linnea-quigley-takes-on-a-werewolf-in-bonehill-road-106/"
+      }
+    },
+    {
+      "t": 2500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Star Linnea Quigley (Suzy) is a scream queen best known for The Return of the Living Dead (1985), where she plays a punk who strips in a graveyard.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0001643",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTU4MzI2NTc0NF5BMl5BanBnXkFtZTYwOTA0NzAz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2720,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "On The Return of the Living Dead, Linnea Quigley (Suzy in this film) wore a \"featureless Barbie-doll prosthetic\" because a producer thought full nudity was too shocking.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001643",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTU4MzI2NTc0NF5BMl5BanBnXkFtZTYwOTA0NzAz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2840,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Gary Kent, who has a small role here, was a stuntman whose life inspired Brad Pitt's Cliff Booth in Quentin Tarantino's Once Upon a Time in Hollywood (2019). He died in 2023 at 89.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gary_Kent"
+      }
+    },
+    {
+      "t": 2940,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "In the early '90s, Linnea Quigley (Suzy) passed the written test to become a Los Angeles police officer. She chose to keep acting instead.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001643",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTU4MzI2NTc0NF5BMl5BanBnXkFtZTYwOTA0NzAz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3060,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Gary Kent, a small-part cameo in this film, doubled for Jack Nicholson and Bruce Dern (in Psych-Out, 1969). He wrote the memoir Shadows and Light about exploitation cinema.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Gary_Kent"
+      }
+    },
+    {
+      "t": 3160,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Linnea Quigley (Suzy) auditioned for Reservoir Dogs at Quentin Tarantino's request. Her part was later cut from the script.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001643",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTU4MzI2NTc0NF5BMl5BanBnXkFtZTYwOTA0NzAz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3380,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Linnea Quigley's first acting role was in the Charles Band-produced Fairy Tales (1978). She had moved to LA and worked at Jack LaLanne's health spa.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0001643",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTU4MzI2NTc0NF5BMl5BanBnXkFtZTYwOTA0NzAz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Todd Sheets also directed Dreaming Purple Neon (2016). It shared cast with Bonehill Road, including Ana Rojas-Plumberg (Eden) and Dilynn Fawn Harvey (Lucy), and the film references it.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Spoiler Free Movie Sleuth called Bonehill Road director Todd Sheets' most developed plot and characters to date. It said the direction made it look more expensive than its budget.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.spoilerfreemoviesleuth.com/2017/11/new-horror-releases-bonehill-road-2017.html"
+      }
+    },
+    {
+      "t": 3820,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Bonehill Road includes a reference to George Romero's zombie classic Day of the Dead (1985), a nod from horror veteran Todd Sheets, who made his name with zombie movies.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4040,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Dilynn Fawn Harvey (Lucy) landed her first lead in 2014, playing Enid in the short The Crawler, part of the Sleepless Nights anthology.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm6734600",
+      "image": "https://m.media-amazon.com/images/M/MV5BYjYxNTFlOWQtN2JjYS00OGQ5LTk5MTAtNDQyNTdhZmQwZjc4XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4180,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Todd Sheets' crowdfunding pitch promised \"Every dime will be put into the monsters.\" He called it his \"DREAM PROJECT\" and said it was the first crowdfunding campaign he had ever run.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.spoilerfreemoviesleuth.com/2017/04/crowdfunding-practical-effects-werewolf.html"
+      }
+    },
+    {
+      "t": 4300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "After Bonehill Road, director Todd Sheets crowdfunded Clownado on Indiegogo and GoFundMe. It was pitched as a neo-noir with supernatural elements and practical effects.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.horrorgeeklife.com/2018/04/22/todd-sheets-clownado/"
+      },
+      "person": "nm0790743"
+    },
+    {
+      "t": 4420,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Dread Central's press coverage in 2017 pitched Bonehill Road as a cross between The Howling and The Hitcher. Linnea Quigley's casting was meant to give it an 80s feel.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dreadcentral.com/news/226875/bonehill-road-says-zombies-werewolves"
+      }
+    },
+    {
+      "t": 4560,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Linnea Quigley (Suzy) once played in an all-girl band called The Skirts. Maxim also ranked her #9 on its list of hottest women of horror movies.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001643",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTU4MzI2NTc0NF5BMl5BanBnXkFtZTYwOTA0NzAz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4990,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The closing credits hide a long post-credit scene in which wolves attack a stranded music band and their driver. The credits also note that no animals or werewolves were harmed.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    }
+  ]
+}
