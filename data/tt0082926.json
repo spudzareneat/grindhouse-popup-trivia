@@ -1,0 +1,660 @@
+{
+  "schema": 1,
+  "imdbId": "tt0082926",
+  "title": "Polyester",
+  "year": 1981,
+  "runtimeSec": 5160,
+  "generatedAt": "2026-12-31T06:17:25.800Z",
+  "facts": [
+    {
+      "t": 100,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Odorama was director John Waters' tribute to gimmick king William Castle, whose films came with stunts like buzzing theater seats. Waters also cited 1960's Smell-O-Vision flop Scent of Mystery.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 200,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Cinematographer David Insley says the helicopter that shot these opening aerials had to make an emergency landing on a golf course that was open for play. It was towed off the fairway on a flatbed.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 330,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The title song was written by Chris Stein and Debbie Harry of Blondie, and sung by 1950s heartthrob Tab Hunter, who plays Todd Tomorrow.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 385,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The picketers outside the Fishpaw house include real neighbors. Director John Waters shot in a Maryland subdivision and had some residents play extras: \"You could hate us or join us.\"",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.baltimoremagazine.com/section/artsentertainment/john-waters-talks-polyester-film-40-year-anniversary/"
+      }
+    },
+    {
+      "t": 460,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The Fishpaws live on Wyman Way. That's a nod to Jane Wyman, star of Douglas Sirk's weepie All That Heaven Allows (1955), one of the film's big inspirations.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 540,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director John Waters told the BFI the neighbors were not thrilled: the crew shot \"at four in the morning when they were trying to sleep.\"",
+      "icon": "mic",
+      "byline": "John Waters",
+      "source": {
+        "type": "web",
+        "url": "https://www.bfi.org.uk/interviews/polyester-john-waters"
+      },
+      "person": "nm0000691",
+      "image": "https://m.media-amazon.com/images/M/MV5BNTE5MTQ1MjkzNV5BMl5BanBnXkFtZTcwMTU1ODIyMw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 620,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "This was the first John Waters film to get an R rating. His earlier features had all been rated X or released unrated.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Time Out said Divine's Francine Fishpaw was \"virtually indistinguishable\" from Elizabeth Taylor in The Mirror Crack'd (1980).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001145",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjg5Njc3NjI2N15BMl5BanBnXkFtZTcwNzU3NTU0NA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 790,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Bo-Bo Belsinger's car belonged to director John Waters in real life. It's his 1978 Dodge Aspen R/T.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 885,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Dreamlander Jean Hill really bit the tire in this scene. The pressure blew out her front teeth, and the crew hunted for an all-night dentist. Director John Waters felt guilty about it for years.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1010,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Principal photography on Polyester took just three weeks, in October 1980, around Baltimore and Anne Arundel County, Maryland.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Mary Garlington, who plays Lu-Lu Fishpaw, never made another feature film.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1230,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Ken King, who plays Dexter Fishpaw, was discovered by director John Waters in a bar.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "John Waters' regular troupe, the Dreamlanders, had starred in his earlier films. Here, apart from Divine and Edith Massey, they play small parts: Mink Stole, Cookie Mueller, Jean Hill and others.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1440,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Director John Waters says Divine and Edith Massey played against their usual images here. Divine is a suffering housewife, and Massey's Cuddles Kovinsky is a would-be debutante.",
+      "icon": "star",
+      "byline": "John Waters",
+      "source": {
+        "type": "web",
+        "url": "https://www.baltimoremagazine.com/section/artsentertainment/john-waters-talks-polyester-film-40-year-anniversary/"
+      },
+      "person": "nm0557298",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTQ1MjMxMDI2Nl5BMl5BanBnXkFtZTcwOTUxNDQ0NA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1520,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Polyester was director John Waters' first film shot on 35mm, which he called \"a big deal.\" It was also his first to use a Steadicam.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.baltimoremagazine.com/section/artsentertainment/john-waters-talks-polyester-film-40-year-anniversary/"
+      }
+    },
+    {
+      "t": 1590,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The school principal's phone call is sampled at the start of \"Frontier Psychiatrist\" (2000), a hit single by the Australian group The Avalanches.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1642,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Edith Massey's Cuddles Kovinsky wishes she lived in Connecticut. Director John Waters says he's not sure Massey got the joke, but it worked. He rates this her best performance in his films.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://baltimoremagazine.com/section/artsentertainment/edith-massey-the-egg-lady-in-her-own-words-actress-john-waters-films"
+      }
+    },
+    {
+      "t": 1700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "John Waters described the film in his book Shock Value as \"Father Knows Best gone berserk.\"",
+      "icon": "mic",
+      "byline": "John Waters",
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000691",
+      "image": "https://m.media-amazon.com/images/M/MV5BNTE5MTQ1MjkzNV5BMl5BanBnXkFtZTcwMTU1ODIyMw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1805,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Lu-Lu's report card names a real school, Northern Parkway Junior High in Baltimore. It is now Montebello Elementary/Middle School.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1863,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Lu-Lu's theme, \"Be My Daddy Baby,\" was written by Debbie Harry of Blondie and Michael Kamen. Kamen also sings it.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1965,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The Maryland Censor Board had long fought John Waters' films. During this shoot, the board screened his earlier Multiple Maniacs, and board member Mary Avara opposed his work.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.baltimoremagazine.com/section/artsentertainment/john-waters-talks-polyester-film-40-year-anniversary/"
+      }
+    },
+    {
+      "t": 2055,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Bo-Bo Belsinger is played by Stiv Bators, frontman of the punk band the Dead Boys. John Waters says Bators' and Ken King's punk look and behavior unsettled the neighbors on set.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.bfi.org.uk/interviews/polyester-john-waters"
+      }
+    },
+    {
+      "t": 2100,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Polyester cost $300,000, John Waters' biggest budget up to then. His breakthrough Pink Flamingos (1972) cost about $12,000.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://pastemagazine.com/movies/john-waters/polyester-john-waters"
+      }
+    },
+    {
+      "t": 2200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "This was Edith Massey's last film for director John Waters. She died in 1984, which also ended plans for a Pink Flamingos sequel, Flamingos Forever.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0557298",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTQ1MjMxMDI2Nl5BMl5BanBnXkFtZTcwOTUxNDQ0NA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director John Waters asked cinematographer David Insley to light and cut the film like a 1950s Douglas Sirk melodrama. They even used equipment and techniques from Sirk's era.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2375,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Polyester was the last John Waters film made without a Screen Actors Guild cast. His later movies, starting with Hairspray (1988), went union.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2450,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "For home video the gimmick was renamed Videodorama. Lorimar-Telepictures' TV version cut the on-screen numbers and the opening Odorama explanation.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Divine, who plays Francine, was reportedly the model for Ursula the sea witch in Disney's The Little Mermaid (1989).",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001145",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjg5Njc3NjI2N15BMl5BanBnXkFtZTcwNzU3NTU0NA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Many names here are alliterative: Todd Tomorrow, Francine Fishpaw, Cuddles Kovinsky, Sandra Sullivan, Bo-Bo Belsinger. Divine's last Waters role was Dawn Davenport, also alliterative.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2825,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The ad tagline \"Smelling is Believing\" riffs on \"Seeing is Believing,\" the title of a 1934 British film and a 1941 mystery novel.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2950,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "At the clinic, Lu-Lu reads a 1977 book about Farrah Fawcett, \"Welcome to...Farrah's World.\"",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3085,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The hayride at the unwed mothers' home was based on something that really happened to a lady friend of director John Waters.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3225,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The cops here are played by actual police officers.",
+      "icon": "crosshair",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3330,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Polyester grossed about $1.12 million on its $300,000 budget. That is more than triple its cost.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikidata"
+      }
+    },
+    {
+      "t": 3400,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The Fishpaw family's real house outside Baltimore still stands. In 2021 it was valued at around $900,000.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3465,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The ten Odorama scents were developed by 3M, per John Waters. They run from roses and farts to glue, pizza, gasoline, skunk, a new car, dirty sneakers and air freshener.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3640,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Variety wrote that Tab Hunter, the billed co-star playing Todd Tomorrow, \"finally enters the picture after a full hour has elapsed.\"",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0002147",
+      "image": "https://m.media-amazon.com/images/M/MV5BYzc4NjZkOWYtMzcxMi00NzI2LThiZmItNDcxNDE2YmY3Y2FhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3685,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "A cut scene explained Dexter Fishpaw's missing eyebrow. After prison, he relapsed and shaved one off, which is why both eyebrows are back when he returns home.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3730,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Tab Hunter came to Polyester without an agent and shot his scenes in about a week. Director John Waters says it was the most he had ever paid anyone, and probably the least Hunter ever earned.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.bfi.org.uk/interviews/polyester-john-waters"
+      },
+      "person": "nm0002147",
+      "image": "https://m.media-amazon.com/images/M/MV5BYzc4NjZkOWYtMzcxMi00NzI2LThiZmItNDcxNDE2YmY3Y2FhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3830,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director John Waters on Tab Hunter: \"the first time we had a real bonafide, outside Hollywood movie star.\" Hunter was a 1950s idol whose hit \"Young Love\" reached No. 1 in 1957.",
+      "icon": "mic",
+      "byline": "John Waters",
+      "source": {
+        "type": "web",
+        "url": "https://www.baltimoremagazine.com/section/artsentertainment/john-waters-talks-polyester-film-40-year-anniversary/"
+      },
+      "person": "nm0002147",
+      "image": "https://m.media-amazon.com/images/M/MV5BYzc4NjZkOWYtMzcxMi00NzI2LThiZmItNDcxNDE2YmY3Y2FhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3910,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The ambulances in the crash scene are real. Local residents saw them and phoned the police to report an accident.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3998,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Bill Murray sings \"The Best Thing,\" the love song for Francine and Todd. Debbie Harry and Michael Kamen wrote it, and John Waters picked it.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Cinematographer David Insley shot this as his first film as lead cameraman, after two earlier Waters jobs. He went on to photograph Waters' Hairspray (1988) and Cry-Baby (1990).",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4200,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "John Waters cast a 1950s teen idol in Polyester, and he did it again in Cry-Baby (1990). That time it was Troy Donahue.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4335,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The art-house marquee advertises three Marguerite Duras films: The Truck, India Song and Destroy, She Said. Director John Waters thought it was a joke for the highbrow few.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4390,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The drive-in is the real Edmondson Drive-In in Catonsville, Maryland. It held 950 cars, opened in 1954 and closed in 1991. It has since been demolished.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4450,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The French magazine Francine reads in the drive-in lobby is Cahiers du Cinéma. John Waters called the gag \"a joke that only intellectuals would get.\"",
+      "icon": "mic",
+      "byline": "John Waters",
+      "source": {
+        "type": "web",
+        "url": "https://www.bfi.org.uk/interviews/polyester-john-waters"
+      },
+      "person": "nm0000691",
+      "image": "https://m.media-amazon.com/images/M/MV5BNTE5MTQ1MjkzNV5BMl5BanBnXkFtZTcwMTU1ODIyMw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4520,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Divine and Tab Hunter reunited in Lust in the Dust (1984). Director John Waters declined to direct it because he didn't write the script.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Janet Maslin of The New York Times called it \"a very funny one, with a hip, stylized humor,\" and said it could be shown in the daytime.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4680,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The American Film Institute put Polyester on its 2000 list of 500 nominees for the Top 100 Funniest American Movies.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "In 2003, Paramount and Nickelodeon used the Odorama name and logo for Rugrats Go Wild. New Line had let the trademark lapse, which upset John Waters.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Spy Kids: All the Time in the World (2011) revived the scratch-and-sniff gimmick under the name Aromascope.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4960,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The Independent Film Channel made reproduction Odorama cards in 1999 for John Waters festivals. Original unused cards have sold for over $100 at auction.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5020,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Polyester has always kept playing somewhere, John Waters says. At one point Odorama cards were even sold at French drugstores.",
+      "icon": "mic",
+      "byline": "John Waters",
+      "source": {
+        "type": "web",
+        "url": "https://www.baltimoremagazine.com/section/artsentertainment/john-waters-talks-polyester-film-40-year-anniversary/"
+      },
+      "person": "nm0000691",
+      "image": "https://m.media-amazon.com/images/M/MV5BNTE5MTQ1MjkzNV5BMl5BanBnXkFtZTcwMTU1ODIyMw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5090,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Rotten Tomatoes gives Polyester 94%. Its consensus calls it \"as proudly tacky as its titular fabric.\"",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    }
+  ]
+}
