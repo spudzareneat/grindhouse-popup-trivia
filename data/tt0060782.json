@@ -1,0 +1,636 @@
+{
+  "schema": 1,
+  "imdbId": "tt0060782",
+  "title": "One Million Years B.C.",
+  "year": 1966,
+  "runtimeSec": 5520,
+  "generatedAt": "2026-12-31T06:09:42.881Z",
+  "facts": [
+    {
+      "t": 75,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Hammer and its partner Seven Arts first wanted to remake King Kong. When they couldn't get the rights, they remade 1940's One Million B.C. instead.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 140,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Ursula Andress turned down the lead role of Loana over her schedule and Hammer's salary offer. Fox then loaned its contract star Raquel Welch, fresh from Fantastic Voyage, to Hammer.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0000079",
+      "image": "https://m.media-amazon.com/images/M/MV5BOTkyOTQwZmYtODdlOS00ZTI3LTg1MjgtNWU0N2E1OTgzMjViXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Hammer effects man Les Bowie got just £1,100 and six days to make this film's volcanic prologue. He overspent by £100, and most of his footage was later replaced with stock volcano shots.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.framerated.co.uk/?p=8351"
+      }
+    },
+    {
+      "t": 260,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Hammer couldn't use producer Charles Schneer's \"Dynamation\" brand for Ray Harryhausen's effects, so it floated \"Giant Panamation.\" Panavision objected, but early press material used it anyway.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 340,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Echium wildpretii flowers in the landscape bloom only in May and June, and the shoot was in winter. The production used plastic replacements.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 385,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The finished budget of One Million Years B.C. climbed to £422,816. It became Hammer's most successful film to that point, earning around $8 million worldwide.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.framerated.co.uk/?p=8351"
+      }
+    },
+    {
+      "t": 440,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Robert Brown, who plays tribal chief Akhoba, later succeeded Bernard Lee as 'M' in the James Bond films Octopussy, A View to a Kill, The Living Daylights and Licence to Kill.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0114533",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTkwNTUxMzE0MF5BMl5BanBnXkFtZTcwOTU5OTgwMw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 500,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Percy Herbert, who plays Sakana, suggested that the marching POWs whistle 'The Colonel Bogey March' in The Bridge on the River Kwai. He had been a real Japanese POW.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0378612",
+      "image": "https://m.media-amazon.com/images/M/MV5BNTAyODE5NjA4OV5BMl5BanBnXkFtZTcwNzgwMDExOA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 560,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Robert Brown's Akhoba make-up is identical to what Lon Chaney Jr. wore as the same character in the 1940 original, One Million B.C.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 640,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Hal Roach Jr. co-directed the 1940 original One Million B.C. with his father. For this remake he came back as an associate producer.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://horror101withdrac.blogspot.com/2022/07/one-million-years-bc-1966-blu-ray-review.html"
+      }
+    },
+    {
+      "t": 710,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film came out of Hammer's June 1965 deal with Seven Arts, 20th Century Fox, ABPC and Warner-Pathé, an 11-picture agreement that also brought Hammer U.S. money.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.framerated.co.uk/?p=8351"
+      }
+    },
+    {
+      "t": 830,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria gave the film three stars. He argued Raquel Welch's presence unfairly got it labeled a Golden Turkey, and called it the best of the caveman-vs-dinosaur films.",
+      "icon": "star",
+      "byline": "Richard Scheib — Moria",
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/one-million-years-b-c-1966.htm"
+      }
+    },
+    {
+      "t": 915,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The giant iguana and tarantula are real animals, not stop-motion. Ray Harryhausen admitted it was his idea: he thought real creatures would convince viewers that everything else was real too.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1010,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Ray Harryhausen later called the enlarged real-animal shots in the opening 'a huge miscalculation,' though they saved him animation time.",
+      "icon": "mic",
+      "byline": "Ray Harryhausen",
+      "source": {
+        "type": "web",
+        "url": "https://horror101withdrac.blogspot.com/2022/07/one-million-years-bc-1966-blu-ray-review.html"
+      }
+    },
+    {
+      "t": 1150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The 'giant' lizard skeleton Tumak finds is a plaster model about 12 inches long, shot against a blue backing and matted into the landscape.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "For dinosaur accuracy, Ray Harryhausen hired Arthur Hayward, a sculptor from London's Natural History Museum.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://horror101withdrac.blogspot.com/2022/07/one-million-years-bc-1966-blu-ray-review.html"
+      }
+    },
+    {
+      "t": 1440,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Raquel Welch had a stunt double on the shoot: Gillian Aldam, according to the Hammer Graveyard film page.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://hammer-graveyard.org.uk/?p=7605"
+      }
+    },
+    {
+      "t": 1560,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Raquel Welch has only three lines of dialogue as Loana. Pictures of her in a doe-skin bikini became bestselling posters and made her an international sex symbol.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0000079",
+      "image": "https://m.media-amazon.com/images/M/MV5BOTkyOTQwZmYtODdlOS00ZTI3LTg1MjgtNWU0N2E1OTgzMjViXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1625,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "When the women call the giant turtle 'Archelon,' they're using its real scientific name. It is Greek for 'king turtle.'",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1695,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Director Don Chaffey's blunt method for the turtle attack: Raquel Welch ran between marked rocks and imagined a giant turtle. Ray Harryhausen added it later.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.yahoo.com/lifestyle/turkey-fur-bikini-raquel-welch-131813469.html"
+      }
+    },
+    {
+      "t": 1765,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "On a limited budget, Ray Harryhausen didn't bother animating the Archelon's hind legs. They just drag along in the sand.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1900,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Raquel Welch said it snowed on the Canary Islands shoot. She took so much penicillin for tonsillitis in the fur bikini that she nearly died and 'had to be shot with an antidote.'",
+      "icon": "mic",
+      "byline": "Raquel Welch",
+      "source": {
+        "type": "web",
+        "url": "https://www.foxnews.com/entertainment/raquel-welch-recalls-starring-in-one-million-years-b-c-i-almost-died"
+      }
+    },
+    {
+      "t": 2050,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Tumak actor John Richardson was briefly considered to play James Bond in On Her Majesty's Secret Service, according to its director Peter Hunt. George Lazenby got the part.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0724623",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTg0Njc4ODUzMF5BMl5BanBnXkFtZTgwNjAwMzk4MDE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2130,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Location shooting began October 18, 1965 across Tenerife, Lanzarote and Gran Canaria. Three days of rain caused delays, and Hammer's cast and crew didn't wrap principal photography until January 1966.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.framerated.co.uk/?p=8351"
+      }
+    },
+    {
+      "t": 2200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Costume designer Carl Toms made the fur bikini by draping soft doe-skin on Raquel Welch and trimming it with scissors. Three were made, including spares for the wet scene and the fight.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2335,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Raquel Welch's voice here was dubbed by Nikki Van der Zyl, who also dubbed many Bond girls, including Ursula Andress in Dr. No.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2506,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "In the young Allosaurus attack, a live actor on wires was matted with an animated model man in the dinosaur's jaws. A full-size shelter was rigged to collapse on cue.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2575,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Early fundraising art for the film showed naked cave girls fleeing dinosaurs. The finished film puts the girls in fur bikinis.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2690,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Hammer planned a Brontosaurus raid on the Rock Tribe's cave, plus a vulture sequence. Both were cut for time and money, and a phororhacos terror bird was dropped too.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.framerated.co.uk/?p=8351"
+      }
+    },
+    {
+      "t": 2800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Fox records say the film needed $2,250,000 in rentals to break even. It earned $4,425,000, a solid profit despite U.S. cuts.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Raquel Welch's pin-up was called the biggest since Betty Grable's 1943 photo, which reportedly drew 50,000 requests a month from WWII soldiers.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Fur_bikini_of_Raquel_Welch"
+      }
+    },
+    {
+      "t": 3000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The iconic bikini photo wasn't taken by the star photographers Fox flew to Tenerife. The unit still photographer shot it. Tom Chantrell's poster painting copied it.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "After the cast went home, Ray Harryhausen's stop-motion work ran roughly nine months. Some dinosaur scenes were shot as late as July 1966, so the actors fought thin air during filming.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.framerated.co.uk/?p=8351"
+      }
+    },
+    {
+      "t": 3200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Terry O'Neill photographed Raquel Welch in the bikini hanging from a cross. Hammer thought it too provocative, and it didn't run until about 30 years later in The Sunday Times Magazine.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Fur_bikini_of_Raquel_Welch"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Raquel Welch said in 2012 that she didn't want to wear the fur bikini and called the idea a 'fate worse than death.' She reportedly refused $500,000 to do a sequel.",
+      "icon": "mic",
+      "byline": "Raquel Welch",
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Fur_bikini_of_Raquel_Welch"
+      }
+    },
+    {
+      "t": 3400,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "A poster of Raquel Welch as Loana from this film hides Andy Dufresne's escape tunnel in The Shawshank Redemption (1994).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3600,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Stanley Kubrick's A Clockwork Orange reused this film's falling-boulder footage for Alex's daydream. In WarGames, Professor Falken shows its Ceratosaurus vs. Triceratops fight.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3750,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Martine Beswick (Nupondi) didn't audition. Her Bond-girl turns in From Russia with Love and Thunderball led Hammer to offer her the part.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000936",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTYxMzk1Njg1Ml5BMl5BanBnXkFtZTcwOTI0MjYwOA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3850,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The 91-minute U.S. cut dropped nine minutes, including Martine Beswick's provocative dance, a gruesome ape-man death and part of the Allosaurus attack.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "John Richardson (Tumak) and Martine Beswick (Nupondi) fell in love at first sight on set. They married and stayed together for seven years.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4050,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Harryhausen's Ceratosaurus and Triceratops models were reused in The Valley of Gwangi (1969) as Gwangi the Allosaurus and a Styracosaurus.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Aardman's Early Man (2018) opens with a Triceratops and Ceratosaurus fight. The dinosaurs are nicknamed Ray and Harry for Ray Harryhausen.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4253,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The Pteranodon carrying off Loana: Raquel Welch ducks behind a rock and a model takes her place for one second. The drop into the sea used her on a mattress, then a wire model.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4360,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Martine Beswick said the fur bikinis were awful to wear. The actresses were always in water, so they dripped, clung and got heavy.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4460,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Variety called it 'good humored full-of-action commercial nonsense' that kids would love, and 'older male moppets will probably love Miss Welch.'",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4600,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Martine Beswick said she and Raquel Welch got along fine. They were offered stunt doubles for the cat fight and both insisted on doing it themselves.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4710,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Valerie Leon wore a spoof of the fur bikini in Carry On Up the Jungle (1970), one of many parodies.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Fur_bikini_of_Raquel_Welch"
+      }
+    },
+    {
+      "t": 4810,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Cave-speak words like 'akita' (look) were reused in When Dinosaurs Ruled the Earth (1970), Hammer's next prehistoric film. Akhoba, this chief's name, means 'mercy' there.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4913,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "With no active volcanoes in the Canaries, Hammer built a 6-7 foot volcano at Associated British's studio. The lava was wallpaper paste, oatmeal, dry ice and red dye.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5050,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Brief shots after the eruption are tinted an odd sepia instead of full color.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5150,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Raquel Welch's fur bikini look was the main basis for Ayla, the cave heroine of the 1995 video game Chrono Trigger.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5260,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film turns up in Belfast (2021), where Jamie Dornan's character takes his family to see it. In Jurassic World Rebirth (2025), a character watches it on TV.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5380,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Raquel Welch herself dismissed one of her most famous films as 'that silly dinosaur movie.'",
+      "icon": "mic",
+      "byline": "Raquel Welch",
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000079",
+      "image": "https://m.media-amazon.com/images/M/MV5BOTkyOTQwZmYtODdlOS00ZTI3LTg1MjgtNWU0N2E1OTgzMjViXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5450,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "A caveman falling for a girl from a more advanced tribe was largely repeated in Quest for Fire (1981), Moria reviewer Richard Scheib points out.",
+      "icon": "link",
+      "byline": "Richard Scheib — Moria",
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/one-million-years-b-c-1966.htm"
+      }
+    }
+  ]
+}
