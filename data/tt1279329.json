@@ -1,0 +1,373 @@
+{
+  "schema": 1,
+  "imdbId": "tt1279329",
+  "title": "Warriors of the Apocalypse",
+  "year": 2009,
+  "runtimeSec": 5280,
+  "generatedAt": "2026-12-31T05:25:53.397Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Len Kabasinski is a lifelong Seattle Seahawks fan, so several villains here are named after Seahawks players: Largent, Zorn, Nash, Greene and Fenner.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm1363725",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzJjMGNhNzQtZjEyOC00OWUwLWJjNGEtNzQ5ZGNiNzU4ODY0XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 240,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Before this film, director Len Kabasinski acted under the name Leon South in his debut Swamp Zombies (2005). A black belt named Leon South is also in this cast.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dreadcentral.com/reviews/3945/swamp-zombies-2005/"
+      }
+    },
+    {
+      "t": 400,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Len Kabasinski named his pet German Shepherd \"Largent\" after Steve Largent, the only Seattle Seahawk in the Pro Football Hall of Fame. It's also the name of a villain here.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 550,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Len Kabasinski's debut, Swamp Zombies, was shot in 14 days on a Canon GL2 miniDV camcorder. It became an underground hit and was picked up by Brain Damage Films.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moveablefest.com/len-kabasinski-hellcats-revenge"
+      }
+    },
+    {
+      "t": 700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Post-production stalled for 5 months. Director Len Kabasinski and producer DeAnna Visalle swapped editors and re-shot scenes whose camera setups he thought were \"inadequate,\" especially the fights.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 850,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Swamp Zombies, director Len Kabasinski's first film, cast pro wrestlers Brian 'The Blue Meanie' Heffron and UFC pioneer Dan Severn, plus adult star Jasmin St. Claire.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.wearemoviegeeks.com/tag/swamp-zombies"
+      }
+    },
+    {
+      "t": 1000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The cast did their own fight stunts. Black belts on screen include Brian Arrington (Clarke), Renee Porada, Leon South, Jimmy Crissman and Matt Borczon (Patch).",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Len Kabasinski has said he cites Troma films and 1970s drive-in features as inspirations. His debut Swamp Zombies opened the 2nd Eerie Horror Film Festival in his hometown, Erie.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dreadcentral.com/reviews/3945/swamp-zombies-2005/"
+      }
+    },
+    {
+      "t": 1300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Star DeAnna Visalle wore a temporary tattoo through a sunny, 80-degree shoot. When the ink faded, her tan left a pale tattoo-shaped outline that lasted for months.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1450,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Kabasinski's filmmaking rule: 'Write your script to what you know you can get.' That explains the woods, guns and fight scenes in his films, including this one.",
+      "icon": "mic",
+      "byline": "Len Kabasinski — Director",
+      "source": {
+        "type": "interview",
+        "url": "https://indiefilmhustle.com/?p=164357"
+      }
+    },
+    {
+      "t": 1600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film was shot in and around Erie, Pennsylvania, which stands in for the irradiated American wasteland.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Len Kabasinski bought his first camera, a Canon GL2, on a credit card. He later shot several films on a Panasonic DVX100A that he picked up for about $500.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "interview",
+        "url": "https://indiefilmhustle.com/?p=164357"
+      }
+    },
+    {
+      "t": 1900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The mercenaries' bikes are real: a 2006 Suzuki M50 (Largent), a 2005 Yamaha V-Star (Zombie) and a 2008 Harley-Davidson V-Rod (Jake).",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2075,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Len Kabasinski often directs actors remotely. He messages them online before the shoot, then schedules extras into single blocked-out days to save time on a tiny budget.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "interview",
+        "url": "https://indiefilmhustle.com/?p=164357"
+      }
+    },
+    {
+      "t": 2250,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Several extra gore scenes were added in post-production so the film would also appeal to horror fans, not just action, sci-fi and martial arts fans.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2425,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Erie Reader called director Len Kabasinski a 'horror maestro' who averaged one action-packed feature a year for a decade, and noted that Erie's film scene has grown at a surprising rate.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.eriereader.com/article/making-movies-in-erie"
+      }
+    },
+    {
+      "t": 2600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Leon South wears a silver bracelet engraved \"KillerWolf.\" That is also the nickname of director Len Kabasinski, a nationally ranked martial artist.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2775,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Len Kabasinski's first on-screen role was as an extra in the zombie film Zombiegeddon. He got it after meeting Bob Z'Dar and the film's director Chris Watson at a horror convention.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moveablefest.com/len-kabasinski-hellcats-revenge"
+      }
+    },
+    {
+      "t": 2950,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Years after release, director Len Kabasinski re-edited the film to about 75 minutes and re-released it as \"Apocalypse Female Warriors.\" The Movie Geeks site called that a fairly unprecedented move.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.wearemoviegeeks.com/2017/04/killer-wolf-len-kabasinski-legend-cult-cinema/"
+      },
+      "person": "nm1363725",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzJjMGNhNzQtZjEyOC00OWUwLWJjNGEtNzQ5ZGNiNzU4ODY0XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3125,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "We Are Movie Geeks called this film director Len Kabasinski's personal favorite of his. It cited improved effects, pacing, performances and camera confidence over his earlier work.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.wearemoviegeeks.com/tag/swamp-zombies"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Len Kabasinski became a guest on Red Letter Media's \"Best of the Worst.\" He appeared in a ninja-movies episode and later in a skit where he slices a tape in half with a ninja sword.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm1363725",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzJjMGNhNzQtZjEyOC00OWUwLWJjNGEtNzQ5ZGNiNzU4ODY0XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3475,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Seattle Seahawks star Steve Largent, who inspired a villain's name here, retired with records for receptions (819), yards (13,089) and TDs (100). Seattle got him for an eighth-round pick.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Steve_Largent"
+      }
+    },
+    {
+      "t": 3650,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The soundtrack is mostly metal by the band Time To Kill, with songs like \"Soak in Blood\" and \"Path of Blood.\" Jason Russo sings on tracks by Darkling and Worwyck.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3825,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Steve Largent, the Seahawks Hall of Famer behind a villain's name here, later won a 1994 special election to Congress from Oklahoma and served until 2002.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Steve_Largent"
+      }
+    },
+    {
+      "t": 4000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The tagline promised \"mutated scavengers, wasteland renegades, and hot chicks with big guns!!!\" It's a classic grindhouse-style ad pitch.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 4350,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Red Letter Media's \"Wheel of the Worst\" episodes list this film among their referenced titles. Wheel of the Worst #7 in 2014 features director Len Kabasinski as a special guest.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4525,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The arcade game OutRun (1986) used a Ferrari Testarossa without a license. Sega later paid a settlement after Ferrari complained.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Out_Run"
+      }
+    },
+    {
+      "t": 4700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film references the arcade classic OutRun (1986), plus director Len Kabasinski's own Swamp Zombies!!! (2005) and Fist of the Vampire (2007).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4875,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "OutRun designer Yu Suzuki scouted Europe for two weeks. The game became the top-grossing arcade game in the US in 1987 and later lent its name to the 'outrun' synthwave style.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Out_Run"
+      }
+    },
+    {
+      "t": 5050,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Len Kabasinski wrote his later film Hellcat's Revenge in three weeks, on an idea from Swamp Zombies star Jasmin St. Claire. He plays the villain, Snake.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moveablefest.com/len-kabasinski-hellcats-revenge"
+      }
+    },
+    {
+      "t": 5210,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The end credits are interrupted by \"Where are they now?\" segments for the lead characters, and there's another scene after the credits finish.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    }
+  ]
+}
