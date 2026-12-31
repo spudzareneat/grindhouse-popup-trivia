@@ -1,0 +1,426 @@
+{
+  "schema": 1,
+  "imdbId": "tt0128232",
+  "title": "Ghost Keeper",
+  "year": 1981,
+  "runtimeSec": 5340,
+  "generatedAt": "2026-12-31T05:12:08.420Z",
+  "facts": [
+    {
+      "t": 70,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Some home video releases in Europe and Canada open with a different prologue shot by distributors two years after filming: a young man is chased through the woods and staked to a tree.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 150,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Jim Makichuk ran out of money mid-shoot. Rather than quit, he made up scenes day by day to keep the creepy mood. He blamed that for the film's uneven feel.",
+      "icon": "money",
+      "byline": "Jim Makichuk — Director",
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 200,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Les Kimber, the grumpy storekeeper here, also has credits on Superman (1978) and Superman III (1983).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0453844",
+      "image": "https://m.media-amazon.com/images/M/MV5BZDNkMTJlY2MtYmRiMi00NmE1LWIyMGUtM2MwZDJmZjQ5YjRjXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 255,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The storekeeper says he saw Disney's The Living Desert (1953) three times. That nature documentary is one of the film's few references to other movies.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 330,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Jim Makichuk began as a camera operator at local TV stations, then shot commercials for three years. Tired of ads, he made Ghostkeeper, his first feature.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Ghostkeeper was shot in Banff National Park, Alberta, from November 30 to December 23, 1980. Several blizzards hit during principal photography.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 480,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The snow in Ghostkeeper is real. Director Jim Makichuk said it snowed every time they shot outdoors. Many snowmobile shots were filmed about ten feet off a highway.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mjsimpson-films.blogspot.com/2014/03/interview-jim-makichuk.html"
+      }
+    },
+    {
+      "t": 600,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The Deer Lodge in Lake Louise was the main location because co-writer Doug MacLeod had worked there. Producer Harry Cole called it a producer's dream: one location, a controlled environment.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 780,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Deer Lodge dates to 1921. Director Jim Makichuk has said he'd love to return to it for a sequel or remake.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://t-location-scout.blogspot.com/2012/04/ghostkeeper-1982.html"
+      }
+    },
+    {
+      "t": 930,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The hikers wonder why the hotel is so warm, but their breath is visible in nearly every shot. The cold was real: this was a winter shoot in the Canadian Rockies.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1050,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The hotel was unheated during filming. Director Jim Makichuk said the crew ran torpedo-sized heaters that warmed them but burned holes in their nylon ski outfits.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mjsimpson-films.blogspot.com/2014/03/interview-jim-makichuk.html"
+      }
+    },
+    {
+      "t": 1200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Composer Paul Zaza scored Ghostkeeper in one weekend and recycled cues from his Prom Night (1980) score. He also scored My Bloody Valentine (1981) and Curtains (1983).",
+      "icon": "boombox",
+      "byline": "Paul Zaza — Composer",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1350,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Riva Spier (Jenny) was the only lead hired from outside Calgary. She came from Montreal and later built a successful voice-acting career.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0818627"
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Jim Makichuk and Doug MacLeod wanted to ride the horror boom after John Carpenter's Halloween (1978). They planned a one-location film with a small cast.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1625,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Ghostkeeper's editor, Stan Cole, also cut the 1974 Canadian slasher Black Christmas, per a Kindertrauma review. Stan Cole is also why composer Paul Zaza took this job.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.kindertrauma.com/?p=14284"
+      }
+    },
+    {
+      "t": 1750,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Georgie Collins (the Ghostkeeper) was a Calgary stage legend. She ran Calgary's Pleiades Theater as artistic director from 1976 to 1990. This was her best-known film role.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0172329"
+    },
+    {
+      "t": 2000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Ghostkeeper was shot mostly in story order. So the second half, when the money ran out and director Jim Makichuk improvised scenes day by day, really is where the film changes.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/ghostkeeper"
+      }
+    },
+    {
+      "t": 2217,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Most of the cast were hired locally around Calgary. Only lead Riva Spier (Jenny) came from Montreal. For most of them, this was their only film credit.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0818627"
+    },
+    {
+      "t": 2350,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Cinematographer John Holbrook shot some scenes at f/1.4, so shallow that the focus puller worked largely by instinct, director Jim Makichuk recalled.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mjsimpson-films.blogspot.com/2014/03/interview-jim-makichuk.html"
+      }
+    },
+    {
+      "t": 2550,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The Blockbuster Entertainment Guide to Movies and Videos (1999) rated Ghostkeeper two and a half stars out of five and called it \"an absurd thriller.\"",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Wendigo legend inspired the monster, a cannibal spirit that hunts for human flesh. Director Jim Makichuk said it was meant to have a bigger role, but budget cuts removed many of its scenes.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2850,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Georgie Collins (the Ghostkeeper) later appeared in TV's Lonesome Dove: The Series (1995) and Steven Spielberg's miniseries Into the West (2005).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0172329"
+    },
+    {
+      "t": 3000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Calgary Herald critic Rosemary McCracken heard \"distinct echoes\" of Kubrick's The Shining in the script. She still praised the performances as better than most American horror at the time.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3150,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "After Ghostkeeper, director Jim Makichuk moved into TV movies. He wrote Heathcliff: The Movie (1986) and directed Roswell: The Aliens Attack (1999) and Gentle Ben (2002).",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/James_Makichuk"
+      },
+      "person": "nm0538601"
+    },
+    {
+      "t": 3300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The budget was about CA$750,000 and came from a Canadian tax shelter. Mondo Digital cites $650,000. Producers used shelters to attract investors in that era.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/ghostkeeper"
+      }
+    },
+    {
+      "t": 3450,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Horror site The Terror Trap praised Ghostkeeper as a mood piece for fans of chills \"pre-sneer and pre-sarcasm.\" Hysteria Lives! called it \"flawed\" and \"muddled.\"",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Leonard Maltin's one-star review led horror journalist Chris Alexander to seek out Ghostkeeper. He later discussed it on the film's Blu-ray extras.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/ghostkeeper"
+      }
+    },
+    {
+      "t": 3750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The actor in the creature costume was available for only half a day. Director Jim Makichuk had to shoot many angles of the monster in that short window.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mjsimpson-films.blogspot.com/2014/03/interview-jim-makichuk.html"
+      }
+    },
+    {
+      "t": 3900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Cinematographer John Holbrook aimed for a dark, ominous mood. Director Jim Makichuk later complained that distributors made prints so dark that the film is hard to see.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4050,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Reviewing the 2026 Blu-ray, critic Brian Orndorf wrote that Ghostkeeper \"doesn't contain any tension.\" Cult fans disagree, and it still has defenders.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://brianorndorf.com/2026/06/07/blu-ray-review-ghostkeeper/"
+      }
+    },
+    {
+      "t": 4200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Ghostkeeper was slated for the 1981 Cannes Film Festival, out of competition. It reached theaters at Calgary's Tivoli on March 3, 1982, and went straight to US video in 1986.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4450,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "By November 1982, Ghostkeeper had been sold to 18 countries. In the US, American Cinema Marketing picked it up, and it went straight to video.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Jim Makichuk planned a longer finale with an extended rooftop chase on the Deer Lodge. The money ran out first, so he improvised a different ending.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4850,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Mondo Digital says Ghostkeeper was barely released and found its audience mostly on VHS. Fans wanted something different from the jokey horror of the era.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/ghostkeeper"
+      }
+    },
+    {
+      "t": 5000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Jim Makichuk pitched a sequel in a 2013 Kickstarter video. It never got made.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/ghostkeeper"
+      }
+    },
+    {
+      "t": 5200,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "In 2025 Canadian International Pictures began revival screenings of Ghostkeeper from the only known surviving theatrical 35mm print, then announced a 4K Blu-ray.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    }
+  ]
+}
