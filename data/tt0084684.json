@@ -1,0 +1,471 @@
+{
+  "schema": 1,
+  "imdbId": "tt0084684",
+  "title": "Silent Rage",
+  "year": 1982,
+  "runtimeSec": 6180,
+  "generatedAt": "2026-12-31T06:21:06.550Z",
+  "facts": [
+    {
+      "t": 75,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Silent Rage was the first film made by Topkick Productions, star Chuck Norris' own company. It later made Lone Wolf McQuade (1983) and the TV series Walker, Texas Ranger (1993).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 150,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "This opening house scene runs about four minutes before the first cut. The house is a real one at 5319 Bryan Street in Dallas, and it's still standing.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 260,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Rita Kempley of The Washington Post and Moria's Richard Scheib both saw echoes of Stanley Kubrick's The Shining (1980) in this opening rampage. Scheib wrote that the boarding-house scene recalls it.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/horror/silent-rage-1982.htm"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Michael Miller says he never saw this as a slasher film. When he read the script he thought it was Frankenstein: mad scientists revive a man, and the sheriff has to stop him.",
+      "icon": "mic",
+      "byline": "Michael Miller — Director",
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0588964"
+    },
+    {
+      "t": 540,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Variety called the film a 'combination horror-kung-fu-oater-woman-in-peril-mad-scientist film', made like a sampler of '10 Sleazy Ways To Cash In On The Exploitation Market.'",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 765,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Chuck Norris' Sheriff Dan Stevens shares his name with a now-successful actor, Dan Stevens, as JoBlo's Andrew Hatfield pointed out in his Silent Rage retrospective.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/silent-rage-revisited/"
+      }
+    },
+    {
+      "t": 900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film shot in Dallas for just 30 days. Filming began on July 30, 1981.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Brian Libby also had a small part in Chuck Norris' earlier film The Octagon (1980). Here, his killer John Kirby barely speaks.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1190,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Brian Libby, who plays the near-wordless killer John Kirby, later turned up in The Shawshank Redemption, as JoBlo's Andrew Hatfield notes in his Silent Rage retrospective.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/silent-rage-revisited/"
+      }
+    },
+    {
+      "t": 1300,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "William Finley (Dr. Paul Vaughn) starred as Winslow Leach in Brian De Palma's cult rock opera Phantom of the Paradise (1974). De Palma filmed Finley's 1974 wedding.",
+      "icon": "star",
+      "byline": "William Finley",
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0278073",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTI1NzA3MjM1M15BMl5BanBnXkFtZTcwODE5MDAzMQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1450,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Toni Kalem, who plays Alison Halman, later became Angie Bonpensiero on HBO's The Sopranos. She also wrote an episode of the show, 'All Happy Families...'",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0435677",
+      "image": "https://m.media-amazon.com/images/M/MV5BOGExOWNmM2MtZDVmNi00NWY3LWIwM2ItZGYyNzQwZjgxMGQzXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Ron Silver (Dr. Tom Halman) won the 1988 Tony Award for Best Actor in a Play for Speed-the-Plow. He was later Emmy-nominated for The West Wing.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0798779",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTQ2ODUxOTI2Ml5BMl5BanBnXkFtZTYwOTIyNTA2._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1550,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Steven Keats (Dr. Philip Spires) was reportedly first cast as the main villain Mick in Sudden Impact, the fourth Dirty Harry film. He also played in Death Wish (1974) and Black Sunday (1977).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0444198",
+      "image": "https://m.media-amazon.com/images/M/MV5BM2Q2MGYxM2ItMDQ2Zi00ZWI0LWFhYjQtNzg4YmQ0YmQzNTQ0XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1760,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Michael Miller's other 1982 release, National Lampoon's Class Reunion, also starred Stephen Furst and had a maniac killer. About a dozen crew members worked on both films.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1900,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Director Michael Miller says Chuck Norris was most comfortable fighting, and the love scene with Toni Kalem was improvised. Miller told him, 'Just talk and have fun.'",
+      "icon": "mic",
+      "byline": "Michael Miller — Director",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Stephen Furst (Deputy Charlie) was Flounder in Animal House (1978). He later played Dr. Elliot Axelrod on St. Elsewhere and Vir Cotto on Babylon 5.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Stephen_Furst"
+      }
+    },
+    {
+      "t": 2100,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Stephen Furst's deputy Charlie tells the story of the frozen dog. Director Michael Miller says the anecdote came from Furst himself. Miller likened the character to Andy Devine.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2260,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The bar fight was shot at Ol' Blue's Bar in Dallas, which was reportedly popular with the Texas Rangers baseball team. The shot of the bike through the window had to be done in one take.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2330,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The bar brawl took four days to shoot. The crew spent a full day installing a breakaway window for the motorcycle shot.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2400,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Richard Scheib of Moria called this biker bar fight the highlight of the film. He compared the bikers to the rednecks at the end of Easy Rider.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/horror/silent-rage-1982.htm"
+      }
+    },
+    {
+      "t": 2450,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "The biker chick's tattoos in the bar scene are reportedly press-on temporaries. It was Lillette Zoe Raley's only film role; a producer reportedly cast her after meeting her in a Dallas bar.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2750,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Katey Sagal, later Peg Bundy on Married... with Children, sings 'It's the Time for Love' on the soundtrack. She is credited as 'Katie Sagal.'",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2830,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Richard Scheib of Moria wrote that Chuck Norris seems to do more actual acting than usual here, especially in his romantic scenes with Toni Kalem, who plays Alison Halman.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/horror/silent-rage-1982.htm"
+      }
+    },
+    {
+      "t": 2950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Katey Sagal, who sings on this soundtrack, began as a backup singer for Bob Dylan and Etta James and in Bette Midler's Harlettes. She won a 2011 Golden Globe for Sons of Anarchy.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Katey_Sagal"
+      }
+    },
+    {
+      "t": 3100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Chuck Norris reportedly got negative feedback from fans over his love scenes in this film. He resolved to avoid them in future movies.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Silent Rage was Chuck Norris' first horror-flavored film. All five of his earlier films were straight action. It was also the first time he had complete control of one of his own films.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3400,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "In this fight between Dr. Tom Halman (Ron Silver) and his patient John Kirby, viewers have spotted visual echoes of Laurie Strode's battle with Michael Myers in Halloween (1978).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Joseph Fraley wrote the script. He earlier contributed the story to Chuck Norris' hit Good Guys Wear Black (1978). Director Michael Miller had made Jackson County Jail (1976) and Street Girls.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/silent-rage-revisited/"
+      }
+    },
+    {
+      "t": 3650,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Writer Joseph Fraley's earlier Chuck Norris story, Good Guys Wear Black (1978), cost about $1 million and grossed around $18 million. Its producers rented theaters city by city to get it screened.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Good_Guys_Wear_Black"
+      }
+    },
+    {
+      "t": 3800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film was made for a major studio, Columbia Pictures. Director Michael Miller says that was the reason Chuck Norris wanted to do it, and it opened in April 1982.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "It cost about $4.5 million and grossed about $10.5 million at the box office.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 4325,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Chuck Norris said he'd never mixed so much action and nudity in one script. His favorite on-set joke was reportedly: 'Is it axe wound time or is it axe wound time?'",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4450,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Aaron Norris, the stunt coordinator and Chuck's brother, later directed Delta Force 2 (1990) and was executive producer of Walker, Texas Ranger. He did utility stunts on Ant-Man (2015).",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Aaron_Norris"
+      }
+    },
+    {
+      "t": 4700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Gunnar Hansen, Leatherface in The Texas Chain Saw Massacre (1974), was reportedly considered for the killer. Tobe Hooper was considered as director.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4850,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria wrote that Brian Libby's resurrected killer 'fails to be much of a threat,' arguing that The Terminator (1984) later showed how to make an unkillable villain work.",
+      "icon": "robot",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/horror/silent-rage-1982.htm"
+      }
+    },
+    {
+      "t": 5000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Hot Fuzz (2007) references Silent Rage. It is often nicknamed 'Chuck Norris vs. Michael Myers.' Its plot was remade as the 2009 film Indestructible and the Tamil film Nalaya Manithan (1989).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Tamil remake Naalai Manithan (1989) was director Velu Prabhakaran's debut and starred Prabhu. It got a 1990 sequel, Adhisaya Manithan, and a Kannada remake in 1997.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Nalaya_Manithan"
+      }
+    },
+    {
+      "t": 5400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Michael Miller hoped for sequels but doubted Chuck Norris would do one. He says the killer isn't a slasher: he kills the way Frankenstein's creature does, throwing people.",
+      "icon": "mic",
+      "byline": "Michael Miller — Director",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "UK video releases were cut by 41 seconds by the BBFC for violence, including an axe blow and the murder of Nancy Halman. The cinema version was uncut, and the 88 Films Blu-ray is uncut.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "RiffTrax released its comedy commentary of Silent Rage on September 6, 2013.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    }
+  ]
+}
