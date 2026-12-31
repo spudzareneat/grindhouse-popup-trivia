@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "fetchedAt": "2026-12-30T17:00:00.453Z",
+  "fetchedAt": "2026-12-31T01:00:00.281Z",
   "postId": "t3_1yx2svp",
   "title": "New Years Weekend Grindhouse Schedule - Fri 1/1 - Sun 1/3",
   "publishedAt": "2026-12-30T06:10:58+00:00",
@@ -163,7 +163,7 @@
                 "links": {
                   "imdb": "https://www.imdb.com/title/tt0120167/",
                   "letterboxd": "https://letterboxd.com/imdb/tt0120167",
-                  "wiki": "https://en.wikipedia.org/wiki/Christina_Moore"
+                  "wiki": "https://en.wikipedia.org/wiki/Guitar_Wolf"
                 },
                 "partial": true
               }
@@ -495,7 +495,7 @@
                 "links": {
                   "imdb": "https://www.imdb.com/title/tt0081617/",
                   "letterboxd": "https://letterboxd.com/imdb/tt0081617",
-                  "wiki": null
+                  "wiki": "https://en.wikipedia.org/wiki/Terror_Train"
                 },
                 "partial": true
               }
@@ -589,7 +589,7 @@
                 "links": {
                   "imdb": "https://www.imdb.com/title/tt0095867/",
                   "letterboxd": "https://letterboxd.com/imdb/tt0095867",
-                  "wiki": "https://en.wikipedia.org/wiki/Picasso_Trigger"
+                  "wiki": null
                 },
                 "partial": true
               }
@@ -912,7 +912,7 @@
                 "links": {
                   "imdb": "https://www.imdb.com/title/tt0089501/",
                   "letterboxd": "https://letterboxd.com/imdb/tt0089501",
-                  "wiki": null
+                  "wiki": "https://en.wikipedia.org/wiki/Screwballs_II"
                 },
                 "partial": true
               }
@@ -1001,7 +1001,7 @@
                 "links": {
                   "imdb": "https://www.imdb.com/title/tt0074653/",
                   "letterboxd": "https://letterboxd.com/imdb/tt0074653",
-                  "wiki": "https://en.wikipedia.org/wiki/The_Human_Tornado"
+                  "wiki": null
                 },
                 "partial": true
               }
@@ -1095,7 +1095,7 @@
                 "links": {
                   "imdb": "https://www.imdb.com/title/tt0091560/",
                   "letterboxd": "https://letterboxd.com/imdb/tt0091560",
-                  "wiki": null
+                  "wiki": "https://en.wikipedia.org/wiki/Mountaintop_Motel_Massacre"
                 },
                 "partial": true
               }
@@ -1783,7 +1783,7 @@
                 "links": {
                   "imdb": "https://www.imdb.com/title/tt0071249/",
                   "letterboxd": "https://letterboxd.com/imdb/tt0071249",
-                  "wiki": null
+                  "wiki": "https://en.wikipedia.org/wiki/Bring_Me_the_Head_of_Alfredo_Garcia"
                 },
                 "partial": true
               }
@@ -2218,7 +2218,7 @@
                 "links": {
                   "imdb": "https://www.imdb.com/title/tt7127700/",
                   "letterboxd": "https://letterboxd.com/imdb/tt7127700",
-                  "wiki": "https://en.wikipedia.org/wiki/List_of_American_films_of_2018"
+                  "wiki": null
                 },
                 "partial": true
               }
