@@ -1,0 +1,575 @@
+{
+  "schema": 1,
+  "imdbId": "tt0119642",
+  "title": "Mean Guns",
+  "year": 1997,
+  "runtimeSec": 6600,
+  "generatedAt": "2026-12-31T06:28:15.774Z",
+  "facts": [
+    {
+      "t": 100,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The opening speech was added late: director Albert Pyun wrote this prologue for Ice-T's Vincent Moon, based on Nietzsche, because the original script gave the villain no proper introduction.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0089502",
+      "image": "https://m.media-amazon.com/images/M/MV5BZDY2MzNhYjYtZDk5OC00YTM5LTkxMjMtNTQyMDVmMTdhMGQzXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 200,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Producer Gary Schmoeller says weapons were one of the biggest headaches of making Mean Guns, a movie with 100 people shooting at each other.",
+      "icon": "crosshair",
+      "byline": "Gary Schmoeller — Producer",
+      "source": {
+        "type": "web",
+        "url": "https://todayshaul.net/meanguns/"
+      }
+    },
+    {
+      "t": 300,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Listen for the prison PA: \"You're now in the Purgatory Network. Surveillance is constant by Lucifer Command.\" It hints that the whole building is hell. It's much clearer on the Blu-ray.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2024/05/11/mvd-blu-ray-release-mean-guns-1997/"
+      }
+    },
+    {
+      "t": 360,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Ice-T, Christopher Lambert and Michael Halsey were rarely free on the same day during the 13-day shoot, The Schlock Pit reports. Doubles and clever staging filled the gaps.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://theschlockpit.com/2020/12/18/blast-mean-guns-1997-albert-pyun/"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Albert Pyun told IFC this was the first film to pair a traditional action hero, Christopher Lambert, with a rapper, Ice-T. Many similar pairings followed.",
+      "icon": "star",
+      "byline": "Albert Pyun — Director",
+      "source": {
+        "type": "web",
+        "url": "https://moveablefest.com/albert-pyun-on-tales-of-an-ancient-empire/"
+      }
+    },
+    {
+      "t": 540,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Director Albert Pyun reportedly nearly collapsed during the shoot of this tiny-budget, fast-turnaround prison movie.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0089502",
+      "image": "https://m.media-amazon.com/images/M/MV5BZDY2MzNhYjYtZDk5OC00YTM5LTkxMjMtNTQyMDVmMTdhMGQzXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 660,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Christopher Lambert is in about 90% of Mean Guns but was booked for only two days, says The Schlock Pit. Director Albert Pyun shot his coverage in two eleven-hour blocks.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://theschlockpit.com/2020/12/18/blast-mean-guns-1997-albert-pyun/"
+      },
+      "person": "nm0000483",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjY0NjQ1Mjc5NF5BMl5BanBnXkFtZTYwOTUzMDc2._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 780,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The prison is real: Los Angeles' Twin Towers Correctional Facility. It sat empty during filming because of budget problems. Pyun also shot his film Blast there.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2024/05/11/mvd-blu-ray-release-mean-guns-1997/"
+      }
+    },
+    {
+      "t": 900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Schlock Pit lists the budget at $2,095,000 and the shoot at 13 days, in November and December 1996. Executive producer Paul Rosenblum recalls closer to $3 million.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://theschlockpit.com/2020/12/18/blast-mean-guns-1997-albert-pyun/"
+      }
+    },
+    {
+      "t": 1000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Twin Towers jail is about 1.5 million square feet, with two towers holding roughly 2,000 inmates each. Its later inmates include Robert Durst and Harvey Weinstein.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Twin_Towers_Correctional_Facility"
+      }
+    },
+    {
+      "t": 1100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Christopher Lambert and director Albert Pyun had already teamed up a year earlier on Adrenalin: Fear the Rush (1996), co-starring Natasha Henstridge.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Albert_Pyun"
+      }
+    },
+    {
+      "t": 1200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Producer Gary Schmoeller says the jail hadn't opened yet and had been vacant for two years. Pyun spotted it in an L.A. Times article about a new downtown prison.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.thebigmoviehouse.com/2024/04/Mean-Guns-1997.html"
+      }
+    },
+    {
+      "t": 1350,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Ice-T co-founded the metal band Body Count in 1990. Its song \"Cop Killer\" caused such an uproar that he asked to be released from his Warner Bros. Records contract.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0001384",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjA3ODYyMDQwOV5BMl5BanBnXkFtZTcwNzM3MTAzNw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "About 20 stunt performers, paid scale, played all the dead bodies littering the prison.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Christopher Lambert was reportedly offered $2.5 million for Mean Guns plus Soul Catcher, a Tia Carrere film Albert Pyun was to direct. Soul Catcher was never made.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000483",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjY0NjQ1Mjc5NF5BMl5BanBnXkFtZTYwOTUzMDc2._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Christopher Lambert's pay reportedly ate about half the budget, yet he was free for only a third of the shoot. Doubles and clever shots cover the rest.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2024/05/11/mvd-blu-ray-release-mean-guns-1997/"
+      },
+      "person": "nm0000483",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjY0NjQ1Mjc5NF5BMl5BanBnXkFtZTYwOTUzMDc2._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Christopher Lambert became a star as Tarzan in Greystoke (1984). He then won France's César Award for Best Actor for Subway (1985), before Highlander made him a cult hero.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0000483",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjY0NjQ1Mjc5NF5BMl5BanBnXkFtZTYwOTUzMDc2._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "On his commentary, director Albert Pyun says Christopher Lambert was hired for five days but was on set for only about three and a half.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.genregrinder.com/post/mean-guns-blu-ray-review"
+      },
+      "person": "nm0089502",
+      "image": "https://m.media-amazon.com/images/M/MV5BZDY2MzNhYjYtZDk5OC00YTM5LTkxMjMtNTQyMDVmMTdhMGQzXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Albert Pyun called Michael Halsey, who plays Marcus, the greatest actor he ever worked with. Halsey also appeared in the British sci-fi series Blake's 7.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0357036",
+      "image": "https://m.media-amazon.com/images/M/MV5BNDRhMjBmZDctZGM3NS00OTZmLThiODItNDUzMmQ4ZTNlNThhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Christopher Lambert reportedly turned down the role of Martin Riggs in Lethal Weapon (1987). He's best known as Connor MacLeod in Highlander.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000483",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjY0NjQ1Mjc5NF5BMl5BanBnXkFtZTYwOTUzMDc2._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Why so little blood? The crew feared squibs and blood bags would stain the floors and walls of the not-yet-opened prison. Everyone also wore one costume all shoot.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2024/05/11/mvd-blu-ray-release-mean-guns-1997/"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Producer Gary Schmoeller says Christopher Lambert earned about $2 million at the peak of his fame, but only about $200,000 for a later project after his career cooled.",
+      "icon": "money",
+      "byline": "Gary Schmoeller — Producer",
+      "source": {
+        "type": "web",
+        "url": "https://todayshaul.net/meanguns/"
+      }
+    },
+    {
+      "t": 2900,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The washed-out look came from cinematographer George Moordian. He had free Fuji film stock and wanted the bleached look of Se7en. The costly process worried producers until they saw the dailies.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The characters Cam and D were originally written as men in Andrew Witham's script. Deborah Van Valkenburgh and Kimberly Warren took the roles.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3150,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Albert Pyun's first film, The Sword and the Sorcerer (1982), reportedly grossed $39 million on a $4 million budget. It stayed his biggest hit.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://slashfilm.com/1117364/albert-pyun-director-of-the-sword-and-the-sorcerer-and-the-1990-captain-america-movie-has-died-at-69"
+      },
+      "person": "nm0089502",
+      "image": "https://m.media-amazon.com/images/M/MV5BZDY2MzNhYjYtZDk5OC00YTM5LTkxMjMtNTQyMDVmMTdhMGQzXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The premise borrows from the 1932 classic The Most Dangerous Game, where people are hunted for sport. Here the victims hunt each other for a $10 million prize.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2024/05/11/mvd-blu-ray-release-mean-guns-1997/"
+      }
+    },
+    {
+      "t": 3400,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Per Albert Pyun, the uncredited financier was Newmarket, the company that later backed and released Memento and Donnie Darko. It moved into real movie production after this film.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "In the UK, the film was pre-cut by about 12 minutes after talks with the ratings board over its violence. That cut version was passed as an 18.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Composer Anthony Riparetti says the original mambo recordings Albert Pyun wanted were too expensive to license, so his own mambo-flavored music filled in.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://todayshaul.net/meanguns/"
+      }
+    },
+    {
+      "t": 3700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Composer Anthony Riparetti, who worked with Pyun from 1985, says the film's Latin mambo score was Pyun's idea.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.thebigmoviehouse.com/2024/04/Mean-Guns-1997.html"
+      }
+    },
+    {
+      "t": 3900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Critic Outlaw Vern, in a 2006 review, told readers to avoid Albert Pyun. But he praised the mambo soundtrack and said the film \"would've been alot worse with techno.\"",
+      "icon": "mic",
+      "byline": "Outlaw Vern",
+      "source": {
+        "type": "web",
+        "url": "https://outlawvern.com/?p=3355"
+      }
+    },
+    {
+      "t": 4100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Yuji Okumoto, who plays Hoss, is best known as the villain Chozen in The Karate Kid Part II. Thom Mathews (Crow) was in Return of the Living Dead and Friday the 13th Part VI.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2024/05/11/mvd-blu-ray-release-mean-guns-1997/"
+      }
+    },
+    {
+      "t": 4250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Executive producer Paul Rosenblum says Mean Guns was the most successful production from Pyun's company Filmwerks. He adds that screenwriter Andrew Witham had worked for Quentin Tarantino.",
+      "icon": "money",
+      "byline": "Paul Rosenblum — Executive Producer",
+      "source": {
+        "type": "web",
+        "url": "https://todayshaul.net/meanguns/"
+      }
+    },
+    {
+      "t": 4400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Executive producer Paul Rosenblum says the film cost about $3 million, with two-thirds going to talent. Mean Guns is a very cheap film for its star power.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.thebigmoviehouse.com/2024/04/Mean-Guns-1997.html"
+      }
+    },
+    {
+      "t": 4550,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "In 1983, the Ladd Company approached Albert Pyun to direct Total Recall. The sci-fi hit finally came out in 1990 under Paul Verhoeven.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0089502",
+      "image": "https://m.media-amazon.com/images/M/MV5BZDY2MzNhYjYtZDk5OC00YTM5LTkxMjMtNTQyMDVmMTdhMGQzXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Pyun's commentary says Tarantino-style crime movies were hot in the mid-1990s, and that helped get Mean Guns financed. It was the first of several Pyun films with rappers.",
+      "icon": "crosshair",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.genregrinder.com/post/mean-guns-blu-ray-review"
+      }
+    },
+    {
+      "t": 4800,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Mean Guns was originally planned for a spring 1997 release. It finally reached theaters on November 21, 1997.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Entertainment Weekly gave the film a D. Sean Axmaker of Stream on Demand called it an excuse for unending gunplay and giddy violence, and said Pyun rises to the occasion.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Deborah Van Valkenburgh (Cam) made her screen debut as Mercy in the 1979 cult classic The Warriors. She later spent five seasons on the sitcom Too Close for Comfort.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0888154",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjI0NTg2NTE0Nl5BMl5BanBnXkFtZTcwMzMzOTUwOA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Albert Pyun reportedly sold the film to HBO for $1.5 million. The Schlock Pit says it earned about $13 million combined in domestic and foreign sales.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://theschlockpit.com/2020/12/18/blast-mean-guns-1997-albert-pyun/"
+      }
+    },
+    {
+      "t": 5300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Ice-T is the only guest vocalist ever to appear on a Black Sabbath album. He rapped on \"Illusion of Power\" on 1995's Forbidden.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001384",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjA3ODYyMDQwOV5BMl5BanBnXkFtZTcwNzM3MTAzNw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Before his death in 2022, director Albert Pyun planned a remake set on an oil rig instead of a prison. It was never made.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0089502",
+      "image": "https://m.media-amazon.com/images/M/MV5BZDY2MzNhYjYtZDk5OC00YTM5LTkxMjMtNTQyMDVmMTdhMGQzXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Albert Pyun reused a character name, \"Brick Bardo,\" in at least eight of his films, including Cyborg (1989) and Radioactive Dreams (1984).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0089502",
+      "image": "https://m.media-amazon.com/images/M/MV5BZDY2MzNhYjYtZDk5OC00YTM5LTkxMjMtNTQyMDVmMTdhMGQzXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5850,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "IMDb lists the 2024 horror film Immaculate as referencing Mean Guns, a late nod to this 1997 prison shoot-'em-up.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 6050,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "In the final standoff, both Christopher Lambert and Ice-T are partly played by doubles. That scene was shot after the two stars had finished their scheduled days.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 6200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Mean Guns was part of a run of late-'90s Ice-T thrillers: Crazy Six (1997), Urban Menace (1999) with Snoop Dogg, and Corrupt (1999). Albert Pyun later made Ticker with Nas.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.genregrinder.com/post/mean-guns-blu-ray-review"
+      },
+      "person": "nm0001384",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjA3ODYyMDQwOV5BMl5BanBnXkFtZTcwNzM3MTAzNw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    }
+  ]
+}
