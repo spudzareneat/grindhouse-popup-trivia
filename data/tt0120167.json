@@ -1,0 +1,357 @@
+{
+  "schema": 1,
+  "imdbId": "tt0120167",
+  "title": "The Sore Losers",
+  "year": 1997,
+  "runtimeSec": 5340,
+  "generatedAt": "2026-12-31T05:05:49.369Z",
+  "facts": [
+    {
+      "t": 75,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director John Michael McCarthy shot The Sore Losers on 16mm film, bouncing between Tupelo, Mississippi and Memphis, Tennessee, in 1996.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2025/08/18/sizzlin-summer-of-side-splitters-2025-the-sore-losers-1997"
+      }
+    },
+    {
+      "t": 200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film was originally going to be called Hoodlum A.D. before it became The Sore Losers.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 340,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Comic books run through this movie for a reason: director John Michael McCarthy started in comics, and the film is a live-action version of one of his own comics.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://366weirdmovies.com/mike-mccarthy-jmm-a-somewhat-lengthy-primer/"
+      }
+    },
+    {
+      "t": 460,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Blackie is played by Jack Yarber, who performs as Jack Oblivian. He co-founded Memphis garage bands The Compulsive Gamblers and The Oblivians.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0643417"
+    },
+    {
+      "t": 580,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director John Michael McCarthy told Cashiers du Cinemart that The Sore Losers cost $31K \"when all was said and done,\" though he admitted that figure probably isn't exact.",
+      "icon": "money",
+      "byline": "John Michael McCarthy — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.cashiersducinemart.com/details/issue-14/article-360/the-wild-world-of-john-michael-mccarthy"
+      }
+    },
+    {
+      "t": 700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director John Michael McCarthy's production company was called Bigbroadguerillamonster.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/sore-losers-1997.htm"
+      }
+    },
+    {
+      "t": 830,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Sore Losers is the only film director John Michael McCarthy didn't self-release. He sold it to Hourglass (formerly Parthenon) \"against my better judgment,\" he told Cashiers du Cinemart.",
+      "icon": "reel",
+      "byline": "John Michael McCarthy — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.cashiersducinemart.com/details/issue-14/article-360/the-wild-world-of-john-michael-mccarthy"
+      }
+    },
+    {
+      "t": 960,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The Moria review site pitched the film as a Russ Meyer-directed remake of Natural Born Killers, and said it feels like channel-surfing exploitation theaters while stoned.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/sore-losers-1997.htm"
+      }
+    },
+    {
+      "t": 1100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Moria reviewer Roog said Jack Oblivian (Jack Yarber), who plays alien hoodlum Blackie, looks like a cross between Beck and a rawer Elvis.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/sore-losers-1997.htm"
+      },
+      "person": "nm0643417"
+    },
+    {
+      "t": 1250,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Moria's review said Kerine Elkins steals the movie as Kerine. It compared her look and presence to Divine and to Shirley Stoler of The Honeymoon Killers (1970).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/sore-losers-1997.htm"
+      },
+      "person": "nm0253871"
+    },
+    {
+      "t": 1515,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The Elder is played by David F. Friedman, a real 1960s exploitation producer. Director John Michael McCarthy cast him in a movie about 1950s-style exploitation.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/sore-losers-1997.htm"
+      }
+    },
+    {
+      "t": 1650,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Swampflix's Brandon Ledet called The Sore Losers \"a lost broadcast from the non-existent film division of Goner Records,\" the Memphis garage-punk label that later reissued its soundtrack.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://swampflix.com/tag/garage-rock/"
+      }
+    },
+    {
+      "t": 1790,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "D'Lana Tunnell plays Goliatha of the Amazones, a motorcycle-riding stripper. She also appeared in McCarthy's Teenage Tupelo (1995) and Shine on Sweet Starlet (1998).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2025/08/18/sizzlin-summer-of-side-splitters-2025-the-sore-losers-1997"
+      },
+      "person": "nm0876661"
+    },
+    {
+      "t": 1950,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Swampflix noted the end credits name the organizers of \"The Sore Losers Bash,\" the local premiere party, and suggested the party mattered almost as much to Memphis as the movie itself.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://swampflix.com/tag/garage-rock/"
+      }
+    },
+    {
+      "t": 2100,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director John Michael McCarthy shot all 17 locations on 25 acres of Memphis land owned by his adopted father. It cost nothing, and he could stage naked runs, dirt catfights and blood splatter freely.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film's title song is by Jack Taylor. The soundtrack also has Guitar Wolf, the Drags, Mick Collins, the Makers and Greg Oblivian, a who's who of '90s garage rock.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.memphisflyer.com/the-sore-losers-a-monstrous-mash-up-rises-from-the-grave/"
+      }
+    },
+    {
+      "t": 2650,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Swampflix's Brandon Ledet traced the film's DNA to EC horror comics and 1950s drive-in B-movies, plus John Waters, exploitation producer David Friedman, Gregg Araki and Russ Meyer.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://swampflix.com/tag/garage-rock/"
+      }
+    },
+    {
+      "t": 2790,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The Royal Pendletons, introduced here as a New Orleans band, perform \"I'm a Sore Loser,\" which also appears on the film's 2018 double-LP soundtrack.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.memphisflyer.com/the-sore-losers-a-monstrous-mash-up-rises-from-the-grave/"
+      }
+    },
+    {
+      "t": 3250,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The Men in Black are played by Guitar Wolf, a Japanese punk band. McCarthy recruited much of his cast from garage bands.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/sciencefiction/sore-losers-1997.htm"
+      }
+    },
+    {
+      "t": 3480,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Japanese trio Guitar Wolf later starred as themselves in the zombie-and-alien rock movie Wild Zero (2000). Wikipedia lists this film and Wild Zero as their two B-grade sci-fi horror movies.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Guitar_Wolf"
+      }
+    },
+    {
+      "t": 3700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director John Michael McCarthy told Femme Fatales magazine in 2000 that he fills his movies with nude women because he knows what sells, and because watching them is great fun.",
+      "icon": "mic",
+      "byline": "John Michael McCarthy — Director",
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3877,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The Men in Black here are played by Japanese punk band Guitar Wolf. The Memphis Flyer says the film gave a portal into the then-unheralded underground music scene.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.memphisflyer.com/the-sore-losers-a-monstrous-mash-up-rises-from-the-grave/"
+      }
+    },
+    {
+      "t": 4150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Before directing, John Michael McCarthy worked at Sun Records and storyboarded The People vs. Larry Flynt (1996). He later sculpted a Johnny Cash statue unveiled in Memphis in 2019.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://366weirdmovies.com/mike-mccarthy-jmm-a-somewhat-lengthy-primer/"
+      },
+      "person": "nm0565184"
+    },
+    {
+      "t": 4400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Memphis Flyer called the film an \"often hilarious Zippin' Pippin ride\" through exploitation and B-movie tropes. McCarthy later made Destroy Memphis (2016), about that roller coaster.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.memphisflyer.com/the-sore-losers-a-monstrous-mash-up-rises-from-the-grave/"
+      }
+    },
+    {
+      "t": 4650,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "McCarthy's next feature, Superstarlet A.D. (2000), was picked up by Troma. Jack Oblivian also appears in it, and its wasteland was filmed on demolished Memphis city blocks.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://366weirdmovies.com/mike-mccarthy-jmm-a-somewhat-lengthy-primer/"
+      }
+    },
+    {
+      "t": 4900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "McCarthy planned a follow-up called Cadavera, about a starlet built from the parts of dead movie stars, if this film got the distribution he wanted. It was never made.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director John Michael McCarthy's Superstarlet A.D. (2000) picks up after this film's apocalyptic finale. He calls it \"Apocalypse Meow.\"",
+      "icon": "link",
+      "byline": "John Michael McCarthy — Director",
+      "source": {
+        "type": "web",
+        "url": "https://www.cashiersducinemart.com/details/issue-14/article-360/the-wild-world-of-john-michael-mccarthy"
+      }
+    },
+    {
+      "t": 5100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film was remastered and screened at Gonerfest 15 in Memphis in 2018. Its soundtrack came out on double LP via Goner Records and Portugal's Chaputa! Records.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.memphisflyer.com/the-sore-losers-a-monstrous-mash-up-rises-from-the-grave/"
+      }
+    },
+    {
+      "t": 5250,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The making of this movie appeared on episode 3 of the Dallas, Texas cable-access show The Hypnotic Eye, from before YouTube existed.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    }
+  ]
+}
