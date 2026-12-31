@@ -1,0 +1,690 @@
+{
+  "schema": 1,
+  "imdbId": "tt0081617",
+  "title": "Terror Train",
+  "year": 1980,
+  "runtimeSec": 5820,
+  "generatedAt": "2026-12-31T05:19:26.507Z",
+  "facts": [
+    {
+      "t": 80,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "This opening frat-party prologue was shot December 22, 1979, the second-to-last day of the shoot, at a real McGill University fraternity house.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 215,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Derek McKinnon (Kenny Hampson) wasn't auditioning. He was taking a friend to a casting call when they asked him to read instead. Four callbacks later he had the lead in a 20th Century Fox film.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0571942",
+      "image": "https://m.media-amazon.com/images/M/MV5BMDFmMDc0NGMtMzQ2My00ZTNkLWI2OTMtMzk1NDY0NzY5ZmY4XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 300,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Jamie Lee Curtis finished Prom Night in Toronto, then went straight to Montreal for Terror Train. In under two years she made Halloween, Prom Night, The Fog and this one.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000130",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjI0MTI0MDk2OV5BMl5BanBnXkFtZTgwODQ4MTE0NDE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 380,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "This was Roger Spottiswoode's first film as director. He had been a film editor for Sam Peckinpah on Straw Dogs, The Getaway and Pat Garrett & Billy the Kid.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0006854",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTMwNDM0OTk5MF5BMl5BanBnXkFtZTcwNTg0MDAxMw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 460,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film cost about $3.5 million. To qualify for Canadian tax credits, it needed a mostly Canadian cast and crew and had to be finished by the end of 1979.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 540,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "20th Century Fox, fresh off Star Wars, spent an estimated $5 million marketing Terror Train. It was the studio's only slasher during the genre's peak years.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 595,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The train is real: Canadian Pacific steam locomotive No. 1293, leased from Vermont's Steamtown Foundation. It was repainted black and silver and renumbered 1881 for the film.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 700,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Ben Johnson (conductor Carne) asked director Roger Spottiswoode for LESS dialogue. His old director John Ford had told him, 'you're not going to need too many words.'",
+      "icon": "mic",
+      "byline": "Ben Johnson",
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0424565",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTQ5NjQ2MTQ0OV5BMl5BanBnXkFtZTcwNDc4NTczNA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 790,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The steam-engine smoke was faked by burning a mix of charcoal and church incense.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 880,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The train never moves in the interior scenes. A crew pushed on each side of the stationary cars to fake the rocking of a moving train.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 960,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Cinematographer John Alcott rewired the whole train with dimmers mounted outside the cars. He sometimes lit actors' faces with tiny medical pen torches.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1045,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The original script had no magician. Producer Sandy Howard loved magic tricks, so one was written in, and Howard recruited illusionist David Copperfield for his film debut.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0004518",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTkwMDk0MTAxNV5BMl5BanBnXkFtZTcwMjk0NTAzMQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1130,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Cinematographer John Alcott had shot A Clockwork Orange, Barry Lyndon and The Shining for Stanley Kubrick. Daily Dead says he shot Terror Train almost entirely at night.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dailydead.com/drive-dust-offs-terror-train-1980/"
+      }
+    },
+    {
+      "t": 1230,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Hart Bochner (prank-loving Doc) later played sleazy yuppie Harry Ellis in Die Hard (1988). His father, Lloyd Bochner, was also an actor.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000952",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTI1MTIwNTk2M15BMl5BanBnXkFtZTYwNjQ2NTEz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Terror Train was David Copperfield's only acting role. He reportedly struggled with his lines and swore he'd never make another movie.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0004518",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTkwMDk0MTAxNV5BMl5BanBnXkFtZTcwMjk0NTAzMQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1380,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Partygoer Vanity was credited as D.D. Winters. She and Jamie Lee Curtis both later dated singer-actor Adam Ant.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1440,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Most posters show the killer in the Groucho Marx mask, but in the film he ditches it before the 25-minute mark.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1510,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Ben Johnson took this part because of Roger Spottiswoode. They met on Sam Peckinpah's The Getaway (1972), where Spottiswoode was an editor.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1570,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "David Copperfield joked that he rents Terror Train from every city's video store and never returns it, hoping to wipe the film and his performance off the planet.",
+      "icon": "mic",
+      "byline": "David Copperfield",
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1650,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Train scenes were shot at night in a Montreal warehouse because the neighborhood was too noisy by day. Shooting ran from 6 pm into the early morning.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1740,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The Groucho-masked killer looks a lot like Robert Shaw's disguised hijacker in the train thriller The Taking of Pelham One Two Three (1974).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1830,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "One night on location was so cold that a film camera froze solid.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1920,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The story needed snow and the crew prayed for it. Several inches fell on the first night of exterior shooting, which some jokingly credited to magician David Copperfield.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2010,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The shoot fell half a day behind and producer Sandy Howard wanted to cut five pages. Producer Harold Greenberg ended the dispute by writing a $25,000 check to cover the overrun.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Four of the five shooting weeks were inside a warehouse in Montreal. The last week was exteriors, with the steam engine taken out into the snow.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2150,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Principal photography began November 21, 1979, the day before Jamie Lee Curtis turned 21. Derek McKinnon says her parents, Janet Leigh and Tony Curtis, visited the set.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "interview",
+        "url": "https://bthroughz.com/btz/2009/0905/derek.html"
+      }
+    },
+    {
+      "t": 2200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jamie Lee Curtis said of Alana: 'She has to be vulnerable... But she also has to have an enormous inner strength.' She called Alana stronger and more defined than her Prom Night role.",
+      "icon": "mic",
+      "byline": "Jamie Lee Curtis",
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0000130",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjI0MTI0MDk2OV5BMl5BanBnXkFtZTgwODQ4MTE0NDE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Rolling Stone dismissed the film but noted its 'marquee talent' (Copperfield, Ben Johnson, Spottiswoode, Alcott, Vanity), who all 'went on to better things.'",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Roger Spottiswoode sent Derek McKinnon, who plays the villain, to boxing lessons to build an angry, aggressive edge for the role.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0571942",
+      "image": "https://m.media-amazon.com/images/M/MV5BMDFmMDc0NGMtMzQ2My00ZTNkLWI2OTMtMzk1NDY0NzY5ZmY4XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Terror Train gets a nod in Wes Craven's Scream (1996), one of many later films and documentaries that reference it.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "A few years after this film, David Copperfield made the Statue of Liberty vanish on TV (1983). Forbes calls him the most commercially successful magician in history.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0004518",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTkwMDk0MTAxNV5BMl5BanBnXkFtZTcwMjk0NTAzMQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Roger Spottiswoode later directed the James Bond film Tomorrow Never Dies (1997) with Pierce Brosnan.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0006854",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTMwNDM0OTk5MF5BMl5BanBnXkFtZTcwNTg0MDAxMw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Ben Johnson won the Best Supporting Actor Oscar for The Last Picture Show (1971). He had first refused the part because he thought the script was dirty.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0424565",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTQ5NjQ2MTQ0OV5BMl5BanBnXkFtZTcwNDc4NTczNA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Roger Ebert gave Terror Train one star out of four, writing that such films 'just don't care. They're a series of sensations, strung together on a plot.'",
+      "icon": "mic",
+      "byline": "Roger Ebert",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3000,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "After Friday the 13th grossed $39.7 million, 20th Century Fox expected $40-50 million from Terror Train. It made about $8 million and the studio called it a huge failure.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3050,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Partygoer Vanity, credited here as D.D. Winters, made this film years before she met Prince and starred in Action Jackson, according to Bands About Movies.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2018/06/13/terror-train-1980"
+      }
+    },
+    {
+      "t": 3100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Terror Train was nominated for Best International Film at the Saturn Awards, and Jamie Lee Curtis for Best Actress. It also got three Genie (Canadian Oscar) nominations.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "A famous 'Gene Shalit' quote about this film ('off the rails if you didn't choo-choose this loco-motion picture') is fake. It came from Mike Delaney of Splathouse, not Shalit.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dailydead.com/drive-dust-offs-terror-train-1980/"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The original tagline was 'Don't waste money on a return fare. You won't be coming back!' In Germany the film was called Monster im Nacht-Express (Monster on the Night Express).",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.grindhousedatabase.com/index.php/Terror_Train"
+      }
+    },
+    {
+      "t": 3400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Tubi's 2022 remake of Terror Train, also shot in Montreal, debuted at No. 1 on Tubi and was its most popular title on Halloween 2022. Rotten Tomatoes gave it 8%.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "By 1980-81 the slasher market was oversaturated, according to writer David Grove. Terror Train competed with Prom Night, Maniac, My Bloody Valentine, The Burning and more.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3600,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Leonard Maltin's Movie Guide gave Terror Train two stars. It said the stylish photography and the killer donning each victim's costume lift it above most slashers.",
+      "icon": "mic",
+      "byline": "Leonard Maltin",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Film scholar John Kenneth Muir argues that magic, 'the gulf between reality and illusion', organizes the whole film: characters who see through illusions survive and those who don't die.",
+      "icon": "mic",
+      "byline": "John Kenneth Muir",
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3800,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Rotten Tomatoes gives Terror Train 47% and Metacritic 42 out of 100. It is still considered a cult classic.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film's observation car, the Denehotso, survives and is now at the Arizona Railway Museum in Chandler, Arizona.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jamie Lee Curtis later won a BAFTA for Trading Places (1983), a Golden Globe for True Lies (1994) and an Oscar for Everything Everywhere All at Once (2022).",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0000130",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjI0MTI0MDk2OV5BMl5BanBnXkFtZTgwODQ4MTE0NDE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "After filming, the steam locomotive was repainted black, gold and red. In 1982 heavy snow collapsed its Vermont storage building roof onto it, but it was repaired and ran excursions again in 1983.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Canadian_Pacific_1293"
+      }
+    },
+    {
+      "t": 4250,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Composer John Mills-Cockell recorded the score twice. Fox music chief Lionel Newman wanted a bigger sound, so a 65-piece orchestra at Abbey Road replaced the first 40-plus-player version.",
+      "icon": "boombox",
+      "byline": "John Mills-Cockell — Composer",
+      "source": {
+        "type": "interview",
+        "url": "https://rue-morgue.com/?p=79401"
+      }
+    },
+    {
+      "t": 4400,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Derek McKinnon said his favorite scene to shoot was killing Hart Bochner's character Doc, because Bochner irritated him so much during filming.",
+      "icon": "skull",
+      "byline": "Derek McKinnon",
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0571942",
+      "image": "https://m.media-amazon.com/images/M/MV5BMDFmMDc0NGMtMzQ2My00ZTNkLWI2OTMtMzk1NDY0NzY5ZmY4XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4550,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Producer Daniel Grodnik was friends with Halloween's director John Carpenter and producer Debra Hill. He told them his 'Halloween on a train' idea, and both gave their blessing.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Roger Spottiswoode insisted on a railway-track rhythm in the music. Composer John Mills-Cockell said he rationed it: 'You can't have the sound of the train going on all the time.'",
+      "icon": "mic",
+      "byline": "John Mills-Cockell — Composer",
+      "source": {
+        "type": "interview",
+        "url": "https://rue-morgue.com/?p=79401"
+      }
+    },
+    {
+      "t": 4950,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Terror Train was once called Terrible Train, Switchback and Train to Terror. Jamie Lee Curtis preferred Switchback and thought Terror Train was 'gimmicky.'",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Producer Harold Greenberg, who wrote the $25,000 check for this film, also produced Porky's. Roger Ebert said Porky's success made Hollywood swap teen slashers for teen sex comedies.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://dailydead.com/drive-dust-offs-terror-train-1980/"
+      }
+    },
+    {
+      "t": 5150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Derek McKinnon, who plays the killer, says the original ending had a hand rising from the water. It was cut because it looked too much like Carrie.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "interview",
+        "url": "https://bthroughz.com/btz/2009/0905/derek.html"
+      }
+    },
+    {
+      "t": 5300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "In the final fight, Jamie Lee Curtis slammed a cage door into a stuntman's face. The crew had forgotten to swap in a collapsible door, and a metal spoke punctured it. She left the set for two days.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5440,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Derek McKinnon said the script had him kiss Ben Johnson while disguised. He refused until Johnson called him into his trailer and said he was fine with it. The scene was shot, then cut.",
+      "icon": "mic",
+      "byline": "Derek McKinnon",
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0571942",
+      "image": "https://m.media-amazon.com/images/M/MV5BMDFmMDc0NGMtMzQ2My00ZTNkLWI2OTMtMzk1NDY0NzY5ZmY4XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5580,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The kiss was Jamie Lee Curtis's idea. She wanted to add tenderness to a film that was mostly action and a killer.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0000130",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjI0MTI0MDk2OV5BMl5BanBnXkFtZTgwODQ4MTE0NDE@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "On the last day of shooting, a stuntman couldn't stand the freezing river for the final fall, so art director Guy Comtois took the plunge as the body.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    }
+  ]
+}
