@@ -1,0 +1,359 @@
+{
+  "schema": 1,
+  "imdbId": "tt0091560",
+  "title": "Mountaintop Motel Massacre",
+  "year": 1983,
+  "runtimeSec": 5700,
+  "generatedAt": "2026-12-31T05:42:14.512Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "This film played theaters under three titles: Mountaintop Motel (1983), Horrors at Mountaintop Motel (1984), then Mountaintop Motel Massacre when New World Pictures grabbed it in 1986.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 160,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film's tagline: \"Please do not disturb Evelyn. She already is.\"",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 420,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The campy New World poster promised a wink-wink horror comedy, but Mondo Digital says the film itself is \"fairly serious and gritty throughout.\"",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/mountaintop"
+      }
+    },
+    {
+      "t": 726,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Evelyn's actress Anna Chappell was born Anna Oksanen in Canada and was a longtime Shreveport stage actress. This and The Man in the Moon (1991) were her only two feature films.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0152587"
+    },
+    {
+      "t": 790,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Bill Thurman, who plays Reverend Bill McWilley, was Coach Popper in Peter Bogdanovich's The Last Picture Show (1971) and also turned up in Close Encounters of the Third Kind.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0862174",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjEwODMyMDg5NF5BMl5BanBnXkFtZTgwNDE1NDAxMDI@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "VHS Heaven puts the budget of Mountaintop Motel Massacre at about $165,000, roughly $500,000 in today's money. Not much to build a motel full of snakes, rats and roaches.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://vhs-heaven.com/1983/mountaintop-motel-massacre/"
+      }
+    },
+    {
+      "t": 1070,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The motel was a real abandoned fishing camp near Cross Lake in Shreveport, Louisiana. The cabin interiors had to be repainted and redressed before shooting.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 1180,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Major Brock, who plays carpenter Melvin Crenshaw, had no acting experience. He'd worked 31 years as a Delta Airlines baggage handler until director Jim McCullough Sr. talked him into the role.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://scopophiliamovieblog.com/2020/10/25/mountaintop-motel-massacre-1983/"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Bill Thurman (Reverend Bill McWilley) donated his worn-out cowboy boots to a Dallas wax museum so its Old West figures would look authentic. He also served in the Marines in World War II.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0862174",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjEwODMyMDg5NF5BMl5BanBnXkFtZTgwNDE1NDAxMDI@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Jim McCullough Sr. earlier worked as an actor, in Teenage Monster (1958) and as a driver in The Love Bug, before moving behind the camera.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Jim_McCullough_Sr."
+      },
+      "person": "nm0567165"
+    },
+    {
+      "t": 2000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Before directing this film, Jim McCullough Sr. produced Creature from Black Lake (1976) and was an associate producer on the family classic Where the Red Fern Grows (1974).",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Jim_McCullough_Sr."
+      },
+      "person": "nm0567165"
+    },
+    {
+      "t": 2300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Jim McCullough Sr. self-released the film: it opened in Opelousas, Louisiana on July 15, 1983, then in Jackson, Mississippi in December 1984, years before New World Pictures stepped in.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2600,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "It was a family affair: Jim McCullough Jr. wrote the script and his father, Jim McCullough Sr., directed. The Shreveport duo made nearly thirty movies together.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://morbidlybeautiful.com/mountaintop-motel-massacre/"
+      }
+    },
+    {
+      "t": 2812,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The sickle verse Evelyn reads is Revelation 14:17, a vision of angels carrying out divine justice.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The New York Times' Nina Darnton was unimpressed in 1986, writing that the blood was \"too phony and the acting too much on the level of a bad high school play.\"",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The woman on the poster isn't Anna Chappell, the actress who plays killer Evelyn in the film. The art sold a campy slasher that the movie mostly isn't.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://scopophiliamovieblog.com/2020/10/25/mountaintop-motel-massacre-1983/"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "TV Guide compared the gore effects to those of Herschell Gordon Lewis, the godfather of splatter, adding that a slasher film is a slasher film no matter how good it looks.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3450,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Mondo Digital places this film in the same lonely-motel company as Psycho III, Vacancy and Bad Times at the El Royale, calling it a \"slash-happy Southern potboiler.\"",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/mountaintop"
+      }
+    },
+    {
+      "t": 3600,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "On the artwork, Evelyn's daughter's name is spelled \"Lorri,\" but the credits list her character as \"Lorie.\"",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3750,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "VHS Heaven suggests the word \"Massacre\" was added to the title as a marketing nod to The Texas Chain Saw Massacre (1974). The film's regional runs had simply been called Mountaintop Motel.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://vhs-heaven.com/1983/mountaintop-motel-massacre/"
+      }
+    },
+    {
+      "t": 3900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Critic John Stanley gave the film one star out of four in his Creature Features guide, calling it derivative of Psycho.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4100,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The underground tunnels weren't underground: the crew built makeshift sets above ground and covered them with visqueen plastic to keep the light out.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4250,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Mondo Digital argues it counts as a golden-age slasher despite its 1986 U.S. release, because it was shot and shown in regional theaters years earlier.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/mountaintop"
+      }
+    },
+    {
+      "t": 4400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Film scholar Brian Albright called it a \"surprisingly fun and creepy backwoods flick\" that is really a pseudo-supernatural thriller with some good scares and gore effects.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The New York Daily News pun-ned that the \"chief 'vacancy' here\" lay \"between the McCulloughs' ears.\" The Dayton Daily News' Terry Lawson said it bordered on parody.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4850,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film is name-checked in the 1988 movie Remote Control and in the 2019 documentary Massacre, Massacre, Massacre!, which pairs it with Drive-In Massacre.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "For New World's bloodier reshoot, the McCullough filmmakers came back for just a two-day shoot, three years after the original production wrapped.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://assignmentx.com/2019/blu-ray-review-mountaintop-motel-massacre"
+      }
+    },
+    {
+      "t": 5100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Production designer Drew Edward Hunter didn't just rebuild sets for the 1986 reshoot. Mondo Digital says he also contributed written material for the new, gorier finale.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/mountaintop"
+      }
+    },
+    {
+      "t": 5300,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "New World's Roger Corman felt the original death scene wasn't violent enough. A tunnel set was rebuilt for a reshoot that gave Evelyn a near-decapitation.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5520,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "In the original 1983 ending, the sheriff simply shoots Evelyn once. The Dutch RCV VHS carried that quieter version, before Corman's gorier reshoot.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    }
+  ]
+}
