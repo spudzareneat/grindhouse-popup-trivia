@@ -1,0 +1,383 @@
+{
+  "schema": 1,
+  "imdbId": "tt0089501",
+  "title": "Screwballs II",
+  "year": 1985,
+  "runtimeSec": 5520,
+  "generatedAt": "2026-12-31T05:35:24.979Z",
+  "facts": [
+    {
+      "t": 65,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The opening exercise dance number in Screwballs II was reportedly knocked out in a single day of shooting.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 130,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Screwballs II, also released as Loose Screws, was one of the first films released by Roger Corman's new distribution company, Concorde Pictures.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 175,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The theme song, 'Loose Screws (Breakin' Away)' by Errol Francis and the Francis Factor, was never officially released. A fan ripped it from the film's opening credits.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.screenslate.com/articles/screwballing-reluctant-mr-screwballs-rafal-zielinski-conversation-michael-m-bilandic"
+      }
+    },
+    {
+      "t": 260,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Goof alert: during the opening credits, the main characters seem to drive down the very same stretch of road well over ten times.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 330,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The first Screwballs (1983) was originally titled Hide the Salami. Jim Wynorski and Linda Shayne wrote it after Roger Corman asked Shayne for a cheap teen sex comedy.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Screwballs"
+      }
+    },
+    {
+      "t": 400,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Annie McAuley, who plays Nikki Nystroke, was a former international fashion and swimsuit model before acting.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Schlock Pit calls Loose Screws a sequel 'in name only.' Michael Cory got sole screenplay credit, and the cast and setting differ from the 1983 Screwballs.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://theschlockpit.com/2020/02/29/into-the-valet-rafal-zielinski-screwballs-1983/"
+      }
+    },
+    {
+      "t": 600,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Rafal Zielinski called the Screwballs sequels 'a total embarrassment,' but said he decided to make them as great as he could and see them as 'like Archie comics.'",
+      "icon": "mic",
+      "byline": "Rafal Zielinski — Director",
+      "source": {
+        "type": "interview",
+        "url": "https://www.screenslate.com/articles/screwballing-reluctant-mr-screwballs-rafal-zielinski-conversation-michael-m-bilandic"
+      },
+      "person": "nm0956205"
+    },
+    {
+      "t": 710,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Mike MacDonald, who plays the tyrannical Principal Arsenault, became a Canadian stand-up legend. As of 2007 he was the only comedian to perform at every Just for Laughs festival.",
+      "icon": "star",
+      "byline": "Mike MacDonald",
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Mike_MacDonald_(comedian)"
+      }
+    },
+    {
+      "t": 900,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The first Screwballs (1983) was made for about $800,000. Roger Corman put in $500,000 and it grossed about $2.08 million in US theaters, enough to justify this sequel.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Screwballs"
+      }
+    },
+    {
+      "t": 975,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Cynthia 'Cyd' Belliveau, who plays French teacher Mona Lott, entered Miss Teen Canada in 1982 and Miss Canada in 1983. She also worked as a TV news reporter in Kitchener.",
+      "icon": "star",
+      "byline": "Cynthia Belliveau",
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Cynthia_Belliveau"
+      }
+    },
+    {
+      "t": 1200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Variety called the first Screwballs 'a poor man's Porky's,' and Roger Ebert gave it one star out of four. Screwballs II kept the formula going anyway.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Screwballs"
+      }
+    },
+    {
+      "t": 1340,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Before comedy, Mike MacDonald (Principal Arsenault) toured Canada as a rock drummer. He also worked as a drive-in restaurant employee and a ballroom dance instructor.",
+      "icon": "star",
+      "byline": "Mike MacDonald",
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Mike_MacDonald_(comedian)"
+      }
+    },
+    {
+      "t": 1480,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Continuity slip: the bathtub girl played by Cindy Fidler is seen exercising in the dorm room just before she somehow appears already in the bathroom.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1640,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Alan Deveau (Hugh G. Rection) and Jason Warren (Marvin Eatmore) had both appeared in the original 1983 Screwballs. Plans to bring back all four original actors were reportedly dropped.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Screwballs II was shot around Ontario, in Toronto, Aurora and Unionville.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2100,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Director Rafal Zielinski says he proposed the song 'Do the Screw' himself, and the team hired a choreographer and a local rock musician to make it happen.",
+      "icon": "boombox",
+      "byline": "Rafal Zielinski — Director",
+      "source": {
+        "type": "interview",
+        "url": "https://www.screenslate.com/articles/screwballing-reluctant-mr-screwballs-rafal-zielinski-conversation-michael-m-bilandic"
+      },
+      "person": "nm0956205"
+    },
+    {
+      "t": 2300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film's music was handled by Fred Mollin. He co-produced Dan Hill's 1977 hit 'Sometimes When We Touch' after moving to Toronto in 1971.",
+      "icon": "boombox",
+      "byline": "Fred Mollin",
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Fred_Mollin"
+      }
+    },
+    {
+      "t": 2500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Production budget on Screwballs II was about $945,000, only slightly more than the original film.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 2900,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Corman's rules for the first Screwballs reportedly included 'twelve shots of naked breasts,' according to director Rafal Zielinski. He studied under cinema verite pioneer Richard Leacock at MIT.",
+      "icon": "censor",
+      "byline": "Rafal Zielinski — Director",
+      "source": {
+        "type": "interview",
+        "url": "https://www.screenslate.com/articles/screwballing-reluctant-mr-screwballs-rafal-zielinski-conversation-michael-m-bilandic"
+      },
+      "person": "nm0956205"
+    },
+    {
+      "t": 3100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Composer Fred Mollin soon moved from sex comedies to TV. He went on to score Friday the 13th: The Series, Forever Knight and Beverly Hills, 90210 after starting in 1985.",
+      "icon": "boombox",
+      "byline": "Fred Mollin",
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Fred_Mollin"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Los Angeles Times said the film pushed the formula further than usual, and that writer Michael Cory had come up with 'the lewdest language this side of Hustler.'",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Bryan Genesse (Brad Lovett) was born in Hamilton, Ontario and grew up in nearby Welland. Screwballs II (1985) was his first lead role in a film.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Bryan_Genesse"
+      },
+      "person": "nm0312768",
+      "image": "https://m.media-amazon.com/images/M/MV5BYmE0YTUyOGItYjgwZi00ZmUwLWFmNTAtN2Y0MjRiMWM5OWMwXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Bryan Genesse (Brad Lovett) later became a martial arts action star on TV's Street Justice. He holds a black belt in Brazilian jiu-jitsu under master Jean Jacques Machado.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0312768",
+      "image": "https://m.media-amazon.com/images/M/MV5BYmE0YTUyOGItYjgwZi00ZmUwLWFmNTAtN2Y0MjRiMWM5OWMwXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Bryan Genesse (Brad Lovett) later played Rocco Carner on the soap The Bold and the Beautiful. He was also in Blake Edwards' Skin Deep (1989).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Bryan_Genesse"
+      },
+      "person": "nm0312768",
+      "image": "https://m.media-amazon.com/images/M/MV5BYmE0YTUyOGItYjgwZi00ZmUwLWFmNTAtN2Y0MjRiMWM5OWMwXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Rafal Zielinski later shot Valet Girls for Empire Pictures in just twelve days, and Spellcaster in a Roman castle with 1980s pop star Adam Ant.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.screenslate.com/articles/screwballing-reluctant-mr-screwballs-rafal-zielinski-conversation-michael-m-bilandic"
+      },
+      "person": "nm0956205"
+    },
+    {
+      "t": 4300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "After this film, Cynthia Belliveau (French teacher Mona Lott) played Terri Morgan on the TV series E.N.G. for 69 episodes. She earned a 1998 Gemini nomination for Wind at My Back.",
+      "icon": "trophy",
+      "byline": "Cynthia Belliveau",
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Cynthia_Belliveau"
+      }
+    },
+    {
+      "t": 4500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Quentin Tarantino is a fan of the Screwballs films and, according to Zielinski, calls the director 'Mr. Screwballs.'",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.screenslate.com/articles/screwballing-reluctant-mr-screwballs-rafal-zielinski-conversation-michael-m-bilandic"
+      },
+      "person": "nm0956205"
+    },
+    {
+      "t": 4700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Roger Corman sold New World Pictures in January 1983, then launched Concorde Pictures. Concorde later became New Concorde and now belongs to Shout! Studios, which has owned it since 2018.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/New_Concorde"
+      }
+    },
+    {
+      "t": 4900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The series didn't end here: a third film, Screwball Hotel, followed in 1988.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5400,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Credits quirk: Bryan Genesse's first name is spelled 'Bryan' in the opening credits but 'Brian' in the closing credits.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0312768",
+      "image": "https://m.media-amazon.com/images/M/MV5BYmE0YTUyOGItYjgwZi00ZmUwLWFmNTAtN2Y0MjRiMWM5OWMwXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    }
+  ]
+}
