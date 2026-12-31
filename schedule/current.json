@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "fetchedAt": "2026-12-31T01:00:00.281Z",
+  "fetchedAt": "2026-12-31T05:00:03.616Z",
   "postId": "t3_1yx2svp",
   "title": "New Years Weekend Grindhouse Schedule - Fri 1/1 - Sun 1/3",
   "publishedAt": "2026-12-30T06:10:58+00:00",
@@ -163,7 +163,7 @@
                 "links": {
                   "imdb": "https://www.imdb.com/title/tt0120167/",
                   "letterboxd": "https://letterboxd.com/imdb/tt0120167",
-                  "wiki": "https://en.wikipedia.org/wiki/Guitar_Wolf"
+                  "wiki": "https://en.wikipedia.org/wiki/Christina_Moore"
                 },
                 "partial": true
               }
@@ -912,7 +912,7 @@
                 "links": {
                   "imdb": "https://www.imdb.com/title/tt0089501/",
                   "letterboxd": "https://letterboxd.com/imdb/tt0089501",
-                  "wiki": "https://en.wikipedia.org/wiki/Screwballs_II"
+                  "wiki": null
                 },
                 "partial": true
               }
@@ -1001,7 +1001,7 @@
                 "links": {
                   "imdb": "https://www.imdb.com/title/tt0074653/",
                   "letterboxd": "https://letterboxd.com/imdb/tt0074653",
-                  "wiki": null
+                  "wiki": "https://en.wikipedia.org/wiki/The_Human_Tornado"
                 },
                 "partial": true
               }
@@ -2218,7 +2218,7 @@
                 "links": {
                   "imdb": "https://www.imdb.com/title/tt7127700/",
                   "letterboxd": "https://letterboxd.com/imdb/tt7127700",
-                  "wiki": null
+                  "wiki": "https://en.wikipedia.org/wiki/List_of_American_films_of_2018"
                 },
                 "partial": true
               }
