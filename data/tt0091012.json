@@ -1,0 +1,367 @@
+{
+  "schema": 1,
+  "imdbId": "tt0091012",
+  "title": "Equalizer 2000",
+  "year": 1987,
+  "runtimeSec": 5100,
+  "generatedAt": "2026-12-31T05:09:08.392Z",
+  "facts": [
+    {
+      "t": 100,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The opening crawl says North Alaska, but it was shot in the Philippines. Director Cirio H. Santiago's desert stood in for the frozen north.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/equalizer.html"
+      }
+    },
+    {
+      "t": 300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Writer and actor Frederick Bailey says he set the story in Alaska because he was tired of night shoots. He also says Anthony Mann's western Winchester '73 inspired the script.",
+      "icon": "mic",
+      "byline": "Frederick Bailey — Writer",
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/equalizer.html"
+      },
+      "person": "nm0047264"
+    },
+    {
+      "t": 600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Equalizer 2000 is a loose follow-up to Wheels of Fire (1985). It reuses the fascist military government called The Ownership, and Frederick Bailey wrote both films.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/equalizer.html"
+      }
+    },
+    {
+      "t": 700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film is also known as Defender 2000, a title used on some releases of this post-apocalyptic gunfest.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 879,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Robert Patrick (Deke) called director Cirio H. Santiago's Philippine B-movies his \"film school.\" They helped him earn his SAG card before Die Hard 2 and Terminator 2.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Robert_Patrick"
+      },
+      "person": "nm0001598",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzAwNGRlMzYtMWIxNS00ZDJkLWEzZDEtOGJkN2M1NGM4MmVhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1000,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Robert Patrick (Deke) later became the liquid-metal T-1000 in Terminator 2 (1991). Here he plays a scuzzy gang henchman, in only his second film.",
+      "icon": "star",
+      "byline": "Robert Patrick — Deke",
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001598",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzAwNGRlMzYtMWIxNS00ZDJkLWEzZDEtOGJkN2M1NGM4MmVhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1050,
+      "rank": 3,
+      "anchor": "scene",
+      "text": "Star Richard Norton was a bodyguard for Rod Stewart, David Bowie and Fleetwood Mac before acting. Linda Ronstadt encouraged him to try movies.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0636280"
+    },
+    {
+      "t": 1250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Cirio H. Santiago said he made four Mad Max-style desert movies in Ilocos Norte, in the northern Philippines. That region's dunes are why the wasteland looks so convincing.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bamboogodsandbionicboys.blogspot.com/2009/05/cirio-h-santiago-interviews.html"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Equalizer gun is based on a Colt Model 653 carbine. The prop adds a grenade launcher, shotgun barrels on top and missile launchers underneath, according to the Internet Movie Firearms Database.",
+      "icon": "crosshair",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2019/09/23/equalizer-2000-1987"
+      }
+    },
+    {
+      "t": 1700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Producer Roger Corman's rule for his Philippine shoots, as director Cirio H. Santiago recalled it: \"After four weeks there's no more money, so shoot the beginning and the end first.\"",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bamboogodsandbionicboys.blogspot.com/2009/05/cirio-h-santiago-interviews.html"
+      }
+    },
+    {
+      "t": 1850,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The Equalizer's grenade and missile launchers fire with no muzzle flash. The hissing sound is more like a blast of compressed air, per the Internet Movie Firearms Database.",
+      "icon": "crosshair",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bandsaboutmovies.com/2019/09/23/equalizer-2000-1987"
+      }
+    },
+    {
+      "t": 1900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Corinne Wahl (Karen), who was billed as Corinne Alphen elsewhere, was Penthouse Pet of the Month twice (1978 and 1981). She was named 1982 Pet of the Year.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0906250"
+    },
+    {
+      "t": 2050,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Robert Patrick (Deke) was the model for Dale Gribble, the conspiracy-obsessed exterminator on the animated series King of the Hill, according to IMDb.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001598",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzAwNGRlMzYtMWIxNS00ZDJkLWEzZDEtOGJkN2M1NGM4MmVhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Corinne Wahl (Karen) later became a certified professional Tarot card reader, as is her sister Robin.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0906250"
+    },
+    {
+      "t": 2400,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Star Richard Norton (Slade) was once considered for the role of Martin Riggs in Lethal Weapon, the part that made Mel Gibson a buddy-cop star.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0636280"
+    },
+    {
+      "t": 2600,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Richard Norton (Slade) went on to play the Prime Imperator in Mad Max: Fury Road (2015). This film was often written off as a Mad Max rip-off.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/equalizer.html"
+      },
+      "person": "nm0636280"
+    },
+    {
+      "t": 2800,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The 2013 game Far Cry 3: Blood Dragon, a neon parody of 80s action movies, references Equalizer 2000. So does the 2019 documentary In Search of the Last Action Heroes.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3000,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Quentin Tarantino collects director Cirio H. Santiago's films. He based some Kill Bill characters on Santiago's 1978 movie Death Force.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Cirio_H._Santiago"
+      },
+      "person": "nm0379391",
+      "image": "https://m.media-amazon.com/images/M/MV5BOTZmMzQ0ZWMtMGQ2MC00ZDM5LWI2MjYtM2Q4MjE3NmZlMmMxXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3150,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Santiago's other post-apocalyptic films include Wheels of Fire and Dune Warriors. He said the Mad Max films ran on oil, so his Stryker ran on water: \"he who controls the water controls the wasteland.\"",
+      "icon": "radioactive",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://bamboogodsandbionicboys.blogspot.com/2009/05/cirio-h-santiago-interviews.html"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Cirio H. Santiago has directed 15 films with an exploding helicopter, the most of any director, according to the Exploding Helicopter website.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0379391",
+      "image": "https://m.media-amazon.com/images/M/MV5BOTZmMzQ0ZWMtMGQ2MC00ZDM5LWI2MjYtM2Q4MjE3NmZlMmMxXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Cirio H. Santiago broke in by supervising production on Roger Corman's Big Doll House (1971). He became so close to Corman that he was godfather to Corman's children.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Cirio_H._Santiago"
+      },
+      "person": "nm0379391",
+      "image": "https://m.media-amazon.com/images/M/MV5BOTZmMzQ0ZWMtMGQ2MC00ZDM5LWI2MjYtM2Q4MjE3NmZlMmMxXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "French author Claude Gailard's post-apocalyptic book After the World Ends says the film benefits from muscular Richard Norton, Robert Patrick in his second film and Corinne Wahl.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Cirio H. Santiago kept costs low with cheap Filipino labor and varied locations, from deserts to jungles. That is how Equalizer 2000 got a wasteland on a B-movie budget.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Cirio_H._Santiago"
+      },
+      "person": "nm0379391",
+      "image": "https://m.media-amazon.com/images/M/MV5BOTZmMzQ0ZWMtMGQ2MC00ZDM5LWI2MjYtM2Q4MjE3NmZlMmMxXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Mondo Digital called it \"one of the most entertaining and ridiculous\" cheap post-nuke movies. It also called it \"by far the most well-known entry\" in the 80s Filipino wasteland cycle.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/equalizer.html"
+      }
+    },
+    {
+      "t": 4200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Variety's reviewer 'Gerz.' called it a 'laugher from the start'. The reviewer said viewers would care more about the heroes' muscles, black leather and blow-dry hairdos.",
+      "icon": "mic",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4350,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Robert Patrick reportedly threw up after shooting his final scene as villain Deke, so thoroughly had he thrown himself into the role, according to Mondo Digital.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/equalizer.html"
+      },
+      "person": "nm0001598",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzAwNGRlMzYtMWIxNS00ZDJkLWEzZDEtOGJkN2M1NGM4MmVhXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 4500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "It skipped US theaters and went to video. MGM/UA Home Video released it on May 19, 1987, in an R-rated cut trimmed by roughly ten minutes.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4800,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The British New Dimension VHS was uncut. The German 18-rated tape lost about 3.5 minutes of violence.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4950,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The full original cut came back on Code Red Blu-ray in 2015. The old MGM/UA VHS had been trimmed by about nine minutes, to 76 minutes, according to Mondo Digital.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://mondo-digital.com/equalizer.html"
+      }
+    }
+  ]
+}
