@@ -1,0 +1,380 @@
+{
+  "schema": 1,
+  "imdbId": "tt0091343",
+  "title": "The Kindred",
+  "year": 1987,
+  "runtimeSec": 5580,
+  "generatedAt": "2026-12-31T05:54:50.670Z",
+  "facts": [
+    {
+      "t": 300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The budget was about $2.5 million. The film grossed roughly $2.4 million, according to TMDB.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 455,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Rod Steiger (Dr. Phillip Lloyd) won the Best Actor Oscar for In the Heat of the Night (1967). He was also offered the title role in Patton and turned it down, which he called his dumbest career move.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001768",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTk0NjQ1OTUxNl5BMl5BanBnXkFtZTYwNDA3NjA2._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 508,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "Kim Hunter (Amanda Hollins) was once under contract to producer David O. Selznick, who suggested her stage name. This film shot its interiors at Selznick's old Culver Studios.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001375",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjU3NzI3NjM0Ml5BMl5BanBnXkFtZTcwNjIxMjcxOA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 600,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Kim Hunter (Amanda Hollins) won the Best Supporting Actress Oscar as Stella in A Streetcar Named Desire (1951). She was also Dr. Zira in the original Planet of the Apes (1968).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0001375",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjU3NzI3NjM0Ml5BMl5BanBnXkFtZTcwNjIxMjcxOA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 900,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Five writers are credited, but JoBlo reports the co-directors Jeffrey Obrow and Stephen Carpenter did most of the writing, with the others adding scenes here and there.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/the-kindred-best-horror/"
+      }
+    },
+    {
+      "t": 1100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "David Allen Brooks (John Hollins) taught school on a Navajo reservation in Arizona before acting. He later turned up in Manhunter (1986) and The Doors (1991).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0111944",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTI4Mjc0MDk1OV5BMl5BanBnXkFtZTYwMzkwMzY2._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1303,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Amanda Pays (Melissa Leftridge) later played Dr. Tina McGee in both the 1990 and 2014 versions of The Flash. She is also known as Theora Jones in Max Headroom.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0005301",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTY4MjEzMjkyMl5BMl5BanBnXkFtZTcwNTM1MjEyNw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The open-source video codec Theora is named after Amanda Pays' Max Headroom character, Theora Jones. Pays plays Melissa Leftridge here.",
+      "icon": "robot",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0005301",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTY4MjEzMjkyMl5BMl5BanBnXkFtZTcwNTM1MjEyNw@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The creature work is all practical: rubber monsters, latex and slime, with no CGI. JoBlo's retrospective praises the gore and creature design.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.joblo.com/the-kindred-best-horror/"
+      }
+    },
+    {
+      "t": 1924,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The creature hiding in a watermelon came from Psycho writer Joseph Stefano, who contributed to the screenplay.",
+      "icon": "skull",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2000,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Actress Susan Emshwiller made her screen debut in The Kindred.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Sharon Raymond is played by Talia Balsam, daughter of actor Martin Balsam. She later played Mona Sterling on Mad Men.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0051104",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTA1MDQ0NDUxMDJeQTJeQWpwZ15BbWU4MDczMTkyMzAy._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Kindred got a shout-out in the 1987 comedy Adventures in Babysitting. It was also referenced in Evil Ed (1995), a spoof about a film editor who goes mad cutting horror movies.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2400,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "The monster Anthony was designed by Michael McCracken Sr. He had earlier built the gremlin for the fourth segment of Twilight Zone: The Movie.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2650,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Kim Hunter (Amanda Hollins) was blacklisted in the 1950s as a supposed Communist sympathizer. Her 1962 court testimony against the publishers of Red Channels helped clear other accused performers.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001375",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjU3NzI3NjM0Ml5BMl5BanBnXkFtZTcwNjIxMjcxOA@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Richard Scheib of Moria gave the film two stars. He praised the makeup effects, including Amanda Pays' fish-like transformation and a goblin in a jar, but called Rod Steiger's performance overacting.",
+      "icon": "alien",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moriareviews.com/horror/kindred.htm"
+      }
+    },
+    {
+      "t": 3000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Kindred reportedly outgrossed another creature feature of its era, Stuart Gordon's From Beyond. It had then gone largely unavailable after its VHS release until Synapse's Blu-ray.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://horror-movie-a-day.blogspot.com/2022/10/the-kindred.html"
+      }
+    },
+    {
+      "t": 3200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Most interiors were shot on a soundstage at Culver Studios. Gone With the Wind, Rebecca and Citizen Kane were also filmed there.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3350,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Brian J. Dillard of AllMovie said The Kindred \"remains watchable in spite of its weaknesses.\" He praised its visual effects, music and Gothic trappings but dinged its plot holes.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "David Allen Brooks (John Hollins) was a late replacement. The first actor cast wasn't working out, so Brooks was offered the part deep into the shoot, on condition he could start the next day.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0111944",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTI4Mjc0MDk1OV5BMl5BanBnXkFtZTYwMzkwMzY2._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3650,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Rod Steiger loathed Marlon Brando after the taxi scene in On the Waterfront. Brando left early, so director Elia Kazan stood in off-camera for Steiger's close-ups. Steiger used the anger in the scene.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001768",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTk0NjQ1OTUxNl5BMl5BanBnXkFtZTYwNDA3NjA2._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Co-director Stephen Carpenter was reportedly an early writer on the first drafts of the original Ocean's Eleven screenplay. He later co-wrote Blue Streak (1999).",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0139461"
+    },
+    {
+      "t": 4200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Obrow and Carpenter's earlier films include The Dorm That Dripped Blood. They met as students at UCLA and worked together there with producer Stacey Giachino.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Jeffrey Obrow later became a professor at the USC School of Cinematic Arts. He has also produced music videos with Propaganda Films.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0643539"
+    },
+    {
+      "t": 4600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "After over a decade of legal tangles, Synapse Films announced in September 2017 that it would release the film. The Blu-ray finally arrived on December 14, 2021, from a new 4K scan.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 4800,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "Rod Steiger did his own stunt when he was doused with a 55-gallon drum of methyl cellulose slime. Reviewer Cody Hamman of JoBlo says Steiger stood and took the goo with no stand-in.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0001768",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTk0NjQ1OTUxNl5BMl5BanBnXkFtZTYwNDA3NjA2._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The US theatrical cut was trimmed for an R rating. Cut were a shot of a tentacle going into a woman's nose and the monster opening its belly as it dies.",
+      "icon": "censor",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 5100,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Directors Jeffrey Obrow and Stephen Carpenter made The Dorm That Dripped Blood, The Power and The Kindred together. They reunited one last time for Servants of Twilight (1991).",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://horror-movie-a-day.blogspot.com/2022/10/the-kindred.html"
+      }
+    },
+    {
+      "t": 5200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The New York Times' Caryn James called it a disjointed, jigsaw-puzzle movie full of borrowed characters, subplots and special effects. Rotten Tomatoes lists 44% positive reviews.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5350,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "TV Guide gave The Kindred one star out of five. It called the plot overly complicated and unengaging, and the special effects uneven.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 5480,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "It was shot largely in Los Angeles. The exterior locations include Mentryville, California.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    }
+  ]
+}
