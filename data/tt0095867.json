@@ -1,0 +1,492 @@
+{
+  "schema": 1,
+  "imdbId": "tt0095867",
+  "title": "Picasso Trigger",
+  "year": 1988,
+  "runtimeSec": 5940,
+  "generatedAt": "2026-12-31T05:23:06.472Z",
+  "facts": [
+    {
+      "t": 100,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Writer-director Andy Sidaris spent decades as a TV sports director before this. He won an Emmy for directing the 1968 Summer Olympics broadcast, then filled his action movies with Playboy Playmates.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0796477",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTkzMDg5MjQ0Ml5BMl5BanBnXkFtZTcwODI2ODQ0MQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 290,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Producer Arlene Sidaris said Roberta Vasquez (Pantera) was so beautiful that her husband, director Andy Sidaris, would sometimes forget to call 'cut' while filming her.",
+      "icon": "camera",
+      "byline": "Arlene Sidaris",
+      "source": {
+        "type": "web",
+        "url": "https://www.vice.com/en/article/off-hollywood-arlene-sidaris/"
+      }
+    },
+    {
+      "t": 480,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Andy Sidaris' wife Arlene Sidaris was his producing partner on these action films. Together they made twelve movies, with Andy writing and directing.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesanddrinks.com/2020/03/24/picasso-trigger-1988-movie-review"
+      }
+    },
+    {
+      "t": 590,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Andy and Arlene Sidaris self-financed their films and answered to no studio. Arlene said she liked 'putting things together' and trimming budgets.",
+      "icon": "money",
+      "byline": "Arlene Sidaris — Producer",
+      "source": {
+        "type": "web",
+        "url": "https://www.vice.com/en/article/off-hollywood-arlene-sidaris/"
+      }
+    },
+    {
+      "t": 705,
+      "rank": 1,
+      "anchor": "scene",
+      "text": "The first aircraft shows up at 11:45. Director Andy Sidaris, who got the tip from friend Cirio H. Santiago, never made viewers wait that long for a plane again.",
+      "icon": "rocket",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0796477",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTkzMDg5MjQ0Ml5BMl5BanBnXkFtZTcwODI2ODQ0MQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Warner Bros. marketed the Andy Sidaris action films on video as 'James Bond meets Baywatch.'",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.vice.com/en/article/off-hollywood-arlene-sidaris/"
+      }
+    },
+    {
+      "t": 900,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Roberta Vasquez (Pantera), the November 1984 Playboy Playmate, is billed here as 'Introducing.' She went on to several more Sidaris films, and this is the only one where she doesn't appear nude.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1000,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "In Andy Sidaris' series, every hero is an Abilene: Cody, Rowdy, then Steve Bond's Travis. Fans joke they're interchangeable, and all are lousy at hitting moving targets with a handgun.",
+      "icon": "crosshair",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://sundaybadmovies.blogspot.com/2021/01/picasso-trigger-1988-and-tropes-of-andy.html"
+      }
+    },
+    {
+      "t": 1100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Dona Speir (Donna) was Playboy's March 1984 Playmate of the Month. She starred in seven Sidaris films, from Hard Ticket to Hawaii (1987) to Fit to Kill (1993).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0817635",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTQxOTU5OTUwN15BMl5BanBnXkFtZTcwMTU1OTgxMQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Dennis Alexio (Toshi Lum) was a real heavyweight kickboxing champion. A year after this film he starred opposite Jean-Claude Van Damme in Kickboxer (1989).",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Dennis_Alexio"
+      }
+    },
+    {
+      "t": 1300,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Steve Bond (Travis Abilene) was born Shlomo Goldberg. He was the last 'Boy' in the Tarzan movies, played a Chippendale dancer in the early 1980s, and was a General Hospital star.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0094047",
+      "image": "https://m.media-amazon.com/images/M/MV5BODgzNjM3MDcyN15BMl5BanBnXkFtZTYwMDI5ODQ0._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Kickboxer Dennis Alexio (Toshi Lum) once fought in a Hawaiian grass skirt under the nickname 'Kaheke,' walking out to Europe's 'The Final Countdown.'",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Dennis_Alexio"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Hope Marie Carlton (Taryn) was a Playboy Playmate who later co-owned the Sorrel River Ranch resort in Moab, Utah. She also appeared in A Nightmare on Elm Street 4: The Dream Master (1988).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0138192",
+      "image": "https://m.media-amazon.com/images/M/MV5BYjY0YWE0NzUtMDRhZi00MjgzLWEwYzctMTJiNGQzMjM3ZjczXkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 1600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Martial artist Keith Cooke, who plays henchman Clayton, later appeared in both Mortal Kombat (1995) and Mortal Kombat: Annihilation (1997).",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://sundaybadmovies.blogspot.com/2021/01/picasso-trigger-1988-and-tropes-of-andy.html"
+      }
+    },
+    {
+      "t": 1700,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Harold Diamond (Jade) was a real kickboxing and full-contact karate champion. He also appeared in Rambo III (1988), the same year as this film.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0224628"
+    },
+    {
+      "t": 1800,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Kym Malin, the Playmate who plays Kym here, also turned up in the Patrick Swayze hit Road House (1989).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://sundaybadmovies.blogspot.com/2021/01/picasso-trigger-1988-and-tropes-of-andy.html"
+      }
+    },
+    {
+      "t": 1900,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "John Aprea was in The Godfather Part II (1974) as young Salvatore Tessio. He had auditioned for Michael Corleone while bartending in L.A., and all his Godfather II lines were in Italian.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0032501",
+      "image": "https://m.media-amazon.com/images/M/MV5BMDU0NTkyNzAtZTJiYy00NmM1LTk2N2YtM2RjMzhjODVmMWQ0XkEyXkFqcGc@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "John Brown, who plays Juan, is a former Mr. Universe. He's one of the bodybuilders and athletes Andy Sidaris tucked into his Playmate-heavy casts.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesanddrinks.com/2020/03/24/picasso-trigger-1988-movie-review"
+      }
+    },
+    {
+      "t": 2100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Professor, a character in this film, first appeared in Andy Sidaris' earlier film Seven (1979). One review says this film's story structure is similar to Seven's.",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesanddrinks.com/2020/03/24/picasso-trigger-1988-movie-review"
+      }
+    },
+    {
+      "t": 2200,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Rodrigo Obregon, who plays villain Miguel Ortiz, was Seth Romero in the previous film, Hard Ticket to Hawaii. Sidaris reused his regulars constantly, just in new roles.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.goodreads.com/author_blog_posts/4669329-girls-guns-and-g-strings-picasso-trigger"
+      }
+    },
+    {
+      "t": 2300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "In the Philippines the movie was released as Secret Agent 7, on March 18, 1992. That was four years after its US release in February 1988.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 2400,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Joe Bob Briggs reviewed Picasso Trigger in 1988 for the Orlando Sentinel, years before he hosted MonsterVision and The Last Drive-In.",
+      "icon": "joebob",
+      "byline": "Joe Bob Briggs",
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Andy_Sidaris"
+      }
+    },
+    {
+      "t": 2500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The Professor's Japanese-inspired mansion was reportedly a home of TV producer Glen A. Larson, who created Battlestar Galactica and Knight Rider.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesanddrinks.com/2020/03/24/picasso-trigger-1988-movie-review"
+      }
+    },
+    {
+      "t": 2600,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Reviewer B.J. Burgess, on Coffee Addicted Writer, called this the 'lackluster entry' of the series but praised its cinematography as far better than the first two films.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.coffeeaddictedwriter.com/2019/07/blu-ray-review-picasso-trigger.html"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Andy Sidaris also plays a role in his own film, as 'Whitey.' He cast himself in the series fairly often.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0796477",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTkzMDg5MjQ0Ml5BMl5BanBnXkFtZTcwODI2ODQ0MQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2830,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Andy Sidaris called his series 'L.E.T.H.A.L. Ladies.' Fans prefer 'Bullets, Bombs, and Babes.' It ran twelve films, from Malibu Express (1985) to Return to Savage Beach (1998).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://sundaybadmovies.blogspot.com/2021/01/picasso-trigger-1988-and-tropes-of-andy.html"
+      }
+    },
+    {
+      "t": 2950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The gadgets and stunts include remote-control planes and cars, a boomerang, crossbow spears, a crutch, and a one-man hovercraft.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesanddrinks.com/2020/03/24/picasso-trigger-1988-movie-review"
+      }
+    },
+    {
+      "t": 3075,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Liv Lindeland, who plays Inga, was Playboy's January 1971 Playmate of the Month, more than 17 years before this movie came out.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesanddrinks.com/2020/03/24/picasso-trigger-1988-movie-review"
+      }
+    },
+    {
+      "t": 3200,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Bruce Penhall, who plays Hondo here, was a two-time Speedway World Champion (1981 and 1982). He retired from racing on the podium so he could join the TV series CHiPs full-time.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Bruce_Penhall"
+      }
+    },
+    {
+      "t": 3325,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Andy Sidaris dreamed up many of the series' gags, like the razor-blade frisbee in Hard Ticket to Hawaii. Producer Arlene Sidaris first thought such ideas were silly.",
+      "icon": "explosion",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://www.vice.com/en/article/off-hollywood-arlene-sidaris/"
+      }
+    },
+    {
+      "t": 3450,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Paris, Las Vegas, Dallas and Hawaii all appear in the story. The film shot in Hawaii on Maui, Moloka'i and O'ahu, with other work in Las Vegas, Los Angeles and Paris.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3575,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "John Aprea, who plays Salazar, later played Nick Katsopolis, Uncle Jesse's father, on Full House (1988 to 1991) and Fuller House (2017).",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      }
+    },
+    {
+      "t": 3700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "A 1988 Sidaris star, Steve Bond (Travis Abilene), took over the lead role from earlier series films. Reviews called this one less outlandish than Hard Ticket to Hawaii.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesanddrinks.com/2020/03/24/picasso-trigger-1988-movie-review"
+      }
+    },
+    {
+      "t": 3825,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Dennis Alexio (Toshi Lum) lost a 1992 fight in about 15 seconds when a low kick broke his leg. He disputed the result, and one ISKA division ruled it a no contest.",
+      "icon": "knuckles",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Dennis_Alexio"
+      }
+    },
+    {
+      "t": 3950,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The tagline was 'They take their art seriously. They kill.' Its keywords include helicopter, double agent, bikini and jacuzzi, which sums up the series.",
+      "icon": "crosshair",
+      "byline": null,
+      "source": {
+        "type": "tmdb"
+      }
+    },
+    {
+      "t": 4200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Picasso Trigger gets a nod in later cult movies. It is referenced in Deadly Prey, Hard Ticket to Hawaii and Miami Connection (2013).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The soundtrack has two songs by Gary Stockdale, Kevin Klingler and Bob Moore: 'Jumpin' the Gun,' sung by Stockdale, and 'Squeeze Me,' sung by Shelby Daniel.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 4800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Steve Bond posed nude for Playgirl in 1975 and again in 1977, years before he took the lead in a Sidaris movie full of Playmates.",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0094047",
+      "image": "https://m.media-amazon.com/images/M/MV5BODgzNjM3MDcyN15BMl5BanBnXkFtZTYwMDI5ODQ0._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5100,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Paste magazine named Andy Sidaris' Hard Ticket to Hawaii (1987), the film before this one, the best B-movie of all time in 2014.",
+      "icon": "trophy",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0796477",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTkzMDg5MjQ0Ml5BMl5BanBnXkFtZTcwODI2ODQ0MQ@@._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 5400,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Picasso Trigger has gained a retrospective cult following. It has been released on Blu-ray in a 4K restoration from the American Genre Film Archive.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://moviesanddrinks.com/2020/03/24/picasso-trigger-1988-movie-review"
+      }
+    }
+  ]
+}
