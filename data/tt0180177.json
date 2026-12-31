@@ -1,0 +1,297 @@
+{
+  "schema": 1,
+  "imdbId": "tt0180177",
+  "title": "A Smell of Honey, a Swallow of Brine",
+  "year": 1966,
+  "runtimeSec": 4140,
+  "generatedAt": "2026-12-31T06:05:59.276Z",
+  "facts": [
+    {
+      "t": 90,
+      "rank": 2,
+      "anchor": "scene",
+      "text": "The newspaper presses rolling near the start are stock footage the filmmakers bought, not something they shot themselves. Cheap trick for a film made in four days.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Director Byron Mabe is credited on screen as \"B. Ron Elliot.\" His other work includes Space Thing (1968) and The Acid Eaters (1967).",
+      "icon": "camera",
+      "byline": "Chris Stangl, The Exploding Kinetoscope",
+      "source": {
+        "type": "web",
+        "url": "http://explodingkinetoscope.blogspot.com/2011/05/"
+      }
+    },
+    {
+      "t": 300,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "This whole movie was shot in just four days. That's about how long most movies take to order lunch.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 450,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Blogger Chris Stangl called this movie a female counterpart to Raging Bull: a single-minded character study where Sharon is a sadistic tease, and Jake La Motta \"punches things.\"",
+      "icon": "mic",
+      "byline": "Chris Stangl — The Exploding Kinetoscope",
+      "source": {
+        "type": "web",
+        "url": "http://explodingkinetoscope.blogspot.com/2011/05/"
+      }
+    },
+    {
+      "t": 600,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Behind the camera was future star cinematographer László Kovács, credited as Art Radford. He later shot Easy Rider (1969), Five Easy Pieces (1970) and Paper Moon (1973).",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/L%C3%A1szl%C3%B3_Kov%C3%A1cs_(cinematographer)"
+      }
+    },
+    {
+      "t": 750,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Star Stacey Walker (Sharon Winters) was reportedly born Barbara Jean Moore. She shows up again in the short But Charlie, I Never Played Volleyball! (1966) as a judge of a Miss Nude Universe pageant.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "http://explodingkinetoscope.blogspot.com/2011/05/"
+      }
+    },
+    {
+      "t": 900,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Producer David F. Friedman met star Stacey Walker (Sharon Winters) on the Santa Monica pier. She asked him to buy her a hot dog and said she'd been sleeping on the beach. He cast her in three films.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      },
+      "person": "nm0908218"
+    },
+    {
+      "t": 1050,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The score is a relentless rock soundtrack by the band Et Cetera. Chris Stangl of The Exploding Kinetoscope described it as \"Exile on Shaggs Street.\"",
+      "icon": "boombox",
+      "byline": "Chris Stangl",
+      "source": {
+        "type": "web",
+        "url": "http://explodingkinetoscope.blogspot.com/2011/05/"
+      }
+    },
+    {
+      "t": 1200,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Before this, Kovács and fellow film student Vilmos Zsigmond secretly filmed the 1956 Hungarian Revolution and smuggled the footage out of the country to sell it in America.",
+      "icon": "camera",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/L%C3%A1szl%C3%B3_Kov%C3%A1cs_(cinematographer)"
+      }
+    },
+    {
+      "t": 1500,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "The film was shot under the working titles \"Man Eater\" and \"CT\" before it got its poetic mouthful of a name.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 1650,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Producer David F. Friedman made Scum of the Earth! (1963), often called the first \"roughie\" like this one. It was shot in six days, two weeks after Blood Feast wrapped.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Scum_of_the_Earth!"
+      }
+    },
+    {
+      "t": 1800,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Stacey Walker (Sharon Winters) made only two movies and a short before moving back to her native Texas.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0908218"
+    },
+    {
+      "t": 1950,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Friedman's mentor, showman Kroger Babb, sold sex-ed booklets at intermissions of Mom and Dad. They cost about eight cents to make and sold for a dollar, often out-earning the movie itself.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://fthismovie.com/2024/07/johnny-deadline-best-of-david-f-friedman.html"
+      }
+    },
+    {
+      "t": 2100,
+      "rank": 1,
+      "anchor": "spread",
+      "text": "Lowell Carter is played by Sam Melville, who became Officer Mike Danko on TV's The Rookies (1972-1976). He also was in The Thomas Crown Affair (1968).",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0578505",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTIzNjc2NjcyMF5BMl5BanBnXkFtZTYwMTEyMjAz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 2250,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Friedman's Blood Feast (1963) cost about $24,500, was shot in four days, and grossed roughly $4 million. For publicity, Friedman handed out vomit bags to theatergoers.",
+      "icon": "money",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Blood_Feast"
+      }
+    },
+    {
+      "t": 2400,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Producer David F. Friedman is also behind The Lustful Turk (1968) and Ilsa: She-Wolf of the SS (1974). He produced Blood Feast (1963) with Herschell Gordon Lewis.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/David_F._Friedman"
+      }
+    },
+    {
+      "t": 2700,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Friedman's films were revived on video by Something Weird, whose DVD of this one was transferred from a heavily damaged print with no restoration.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 2850,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Sam Melville (Lowell Carter) also played \"The Bear\" in the surf movie Big Wednesday (1978). He often played villains on Gunsmoke and Hawaii Five-O.",
+      "icon": "star",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/Sam_Melville_(actor)"
+      },
+      "person": "nm0578505",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTIzNjc2NjcyMF5BMl5BanBnXkFtZTYwMTEyMjAz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3000,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "Sam Melville played Kate Jackson's husband on The Rookies and her ex-husband on Scarecrow and Mrs. King (1983).",
+      "icon": "sunglasses",
+      "byline": null,
+      "source": {
+        "type": "wikipedia"
+      },
+      "person": "nm0578505",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTIzNjc2NjcyMF5BMl5BanBnXkFtZTYwMTEyMjAz._V1_QL75_UX120_CR0,0,120,120_.jpg"
+    },
+    {
+      "t": 3150,
+      "rank": 2,
+      "anchor": "spread",
+      "text": "In April 2011 this film played at LA's New Beverly Cinema in a twelve-and-a-half-hour David F. Friedman tribute with Something Weird Video. It was one of seven features that night.",
+      "icon": "reel",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "http://explodingkinetoscope.blogspot.com/2011/05/"
+      }
+    },
+    {
+      "t": 3300,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "The film is referenced in the sexploitation documentary That's Sexploitation! (2013) and in Mau Mau Sex Sex (2001).",
+      "icon": "link",
+      "byline": null,
+      "source": {
+        "type": "imdb"
+      }
+    },
+    {
+      "t": 3500,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "David F. Friedman grew up around carnivals in Alabama and worked as a projectionist in Buffalo. He died February 14, 2011, in Anniston, Alabama, at age 87.",
+      "icon": "tombstone",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/David_F._Friedman"
+      }
+    },
+    {
+      "t": 3700,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "Friedman wrote a memoir, A Youth in Babylon, and once summed up his approach as \"Sell the sizzle, not the steak.\"",
+      "icon": "mic",
+      "byline": "David F. Friedman — Producer",
+      "source": {
+        "type": "web",
+        "url": "https://en.wikipedia.org/wiki/David_F._Friedman"
+      }
+    },
+    {
+      "t": 3900,
+      "rank": 3,
+      "anchor": "spread",
+      "text": "This film's trailer soundtrack appears on a Something Weird vinyl compilation, and its trailer is on the companion DVD.",
+      "icon": "boombox",
+      "byline": null,
+      "source": {
+        "type": "web",
+        "url": "https://fthismovie.com/2024/07/johnny-deadline-best-of-david-f-friedman.html"
+      }
+    }
+  ]
+}
